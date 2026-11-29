@@ -6113,14 +6113,15 @@ export const articles:Record<Locale,Article[]>={
       "category": "rewards",
       "slug": "dramagood-minimum-withdrawal",
       "title": "DramaGood cash out: why R$ 240 never unlocks (2026)",
-      "description": "The DramaGood wallet climbs to R$ 106.60, then stalls: withdrawal starts at R$ 240, with options up to R$ 1,600. Here is why it never pays.",
-      "intro": "The wallet is the heart of DramaGood's promise: a balance that climbs to R$ 106.60 in the first session and must reach R$ 240 before you can 'cash out'. We tested the app on November 16, 2026, and logged the five withdrawal amounts on screen (from R$ 240 to R$ 1,600), the Pix and card icons, the line about a 'partner payment platform' and the notice that R$ 133.40 was still missing. None of it became money. This article opens the wallet screen and explains, with numbers, why a DramaGood cash out never happens. Amounts are in Brazilian reais because we tested the app's Portuguese version.",
+      "description": "The DramaGood balance doesn't stop at R$ 106.60: it climbs fast at first, then rewards shrink as it nears R$ 240, the withdrawal minimum. Here is why it never pays.",
+      "intro": "The wallet is the heart of DramaGood's promise: early on, high rewards push the balance up fast, but as it approaches R$ 240 — the minimum the app says you can withdraw — each reward gets smaller and the target is never reached. We tested the app on November 16, 2026, and logged the five withdrawal amounts on screen (from R$ 240 to R$ 1,600), the Pix and card icons, the line about a 'partner payment platform' and the notice that R$ 133.40 was still missing with the balance at R$ 106.60 at that moment. None of it became money. This article opens the wallet screen and explains, with numbers, why a DramaGood cash out never happens. Amounts are in Brazilian reais because we tested the app's Portuguese version.",
+      "modifiedDate": "2026-11-29",
       "sections": [
         {
-          "heading": "How the balance reaches R$ 106.60 — and no further",
+          "heading": "The balance doesn't stop at R$ 106.60 — what changes is the pace near R$ 240",
           "paragraphs": [
-            "DramaGood credits 'money' for almost everything: minutes watched, episodes completed, finished tasks and chests in the rewards tab. In the first session, that early pace took the wallet to R$ 106.60 — a number that impresses until you read the notice beside it: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00' (earn R$ 133.40 more and you can withdraw R$ 240.00). In other words, the app displays a high balance to hold your attention, while the value that actually matters, the withdrawal, stays farther away than everything credited so far.",
-            "The tasks feed the expectation of getting there: 'Tempo de assistir R$ 7777 Top Prêmio' promises bonuses every 10 minutes and 'Assistir episódios R$ 3333 Top Prêmio' every 3 episodes, while the 'Tarefas e Dinheiro' list also asks for a 'five-star rating' and 'enable notifications' — both completed in our test, with the 'Resgatar' (claim) button available. Even with everything active, the displayed wallet stayed at R$ 106.60, and the R$ 240 target remained out of reach."
+            "DramaGood credits 'money' for almost everything: minutes watched, episodes completed, finished tasks and chests in the rewards tab. The early pace is aggressive: the amounts per task and per video are high and the wallet takes off — in our test session it already read R$ 106.60 when the notice beside it said: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00' (earn R$ 133.40 more and you can withdraw R$ 240.00). That balance is not a ceiling: the wallet keeps climbing. What changes is the size of each reward.",
+            "The tasks feed the expectation of getting there: 'Tempo de assistir R$ 7777 Top Prêmio' promises bonuses every 10 minutes and 'Assistir episódios R$ 3333 Top Prêmio' every 3 episodes, while the 'Tarefas e Dinheiro' list also asks for a 'five-star rating' and 'enable notifications'. The catch is that, as the balance approaches R$ 240, each credit shrinks: cents replace the large amounts and the progress bar slows down. That is the design — the reward drops exactly when the minimum comes into view, so R$ 240 is never reached and the withdrawal is never released."
           ],
           "source": {
             "title": "DramaGood on Google Play (com.drama.good.shortplay.atsab)",
@@ -6137,7 +6138,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Why the R$ 240 minimum is never reached",
           "paragraphs": [
-            "Do the math: a rewarded ad earns the app a few cents per view, and few users watch hours of video a day. To pay R$ 240 to every person who watched 10 minutes, DramaGood would need to bill hundreds of reais in advertising per user — dozens of times what the ad market pays. That is why the wallet lives in 'almost there': the design pushes you to keep watching and completing tasks, without ever releasing the amount.",
+            "Do the math: a rewarded ad earns the app a few cents per view, and few users watch hours of video a day. To pay R$ 240 to every person who watched 10 minutes, DramaGood would need to bill hundreds of reais in advertising per user — dozens of times what the ad market pays. That is why the rewards taper as the balance grows: the closer you get to R$ 240, the smaller each credit becomes, and the wallet lives in 'almost there' — the design pushes you to keep watching and completing tasks, without ever releasing the amount.",
             "The official documents settle the question. The Play Store listing describes DramaGood only as a short-drama app with in-app items and benefits, and the Privacy Policy (drama-good.com/privacy.html) covers streaming, identifier collection and ad SDKs — without a single line about withdrawals, transfers or a cash reward program. A service that truly paid R$ 240 per user would have to explain that in its rules; the official silence is the answer."
           ],
           "source": {
@@ -6187,14 +6188,14 @@ export const articles:Record<Locale,Article[]>={
         "The app is free, and our test required no deposit to start watching."
       ],
       "cons": [
-        "The R$ 240 minimum stays out of reach: in our test, the balance stopped at R$ 106.60 with R$ 133.40 missing.",
+        "The R$ 240 minimum stays out of reach: rewards shrink as the balance climbs, and it never reaches R$ 240 — in our test it read R$ 106.60 with R$ 133.40 missing.",
         "The 'partner payment platform' cited on screen appears in no official document from the developer.",
         "Pix, Visa, Mastercard, Hipercard and Amex icons suggest payments with no evidence they ever happen."
       ],
       "faq": [
         {
           "q": "How do you cash out from DramaGood?",
-          "a": "The screen requires a minimum balance of R$ 240, and in our November 16, 2026 test the wallet sat at R$ 106.60 with R$ 133.40 missing. Without reaching the minimum, no withdrawal is released."
+          "a": "The screen requires a minimum balance of R$ 240. The balance keeps climbing, but rewards get smaller as it nears the minimum — in our November 16, 2026 test, with R$ 106.60 in the wallet, R$ 133.40 was still missing. Without reaching R$ 240, no withdrawal is released."
         },
         {
           "q": "What is DramaGood's minimum withdrawal?",
@@ -6205,7 +6206,7 @@ export const articles:Record<Locale,Article[]>={
           "a": "There is no verified payout: the official documents mention no withdrawal program, and the observed balance never reaches the required minimum."
         }
       ],
-      "verdict": "The DramaGood cash out is bait: the balance climbs fast to R$ 106.60, stops R$ 133.40 short of the R$ 240 minimum, and the tiers from R$ 400 to R$ 1,600 exist to keep the illusion alive. Pix and card icons and an unnamed 'partner platform' are not payment rules — which don't exist in the official documents. Don't invest time waiting for a payout the app has no way to make.",
+      "verdict": "The DramaGood cash out is bait: high early rewards send the balance up fast, and as it approaches R$ 240 each credit shrinks so the target is never reached — in our test the notice still showed R$ 133.40 missing with the balance at R$ 106.60. The tiers from R$ 400 to R$ 1,600 exist to keep the illusion alive. Pix and card icons and an unnamed 'partner platform' are not payment rules — which don't exist in the official documents. Don't invest time waiting for a payout the app has no way to make.",
       "imageKey": "dramagood-carteira",
       "imageAlt": "DramaGood wallet screen showing a R$ 106.60 balance, withdrawal options from R$ 240 to R$ 1,600 and Pix and card icons",
       "caption": "Wallet from the November 16, 2026 test: the central notice shows R$ 133.40 still missing to unlock the R$ 240.00 minimum withdrawal.",
@@ -13366,14 +13367,15 @@ export const articles:Record<Locale,Article[]>={
       "category": "rewards",
       "slug": "como-retirar-dinero-de-dramagood",
       "title": "¿DramaGood realmente paga? El retiro mínimo imposible (2026)",
-      "description": "Probamos DramaGood: el saldo llega a R$ 106,60 y el retiro pide R$ 240 como mínimo. Opciones hasta R$ 1.600 y ninguna prueba de pago real.",
-      "intro": "La cartera es el corazón de la promesa de DramaGood: un saldo que sube hasta R$ 106,60 en la primera sesión y necesita llegar a R$ 240 para que 'puedas retirar'. Lo probamos el 16/11/2026 y registramos los cinco montos de retiro mostrados (de R$ 240 a R$ 1.600), los íconos de Pix y tarjetas, la frase sobre una 'plataforma asociada de pagos' y el aviso de que faltaban R$ 133,40. Nada de eso se convirtió en dinero. Este artículo abre la pantalla de la cartera y explica, con números, por qué el retiro de DramaGood no ocurre. Los montos están en reales brasileños porque la app se probó en su versión en portugués.",
+      "description": "Probamos DramaGood: el saldo no se detiene en R$ 106,60; sube rápido al inicio y las recompensas se reducen cerca de los R$ 240, el mínimo de retiro. Ninguna prueba de pago real.",
+      "intro": "La cartera es el corazón de la promesa de DramaGood: al principio, recompensas altas hacen que el saldo suba rápido, pero, a medida que se acerca a los R$ 240 — el mínimo que la app dice que puedes retirar —, el valor de cada recompensa disminuye y la meta nunca se alcanza. Lo probamos el 16/11/2026 y registramos los cinco montos de retiro mostrados (de R$ 240 a R$ 1.600), los íconos de Pix y tarjetas, la frase sobre una 'plataforma asociada de pagos' y el aviso de que faltaban R$ 133,40 con el saldo en R$ 106,60 en ese momento. Nada de eso se convirtió en dinero. Este artículo abre la pantalla de la cartera y explica, con números, por qué el retiro de DramaGood no ocurre. Los montos están en reales brasileños porque la app se probó en su versión en portugués.",
+      "modifiedDate": "2026-11-29",
       "sections": [
         {
-          "heading": "Cómo el saldo llega a R$ 106,60 — y no pasa de ahí",
+          "heading": "El saldo no se detiene en R$ 106,60 — lo que cambia es el ritmo cerca de los R$ 240",
           "paragraphs": [
-            "DramaGood acredita 'dinero' por casi todo: minutos de video, episodios vistos, tareas completadas y cofres de la pestaña de premios. En la primera sesión, ese ritmo inicial llevó la cartera a R$ 106,60 — una cifra que impresiona hasta que lees el aviso al lado: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00' (Gana R$ 133,40 más y puedes retirar R$ 240,00). Es decir, la app muestra un saldo alto para captar la atención, pero el valor que de verdad importa, el retiro, sigue más lejos que todo lo acreditado hasta entonces.",
-            "Las tareas alimentan la expectativa de llegar: 'Tempo de assistir R$ 7777 Top Prêmio' promete bonos cada 10 minutos y 'Assistir episódios R$ 3333 Top Prêmio' cada 3 episodios, y la lista 'Tarefas e Dinheiro' aún pide 'Avaliação cinco estrelas' y 'Ativar notificações', ambas completadas en la prueba, con botón 'Resgatar' (Reclamar) disponible. Aun con todo activo, la cartera seguía en R$ 106,60 — y la meta de R$ 240 quedaba fuera de alcance."
+            "DramaGood acredita 'dinero' por casi todo: minutos de video, episodios vistos, tareas completadas y cofres de la pestaña de premios. Al principio el ritmo es agresivo: los valores por tarea y por video son altos y la cartera despega — en la sesión de prueba ya marcaba R$ 106,60 cuando el aviso al lado decía: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00' (Gana R$ 133,40 más y puedes retirar R$ 240,00). Ese saldo no es un techo: la cartera sigue subiendo. Lo que cambia es el tamaño de cada recompensa.",
+            "Las tareas alimentan la expectativa de llegar: 'Tempo de assistir R$ 7777 Top Prêmio' promete bonos cada 10 minutos y 'Assistir episódios R$ 3333 Top Prêmio' cada 3 episodios, y la lista 'Tarefas e Dinheiro' aún pide 'Avaliação cinco estrelas' y 'Ativar notificações'. La cuestión es que, a medida que el saldo se acerca a los R$ 240, cada crédito se reduce: los centavos reemplazan a los valores altos y la barra de progreso se frena. El diseño es justamente ese — la recompensa disminuye cuando el mínimo se acerca, para que los R$ 240 nunca se alcancen y el retiro nunca se libere."
           ],
           "source": {
             "title": "DramaGood en Google Play (com.drama.good.shortplay.atsab)",
@@ -13390,7 +13392,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Por qué el mínimo de R$ 240 nunca se alcanza",
           "paragraphs": [
-            "Haz la cuenta: un anuncio con recompensa deja algunos centavos por visualización, y pocos usuarios ven horas de video al día. Para pagar R$ 240 a cada persona que vio 10 minutos, DramaGood tendría que facturar cientos de reales de publicidad por usuario — decenas de veces lo que el mercado publicitario paga. Por eso la cartera vive en el 'casi': el diseño invita a seguir viendo y completando tareas, sin liberar nunca el monto.",
+            "Haz la cuenta: un anuncio con recompensa deja algunos centavos por visualización, y pocos usuarios ven horas de video al día. Para pagar R$ 240 a cada persona que vio 10 minutos, DramaGood tendría que facturar cientos de reales de publicidad por usuario — decenas de veces lo que el mercado publicitario paga. Por eso las recompensas se reducen a medida que el saldo crece: cuanto más cerca de los R$ 240, menor es el valor de cada crédito, y la cartera vive en el 'casi' — el diseño invita a seguir viendo y completando tareas, sin liberar nunca el monto.",
             "Los documentos oficiales cierran el tema. La ficha de Google Play describe DramaGood solo como una app de dramas con artículos y ventajas dentro de la aplicación, y la Política de Privacidad (drama-good.com/privacy.html) habla de streaming, recolección de identificadores y SDKs de anuncios — sin una sola línea sobre retiros, transferencias ni programas de recompensas en dinero. Un servicio que realmente pagara R$ 240 por usuario tendría que explicarlo en sus reglas; el silencio oficial es la respuesta."
           ],
           "source": {
@@ -13440,14 +13442,14 @@ export const articles:Record<Locale,Article[]>={
         "La app es gratuita y la prueba no exigió ningún depósito para empezar a ver."
       ],
       "cons": [
-        "El mínimo de R$ 240 resulta inalcanzable: en la prueba, el saldo se detuvo en R$ 106,60 con R$ 133,40 en falta.",
+        "El mínimo de R$ 240 resulta inalcanzable: las recompensas se reducen a medida que el saldo sube y nunca llega a los R$ 240 — en la prueba marcaba R$ 106,60 con R$ 133,40 en falta.",
         "La 'plataforma asociada de pagos' citada en pantalla no aparece en ningún documento oficial del desarrollador.",
         "Los íconos de Pix, Visa, Mastercard, Hipercard y Amex sugieren pagos sin ninguna evidencia de que ocurran."
       ],
       "faq": [
         {
           "q": "¿Cómo retirar dinero de DramaGood?",
-          "a": "La app exige un saldo mínimo de R$ 240, y en el testeo del 16/11/2026 la cartera marcaba R$ 106,60, con R$ 133,40 en falta. Sin llegar al mínimo, el retiro no se libera."
+          "a": "La app exige un saldo mínimo de R$ 240. El saldo sigue subiendo, pero las recompensas disminuyen a medida que se acerca al mínimo — en el testeo del 16/11/2026, con R$ 106,60 en la cartera, faltaban R$ 133,40. Sin llegar a los R$ 240, el retiro no se libera."
         },
         {
           "q": "¿Cuál es el retiro mínimo de DramaGood?",
@@ -13458,7 +13460,7 @@ export const articles:Record<Locale,Article[]>={
           "a": "No hay ningún pago comprobado: los documentos oficiales no citan programa de retiros y el saldo observado no llega al mínimo exigido."
         }
       ],
-      "verdict": "El retiro de DramaGood es carnada: el saldo sube rápido hasta R$ 106,60, se detiene a R$ 133,40 del mínimo de R$ 240 y los escalones de R$ 400 a R$ 1.600 existen para mantener la ilusión. Los íconos de Pix y tarjetas y una 'plataforma asociada' sin nombre no reemplazan reglas de pago — que no existen en los documentos oficiales. No inviertas tiempo esperando un pago que la app no tiene cómo hacer.",
+      "verdict": "El retiro de DramaGood es carnada: recompensas altas hacen que el saldo despegue al principio y, cuando se acerca a los R$ 240, el valor de cada crédito disminuye para que la meta nunca se alcance — en la prueba, el aviso aún señalaba R$ 133,40 en falta con el saldo en R$ 106,60. Los escalones de R$ 400 a R$ 1.600 existen para mantener la ilusión. Los íconos de Pix y tarjetas y una 'plataforma asociada' sin nombre no reemplazan reglas de pago — que no existen en los documentos oficiales. No inviertas tiempo esperando un pago que la app no tiene cómo hacer.",
       "imageKey": "dramagood-carteira",
       "imageAlt": "Pantalla de cartera de DramaGood con saldo de R$ 106,60, opciones de retiro de R$ 240 a R$ 1.600 e íconos de Pix y tarjetas",
       "caption": "Cartera en el testeo del 16/11/2026: el aviso central indica que faltan R$ 133,40 para el retiro mínimo de R$ 240,00.",
@@ -20606,14 +20608,15 @@ export const articles:Record<Locale,Article[]>={
       "category": "rewards",
       "slug": "dramagood-saque-minimo",
       "title": "DramaGood realmente paga? Saque trava nos R$ 240 (2026)",
-      "description": "A carteira do DramaGood sobe até R$ 106,60 e para: mínimo de R$ 240. Veja as opções de R$ 400 a R$ 1.600 e por que o saque não acontece.",
-      "intro": "A carteira é o coração da promessa do DramaGood: um saldo que sobe até R$ 106,60 na primeira sessão e precisa chegar a R$ 240 para você 'poder sacar'. Testamos o app em 16/11/2026 e registramos os cinco valores de saque exibidos (de R$ 240 a R$ 1.600), os ícones de Pix e cartões, a frase sobre uma 'plataforma parceira de pagamentos' e o aviso de que faltavam R$ 133,40. Nada disso virou dinheiro. Este artigo abre a tela Minha Carteira e explica, com números, por que o saque do DramaGood não acontece.",
+      "description": "O saldo do DramaGood não para em R$ 106,60: ele sobe rápido no início e as recompensas encolhem perto dos R$ 240, o mínimo de saque. Veja por que ele nunca é alcançado.",
+      "intro": "A carteira é o coração da promessa do DramaGood: no começo, recompensas altas fazem o saldo subir rápido, mas, conforme ele se aproxima dos R$ 240 — o mínimo que o app diz que você pode sacar —, o valor de cada recompensa diminui e a meta nunca é alcançada. Testamos o app em 16/11/2026 e registramos os cinco valores de saque exibidos (de R$ 240 a R$ 1.600), os ícones de Pix e cartões, a frase sobre uma 'plataforma parceira de pagamentos' e o aviso de que faltavam R$ 133,40 com o saldo em R$ 106,60 naquele momento. Nada disso virou dinheiro. Este artigo abre a tela Minha Carteira e explica, com números, por que o saque do DramaGood não acontece.",
+      "modifiedDate": "2026-11-29",
       "sections": [
         {
-          "heading": "Como o saldo chega a R$ 106,60 — e não passa disso",
+          "heading": "O saldo não para em R$ 106,60 — o que muda é o ritmo perto dos R$ 240",
           "paragraphs": [
-            "O DramaGood credita 'dinheiro' por quase tudo: minutos de vídeo, episódios assistidos, tarefas concluídas e baús da aba de prêmios. Na primeira sessão, esse ritmo inicial levou a carteira a R$ 106,60 — um número que impressiona até você ler o aviso ao lado: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00'. Ou seja, o app exibe um saldo alto para prender a atenção, mas o valor que realmente interessa, o saque, continua mais distante do que tudo que o app creditou até ali.",
-            "As tarefas sustentam a expectativa de chegar lá: 'Tempo de assistir R$ 7777 Top Prêmio' promete bônus a cada 10 minutos, 'Assistir episódios R$ 3333 Top Prêmio' a cada 3 episódios, e a lista 'Tarefas e Dinheiro' ainda pede 'Avaliação cinco estrelas' e 'Ativar notificações', ambas concluídas no teste, com botão 'Resgatar' disponível. Mesmo com tudo ativo, a carteira exibida seguia em R$ 106,60 — e a meta de R$ 240 permanecia fora de alcance."
+            "O DramaGood credita 'dinheiro' por quase tudo: minutos de vídeo, episódios assistidos, tarefas concluídas e baús da aba de prêmios. No início, o ritmo é agressivo: os valores por tarefa e por vídeo são altos e a carteira dispara — na sessão de teste, ela já marcava R$ 106,60 quando o aviso ao lado dizia: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00'. Esse saldo não é um teto: a carteira continua subindo. O que muda é o tamanho de cada recompensa.",
+            "As tarefas sustentam a expectativa de chegar lá: 'Tempo de assistir R$ 7777 Top Prêmio' promete bônus a cada 10 minutos, 'Assistir episódios R$ 3333 Top Prêmio' a cada 3 episódios, e a lista 'Tarefas e Dinheiro' ainda pede 'Avaliação cinco estrelas' e 'Ativar notificações'. Acontece que, à medida que o saldo se aproxima dos R$ 240, cada crédito encolhe: os centavos substituem os valores altos e a barra de progresso desacelera. O desenho é justamente esse — a recompensa diminui quando o mínimo se aproxima, para que os R$ 240 nunca sejam alcançados e o saque nunca seja liberado."
           ],
           "source": {
             "title": "DramaGood na Google Play (com.drama.good.shortplay.atsab)",
@@ -20630,7 +20633,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Por que o mínimo de R$ 240 nunca é alcançado",
           "paragraphs": [
-            "Faça a conta: um anúncio de recompensa rende alguns centavos por visualização, e poucos usuários assistem a horas de vídeo por dia. Para pagar R$ 240 a cada pessoa que viu 10 minutos, o DramaGood precisaria faturar centenas de reais de publicidade por usuário — dezenas de vezes o que o mercado de anúncios paga. É por isso que a carteira vive no 'quase lá': o design incentiva a continuar assistindo e cumprindo mais tarefas, sem nunca liberar o valor.",
+            "Faça a conta: um anúncio de recompensa rende alguns centavos por visualização, e poucos usuários assistem a horas de vídeo por dia. Para pagar R$ 240 a cada pessoa que viu 10 minutos, o DramaGood precisaria faturar centenas de reais de publicidade por usuário — dezenas de vezes o que o mercado de anúncios paga. É por isso que as recompensas encolhem conforme o saldo cresce: quanto mais perto dos R$ 240, menor o valor de cada crédito, e a carteira vive no 'quase lá' — o design incentiva a continuar assistindo e cumprindo mais tarefas, sem nunca liberar o valor.",
             "Os documentos oficiais fecham a questão. A ficha da Google Play descreve o DramaGood apenas como app de dramas com itens e benefícios dentro do aplicativo, e a Política de Privacidade (drama-good.com/privacy.html) fala em streaming, coleta de identificadores e SDKs de anúncios — sem uma única linha sobre saque, transferência ou programa de recompensas em dinheiro. Um serviço que realmente pagasse R$ 240 por usuário precisaria explicar isso nas regras; o silêncio oficial é a resposta."
           ],
           "source": {
@@ -20680,14 +20683,14 @@ export const articles:Record<Locale,Article[]>={
         "O app é gratuito e o teste não exigiu depósito para começar a assistir."
       ],
       "cons": [
-        "O mínimo de R$ 240 fica inalcançável: no teste, o saldo ficou em R$ 106,60 com R$ 133,40 em falta.",
+        "O mínimo de R$ 240 fica inalcançável: as recompensas encolhem conforme o saldo sobe, e ele nunca chega aos R$ 240 — no teste, marcava R$ 106,60 com R$ 133,40 em falta.",
         "A 'plataforma parceira de pagamentos' citada na tela não aparece em nenhum documento oficial do desenvolvedor.",
         "Ícones de Pix, Visa, Mastercard, Hipercard e Amex sugerem pagamentos sem nenhuma evidência de que ocorram."
       ],
       "faq": [
         {
           "q": "Como sacar no DramaGood?",
-          "a": "A tela exige saldo mínimo de R$ 240, e no teste de 16/11/2026 a carteira ficava em R$ 106,60, com R$ 133,40 em falta. Sem atingir o mínimo, o saque não é liberado."
+          "a": "A tela exige saldo mínimo de R$ 240. O saldo continua subindo, mas as recompensas diminuem conforme ele se aproxima do mínimo — no teste de 16/11/2026, com R$ 106,60 na carteira, faltavam R$ 133,40. Sem atingir os R$ 240, o saque não é liberado."
         },
         {
           "q": "Qual é o saque mínimo do DramaGood?",
@@ -20698,7 +20701,7 @@ export const articles:Record<Locale,Article[]>={
           "a": "Não há pagamento comprovado: os documentos oficiais não citam programa de saque e o saldo observado não chega ao mínimo exigido."
         }
       ],
-      "verdict": "O saque do DramaGood é isca: o saldo sobe rápido até R$ 106,60, para a R$ 133,40 do mínimo de R$ 240 e os degraus de R$ 400 a R$ 1.600 existem para manter a ilusão. Ícones de Pix e cartões e uma 'plataforma parceira' sem nome não substituem regras de pagamento — que não existem nos documentos oficiais. Não invista tempo esperando um pagamento que o app não tem como fazer.",
+      "verdict": "O saque do DramaGood é isca: recompensas altas fazem o saldo disparar no início e, quando ele se aproxima dos R$ 240, o valor de cada crédito diminui para a meta nunca ser alcançada — no teste, o aviso ainda apontava R$ 133,40 em falta com o saldo em R$ 106,60. Os degraus de R$ 400 a R$ 1.600 existem para manter a ilusão. Ícones de Pix e cartões e uma 'plataforma parceira' sem nome não substituem regras de pagamento — que não existem nos documentos oficiais. Não invista tempo esperando um pagamento que o app não tem como fazer.",
       "imageKey": "dramagood-carteira",
       "imageAlt": "Tela Minha Carteira do DramaGood com saldo de R$ 106,60, opções de saque de R$ 240 a R$ 1.600 e ícones de Pix e cartões",
       "caption": "Minha Carteira no teste de 16/11/2026: o aviso central mostra que faltam R$ 133,40 para o saque mínimo de R$ 240,00.",
