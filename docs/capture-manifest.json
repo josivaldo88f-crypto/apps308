@@ -259,5 +259,61 @@
     "privacy": "No status bar, notification shade, keyboard or personal device data in selected frames; black letterbox bars trimmed",
     "sourceLanguage": "en",
     "note": "Home screen after entry: cash balance R$5 with 10% badge."
+  },
+  {
+    "app": "attapoll-paypal",
+    "captureMethod": "Android screenshot (email client)",
+    "captured": "2026-11-30",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 950,
+      "width": 1220,
+      "height": 920
+    },
+    "privacy": "Email header, sender address and account holder name cropped out; no device status bar",
+    "note": "PayPal receipt: ATTAPOLL LTD sent US$3.32 to the test account."
+  },
+  {
+    "app": "attapoll-carteira-332",
+    "captureMethod": "Android screenshot (AttaPoll wallet)",
+    "captured": "2026-11-30",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 100,
+      "width": 1220,
+      "height": 2380
+    },
+    "privacy": "Status bar cropped; no personal data on screen",
+    "note": "Wallet: US$3.32, Retirada, November breakdown with +US$0.83 referrals."
+  },
+  {
+    "app": "attapoll-jogos-332",
+    "captureMethod": "Android screenshot (AttaPoll games tab)",
+    "captured": "2026-11-30",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 100,
+      "width": 1220,
+      "height": 2300
+    },
+    "privacy": "Status bar cropped; no personal data on screen",
+    "note": "Advertised game milestone totals: Candy Crush US$64.66, Wordscapes US$5.92, Coin Master US$9.98, Solitaire US$7.85."
+  },
+  {
+    "app": "attapoll-metodos-332",
+    "captureMethod": "Android screenshot (AttaPoll payment methods)",
+    "captured": "2026-11-30",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 120,
+      "width": 1220,
+      "height": 1950
+    },
+    "privacy": "Gallery toolbar cropped; no personal data on screen",
+    "note": "PayPal, Revolut and Brazilian gift cards (Carrefour, Assai, Casas Bahia, Renner, C&A, Centauro)."
   }
 ]

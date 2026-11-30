@@ -12,6 +12,245 @@ export interface Article { id:string;app:string;category:string;slug:string;titl
 export const articles:Record<Locale,Article[]>={
   "en": [
     {
+      "id": "attapoll-pagamento",
+      "app": "attapoll",
+      "category": "rewards",
+      "slug": "attapoll-payout-proof-paypal",
+      "title": "AttaPoll Payout Proof: $3.32 to Our PayPal",
+      "description": "AttaPoll sent US$3.32 to our PayPal on 30 Nov 2026. Real payout proof, the wallet receipt, and why the $64 game offers are not cash in your pocket.",
+      "intro": "AttaPoll paid US$3.32 to our test account's PayPal, and we have the receipt to prove it. If you are asking whether AttaPoll pays, the short answer from our test is yes: the email from ATTAPOLL LTD arrived on 30 November 2026. The longer answer matters more: our November surveys and games earned US$0, and the balance came from earlier activity plus US$0.83 in referrals. This AttaPoll payout proof walks through the receipt, the wallet, and the game offers that look bigger than they are. If you are new to the app, start with [how AttaPoll works](/en/attapoll-how-it-works/).",
+      "modifiedDate": "2026-11-30",
+      "topCallout": {
+        "title": "Tested with our own account",
+        "text": "We requested this US$3.32 withdrawal ourselves and watched it land in PayPal. Read the cash-out walkthrough before you try it, and the games guide so the advertised totals do not mislead you.",
+        "links": [
+          {
+            "label": "How to cash out AttaPoll to PayPal",
+            "url": "/en/attapoll-cash-out-paypal/"
+          },
+          {
+            "label": "AttaPoll games rewards explained",
+            "url": "/en/attapoll-games-rewards/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The receipt: US$3.32 from ATTAPOLL LTD in PayPal",
+          "paragraphs": [
+            "The PayPal notification arrived on 30 November 2026. The message header shows 07:01, while the phone's email view displays 7:05 — a difference we report as-is rather than guessing at. The notification comes from PayPal, and the body names ATTAPOLL LTD as the sender of the money: \"ATTAPOLL LTD enviou US$ 3,32 para você\", or ATTAPOLL LTD sent you US$3.32.",
+            "Our test account runs in Portuguese, which is why the receipt text is in Portuguese even though the amount is in US dollars. We redacted the personal data — email addresses and account identifiers — before publishing the screenshot. What remains visible is the sender and the amount; the date is recorded in the caption from the original notification. When you check your own receipt, match those same three fields against the wallet before celebrating."
+          ]
+        },
+        {
+          "heading": "The wallet screen: US$3.32 and the withdrawal button",
+          "paragraphs": [
+            "Inside the app, the wallet screen shows a balance of US$3.32 next to a green button labeled \"Retirada\", Portuguese for withdrawn. The button is the withdrawal action, not a receipt by itself: what confirms the payment is the PayPal email, and the amount matches the wallet balance cent for cent. The wallet capture shows 7:00, one minute before the 07:01 notification. One scroll below sits the November activity panel, which we audit in the next section.",
+            "The same screen lists the payment methods available to this account: PayPal, Revolut and gift cards. Note the mix of languages: the interface is Portuguese, but the balance is denominated in USD. If your account is set to another country, the labels and the currency you see may differ."
+          ]
+        },
+        {
+          "heading": "Where the US$3.32 actually came from",
+          "paragraphs": [
+            "Here is the part most payout screenshots skip. The wallet's November activity panel shows: Pesquisas (surveys) US$0, Jogos (games) US$0, Referências (referrals) +US$0.83, and Outro (other) US$0. In other words, not a single cent of the US$3.32 came from surveys or games played in November. That panel is the fastest way to audit any payout screenshot: if the month shows US$0 in surveys, the balance did not come from that month's work.",
+            "The balance is the sum of earlier activity plus the US$0.83 in referral credit tracked during November. We show the zero month on purpose: if you signed up to get paid for surveys, a US$0 month is a realistic outcome, not a fluke. The wallet labels it Referências (referrals). AttaPoll's help places code entry in Settings within seven days of registration; if the app asks for a code, enter cgfky. Full details in [our AttaPoll code guide](/en/attapoll-referral-code/)."
+          ]
+        },
+        {
+          "heading": "The games tab: US$64.66 for Candy Crush is not US$64 in your pocket",
+          "paragraphs": [
+            "The games tab advertises eye-catching totals: Candy Crush Saga at US$64.66, Coin Master at US$9.98, Solitaire Deluxe 2 at US$7.85 and the crossword game Wordscapes, listed as Jogo de Palavras Cruzadas, at US$5.92. Those numbers are milestone totals: the maximum advertised if you complete every step inside the deadline.",
+            "The conditions are printed right next to the amounts: Candy Crush Saga requires 22 steps finished within 45 days; Coin Master 20 steps in 30 days; Wordscapes and Solitaire Deluxe 2 each 7 steps in 30 days. Miss a milestone or the deadline and that portion is not paid. Read the steps as a checklist: each has its own reward and its own deadline, and the US$64.66 only exists if all 22 are completed within 45 days. Our own November games credit was US$0, which is exactly why we treat these totals as conditional offers, not income. We break down each offer in [our AttaPoll games rewards guide](/en/attapoll-games-rewards/)."
+          ],
+          "image": {
+            "key": "attapoll-jogos-332",
+            "alt": "AttaPoll games tab listing Candy Crush Saga US$64.66, Coin Master US$9.98, Solitaire Deluxe 2 US$7.85 and Wordscapes US$5.92.",
+            "caption": "Advertised milestone totals on the games tab — not money already earned. Our November games credit was US$0. Interface in Portuguese, amounts in USD.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "PayPal, Revolut or gift cards: what our account offered",
+          "paragraphs": [
+            "The payment-method screen shows two direct options, PayPal and Revolut, plus a shelf of gift cards. Because our test account is set to Brazil, the cards are Brazilian retailers: Carrefour, Assaí, Casas Bahia, Renner, C&A and Centauro, with more below the fold, including Decathlon and Petz.",
+            "We chose PayPal because it is the easiest to verify: the money arrives as a normal transfer from ATTAPOLL LTD, with an email receipt you can check against the wallet. Gift cards and Revolut availability depend on your country and account, so do not assume the Brazilian card list appears for you."
+          ],
+          "image": {
+            "key": "attapoll-metodos-332",
+            "alt": "AttaPoll payment-method screen showing PayPal, Revolut and Brazilian gift cards such as Carrefour, Assaí and Casas Bahia.",
+            "caption": "Payment options on our Brazil-based account: direct transfers via PayPal and Revolut, plus Brazilian gift cards. Options vary by country.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Is AttaPoll legit? What this payout proof shows — and how to request yours",
+          "paragraphs": [
+            "Our AttaPoll payout proof settles one question: among apps that pay real money, AttaPoll passes the basic test, because it sent US$3.32 from our account to PayPal. It does not prove you will earn quickly — our November surveys and games paid US$0 — and it does not guarantee the same methods or minimums in your country. AttaPoll's English Google Play listing mentions a US$3 minimum and the Spanish listing mentions €2.50; treat those as reference points, not universal rules. Our US$3.32 cash-out cleared, so the threshold was at or below that amount for this account; we cannot state the exact minimum for yours.",
+            "On timing, official AttaPoll help says sending a payment can take up to 72 hours. We did not stopwatch the request from the tap, so we will not invent a faster figure: what we can state is that the receipt landed at 07:01 on 30 November 2026. To request your own cash-out, follow the six steps below, and see [our PayPal cash-out walkthrough](/en/attapoll-cash-out-paypal/) for screenshots of each screen."
+          ],
+          "cta": {
+            "label": "Download AttaPoll",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          "sources": [
+            {
+              "title": "AttaPoll Help Center (official)",
+              "url": "https://attapoll.com/en-us/help/"
+            },
+            {
+              "title": "AttaPoll on Google Play (English listing)",
+              "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=en"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Open the AttaPoll wallet and check your balance — ours showed US$3.32 before the withdrawal.",
+        "Tap the withdraw button (\"Retirada\" in our Portuguese interface) to start the cash-out.",
+        "Choose your payment method: PayPal, Revolut or a gift card, depending on what your account offers.",
+        "Confirm the PayPal email address attached to your account so the transfer goes to the right place.",
+        "Submit the request and wait: official AttaPoll help says a payment can take up to 72 hours to arrive.",
+        "Check your PayPal inbox for the notification from ATTAPOLL LTD and match the amount against the wallet's paid-out status."
+      ],
+      "stepsSectionIndex": 5,
+      "tables": [
+        {
+          "heading": "Payout at a glance",
+          "columns": [
+            "Field",
+            "What our test showed"
+          ],
+          "rows": [
+            [
+              "Amount",
+              "US$3.32"
+            ],
+            [
+              "Received",
+              "30 November 2026, 07:01 (email header)"
+            ],
+            [
+              "Method",
+              "PayPal, sent by ATTAPOLL LTD"
+            ],
+            [
+              "Wallet screen",
+              "US$3.32 balance and the green \"Retirada\" (withdrawal) button; the PayPal email confirms the payment"
+            ],
+            [
+              "Official timing",
+              "Up to 72 hours per AttaPoll help"
+            ],
+            [
+              "Minimum",
+              "Varies: $3 cited on the English Play listing, €2.50 on the Spanish one"
+            ]
+          ],
+          "afterSectionIndex": 0
+        },
+        {
+          "heading": "Advertised game totals vs. what we actually earned",
+          "columns": [
+            "Game",
+            "Advertised total",
+            "Steps / deadline",
+            "Credited in November"
+          ],
+          "rows": [
+            [
+              "Candy Crush Saga",
+              "US$64.66",
+              "22 steps in 45 days",
+              "US$0"
+            ],
+            [
+              "Coin Master",
+              "US$9.98",
+              "20 steps in 30 days",
+              "US$0"
+            ],
+            [
+              "Solitaire Deluxe 2",
+              "US$7.85",
+              "7 steps in 30 days",
+              "US$0"
+            ],
+            [
+              "Wordscapes (crossword)",
+              "US$5.92",
+              "7 steps in 30 days",
+              "US$0"
+            ]
+          ],
+          "afterSectionIndex": 4
+        }
+      ],
+      "pros": [
+        "Real PayPal transfer confirmed: US$3.32 from ATTAPOLL LTD, with an email receipt.",
+        "Small cash-outs work — our US$3.32 withdrawal went through.",
+        "Transparent wallet: November activity is broken down by surveys, games and referrals."
+      ],
+      "cons": [
+        "Earnings are irregular: our November surveys and games credited US$0.",
+        "Game totals like US$64.66 are conditional milestone offers, not guaranteed cash.",
+        "Minimums and payment methods vary by country, and payments can take up to 72 hours."
+      ],
+      "faq": [
+        {
+          "q": "Does AttaPoll really pay? Is this payout proof real?",
+          "a": "Yes, in our test. AttaPoll (ATTAPOLL LTD) sent US$3.32 to our PayPal, and the notification arrived on 30 November 2026 at 07:01. We publish the redacted receipt and the wallet screen showing the same amount marked as withdrawn."
+        },
+        {
+          "q": "How much was your AttaPoll PayPal withdrawal?",
+          "a": "US$3.32. The balance combined earlier activity with US$0.83 in referral credit earned during November. Surveys and games credited US$0 that month, and we show that breakdown rather than hiding it."
+        },
+        {
+          "q": "What is the AttaPoll payout time for PayPal?",
+          "a": "Official AttaPoll help says sending a payment can take up to 72 hours, so an AttaPoll PayPal pending status inside that window matches the official guidance. We did not time our request from the tap; we only report what we observed: the receipt arrived at 07:01 on 30 November 2026."
+        },
+        {
+          "q": "Why do the games show US$64.66 if you earned US$0?",
+          "a": "Those figures are advertised milestone totals. Candy Crush Saga's US$64.66 requires completing 22 steps within 45 days, and each portion pays only when its milestone is met. Our account completed none of those conditions in November, so the games credit was US$0."
+        },
+        {
+          "q": "What is the AttaPoll minimum payout, and can I use PayPal?",
+          "a": "Minimums vary by country and account. The English Google Play listing mentions $3 and the Spanish listing €2.50; our US$3.32 withdrawal worked. PayPal was available on our account alongside Revolut and gift cards, but the exact options depend on where you live."
+        }
+      ],
+      "verdict": "AttaPoll paid our test account US$3.32 via PayPal on 30 November 2026, so it is legit in the narrow sense that it sends real money. The caveat is earning speed: our November surveys and games paid US$0, and the big game totals are conditional offers. Treat it as slow pocket money, not income.",
+      "imageAlt": "PayPal email receipt showing ATTAPOLL LTD sent US$3.32, with personal data redacted.",
+      "caption": "The PayPal notification for our US$3.32 AttaPoll payout, received 30 November 2026 at 07:01. The email text is in Portuguese (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); personal data has been redacted.",
+      "imageKey": "attapoll-paypal",
+      "imageWide": false,
+      "secondImage": {
+        "key": "attapoll-carteira-332",
+        "alt": "AttaPoll wallet showing US$3.32 and the green Retirada (withdrawn) button, with the November activity panel.",
+        "caption": "The wallet screen from the test account: US$3.32 and the withdrawal button. The PayPal email is the payment confirmation. November activity shows US$0 surveys, US$0 games and +US$0.83 referrals. Interface in Portuguese; amounts in USD.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "AttaPoll Help Center (official)",
+          "url": "https://attapoll.com/en-us/help/"
+        },
+        {
+          "title": "AttaPoll Terms and Conditions",
+          "url": "https://attapoll.com/en-us/terms-and-conditions/"
+        },
+        {
+          "title": "AttaPoll on Google Play (English listing)",
+          "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=en"
+        }
+      ],
+      "relatedIds": [
+        "attapoll",
+        "attapoll-saque",
+        "attapoll-jogos",
+        "attapoll-convite"
+      ]
+    },
+    {
       "id": "runteam-invite",
       "app": "runteam",
       "category": "rewards",
@@ -7197,6 +7436,245 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "es": [
+    {
+      "id": "attapoll-pagamento",
+      "app": "attapoll",
+      "category": "rewards",
+      "slug": "attapoll-pago-paypal-comprobante",
+      "title": "Cobramos $3,32 en AttaPoll: el comprobante",
+      "description": "AttaPoll pagó US$3,32 a nuestro PayPal el 30 nov 2026. Comprobante de pago real, la cartera tras el retiro y por qué los juegos de $64 no son efectivo.",
+      "intro": "AttaPoll pagó US$3,32 a la cuenta de PayPal de nuestro perfil de prueba, y tenemos el comprobante. Si te preguntas si AttaPoll paga de verdad, nuestra respuesta es sí: el correo de ATTAPOLL LTD llegó el 30 de noviembre de 2026. Pero el matiz importa: en noviembre nuestras encuestas y juegos sumaron US$0, y el saldo venía de actividad anterior más US$0,83 de referidos. Este comprobante de pago de AttaPoll recorre el recibo, la cartera y las ofertas de juegos que parecen más grandes de lo que son. Si aún no conoces la app, empieza por [cómo funciona AttaPoll](/es/attapoll-como-funciona-encuestas/).",
+      "modifiedDate": "2026-11-30",
+      "topCallout": {
+        "title": "Probado con nuestra propia cuenta",
+        "text": "Pedimos este retiro de US$3,32 nosotros mismos y vimos el dinero llegar a PayPal. Lee la guía de cobro antes de intentarlo y la de juegos para que los totales anunciados no te confundan.",
+        "links": [
+          {
+            "label": "Cómo retirar dinero de AttaPoll a PayPal",
+            "url": "/es/como-retirar-dinero-attapoll/"
+          },
+          {
+            "label": "Juegos y recompensas de AttaPoll",
+            "url": "/es/attapoll-juegos-recompensas/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "El recibo: US$3,32 de ATTAPOLL LTD en PayPal",
+          "paragraphs": [
+            "La notificación de PayPal llegó el 30 de noviembre de 2026. El encabezado del mensaje marca las 07:01 y la vista del correo en el teléfono muestra las 7:05; reportamos ambas horas tal cual, sin inventar explicaciones. La notificación viene de PayPal y el cuerpo identifica a ATTAPOLL LTD como quien envía el dinero: \"ATTAPOLL LTD enviou US$ 3,32 para você\", es decir, ATTAPOLL LTD te envió US$3,32.",
+            "El texto está en portugués porque nuestra cuenta de prueba está configurada en Brasil, aunque el importe está en dólares estadounidenses. Antes de publicar la captura, ocultamos los datos personales: correos e identificadores de cuenta. Queda visible quién envía y cuánto; la fecha está en el pie de la imagen, tomada de la notificación original. Cuando revises tu propio recibo, compara esos mismos tres campos contra la cartera antes de celebrar."
+          ]
+        },
+        {
+          "heading": "La cartera: US$3,32 y el botón de retiro",
+          "paragraphs": [
+            "Dentro de la app, la cartera muestra US$3,32 junto a un botón verde que dice \"Retirada\". El botón es la acción de retiro, no un comprobante por sí solo: lo que confirma el pago es el correo de PayPal, y el importe coincide al centavo con el saldo. La captura de la cartera marca las 7:00, un minuto antes de la notificación de las 07:01. Justo debajo está el panel de actividad de noviembre, que auditamos en la siguiente sección.",
+            "En esa misma pantalla aparecen los métodos de pago de la cuenta: PayPal, Revolut y tarjetas de regalo. Ojo con la mezcla de idiomas: la interfaz está en portugués, pero el saldo se muestra en USD. Si tu cuenta está en otro país, verás otras etiquetas y quizá otra moneda."
+          ]
+        },
+        {
+          "heading": "De dónde salieron realmente esos US$3,32",
+          "paragraphs": [
+            "Esta es la parte que casi ninguna captura de pago muestra. El panel de actividad de noviembre en la cartera marca: Pesquisas (encuestas) US$0, Jogos (juegos) US$0, Referências (referidos) +US$0,83 y Outro (otros) US$0. Ni un centavo de los US$3,32 salió de encuestas o juegos hechos en noviembre. Ese panel es la forma más rápida de auditar cualquier captura de pago: si el mes marca US$0 en encuestas, el saldo no salió de ese mes.",
+            "El saldo suma actividad de meses anteriores más los US$0,83 de referidos registrados en noviembre. Mostramos el mes en cero a propósito: así de irregulares pueden ser las ganancias en este tipo de aplicaciones para ganar dinero. La cartera lo etiqueta como Referências (referidos). La ayuda de AttaPoll ubica el ingreso de códigos en Ajustes dentro de los siete días posteriores al registro; si la app pide un código, introduce cgfky. Lo explicamos en [nuestra guía del código de AttaPoll](/es/codigo-invitacion-attapoll/)."
+          ]
+        },
+        {
+          "heading": "La pestaña de juegos: US$64,66 en Candy Crush no son US$64 en tu bolsillo",
+          "paragraphs": [
+            "La pestaña de juegos anuncia totales llamativos: Candy Crush Saga por US$64,66, Coin Master por US$9,98, Solitaire Deluxe 2 por US$7,85 y el juego de palabras cruzadas Wordscapes por US$5,92. Esos importes son totales por hitos: el máximo anunciado si completas todos los pasos dentro del plazo.",
+            "Las condiciones aparecen junto a cada cifra: Candy Crush Saga exige 22 pasos terminados en 45 días; Coin Master, 20 pasos en 30 días; Wordscapes y Solitaire Deluxe 2, 7 pasos en 30 días cada uno. Si no cumples un hito o se vence el plazo, esa parte no se paga. Lee los pasos como una lista de verificación: cada uno tiene su recompensa y su plazo, y los US$64,66 solo existen si los 22 se completan en 45 días. En nuestra cuenta, el crédito de juegos de noviembre fue US$0, y por eso tratamos esos totales como ofertas condicionadas, no como ingresos. Desglosamos cada oferta en [la guía de juegos y recompensas de AttaPoll](/es/attapoll-juegos-recompensas/)."
+          ],
+          "image": {
+            "key": "attapoll-jogos-332",
+            "alt": "Pestaña de juegos de AttaPoll con Candy Crush Saga US$64,66, Coin Master US$9,98, Solitaire Deluxe 2 US$7,85 y Wordscapes US$5,92.",
+            "caption": "Totales por hitos anunciados en la pestaña de juegos: no es dinero ya ganado. Nuestro crédito de juegos en noviembre fue US$0. Interfaz en portugués, importes en USD.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "PayPal, Revolut o tarjetas de regalo: qué ofrecía nuestra cuenta",
+          "paragraphs": [
+            "La pantalla de métodos de pago muestra dos opciones directas, PayPal y Revolut, además de una lista de tarjetas de regalo. Como nuestra cuenta está configurada en Brasil, las tarjetas son de comercios brasileños: Carrefour, Assaí, Casas Bahia, Renner, C&A y Centauro, y más abajo siguen otras, como Decathlon y Petz.",
+            "Elegimos PayPal porque es lo más fácil de verificar: el dinero llega como una transferencia normal de ATTAPOLL LTD, con un correo que puedes cotejar contra la cartera. La disponibilidad de Revolut y de las tarjetas depende de tu país y tu cuenta, así que no des por hecho que verás la misma lista que nosotros."
+          ],
+          "image": {
+            "key": "attapoll-metodos-332",
+            "alt": "Pantalla de métodos de pago de AttaPoll con PayPal, Revolut y tarjetas de regalo brasileñas como Carrefour, Assaí y Casas Bahia.",
+            "caption": "Opciones de pago de nuestra cuenta configurada en Brasil: transferencias por PayPal y Revolut, más tarjetas de regalo brasileñas. Las opciones varían según el país.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "¿AttaPoll paga de verdad? Lo que prueba este cobro y cómo pedir el tuyo",
+          "paragraphs": [
+            "Si llegaste buscando AttaPoll opiniones, aquí va un hecho en lugar de una impresión: la app sí envía dinero real a PayPal, al menos en el nivel de US$3,32 que probamos. Eso no demuestra que vayas a ganar rápido —nuestras encuestas y juegos de noviembre pagaron US$0— ni garantiza los mismos métodos o mínimos en tu país. La ficha de Google Play en inglés menciona un mínimo de US$3 y la ficha en español habla de €2,50; tómalos como referencia, no como regla universal. Nuestro retiro de US$3,32 se procesó, así que el umbral era igual o menor para esta cuenta; no podemos afirmar el mínimo exacto de la tuya.",
+            "Sobre los tiempos, la ayuda oficial de AttaPoll indica que enviar un pago puede tardar hasta 72 horas. No cronometramos la solicitud desde el toque, así que no inventaremos una cifra más rápida: lo que sí podemos afirmar es que el recibo llegó a las 07:01 del 30 de noviembre de 2026. Para pedir tu propio cobro, sigue los seis pasos de abajo y consulta [nuestra guía para retirar dinero a PayPal](/es/como-retirar-dinero-attapoll/) con las capturas de cada pantalla."
+          ],
+          "cta": {
+            "label": "Descargar AttaPoll",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          "sources": [
+            {
+              "title": "Centro de ayuda de AttaPoll (oficial)",
+              "url": "https://attapoll.com/en-us/help/"
+            },
+            {
+              "title": "AttaPoll en Google Play (ficha en español)",
+              "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=es"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Abre la cartera de AttaPoll y revisa tu saldo: la nuestra mostraba US$3,32 antes del retiro.",
+        "Toca el botón de retiro (\"Retirada\" en nuestra interfaz en portugués) para iniciar el cobro.",
+        "Elige el método de pago: PayPal, Revolut o una tarjeta de regalo, según lo que ofrezca tu cuenta.",
+        "Confirma el correo de PayPal asociado a tu cuenta para que la transferencia llegue al lugar correcto.",
+        "Envía la solicitud y espera: la ayuda oficial de AttaPoll dice que un pago puede tardar hasta 72 horas.",
+        "Revisa tu correo de PayPal: debe llegar la notificación de ATTAPOLL LTD; compara el importe con el estado pagado de la cartera."
+      ],
+      "stepsSectionIndex": 5,
+      "tables": [
+        {
+          "heading": "El pago en resumen",
+          "columns": [
+            "Dato",
+            "Lo que mostró nuestra prueba"
+          ],
+          "rows": [
+            [
+              "Importe",
+              "US$3,32"
+            ],
+            [
+              "Recepción",
+              "30 de noviembre de 2026, 07:01 (encabezado del correo)"
+            ],
+            [
+              "Método",
+              "PayPal, enviado por ATTAPOLL LTD"
+            ],
+            [
+              "Pantalla de la cartera",
+              "Saldo de US$3,32 y botón verde \"Retirada\"; el correo de PayPal confirma el pago"
+            ],
+            [
+              "Plazo oficial",
+              "Hasta 72 horas según la ayuda de AttaPoll"
+            ],
+            [
+              "Mínimo",
+              "Varía: US$3 en la ficha en inglés de Play, €2,50 en la ficha en español"
+            ]
+          ],
+          "afterSectionIndex": 0
+        },
+        {
+          "heading": "Totales anunciados en juegos vs. lo que acreditamos",
+          "columns": [
+            "Juego",
+            "Total anunciado",
+            "Pasos / plazo",
+            "Acreditado en noviembre"
+          ],
+          "rows": [
+            [
+              "Candy Crush Saga",
+              "US$64,66",
+              "22 pasos en 45 días",
+              "US$0"
+            ],
+            [
+              "Coin Master",
+              "US$9,98",
+              "20 pasos en 30 días",
+              "US$0"
+            ],
+            [
+              "Solitaire Deluxe 2",
+              "US$7,85",
+              "7 pasos en 30 días",
+              "US$0"
+            ],
+            [
+              "Wordscapes (palabras cruzadas)",
+              "US$5,92",
+              "7 pasos en 30 días",
+              "US$0"
+            ]
+          ],
+          "afterSectionIndex": 4
+        }
+      ],
+      "pros": [
+        "Transferencia real a PayPal: US$3,32 de ATTAPOLL LTD, con correo de confirmación.",
+        "Los retiros pequeños funcionan: nuestro cobro de US$3,32 se procesó.",
+        "Cartera transparente: la actividad de noviembre se desglosa en encuestas, juegos y referidos."
+      ],
+      "cons": [
+        "Ganancias irregulares: en noviembre, encuestas y juegos acreditaron US$0.",
+        "Totales como US$64,66 en juegos son ofertas por hitos, no dinero garantizado.",
+        "Los mínimos y métodos varían por país, y el pago puede tardar hasta 72 horas."
+      ],
+      "faq": [
+        {
+          "q": "¿AttaPoll paga de verdad? ¿Este comprobante es real?",
+          "a": "Sí, en nuestra prueba. AttaPoll (ATTAPOLL LTD) envió US$3,32 a nuestro PayPal y la notificación llegó el 30 de noviembre de 2026 a las 07:01. Publicamos el recibo con datos personales ocultos y la cartera con el mismo importe marcado como retirado."
+        },
+        {
+          "q": "¿Cuánto retiraron?",
+          "a": "US$3,32. El saldo combinaba actividad anterior con US$0,83 de referidos de noviembre. Ese mes, encuestas y juegos acreditaron US$0, y lo mostramos tal cual: ganar dinero con encuestas en AttaPoll puede tener meses en cero, incluso entre las aplicaciones para ganar dinero real."
+        },
+        {
+          "q": "¿Cuánto tarda un pago de AttaPoll por PayPal?",
+          "a": "La ayuda oficial de AttaPoll dice que enviar un pago puede tardar hasta 72 horas. No cronometramos nuestra solicitud desde el toque, así que solo reportamos lo observado: el recibo llegó a las 07:01 del 30 de noviembre de 2026."
+        },
+        {
+          "q": "¿Por qué los juegos muestran US$64,66 si ganaron US$0?",
+          "a": "Porque son totales anunciados por hitos. Los US$64,66 de Candy Crush Saga exigen completar 22 pasos en 45 días, y cada parte se paga solo al cumplir su hito. Nuestra cuenta no completó esas condiciones en noviembre, así que el crédito de juegos fue US$0."
+        },
+        {
+          "q": "¿Cuál es el mínimo de retiro y puedo usar PayPal?",
+          "a": "Entre las aplicaciones para ganar dinero con el móvil, el mínimo de retiro varía según el país y la cuenta. La ficha de Google Play en inglés menciona US$3 y la de español, €2,50; nuestro retiro de US$3,32 funcionó. En nuestra cuenta, PayPal estaba disponible junto a Revolut y tarjetas de regalo, pero las opciones exactas dependen de dónde vivas."
+        }
+      ],
+      "verdict": "AttaPoll pagó US$3,32 a nuestra cuenta de PayPal el 30 de noviembre de 2026, así que sí envía dinero real. La advertencia es la velocidad de ganancia: nuestras encuestas y juegos de noviembre pagaron US$0, y los grandes totales de juegos son ofertas condicionadas. Tómalo como un ingreso extra lento, no como un sueldo.",
+      "imageAlt": "Recibo de correo de PayPal donde ATTAPOLL LTD envía US$3,32, con datos personales ocultos.",
+      "caption": "La notificación de PayPal de nuestro cobro de US$3,32 en AttaPoll, recibida el 30 de noviembre de 2026 a las 07:01. El texto del correo está en portugués (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); los datos personales fueron ocultados.",
+      "imageKey": "attapoll-paypal",
+      "imageWide": false,
+      "secondImage": {
+        "key": "attapoll-carteira-332",
+        "alt": "Cartera de AttaPoll con US$3,32 y el botón verde Retirada, junto al panel de actividad de noviembre.",
+        "caption": "La cartera de la cuenta de prueba: US$3,32 y el botón de retiro. El correo de PayPal es la confirmación del pago. La actividad de noviembre muestra US$0 en encuestas, US$0 en juegos y +US$0,83 en referidos. Interfaz en portugués; importes en USD.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Centro de ayuda de AttaPoll (oficial)",
+          "url": "https://attapoll.com/en-us/help/"
+        },
+        {
+          "title": "Términos y condiciones de AttaPoll",
+          "url": "https://attapoll.com/en-us/terms-and-conditions/"
+        },
+        {
+          "title": "AttaPoll en Google Play (ficha en español)",
+          "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=es"
+        }
+      ],
+      "relatedIds": [
+        "attapoll",
+        "attapoll-saque",
+        "attapoll-jogos",
+        "attapoll-convite"
+      ]
+    },
     {
       "id": "runteam-invite",
       "app": "runteam",
@@ -14452,6 +14930,246 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "pt": [
+    {
+      "id": "attapoll-pagamento",
+      "app": "attapoll",
+      "category": "rewards",
+      "slug": "attapoll-pagou-paypal-comprovante",
+      "title": "AttaPoll paga mesmo? Testamos o saque de $3,32",
+      "description": "O AttaPoll pagou US$ 3,32 no PayPal em 30/11/2026. Comprovante de pagamento real, a carteira após o saque e por que os jogos de $64 não são dinheiro.",
+      "intro": "O AttaPoll pagou US$ 3,32 no PayPal da nossa conta de teste, e o comprovante está aqui. Se a sua dúvida é se o AttaPoll paga mesmo, a resposta do nosso teste é sim: o e-mail da ATTAPOLL LTD chegou em 30 de novembro de 2026. Mas o contexto importa: em novembro, nossas pesquisas e jogos somaram US$ 0, e o saldo vinha de atividade anterior mais US$ 0,83 de indicações. Este comprovante de pagamento do AttaPoll mostra o recibo, a carteira e as ofertas de jogos que parecem maiores do que são. Se você ainda não conhece o app, comece por [como o AttaPoll funciona](/pt/attapoll-como-funciona/).",
+      "modifiedDate": "2026-11-30",
+      "topCallout": {
+        "title": "Testado na nossa própria conta",
+        "text": "Pedimos este saque de US$ 3,32 nós mesmos e vimos o dinheiro cair no PayPal. Leia o guia de saque antes de tentar e o de jogos para não se iludir com os totais anunciados.",
+        "links": [
+          {
+            "label": "Como sacar no AttaPoll pelo PayPal",
+            "url": "/pt/como-sacar-no-attapoll/"
+          },
+          {
+            "label": "Jogos e recompensas do AttaPoll",
+            "url": "/pt/attapoll-jogos-como-funcionam/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "O comprovante: US$ 3,32 da ATTAPOLL LTD no PayPal",
+          "paragraphs": [
+            "A notificação do PayPal chegou em 30 de novembro de 2026. O cabeçalho da mensagem marca 07:01, e a visualização do e-mail no celular mostra 7:05 — reportamos os dois horários como apareceram, sem inventar explicação. A notificação vem do PayPal, e o corpo identifica a ATTAPOLL LTD como quem enviou o dinheiro: \"ATTAPOLL LTD enviou US$ 3,32 para você\".",
+            "Como nossa conta de teste está configurada no Brasil, o recibo veio em português, mas o valor está em dólares. Antes de publicar o print, apagamos os dados pessoais: endereços de e-mail e identificadores da conta. Ficou visível quem enviou e quanto; a data está na legenda da imagem, registrada a partir da notificação original."
+          ]
+        },
+        {
+          "heading": "A carteira: US$ 3,32 e o botão de saque",
+          "paragraphs": [
+            "Dentro do app, a carteira mostra saldo de US$ 3,32 ao lado de um botão verde escrito \"Retirada\". O botão é a ação de saque, não um comprovante por si só: o que confirma o pagamento é o e-mail do PayPal, e o valor bate centavo por centavo com o saldo. O print da carteira marca 7:00, um minuto antes da notificação das 07:01.",
+            "Na mesma tela aparecem as formas de pagamento da conta: PayPal, Revolut e cartões-presente. Repare na mistura: a interface está em português, mas o saldo é em dólar. Se a sua conta estiver configurada em outro país, os rótulos e a moeda podem ser diferentes."
+          ]
+        },
+        {
+          "heading": "De onde vieram, de fato, os US$ 3,32",
+          "paragraphs": [
+            "Esta é a parte que a maioria dos prints de pagamento esconde. O painel de atividade de novembro na carteira mostra: Pesquisas US$ 0, Jogos US$ 0, Referências +US$ 0,83 e Outro US$ 0. Ou seja, nenhum centavo dos US$ 3,32 veio de pesquisas ou jogos feitos em novembro.",
+            "O saldo é a soma de atividade anterior com os US$ 0,83 de crédito de indicações registrado em novembro. Mostramos o mês zerado de propósito: mesmo um aplicativo que paga de verdade pode render pouco em um mês ruim, e este é o retrato honesto disso. A carteira chama isso de Referências. A ajuda do AttaPoll indica o campo de código em Configurações, dentro dos sete dias após o cadastro; se o app pedir um código, informe cgfky. Veja [nosso guia do código do AttaPoll](/pt/codigo-convite-attapoll/)."
+          ]
+        },
+        {
+          "heading": "A aba de jogos: US$ 64,66 no Candy Crush não são US$ 64 no seu bolso",
+          "paragraphs": [
+            "A aba de jogos anuncia totais chamativos: Candy Crush Saga por US$ 64,66, Coin Master por US$ 9,98, Solitaire Deluxe 2 por US$ 7,85 e o jogo de palavras cruzadas Wordscapes por US$ 5,92. Esses valores são totais por etapas: o máximo anunciado se você completar todos os passos dentro do prazo.",
+            "As condições aparecem ao lado de cada valor: Candy Crush Saga exige 22 etapas concluídas em 45 dias; Coin Master, 20 etapas em 30 dias; Wordscapes e Solitaire Deluxe 2, 7 etapas em 30 dias cada. Se você não cumpre uma etapa ou perde o prazo, aquela parte não é paga. Na nossa conta, o crédito de jogos em novembro foi US$ 0 — por isso tratamos esses totais como ofertas condicionais, não como renda. Detalhamos cada oferta em [nosso guia de jogos do AttaPoll](/pt/attapoll-jogos-como-funcionam/)."
+          ],
+          "image": {
+            "key": "attapoll-jogos-332",
+            "alt": "Aba de jogos do AttaPoll com Candy Crush Saga US$ 64,66, Coin Master US$ 9,98, Solitaire Deluxe 2 US$ 7,85 e Wordscapes US$ 5,92.",
+            "caption": "Totais por etapas anunciados na aba de jogos — não é dinheiro já ganho. Nosso crédito de jogos em novembro foi US$ 0. Interface em português, valores em dólar.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "PayPal, Revolut ou cartão-presente: o que a conta ofereceu",
+          "paragraphs": [
+            "A tela de formas de pagamento mostra duas opções diretas — PayPal e Revolut — além de uma lista de cartões-presente. Como a conta de teste está configurada no Brasil, os cartões são de lojas brasileiras: Carrefour, Assaí, Casas Bahia, Renner, C&A e Centauro, com mais opções abaixo, incluindo Decathlon e Petz.",
+            "Escolhemos o PayPal porque é o mais fácil de conferir: o dinheiro chega como uma transferência normal da ATTAPOLL LTD, com e-mail de comprovante que você pode comparar com a carteira. A disponibilidade de Revolut e dos cartões depende do país e da conta, então não espere ver a mesma lista que nós.",
+            "E as duas perguntas que mais aparecem por aqui: o AttaPoll paga em dólares? Sim — nosso saldo e o pagamento foram em USD, US$ 3,32, mesmo com a interface em português. E o AttaPoll paga no Pix? Na nossa conta, o Pix não apareceu: a tela de pagamento mostrava PayPal, Revolut e cartões-presente. Como os métodos variam por país e por conta, não afirmamos que o AttaPoll nunca ofereça Pix em outros lugares; relatamos apenas o que a nossa tela mostrou."
+          ],
+          "image": {
+            "key": "attapoll-metodos-332",
+            "alt": "Tela de formas de pagamento do AttaPoll com PayPal, Revolut e cartões-presente brasileiros como Carrefour, Assaí e Casas Bahia.",
+            "caption": "Opções de pagamento da nossa conta configurada no Brasil: transferências via PayPal e Revolut, além de cartões-presente brasileiros. As opções variam por país.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "AttaPoll paga mesmo? O que este saque prova — e como pedir o seu",
+          "paragraphs": [
+            "Nosso comprovante de pagamento do AttaPoll responde a uma pergunta: o app envia dinheiro real ao PayPal, pelo menos no nível de US$ 3,32 que testamos. Ele não prova que você vai ganhar rápido — nossas pesquisas e jogos de novembro pagaram US$ 0 — nem garante os mesmos métodos ou mínimos no seu país. A página do Google Play em inglês cita mínimo de US$ 3, e a versão em espanhol fala em € 2,50; use como referência, não como regra universal.",
+            "Sobre o prazo, a ajuda oficial do AttaPoll diz que o envio de um pagamento pode levar até 72 horas. Não cronometramos o pedido a partir do toque, então não vamos inventar um número mais rápido: o que podemos afirmar é que o comprovante chegou às 07:01 de 30 de novembro de 2026. Para pedir o seu saque, siga os seis passos abaixo e veja [nosso passo a passo do saque no PayPal](/pt/como-sacar-no-attapoll/) com as telas de cada etapa."
+          ],
+          "cta": {
+            "label": "Baixar o AttaPoll",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          "sources": [
+            {
+              "title": "Central de ajuda do AttaPoll (oficial)",
+              "url": "https://attapoll.com/en-us/help/"
+            },
+            {
+              "title": "AttaPoll no Google Play (página em português)",
+              "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=pt_BR"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Abra a carteira do AttaPoll e confira o saldo — a nossa mostrava US$ 3,32 antes do saque.",
+        "Toque no botão de saque (\"Retirada\" na nossa interface em português) para iniciar o pedido.",
+        "Escolha a forma de pagamento: PayPal, Revolut ou cartão-presente, conforme o que a sua conta oferece.",
+        "Confirme o e-mail do PayPal vinculado à conta para a transferência cair no lugar certo.",
+        "Envie o pedido e aguarde: a ajuda oficial do AttaPoll diz que o pagamento pode levar até 72 horas.",
+        "Confira o e-mail do PayPal: a notificação da ATTAPOLL LTD deve chegar; compare o valor com o status de saque concluído na carteira."
+      ],
+      "stepsSectionIndex": 5,
+      "tables": [
+        {
+          "heading": "O pagamento em resumo",
+          "columns": [
+            "Dado",
+            "O que o teste mostrou"
+          ],
+          "rows": [
+            [
+              "Valor",
+              "US$ 3,32"
+            ],
+            [
+              "Recebimento",
+              "30 de novembro de 2026, 07:01 (cabeçalho do e-mail)"
+            ],
+            [
+              "Método",
+              "PayPal, enviado pela ATTAPOLL LTD"
+            ],
+            [
+              "Tela da carteira",
+              "Saldo de US$ 3,32 e botão verde \"Retirada\"; o e-mail do PayPal confirma o pagamento"
+            ],
+            [
+              "Prazo oficial",
+              "Até 72 horas segundo a ajuda do AttaPoll"
+            ],
+            [
+              "Mínimo",
+              "Varia: US$ 3 na página em inglês do Play, € 2,50 na versão em espanhol"
+            ]
+          ],
+          "afterSectionIndex": 0
+        },
+        {
+          "heading": "Totais anunciados nos jogos vs. o que creditamos",
+          "columns": [
+            "Jogo",
+            "Total anunciado",
+            "Etapas / prazo",
+            "Creditado em novembro"
+          ],
+          "rows": [
+            [
+              "Candy Crush Saga",
+              "US$ 64,66",
+              "22 etapas em 45 dias",
+              "US$ 0"
+            ],
+            [
+              "Coin Master",
+              "US$ 9,98",
+              "20 etapas em 30 dias",
+              "US$ 0"
+            ],
+            [
+              "Solitaire Deluxe 2",
+              "US$ 7,85",
+              "7 etapas em 30 dias",
+              "US$ 0"
+            ],
+            [
+              "Wordscapes (palavras cruzadas)",
+              "US$ 5,92",
+              "7 etapas em 30 dias",
+              "US$ 0"
+            ]
+          ],
+          "afterSectionIndex": 4
+        }
+      ],
+      "pros": [
+        "Transferência real no PayPal: US$ 3,32 da ATTAPOLL LTD, com e-mail de confirmação.",
+        "Saques pequenos funcionam: nosso pedido de US$ 3,32 foi processado.",
+        "Carteira transparente: a atividade de novembro aparece separada em pesquisas, jogos e indicações."
+      ],
+      "cons": [
+        "Ganhos irregulares: em novembro, pesquisas e jogos creditaram US$ 0.",
+        "Totais como US$ 64,66 nos jogos são ofertas por etapas, não dinheiro garantido.",
+        "Mínimos e métodos variam por país, e o pagamento pode levar até 72 horas."
+      ],
+      "faq": [
+        {
+          "q": "AttaPoll paga mesmo? Este comprovante é real?",
+          "a": "Sim, no nosso teste. O AttaPoll (ATTAPOLL LTD) enviou US$ 3,32 ao nosso PayPal, e a notificação chegou em 30 de novembro de 2026 às 07:01. Publicamos o recibo com dados pessoais ocultados e a carteira com o mesmo valor marcado como sacado."
+        },
+        {
+          "q": "AttaPoll paga quanto? Qual foi o valor do saque?",
+          "a": "US$ 3,32. O saldo somava atividade anterior com US$ 0,83 de indicações de novembro. Naquele mês, pesquisas e jogos creditaram US$ 0: ganhar dinheiro com pesquisas pode ter meses zerados, mesmo em um aplicativo para ganhar dinheiro de verdade, e mostramos isso em vez de esconder."
+        },
+        {
+          "q": "AttaPoll pagamento: quanto tempo demora para cair no PayPal?",
+          "a": "A ajuda oficial do AttaPoll diz que o envio de um pagamento pode levar até 72 horas. Não cronometramos o pedido a partir do toque, então só relatamos o que vimos: o comprovante chegou às 07:01 de 30 de novembro de 2026."
+        },
+        {
+          "q": "Por que os jogos mostram US$ 64,66 se vocês ganharam US$ 0?",
+          "a": "Porque são totais anunciados por etapas. Os US$ 64,66 do Candy Crush Saga exigem 22 etapas concluídas em 45 dias, e cada parte só é paga quando a etapa é cumprida. Nossa conta não completou essas condições em novembro, então o crédito de jogos foi US$ 0. E as pesquisas, a base de qualquer aplicativo para ganhar dinheiro respondendo perguntas, também creditaram US$ 0 naquele mês."
+        },
+        {
+          "q": "Qual é o valor mínimo do saque e dá para usar PayPal?",
+          "a": "Num aplicativo para ganhar dinheiro pelo celular, o mínimo e os métodos variam por país e por conta. A página do Google Play em inglês cita US$ 3 e a versão em espanhol, € 2,50; nosso saque de US$ 3,32 funcionou. Na nossa conta, o PayPal estava disponível junto com Revolut e cartões-presente, mas as opções exatas dependem de onde você mora."
+        }
+      ],
+      "verdict": "O AttaPoll pagou US$ 3,32 no PayPal da nossa conta de teste em 30 de novembro de 2026, então ele envia dinheiro de verdade. A ressalva é a velocidade: nossas pesquisas e jogos de novembro pagaram US$ 0, e os totais grandes dos jogos são ofertas condicionais. Se a pergunta é se o AttaPoll vale a pena, a resposta honesta é: como um trocado lento, sim; como renda, não.",
+      "imageAlt": "Comprovante de e-mail do PayPal mostrando a ATTAPOLL LTD enviando US$ 3,32, com dados pessoais ocultados.",
+      "caption": "A notificação do PayPal do nosso saque de US$ 3,32 no AttaPoll, recebida em 30 de novembro de 2026 às 07:01. O texto do e-mail está em português (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); os dados pessoais foram ocultados.",
+      "imageKey": "attapoll-paypal",
+      "imageWide": false,
+      "secondImage": {
+        "key": "attapoll-carteira-332",
+        "alt": "Carteira do AttaPoll com US$ 3,32 e o botão verde Retirada, ao lado do painel de atividade de novembro.",
+        "caption": "A carteira da conta de teste: US$ 3,32 e o botão de saque. O e-mail do PayPal é a confirmação do pagamento. A atividade de novembro mostra US$ 0 em pesquisas, US$ 0 em jogos e +US$ 0,83 em indicações. Interface em português; valores em dólar.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Central de ajuda do AttaPoll (oficial)",
+          "url": "https://attapoll.com/en-us/help/"
+        },
+        {
+          "title": "Termos e condições do AttaPoll",
+          "url": "https://attapoll.com/en-us/terms-and-conditions/"
+        },
+        {
+          "title": "AttaPoll no Google Play (página em português)",
+          "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=pt_BR"
+        }
+      ],
+      "relatedIds": [
+        "attapoll",
+        "attapoll-saque",
+        "attapoll-jogos",
+        "attapoll-convite"
+      ]
+    },
     {
       "id": "runteam-invite",
       "app": "runteam",

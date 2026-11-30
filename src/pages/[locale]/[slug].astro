@@ -82,7 +82,7 @@ const prioritizeTopCallout=article.app==='arrowwin';
 </section>{hasInlineSteps&&article.stepsSectionIndex===i&&<section id="steps"><h2>{t.steps}</h2><ol>{article.steps.map(step=><li>{step}</li>)}</ol></section>}</>)}
 {!hasInlineSteps&&<section id="steps"><h2>{t.steps}</h2><ol>{article.steps.map(step=><li>{step}</li>)}</ol></section>}
 <div class="pros-cons"><div><h2>{t.pros}</h2><ul>{article.pros.map(p=><li>{p}</li>)}</ul></div><div><h2>{t.cons}</h2><ul>{article.cons.map(p=><li>{p}</li>)}</ul></div></div>
-{!['compare','freecash','swagbucks','pawns','primeopinion','cashfortunedrama','arrowwin','runteam'].includes(article.app)&&<AffiliateBox locale={locale} app={article.app}/>}
+{!['compare','freecash','swagbucks','pawns','primeopinion','cashfortunedrama','arrowwin','runteam'].includes(article.app)&&article.id!=='attapoll-pagamento'&&<AffiliateBox locale={locale} app={article.app}/>}
 <section class="verdict-box"><h2>{t.verdict}</h2><p>{article.verdict}</p></section>
 {isCluster&&<nav class="cluster-box" aria-label={clusterHeading}><h2>{clusterHeading}</h2><ul>{clusterSeries.map(item=><li><a href={href(locale,item.slug)}>{item.title}<Icon name="arrow" size={13}/></a></li>)}</ul></nav>}
 <section id="faq"><h2>{t.faq}</h2>{article.faq.map(f=><details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
