@@ -22,6 +22,7 @@ const names=
   app==='swagbucks'?['swagbucks-shop','swagbucks-games']:
   variant==='short-drama-apps-compared'?['dramastack-payout','cashfortunedrama-withdraw']:
   variant==='opinion-vs-primeopinion-attapoll'?['opinion','primeopinion-home','attapoll-carteira']:
+  variant==='referral-code-guide'?['attapoll-convite','primeopinion-referral','pawns-referral']:
   app==='compare'?['opinion','microsoft','freecash']:
   variant==='freecash-reviews'?['freecash-main','freecash']:
   variant==='freecash-bonus-cashout'?['freecash','freecash-main']:
@@ -68,6 +69,7 @@ const label=
   variant==='nordvpn-vs-surfshark'?{en:'NordVPN vs. Surfshark',es:'NordVPN vs. Surfshark',pt:'NordVPN vs. Surfshark'}[locale]:
   variant==='short-drama-apps-compared'?{en:'Short Drama Apps Compared',es:'Apps de Novelas Comparadas',pt:'Apps de Novelas Comparados'}[locale]:
   variant==='opinion-vs-primeopinion-attapoll'?{en:'Opinion vs. Prime & AttaPoll',es:'Opinion vs. Prime y AttaPoll',pt:'Opinion vs. Prime e AttaPoll'}[locale]:
+  variant==='referral-code-guide'?{en:'Referral codes, explained.',es:'Códigos de referido, explicados.',pt:'Códigos de convite, explicados.'}[locale]:
   app==='compare'?{en:'Rewards, compared.',es:'Compara recompensas.',pt:'Compare recompensas.'}[locale]:
   apps[app].name;
 const tag:Record<Locale,Record<string,string>>={
@@ -97,6 +99,7 @@ const tag:Record<Locale,Record<string,string>>={
     'dramagood-saque':'R$ 240 minimum · Cash out test',
     'dramagood-tarefas':'R$ 7,777 tasks · 5-star review trap',
     compare:'Cash · Points · Credit',
+    'referral-code-guide':'Meaning · Optional · Examples',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternatives',
     'opinion-vs-primeopinion-attapoll':'Play Credit vs. PayPal Cash · ALNTFL & cgfky',
     swagbucks:'Surveys · Games · Cashback',
@@ -158,6 +161,7 @@ const tag:Record<Locale,Record<string,string>>={
     'dramagood-saque':'Mínimo R$ 240 · Prueba de retiro',
     'dramagood-tarefas':'Tareas de R$ 7.777 · Reseña 5 estrellas',
     compare:'Dinero · Puntos · Crédito',
+    'referral-code-guide':'Significado · Opcional · Ejemplos',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternativas',
     'opinion-vs-primeopinion-attapoll':'Saldo Play vs. PayPal · ALNTFL y cgfky',
     swagbucks:'Encuestas · Juegos · Cashback',
@@ -219,6 +223,7 @@ const tag:Record<Locale,Record<string,string>>={
     'dramagood-saque':'Mínimo R$ 240 · Saque na prática',
     'dramagood-tarefas':'Tarefas R$ 7.777 · Avaliação 5 estrelas',
     compare:'Dinheiro · Pontos · Crédito',
+    'referral-code-guide':'Significado · Opcional · Exemplos',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternativas',
     'opinion-vs-primeopinion-attapoll':'Saldo Play vs. PayPal · ALNTFL e cgfky',
     swagbucks:'Pesquisas · Jogos · Cashback',

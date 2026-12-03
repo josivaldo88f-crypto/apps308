@@ -12,6 +12,305 @@ export interface Article { id:string;app:string;category:string;slug:string;titl
 export const articles:Record<Locale,Article[]>={
   "en": [
     {
+      "id": "referral-code-guide",
+      "app": "compare",
+      "category": "rewards",
+      "slug": "what-is-a-referral-code-meaning-examples",
+      "title": "What Is a Referral Code? Meaning and Examples",
+      "description": "A referral code is a short code that rewards both sides when you sign up. See real examples, what \"optional\" means, and how to use one safely.",
+      "intro": "A referral code is a short identifier — letters, numbers or both — that links a new account to the person who invited it. It is not a password, a discount coupon or a payment method. When the platform accepts the code, it applies the welcome offer written in its terms: usually a small bonus for the new user and a reward for the referrer. In this guide we explain the meaning, separate referral codes from referral links, referral IDs and invitation codes, and show four codes we verified on our own accounts. We also answer the question behind the search \"referral code optional\" — and explain when leaving the field blank is the safer choice.",
+      "modifiedDate": "2026-12-03",
+      "topCallout": {
+        "title": "Codes we verified on our own accounts",
+        "text": "These links apply our codes automatically. Each program sets its own bonus, country limits and deadline; we may earn a referral reward if you sign up through them.",
+        "links": [
+          {
+            "label": "AttaPoll code cgfky: $0.50 sign-up bonus",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          {
+            "label": "Freecash code 3C7GKG: how the referral works",
+            "url": "https://freecash.com/r/3C7GKG",
+            "sponsored": true
+          },
+          {
+            "label": "Pawns.app code 6823713: $3 bonus rules",
+            "url": "https://discoverpawns.eu/6823713",
+            "sponsored": true
+          },
+          {
+            "label": "Prime Opinion code ALNTFL: +10% for 24 hours",
+            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Referral code meaning: a short identifier, not a discount",
+          "paragraphs": [
+            "A referral code is a short identifier that tells a platform who invited you. It can contain letters, numbers or both, and it is entered during sign-up or in a referral field inside the app. The code is free and public by design: the person who shares it wants you to use it. What it is not is a password, a bank detail or a coupon that reduces the price of an order. Its only job is to connect two accounts so the program can pay the reward described in its terms.",
+            "Most programs use a two-sided model. The new user receives a welcome bonus, and the referrer receives cash, points or a percentage of future activity. AttaPoll, for example, advertises $0.50 for each side in the United States and 10% of the referred friend's survey earnings for life; the amounts change by country. Prime Opinion's ALNTFL code adds 10% to survey earnings for 24 hours. Those numbers illustrate the model, not a promise that every app pays the same.",
+            "Because the code is just an identifier, the real value sits in the conditions: the country where it works, the deadline to enter it, the qualifying action and the number of accounts allowed. A code with a big headline bonus and a short deadline can be worth less than a small bonus that is easy to claim. The table below separates the vocabulary you will see in sign-up forms."
+          ]
+        },
+        {
+          "heading": "Referral code vs. referral link vs. referral ID vs. invitation code",
+          "paragraphs": [
+            "A referral link is a URL that carries the code inside it. Opening the link usually pre-fills the code, which reduces typing errors and explains why most apps share links instead of raw codes. The code may appear in the path, as in attapoll.app/join/cgfky, or in a query parameter. If you already installed the app, the link may not apply the code automatically; in that case, enter the code manually before the deadline.",
+            "A referral ID is an identifier attached to an account. Depending on the app, it can be the same string you share with friends or an internal number shown in your profile. Pawns.app, for example, uses the numeric ID 6823713 as an invite code. When a form asks for a \"referral code number\", it normally wants that numeric code, not your phone number, your card number or any document number.",
+            "An invitation code or invite code is the same mechanism under a different name. TikTok Lite uses DL70959891; games and fintech apps often prefer \"invite\" because it sounds friendlier than \"referral\". A promo code or bonus code is different: it is a campaign offer that anyone can use, not a link between two people. Freecash's 3C7GKG is a referral identifier, while a promotional code may come from a newsletter or a checkout page. If the field asks for a code from a friend, use a referral or invite code; if it asks for a campaign code, use the promo code."
+          ]
+        },
+        {
+          "heading": "What does \"referral code optional\" mean?",
+          "paragraphs": [
+            "When a sign-up form labels the referral code as optional, it means exactly that: the form accepts an empty field. You can create the account without a code and the sign-up will continue. The label does not mean the code has no effect. If you enter a valid code, the program still applies the bonus and the conditions attached to it.",
+            "Apps mark the field optional because not every new user was invited. Requiring a code would block people who found the app on their own, and app-store sign-up flows usually avoid unnecessary friction. The same logic applies to \"invitation code optional\", the wording used by apps such as TikTok Lite. It is a convenience label, not a warning.",
+            "Use a code when you have one from a source you trust, you are creating a genuinely new account and the program operates in your country. Skip the field when you do not have a code, when you are an existing user trying to add a code to an old account, or when someone asks you to pay for the code. Paying is always a red flag: referral codes are free, and legitimate programs publish their terms.",
+            "There is one timing detail worth checking before you tap continue. Some apps let you add the code later, while others lock it at registration. AttaPoll accepts a code in Settings within seven days of registration; Freecash accepts manual entry after sign-up but before the welcome case is opened. If the code matters to you, enter it during sign-up and confirm that it was accepted."
+          ]
+        },
+        {
+          "heading": "Four referral code examples we verified — and what they offer",
+          "paragraphs": [
+            "We tested these programs on our own accounts and recorded the screens. The codes below are ours, which means we may receive a referral reward if you use them. The bonus and the conditions are set by each company, not by us, and they can change by country or campaign.",
+            "AttaPoll's code cgfky gives $0.50 to the new user and $0.50 to the referrer in the United States, with different amounts in other countries. The code must be entered within seven days of registration, and the referrer also earns 10% of the friend's completed survey earnings for life. We walked through the exact screens in our [AttaPoll referral code guide](/en/attapoll-referral-code/).",
+            "Freecash uses 3C7GKG as a referral identifier. The link applies it automatically; manual entry works after sign-up but before the welcome case is opened. Rewards vary by country, and old affiliated users do not count as new referrals. Our [Freecash bonus code and cashout guide](/en/freecash-bonus-codes-withdrawal-methods-guide/) explains the difference between referral, bonus and cashout balances.",
+            "Pawns.app uses the numeric code 6823713. The advertised $3 bonus is not paid in one lump: it is split into $1 after each of the first three eligible cashouts, and eligibility rules apply. Our [Pawns.app referral bonus and payout guide](/en/pawns-app-payout-methods-referral-bonus/) has the full conditions. Prime Opinion's code ALNTFL adds 10% to survey earnings for 24 hours; our [Prime Opinion cashout and bonus code guide](/en/prime-opinion-payout-methods-paypal-bonus-code/) shows where to enter it.",
+            "These four examples show why the headline number is not enough. A $0.50 code with a seven-day window and a clear Settings field can be easier to claim than a $10 offer that requires a first withdrawal, a specific country and a minimum activity. Read the condition column before the reward column."
+          ]
+        },
+        {
+          "heading": "How to use a referral code without losing the bonus",
+          "paragraphs": [
+            "The order of events matters more than the code itself. Most programs attribute a referral at account creation, and some allow a correction window; a code entered after that window is usually rejected. Before you install anything, check that the link or code belongs to the official app, not a clone with a similar icon.",
+            "Use the steps below as a checklist. They work for the four programs above and for most referral programs that use a sign-up field."
+          ]
+        },
+        {
+          "heading": "Where to find your own referral code, number or ID",
+          "paragraphs": [
+            "If you want to invite someone, look for a tab called Invite, Refer, Referral, Invite & Earn or Community. Apps usually show the code and a share button on the same screen. In AttaPoll the section is Invite & Earn; in Pawns.app the code appears in the Community area; in Prime Opinion the referral page lists the link and the bonus.",
+            "Your code is designed to be shared; your password, email access and identity documents are not. Send the code through the app's share sheet or copy the official link. Avoid screenshots that show your balance, your email or your account menu, because those details are not needed to redeem a code.",
+            "If a friend asks where to enter your code, send the official link as well as the code. The link removes typing errors and shows the current terms; the code is the fallback when the link does not apply automatically."
+          ]
+        },
+        {
+          "heading": "Referral code not working? The usual reasons",
+          "paragraphs": [
+            "A rejected code is usually a timing or eligibility problem, not a broken app. The most common causes are an account that already existed, a code entered after the deadline, a country where the campaign is not available, a typo or a look-alike character, a link opened in a different browser or profile, and a code that was already used by that account. Self-referral and duplicate accounts are also rejected, and they can put the balance at risk.",
+            "Check the official terms for the entry window and the qualifying action before contacting support. If the code was accepted but the bonus is missing, look for a pending status or a verification hold; some programs release referral rewards only after the friend completes a first task or withdrawal. Keep a screenshot of the acceptance screen and the date, because support will ask for both.",
+            "If the app offers no code field at all, the campaign may be link-only or unavailable in your region. Do not install a modified version or a third-party \"code generator\" to force it; those files are a common malware vector and cannot create a legitimate referral."
+          ]
+        },
+        {
+          "heading": "Safety check: when a referral code is a red flag",
+          "paragraphs": [
+            "A legitimate referral code is free, public and optional. Treat any request to pay for a code, send a password, install an APK from a chat or share a banking app screen as a scam. Fake \"referral code hack\" pages and generators often ask for a login or a phone number; no code generator can add a bonus that the platform did not authorize.",
+            "Public codes from strangers are not automatically dangerous — the code itself is meant to be shared — but the page around it can be. Check that the link goes to the company's domain, that the app listing matches the developer and that the promised bonus appears in the official terms. If the offer exists only in a video or a message, treat it as unverified.",
+            "Also respect the program's rules. Using your own code, creating multiple accounts or faking a referral can void the bonus and freeze the balance. Bonuses may have tax consequences depending on where you live; this guide is not tax advice. The safest approach is boring: one real account, one code from a source you trust, and the terms read before the reward is spent."
+          ]
+        },
+        {
+          "heading": "Do referral codes really pay? What our tests showed",
+          "paragraphs": [
+            "Yes, but usually less than the headline suggests. In our own AttaPoll test, November 2026 showed $0.83 in referral credit and $0 from surveys and games; the $3.32 payout came from earlier activity plus that referral credit. The receipt is public in our [AttaPoll PayPal payout proof](/en/attapoll-payout-proof-paypal/). That is a useful reality check: a code can add a small amount, but it does not turn a reward app into a salary.",
+            "The better question is whether you would use the app without the bonus. If the answer is yes, a code is a free head start. If the code is the only reason you are signing up, compare the time, the minimum cashout and the payment method first. Our [reward apps comparison](/en/reward-apps-cash-points-credit/) separates cash, points and store credit so the headline bonus does not hide the real payout."
+          ]
+        }
+      ],
+      "steps": [
+        "Get the code from the person or page that invited you and confirm the official app name and developer.",
+        "Open the official store listing or the invite link; if you use a link, check that the domain belongs to the company.",
+        "Create a new account with your own details; do not reuse an old account or create duplicates.",
+        "Enter the code exactly as shown, without spaces or a hashtag, and check for look-alike characters such as 0 and O.",
+        "Complete the qualifying action named in the terms: registration, first offer, first survey or first cashout.",
+        "Confirm the bonus appears as pending or credited before you continue; take a screenshot of the confirmation.",
+        "Keep the code, the date and the terms until the reward is paid, especially if a verification hold applies."
+      ],
+      "stepsSectionIndex": 4,
+      "tables": [
+        {
+          "heading": "Referral code vocabulary at a glance",
+          "columns": [
+            "Term",
+            "What it means",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Referral code",
+              "Short identifier for the person who invited you",
+              "cgfky (AttaPoll)"
+            ],
+            [
+              "Invitation or invite code",
+              "The same mechanism under an app-specific name",
+              "DL70959891 (TikTok Lite)"
+            ],
+            [
+              "Referral link",
+              "URL with the code embedded, often applied automatically",
+              "attapoll.app/join/cgfky"
+            ],
+            [
+              "Referral ID",
+              "Account identifier used for referrals; may be numeric or alphanumeric",
+              "6823713 (Pawns.app)"
+            ],
+            [
+              "Referral code number",
+              "A referral code made only of digits",
+              "6823713"
+            ],
+            [
+              "Promo or bonus code",
+              "Campaign offer that is not tied to a person",
+              "3C7GKG (Freecash)"
+            ],
+            [
+              "Optional",
+              "The field can be left blank; the code is not required",
+              "—"
+            ]
+          ],
+          "afterSectionIndex": 0
+        },
+        {
+          "heading": "Four codes we verified, with the conditions that matter",
+          "columns": [
+            "Program",
+            "Code",
+            "What the code offers",
+            "Key condition",
+            "Where to enter"
+          ],
+          "rows": [
+            [
+              "AttaPoll",
+              "cgfky",
+              "$0.50 to each side in the US; amounts vary by country",
+              "Enter within 7 days of registration; one code per account",
+              "Settings"
+            ],
+            [
+              "Freecash",
+              "3C7GKG",
+              "Referral bonus shown in the welcome case",
+              "Enter after sign-up but before opening the welcome case",
+              "Referral code field"
+            ],
+            [
+              "Pawns.app",
+              "6823713",
+              "$3 referral bonus split into $1 after each of the first three eligible cashouts",
+              "Eligibility and deadlines apply; amounts may vary",
+              "Invite or referral area"
+            ],
+            [
+              "Prime Opinion",
+              "ALNTFL",
+              "+10% survey earnings for 24 hours",
+              "New accounts; campaign terms apply",
+              "Bonus code field"
+            ]
+          ],
+          "afterSectionIndex": 3
+        }
+      ],
+      "pros": [
+        "Free to use on legitimate apps, with no fee for the new user.",
+        "A referral link can pre-fill the code and reduce typing errors.",
+        "Programs that publish the deadline and the qualifying action are easy to verify.",
+        "Using a code supports the person who invited you at no extra cost."
+      ],
+      "cons": [
+        "Most bonuses are small, conditional and limited to new accounts.",
+        "Many apps allow one code per account and cannot change it after sign-up.",
+        "Country, campaign and deadline restrictions can make a code unusable.",
+        "Public codes can be outdated or surrounded by misleading claims.",
+        "Self-referral and duplicate accounts can violate the terms and freeze balances."
+      ],
+      "faq": [
+        {
+          "q": "What is a referral code in simple words?",
+          "a": "It is a short code from a person or page that invites you to an app. Entering it at sign-up links your new account to that invitation and can unlock a welcome bonus for both sides."
+        },
+        {
+          "q": "Is a referral code the same as a promo code?",
+          "a": "No. A referral code identifies the person who invited you and usually requires a new account. A promo code is a campaign offer that anyone can use and is often applied at checkout."
+        },
+        {
+          "q": "What does \"referral code optional\" mean?",
+          "a": "It means the sign-up form accepts an empty field. You can create the account without a code; if you have a valid one, entering it can still trigger the bonus."
+        },
+        {
+          "q": "Where do I find my referral code?",
+          "a": "Look for Invite, Refer, Referral or Invite & Earn in the app menu or profile. The code and the share link usually appear together; in some apps the referral ID is numeric."
+        },
+        {
+          "q": "Can I add a referral code after signing up?",
+          "a": "Sometimes. AttaPoll accepts a code in Settings within seven days of registration, and Freecash accepts manual entry before the welcome case is opened. Many other apps lock the code at registration, so check the terms first."
+        },
+        {
+          "q": "Do referral codes expire?",
+          "a": "The code may stay valid while the campaign changes. The bonus, the countries and the deadline can change or end, so the terms shown at sign-up are the ones that count."
+        },
+        {
+          "q": "Is it safe to use a stranger's referral code?",
+          "a": "The code itself is meant to be public and is usually safe. Check that the link goes to the official domain, never pay for a code, and never share your password or documents."
+        },
+        {
+          "q": "Can I use my own referral code?",
+          "a": "No. Self-referral and duplicate accounts are normally against the rules and can void the bonus or freeze the balance."
+        },
+        {
+          "q": "How much is a referral code worth?",
+          "a": "Common welcome bonuses run from about $0.50 to $10, and some programs add a share of future earnings. The amount depends on the app, the country and the campaign, so read the conditions rather than the banner."
+        },
+        {
+          "q": "What is a referral code number?",
+          "a": "It is simply a referral code made only of digits, such as 6823713 for Pawns.app. It is not your phone number, card number or document number."
+        }
+      ],
+      "verdict": "A referral code is a free identifier that connects a new account to the person who invited it. It is optional, it is not a promo code, and it is only as good as the terms behind it. Use one when you are genuinely joining an app, enter it before the deadline, and never pay for it. The four codes in this guide are real and documented, but the bonus is always smaller and more conditional than the banner suggests.",
+      "imageAlt": "AttaPoll invite screen showing the referral code cgfky and a share link.",
+      "caption": "The AttaPoll invite screen: the code cgfky and the share link appear together. A referral link usually carries the same code.",
+      "imageKey": "attapoll-convite",
+      "imageWide": false,
+      "relatedIds": [
+        "attapoll-convite",
+        "freecash-bonus-cashout",
+        "pawns-cashout",
+        "primeopinion-cashout",
+        "compare"
+      ],
+      "sources": [
+        {
+          "title": "AttaPoll: Referral Program",
+          "url": "https://attapoll.com/en-us/ambassadors/"
+        },
+        {
+          "title": "Freecash: How the Affiliate System Works",
+          "url": "https://freecash.com/academy/en/support/account/rewards/how-affiliate-system-works"
+        },
+        {
+          "title": "Pawns.app: Referral Questions (Help Center)",
+          "url": "https://help.pawns.app/en/collections/7167393-referral-questions"
+        },
+        {
+          "title": "Prime Opinion: Terms and Conditions",
+          "url": "https://primeopinion.com/en-us/terms"
+        },
+        {
+          "title": "FTC: How To Avoid a Scam",
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+        }
+      ]
+    },
+    {
       "id": "attapoll-pagamento",
       "app": "attapoll",
       "category": "rewards",
@@ -1350,12 +1649,14 @@ export const articles:Record<Locale,Article[]>={
       "title": "Best Reward Apps Compared (2026): Cash, Points or Store Credit?",
       "description": "Compare Google Opinion Rewards, Microsoft Rewards and Freecash in 2026 by payout type (PayPal cash vs Play credit), time required and minimum cashout.",
       "intro": "Two apps can both advertise rewards and still offer very different things. Play credit, loyalty points and an offer-dependent withdrawal each have different uses. Compare the reward you can actually use before looking at the largest number on the screen.",
+      "modifiedDate": "2026-12-03",
       "sections": [
         {
           "heading": "Three models, three different decisions",
           "paragraphs": [
             "Two apps can both advertise rewards and still deliver completely different utility. On Android, [Google Opinion Rewards](/en/google-opinion-rewards-how-it-works/) pays Google Play credit for short questionnaires. [Microsoft Rewards](/en/microsoft-rewards-points-guide/) awards loyalty points tied to a country-specific catalog. Offerwall and survey platforms such as [Freecash](/en/freecash-offers-referrals-guide/), [Swagbucks](/en/swagbucks-review-how-it-works-is-it-legit/), and [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) let eligible accounts redeem toward PayPal or gift cards under specific terms.",
-            "Ranking these apps by a single headline number hides the details that actually matter. For a realistic decision, check three things first: what form the payout takes, where you can spend or withdraw it in your country, and which steps stand between finishing a task and receiving the balance."
+            "Ranking these apps by a single headline number hides the details that actually matter. For a realistic decision, check three things first: what form the payout takes, where you can spend or withdraw it in your country, and which steps stand between finishing a task and receiving the balance.",
+            "Before you compare sign-up offers, it helps to know what the code field is asking for. Our [referral code guide](/en/what-is-a-referral-code-meaning-examples/) separates referral codes, links, IDs and promo codes, and shows which conditions actually decide the reward."
           ]
         },
         {
@@ -7649,6 +7950,305 @@ export const articles:Record<Locale,Article[]>={
   ],
   "es": [
     {
+      "id": "referral-code-guide",
+      "app": "compare",
+      "category": "rewards",
+      "slug": "que-es-un-codigo-de-referido-significado-y-ejemplos",
+      "title": "¿Qué es un código de referido? Significado y ejemplos",
+      "description": "Un código de referido recompensa a ambas partes al registrarte. Ve ejemplos reales, qué significa «opcional» y cómo usarlo con total seguridad.",
+      "intro": "Un código de referido es un identificador corto —letras, números o ambos— que vincula una cuenta nueva con la persona que la invitó. No es una contraseña, un cupón de descuento ni un método de pago. Cuando la plataforma acepta el código, aplica la oferta de bienvenida descrita en sus términos: normalmente un pequeño bono para el nuevo usuario y una recompensa para quien invita. En esta guía explicamos el significado, diferenciamos el código de referido del enlace, del ID y del código de invitación, y mostramos cuatro códigos que verificamos en nuestras propias cuentas. También respondemos qué significa «código de referido opcional» y cuándo conviene dejar el campo vacío.",
+      "modifiedDate": "2026-12-03",
+      "topCallout": {
+        "title": "Códigos que verificamos en nuestras cuentas",
+        "text": "Estos enlaces aplican nuestros códigos automáticamente. Cada programa fija su bono, sus países y su plazo; podemos recibir una recompensa por referido si te registras.",
+        "links": [
+          {
+            "label": "AttaPoll: código cgfky y bono de $0.50",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          {
+            "label": "Freecash: código 3C7GKG y cómo funciona",
+            "url": "https://freecash.com/r/3C7GKG",
+            "sponsored": true
+          },
+          {
+            "label": "Pawns.app: código 6823713 y bono de $3",
+            "url": "https://discoverpawns.eu/6823713",
+            "sponsored": true
+          },
+          {
+            "label": "Prime Opinion: código ALNTFL y +10%",
+            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Qué significa código de referido: un identificador, no un descuento",
+          "paragraphs": [
+            "Un código de referido es un identificador corto que le dice a una plataforma quién te invitó. Puede contener letras, números o ambos, y se introduce durante el registro o en un campo de referidos dentro de la app. El código es gratuito y público por diseño: la persona que lo comparte quiere que lo uses. Lo que no es: una contraseña, un dato bancario ni un cupón que rebaje el precio de un pedido. Su única función es conectar dos cuentas para que el programa pague la recompensa descrita en sus términos.",
+            "La mayoría de los programas usan un modelo de dos partes. El nuevo usuario recibe un bono de bienvenida y quien invita recibe dinero, puntos o un porcentaje de la actividad futura. AttaPoll, por ejemplo, anuncia $0.50 para cada parte en Estados Unidos y el 10% de las ganancias por encuestas del amigo de por vida; los importes cambian según el país. El código ALNTFL de Prime Opinion añade un 10% a las ganancias por encuestas durante 24 horas. Esos números ilustran el modelo, no son una promesa de que todas las apps paguen lo mismo.",
+            "Como el código es solo un identificador, el valor real está en las condiciones: el país donde funciona, el plazo para introducirlo, la acción que califica y el número de cuentas permitido. Un código con un bono llamativo y un plazo corto puede valer menos que un bono pequeño y fácil de reclamar. La tabla siguiente separa el vocabulario que verás en los formularios de registro."
+          ]
+        },
+        {
+          "heading": "Código de referido, enlace, ID y código de invitación: no son lo mismo",
+          "paragraphs": [
+            "Un enlace de referido es una URL que lleva el código dentro. Al abrirlo, el código suele rellenarse solo, lo que reduce los errores de escritura y explica por qué casi todas las apps comparten enlaces en lugar de códigos sueltos. El código puede aparecer en la ruta, como en attapoll.app/join/cgfky, o en un parámetro de la URL. Si ya instalaste la app, puede que el enlace no aplique el código automáticamente; en ese caso, introdúcelo a mano antes del plazo.",
+            "Un ID de referido es un identificador asociado a una cuenta. Según la app, puede ser la misma cadena que compartes con tus amigos o un número interno que aparece en tu perfil. Pawns.app, por ejemplo, usa el ID numérico 6823713 como código de invitación. Cuando un formulario pide un «número de código de referido», normalmente quiere ese código numérico, no tu número de teléfono, el de tu tarjeta ni el de un documento.",
+            "Un código de invitación es el mismo mecanismo con otro nombre. TikTok Lite usa DL70959891; los juegos y las apps financieras suelen preferir «invitación» porque suena más cercano que «referido». Un código promocional o de bono es distinto: es una oferta de campaña que cualquiera puede usar, no un vínculo entre dos personas. El 3C7GKG de Freecash es un identificador de referido, mientras que un código promocional puede venir de un boletín o de una página de pago. Si el campo pide un código de un amigo, usa uno de referido o invitación; si pide un código de campaña, usa el promocional."
+          ]
+        },
+        {
+          "heading": "¿Qué significa «código de referido opcional»?",
+          "paragraphs": [
+            "Cuando un formulario de registro marca el código de referido como opcional, significa exactamente eso: el formulario acepta el campo vacío. Puedes crear la cuenta sin código y el registro continuará. La etiqueta no significa que el código no tenga efecto. Si introduces un código válido, el programa aplica el bono y las condiciones que lo acompañan.",
+            "Las apps marcan el campo como opcional porque no todos los usuarios nuevos fueron invitados. Exigir un código bloquearía a quien encontró la app por su cuenta, y los flujos de registro de las tiendas de aplicaciones suelen evitar fricciones innecesarias. La misma lógica se aplica a «código de invitación opcional», la expresión que usan apps como TikTok Lite. Es una etiqueta de comodidad, no una advertencia.",
+            "Usa un código cuando lo tengas de una fuente de confianza, estés creando una cuenta realmente nueva y el programa funcione en tu país. Deja el campo vacío cuando no tengas código, cuando seas un usuario existente que intenta añadirlo a una cuenta antigua o cuando alguien te pida pagar por él. Pagar es siempre una señal de alarma: los códigos de referido son gratuitos y los programas legítimos publican sus términos.",
+            "Hay un detalle de tiempo que conviene revisar antes de pulsar continuar. Algunas apps permiten añadir el código después, mientras que otras lo bloquean en el registro. AttaPoll acepta un código en Ajustes dentro de los siete días posteriores al registro; Freecash acepta la introducción manual después del registro, pero antes de abrir la caja de bienvenida. Si el código te importa, introdúcelo durante el registro y confirma que fue aceptado."
+          ]
+        },
+        {
+          "heading": "Cuatro ejemplos de códigos de referido que verificamos y lo que ofrecen",
+          "paragraphs": [
+            "Probamos estos programas en nuestras propias cuentas y registramos las pantallas. Los códigos siguientes son nuestros, así que podemos recibir una recompensa por referido si los usas. El bono y las condiciones los fija cada empresa, no nosotros, y pueden cambiar según el país o la campaña.",
+            "El código cgfky de AttaPoll da $0.50 al nuevo usuario y $0.50 a quien invita en Estados Unidos, con importes distintos en otros países. Debe introducirse dentro de los siete días posteriores al registro, y quien invita también gana el 10% de las ganancias por encuestas completadas del amigo de por vida. Recorrimos las pantallas exactas en nuestra [guía del código de invitación de AttaPoll](/es/codigo-invitacion-attapoll/).",
+            "Freecash usa 3C7GKG como identificador de referido. El enlace lo aplica automáticamente; la introducción manual funciona después del registro, pero antes de abrir la caja de bienvenida. Las recompensas varían según el país y los usuarios afiliados antiguos no cuentan como referidos nuevos. Nuestra [guía del código de bono y retiro de Freecash](/es/freecash-codigo-de-bono-como-retirar-dinero/) explica la diferencia entre saldo de referido, bono y retiro.",
+            "Pawns.app usa el código numérico 6823713. El bono anunciado de $3 no se paga de una vez: se divide en $1 después de cada uno de los tres primeros retiros elegibles, y se aplican reglas de elegibilidad. Nuestra [guía del bono de referido y pagos de Pawns.app](/es/pawns-app-metodos-de-pago-bono-invitacion/) tiene las condiciones completas. El código ALNTFL de Prime Opinion añade un 10% a las ganancias por encuestas durante 24 horas; nuestra [guía de retiro y código de bono de Prime Opinion](/es/como-cobrar-en-prime-opinion-paypal-codigo-bono/) muestra dónde introducirlo.",
+            "Estos cuatro ejemplos muestran por qué la cifra del titular no basta. Un código de $0.50 con una ventana de siete días y un campo claro en Ajustes puede ser más fácil de reclamar que una oferta de $10 que exige un primer retiro, un país concreto y una actividad mínima. Lee la columna de condiciones antes que la de recompensa."
+          ]
+        },
+        {
+          "heading": "Cómo usar un código de referido sin perder el bono",
+          "paragraphs": [
+            "El orden de los pasos importa más que el código en sí. La mayoría de los programas atribuyen el referido al crear la cuenta y algunos permiten una ventana de corrección; un código introducido después de esa ventana suele rechazarse. Antes de instalar nada, comprueba que el enlace o el código pertenezcan a la app oficial y no a un clon con un icono parecido.",
+            "Usa los pasos siguientes como lista de comprobación. Sirven para los cuatro programas anteriores y para la mayoría de los programas de referidos con campo de registro."
+          ]
+        },
+        {
+          "heading": "Dónde encontrar tu propio código, número o ID de referido",
+          "paragraphs": [
+            "Si quieres invitar a alguien, busca una pestaña llamada Invitar, Referir, Referidos, Invitar y ganar o Comunidad. Las apps suelen mostrar el código y un botón para compartir en la misma pantalla. En AttaPoll la sección es Invitar y ganar; en Pawns.app el código aparece en el área de Comunidad; en Prime Opinion la página de referidos muestra el enlace y el bono.",
+            "Tu código está hecho para compartirse; tu contraseña, el acceso a tu correo y tus documentos de identidad no. Envía el código con el menú de compartir de la app o copia el enlace oficial. Evita capturas que muestren tu saldo, tu correo o el menú de tu cuenta, porque esos datos no son necesarios para canjear un código.",
+            "Si un amigo te pregunta dónde introducir tu código, envíale también el enlace oficial. El enlace elimina errores de escritura y muestra los términos vigentes; el código es la alternativa cuando el enlace no se aplica automáticamente."
+          ]
+        },
+        {
+          "heading": "¿El código de referido no funciona? Las causas habituales",
+          "paragraphs": [
+            "Un código rechazado suele ser un problema de plazo o de elegibilidad, no una app rota. Las causas más comunes son una cuenta que ya existía, un código introducido después del plazo, un país donde la campaña no está disponible, una errata o un carácter parecido, un enlace abierto en otro navegador o perfil y un código que esa cuenta ya había usado. El autorreferido y las cuentas duplicadas también se rechazan, y pueden poner en riesgo el saldo.",
+            "Revisa los términos oficiales sobre la ventana de entrada y la acción que califica antes de contactar con soporte. Si el código fue aceptado pero falta el bono, busca un estado pendiente o una retención de verificación; algunos programas liberan la recompensa solo después de que el amigo complete una primera tarea o un retiro. Guarda una captura de la pantalla de aceptación y la fecha, porque soporte te pedirá ambas.",
+            "Si la app no ofrece ningún campo de código, puede que la campaña sea solo por enlace o que no esté disponible en tu región. No instales una versión modificada ni un «generador de códigos» de terceros para forzarlo; esos archivos son una vía común de malware y no pueden crear un referido legítimo."
+          ]
+        },
+        {
+          "heading": "Seguridad: cuándo un código de referido es una señal de alarma",
+          "paragraphs": [
+            "Un código de referido legítimo es gratuito, público y opcional. Trata como estafa cualquier petición de pagar por un código, enviar una contraseña, instalar un APK desde un chat o compartir la pantalla de tu banco. Las páginas falsas de «hackeo de códigos de referido» y los generadores suelen pedir un inicio de sesión o un número de teléfono; ningún generador puede añadir un bono que la plataforma no haya autorizado.",
+            "Los códigos públicos de desconocidos no son peligrosos por sí mismos —el código está hecho para compartirse—, pero la página que los rodea sí puede serlo. Comprueba que el enlace lleve al dominio de la empresa, que la ficha de la app coincida con el desarrollador y que el bono prometido aparezca en los términos oficiales. Si la oferta solo existe en un vídeo o un mensaje, trátala como no verificada.",
+            "Respeta también las reglas del programa. Usar tu propio código, crear varias cuentas o falsear un referido puede anular el bono y congelar el saldo. Los bonos pueden tener consecuencias fiscales según dónde vivas; esta guía no es asesoramiento fiscal. El enfoque más seguro es aburrido: una cuenta real, un código de una fuente de confianza y los términos leídos antes de gastar la recompensa."
+          ]
+        },
+        {
+          "heading": "¿Los códigos de referido pagan de verdad? Lo que mostraron nuestras pruebas",
+          "paragraphs": [
+            "Sí, pero normalmente menos de lo que sugiere el titular. En nuestra propia prueba de AttaPoll, noviembre de 2026 mostró $0.83 en crédito por referidos y $0 en encuestas y juegos; el pago de $3.32 vino de actividad anterior más ese crédito. El recibo es público en nuestra [prueba de pago de AttaPoll por PayPal](/es/attapoll-pago-paypal-comprobante/). Es un buen contraste con la realidad: un código puede añadir un poco, pero no convierte una app de recompensas en un salario.",
+            "La mejor pregunta es si usarías la app sin el bono. Si la respuesta es sí, el código es un empujón gratis. Si el código es la única razón por la que te registras, compara antes el tiempo, el mínimo de retiro y el método de pago. Nuestra [comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/) separa dinero, puntos y crédito de tienda para que el bono del titular no oculte el pago real."
+          ]
+        }
+      ],
+      "steps": [
+        "Consigue el código de la persona o página que te invitó y confirma el nombre y el desarrollador oficiales de la app.",
+        "Abre la ficha oficial de la tienda o el enlace de invitación; si usas un enlace, comprueba que el dominio pertenezca a la empresa.",
+        "Crea una cuenta nueva con tus propios datos; no reutilices una cuenta antigua ni crees duplicados.",
+        "Introduce el código exactamente como se muestra, sin espacios ni almohadilla, y revisa caracteres parecidos como 0 y O.",
+        "Completa la acción que exigen los términos: registro, primera oferta, primera encuesta o primer retiro.",
+        "Confirma que el bono aparece como pendiente o acreditado antes de continuar; haz una captura de la confirmación.",
+        "Guarda el código, la fecha y los términos hasta que se pague la recompensa, sobre todo si hay una retención de verificación."
+      ],
+      "stepsSectionIndex": 4,
+      "tables": [
+        {
+          "heading": "Vocabulario del código de referido de un vistazo",
+          "columns": [
+            "Término",
+            "Qué significa",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Código de referido",
+              "Identificador corto de la persona que te invitó",
+              "cgfky (AttaPoll)"
+            ],
+            [
+              "Código de invitación",
+              "El mismo mecanismo con otro nombre en la app",
+              "DL70959891 (TikTok Lite)"
+            ],
+            [
+              "Enlace de referido",
+              "URL que lleva el código dentro y suele aplicarlo solo",
+              "attapoll.app/join/cgfky"
+            ],
+            [
+              "ID de referido",
+              "Identificador de cuenta para referidos; puede ser numérico",
+              "6823713 (Pawns.app)"
+            ],
+            [
+              "Número de código de referido",
+              "Un código formado solo por dígitos",
+              "6823713"
+            ],
+            [
+              "Código promocional o bono",
+              "Oferta de campaña que no está ligada a una persona",
+              "3C7GKG (Freecash)"
+            ],
+            [
+              "Opcional",
+              "El campo puede quedar vacío; el código no es obligatorio",
+              "—"
+            ]
+          ],
+          "afterSectionIndex": 0
+        },
+        {
+          "heading": "Cuatro códigos verificados y las condiciones que importan",
+          "columns": [
+            "Programa",
+            "Código",
+            "Qué ofrece el código",
+            "Condición clave",
+            "Dónde se introduce"
+          ],
+          "rows": [
+            [
+              "AttaPoll",
+              "cgfky",
+              "$0.50 para cada parte en EE. UU.; el importe varía por país",
+              "Introducir en los 7 días posteriores al registro; un código por cuenta",
+              "Ajustes"
+            ],
+            [
+              "Freecash",
+              "3C7GKG",
+              "Bono de referido que se muestra en la caja de bienvenida",
+              "Introducir tras el registro y antes de abrir la caja de bienvenida",
+              "Campo de código de referido"
+            ],
+            [
+              "Pawns.app",
+              "6823713",
+              "Bono de $3 dividido en $1 tras cada uno de los tres primeros retiros elegibles",
+              "Se aplican requisitos y plazos; los importes pueden variar",
+              "Área de invitación o referidos"
+            ],
+            [
+              "Prime Opinion",
+              "ALNTFL",
+              "+10% en las ganancias por encuestas durante 24 horas",
+              "Cuentas nuevas; se aplican las condiciones de la campaña",
+              "Campo de código de bono"
+            ]
+          ],
+          "afterSectionIndex": 3
+        }
+      ],
+      "pros": [
+        "Es gratuito en apps legítimas y no tiene coste para el nuevo usuario.",
+        "El enlace de referido puede rellenar el código y evitar errores de escritura.",
+        "Los programas que publican el plazo y la acción que califica son fáciles de verificar.",
+        "Usar un código apoya a quien te invitó sin coste adicional."
+      ],
+      "cons": [
+        "La mayoría de los bonos son pequeños, condicionales y solo para cuentas nuevas.",
+        "Muchas apps permiten un código por cuenta y no lo cambian después del registro.",
+        "Las restricciones de país, campaña y plazo pueden dejar el código inservible.",
+        "Los códigos públicos pueden estar desactualizados o rodeados de promesas engañosas.",
+        "El autorreferido y las cuentas duplicadas pueden violar los términos y congelar el saldo."
+      ],
+      "faq": [
+        {
+          "q": "¿Qué es un código de referido en palabras sencillas?",
+          "a": "Es un código corto de una persona o página que te invita a una app. Al introducirlo en el registro, vincula tu cuenta nueva con esa invitación y puede desbloquear un bono de bienvenida para ambas partes."
+        },
+        {
+          "q": "¿Es lo mismo que un código promocional?",
+          "a": "No. El código de referido identifica a quien te invitó y suele exigir una cuenta nueva. El código promocional es una oferta de campaña que cualquiera puede usar y se aplica a menudo al pagar."
+        },
+        {
+          "q": "¿Qué significa «código de referido opcional»?",
+          "a": "Que el formulario de registro acepta el campo vacío. Puedes crear la cuenta sin código; si tienes uno válido, introducirlo puede activar el bono."
+        },
+        {
+          "q": "¿Dónde encuentro mi código de referido?",
+          "a": "Busca Invitar, Referir, Referidos o Invitar y ganar en el menú o el perfil de la app. El código y el enlace para compartir suelen aparecer juntos; en algunas apps el ID de referido es numérico."
+        },
+        {
+          "q": "¿Puedo añadir un código después del registro?",
+          "a": "A veces. AttaPoll acepta un código en Ajustes dentro de los siete días posteriores al registro, y Freecash acepta la introducción manual antes de abrir la caja de bienvenida. Muchas otras apps bloquean el código en el registro, así que revisa los términos."
+        },
+        {
+          "q": "¿Caducan los códigos de referido?",
+          "a": "El código puede seguir siendo válido mientras la campaña cambia. El bono, los países y el plazo pueden cambiar o terminar, así que valen los términos que veas al registrarte."
+        },
+        {
+          "q": "¿Es seguro usar el código de un desconocido?",
+          "a": "El código en sí está pensado para compartirse y suele ser seguro. Comprueba que el enlace lleve al dominio oficial, no pagues nunca por un código y no compartas tu contraseña ni tus documentos."
+        },
+        {
+          "q": "¿Puedo usar mi propio código?",
+          "a": "No. El autorreferido y las cuentas duplicadas suelen ir contra las reglas y pueden anular el bono o congelar el saldo."
+        },
+        {
+          "q": "¿Cuánto vale un código de referido?",
+          "a": "Los bonos de bienvenida habituales van de unos $0.50 a $10, y algunos programas añaden un porcentaje de las ganancias futuras. El importe depende de la app, el país y la campaña."
+        },
+        {
+          "q": "¿Qué es un número de código de referido?",
+          "a": "Es simplemente un código de referido formado solo por dígitos, como 6823713 en Pawns.app. No es tu número de teléfono, el de tu tarjeta ni el de un documento."
+        }
+      ],
+      "verdict": "Un código de referido es un identificador gratuito que conecta una cuenta nueva con la persona que la invitó. Es opcional, no es un código promocional y vale lo que valgan los términos que lo acompañan. Úsalo cuando realmente vayas a entrar en una app, introdúcelo antes del plazo y no pagues nunca por él. Los cuatro códigos de esta guía son reales y están documentados, pero el bono siempre es más pequeño y condicional de lo que sugiere el anuncio.",
+      "imageAlt": "Pantalla de invitación de AttaPoll con el código de referido cgfky y un enlace para compartir.",
+      "caption": "La pantalla de invitación de AttaPoll: el código cgfky y el enlace para compartir aparecen juntos. Un enlace de referido suele llevar el mismo código.",
+      "imageKey": "attapoll-convite",
+      "imageWide": false,
+      "relatedIds": [
+        "attapoll-convite",
+        "freecash-bonus-cashout",
+        "pawns-cashout",
+        "primeopinion-cashout",
+        "compare"
+      ],
+      "sources": [
+        {
+          "title": "AttaPoll: programa de referidos",
+          "url": "https://attapoll.com/es-us/embajadores/"
+        },
+        {
+          "title": "Freecash: cómo funciona el sistema de afiliados",
+          "url": "https://freecash.com/academy/en/support/account/rewards/how-affiliate-system-works"
+        },
+        {
+          "title": "Pawns.app: preguntas sobre referidos (centro de ayuda)",
+          "url": "https://help.pawns.app/en/collections/7167393-referral-questions"
+        },
+        {
+          "title": "Prime Opinion: términos y condiciones",
+          "url": "https://primeopinion.com/en-us/terms"
+        },
+        {
+          "title": "FTC: cómo evitar una estafa",
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+        }
+      ]
+    },
+    {
       "id": "attapoll-pagamento",
       "app": "attapoll",
       "category": "rewards",
@@ -9026,12 +9626,14 @@ export const articles:Record<Locale,Article[]>={
       "title": "Mejores Apps de Recompensas (2026): ¿Dinero en PayPal, Puntos o Crédito?",
       "description": "Compara Google Opinion Rewards, Microsoft Rewards y Freecash en 2026 según el tipo de pago (PayPal vs saldo), tiempo necesario y retiro mínimo.",
       "intro": "Dos apps pueden anunciar recompensas y ofrecer cosas muy distintas. El crédito de Play, los puntos de fidelidad y los retiros sujetos a ofertas tienen usos diferentes. Identifica lo que realmente podrás usar antes de comparar las cifras más grandes.",
+      "modifiedDate": "2026-12-03",
       "sections": [
         {
           "heading": "Tres modelos, tres decisiones diferentes",
           "paragraphs": [
             "Dos aplicaciones pueden prometer recompensas y ofrecer utilidades muy distintas. En Android, [Google Opinion Rewards](/es/google-opinion-rewards-como-funciona/) otorga crédito de Google Play por encuestas cortas. [Microsoft Rewards](/es/guia-puntos-microsoft-rewards/) acumula puntos hacia un catálogo propio de cada país. En cambio, plataformas como [Freecash](/es/freecash-ofertas-invitaciones/), [Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/) y [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) permiten canjes en PayPal o tarjetas bajo condiciones específicas.",
-            "Comparar estas opciones mirando solo la cifra más grande en pantalla lleva a errores. Antes de instalar nada, revisa tres factores: en qué formato te pagan, si realmente puedes usarlo en tu país y qué requisitos existen entre completar la tarea y cobrar."
+            "Comparar estas opciones mirando solo la cifra más grande en pantalla lleva a errores. Antes de instalar nada, revisa tres factores: en qué formato te pagan, si realmente puedes usarlo en tu país y qué requisitos existen entre completar la tarea y cobrar.",
+            "Antes de comparar ofertas de registro, conviene saber qué pide el campo del código. Nuestra [guía del código de referido](/es/que-es-un-codigo-de-referido-significado-y-ejemplos/) separa códigos, enlaces, ID y códigos promocionales, y muestra qué condiciones deciden realmente la recompensa."
           ]
         },
         {
@@ -15143,6 +15745,305 @@ export const articles:Record<Locale,Article[]>={
   ],
   "pt": [
     {
+      "id": "referral-code-guide",
+      "app": "compare",
+      "category": "rewards",
+      "slug": "o-que-e-codigo-de-convite-significado-e-exemplos",
+      "title": "O que é código de convite? Significado e exemplos",
+      "description": "Código de convite é um código curto que recompensa as duas partes no cadastro. Veja exemplos reais, o que significa «opcional» e como usar com segurança.",
+      "intro": "Código de convite é um identificador curto — letras, números ou os dois — que liga uma conta nova à pessoa que a convidou. Ele não é senha, cupom de desconto nem forma de pagamento. Quando a plataforma aceita o código, aplica a oferta de boas-vindas descrita nos termos: em geral, um pequeno bônus para o novo usuário e uma recompensa para quem convida. Neste guia, explicamos o significado, separamos código de convite de link, ID e código de indicação, e mostramos quatro códigos que verificamos nas nossas próprias contas. Também respondemos o que significa «código de convite opcional» e quando é mais seguro deixar o campo vazio.",
+      "modifiedDate": "2026-12-03",
+      "topCallout": {
+        "title": "Códigos que verificamos nas nossas contas",
+        "text": "Estes links aplicam os nossos códigos automaticamente. Cada programa define o bônus, os países e o prazo; podemos receber uma recompensa por indicação se você se cadastrar.",
+        "links": [
+          {
+            "label": "AttaPoll: código cgfky e bônus de $0.50",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          {
+            "label": "Freecash: código 3C7GKG e como funciona",
+            "url": "https://freecash.com/r/3C7GKG",
+            "sponsored": true
+          },
+          {
+            "label": "Pawns.app: código 6823713 e bônus de $3",
+            "url": "https://discoverpawns.eu/6823713",
+            "sponsored": true
+          },
+          {
+            "label": "Prime Opinion: código ALNTFL e +10%",
+            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "O que significa código de convite: um identificador, não um desconto",
+          "paragraphs": [
+            "Código de convite é um identificador curto que diz a uma plataforma quem te convidou. Pode conter letras, números ou os dois, e é inserido durante o cadastro ou em um campo de indicação dentro do app. O código é gratuito e público por natureza: quem o compartilha quer que você o use. O que ele não é: uma senha, um dado bancário ou um cupom que reduz o preço de um pedido. A única função dele é ligar duas contas para que o programa pague a recompensa descrita nos termos.",
+            "A maioria dos programas usa um modelo de duas partes. O novo usuário recebe um bônus de boas-vindas e quem convida recebe dinheiro, pontos ou uma porcentagem da atividade futura. O AttaPoll, por exemplo, anuncia $0.50 para cada parte nos Estados Unidos e 10% dos ganhos de pesquisas do amigo para sempre; os valores mudam conforme o país. O código ALNTFL do Prime Opinion adiciona 10% aos ganhos de pesquisas por 24 horas. Esses números ilustram o modelo, não são uma promessa de que todo app pague o mesmo.",
+            "Como o código é só um identificador, o valor real está nas condições: o país onde funciona, o prazo para inserir, a ação que qualifica e o número de contas permitido. Um código com bônus chamativo e prazo curto pode valer menos que um bônus pequeno e fácil de resgatar. A tabela abaixo separa o vocabulário que você vai encontrar nos formulários de cadastro."
+          ]
+        },
+        {
+          "heading": "Código de convite, link, ID e código de indicação: não são a mesma coisa",
+          "paragraphs": [
+            "Um link de convite é uma URL que leva o código dentro. Ao abrir, o código geralmente é preenchido sozinho, o que reduz erros de digitação e explica por que quase todos os apps compartilham links em vez de códigos soltos. O código pode aparecer no caminho, como em attapoll.app/join/cgfky, ou em um parâmetro da URL. Se você já instalou o app, o link pode não aplicar o código automaticamente; nesse caso, insira o código manualmente antes do prazo.",
+            "Um ID de indicação é um identificador ligado a uma conta. Dependendo do app, pode ser a mesma sequência que você compartilha com amigos ou um número interno mostrado no perfil. O Pawns.app, por exemplo, usa o ID numérico 6823713 como código de convite. Quando um formulário pede um «número do código de convite», normalmente quer esse código numérico, não seu telefone, o número do cartão ou de um documento.",
+            "Um código de indicação é o mesmo mecanismo com outro nome. O TikTok Lite usa DL70959891; jogos e apps financeiros costumam preferir «convite» ou «indicação» porque soa mais próximo que «referido». Um código promocional ou de bônus é diferente: é uma oferta de campanha que qualquer pessoa pode usar, não um vínculo entre duas pessoas. O 3C7GKG do Freecash é um identificador de indicação, enquanto um código promocional pode vir de um e-mail ou de uma página de pagamento. Se o campo pede um código de um amigo, use um de convite ou indicação; se pede um código de campanha, use o promocional."
+          ]
+        },
+        {
+          "heading": "O que significa «código de convite opcional»?",
+          "paragraphs": [
+            "Quando um formulário de cadastro marca o código de convite como opcional, significa exatamente isso: o formulário aceita o campo vazio. Você pode criar a conta sem código e o cadastro continuará. O rótulo não significa que o código não tenha efeito. Se você inserir um código válido, o programa ainda aplica o bônus e as condições ligadas a ele.",
+            "Os apps marcam o campo como opcional porque nem todo novo usuário foi convidado. Exigir um código bloquearia quem encontrou o app sozinho, e os fluxos de cadastro das lojas de aplicativos costumam evitar atrito desnecessário. A mesma lógica vale para «código de indicação opcional», a expressão usada por apps como o TikTok Lite. É um rótulo de conveniência, não um aviso.",
+            "Use um código quando tiver um de uma fonte confiável, estiver criando uma conta realmente nova e o programa funcionar no seu país. Deixe o campo vazio quando não tiver código, quando for um usuário antigo tentando adicioná-lo a uma conta existente ou quando alguém pedir para você pagar por ele. Pagar é sempre um sinal de alerta: códigos de convite são gratuitos e programas legítimos publicam seus termos.",
+            "Há um detalhe de tempo que vale conferir antes de tocar em continuar. Alguns apps permitem adicionar o código depois, enquanto outros o bloqueiam no cadastro. O AttaPoll aceita um código em Configurações nos sete dias seguintes ao cadastro; o Freecash aceita a inserção manual depois do cadastro, mas antes de abrir a caixa de boas-vindas. Se o código for importante, insira-o durante o cadastro e confirme que foi aceito."
+          ]
+        },
+        {
+          "heading": "Quatro exemplos de códigos de convite que verificamos e o que eles oferecem",
+          "paragraphs": [
+            "Testamos esses programas nas nossas próprias contas e registramos as telas. Os códigos abaixo são nossos, então podemos receber uma recompensa por indicação se você os usar. O bônus e as condições são definidos por cada empresa, não por nós, e podem mudar conforme o país ou a campanha.",
+            "O código cgfky do AttaPoll dá $0.50 ao novo usuário e $0.50 a quem convida nos Estados Unidos, com valores diferentes em outros países. Ele deve ser inserido nos sete dias seguintes ao cadastro, e quem convida também ganha 10% dos ganhos de pesquisas concluídas do amigo para sempre. Mostramos as telas exatas no nosso [guia do código de convite do AttaPoll](/pt/codigo-convite-attapoll/).",
+            "O Freecash usa 3C7GKG como identificador de indicação. O link aplica automaticamente; a inserção manual funciona depois do cadastro, mas antes de abrir a caixa de boas-vindas. As recompensas variam por país, e usuários afiliados antigos não contam como novas indicações. Nosso [guia do código de bônus e saque do Freecash](/pt/freecash-codigo-bonus-como-sacar-dinheiro/) explica a diferença entre saldo de indicação, bônus e saque.",
+            "O Pawns.app usa o código numérico 6823713. O bônus anunciado de $3 não é pago de uma vez: é dividido em $1 após cada um dos três primeiros saques elegíveis, e regras de elegibilidade se aplicam. Nosso [guia do bônus de indicação e pagamentos do Pawns.app](/pt/pawns-app-como-sacar-metodos-bono-convite/) tem as condições completas. O código ALNTFL do Prime Opinion adiciona 10% aos ganhos de pesquisas por 24 horas; nosso [guia de saque e código de bônus do Prime Opinion](/pt/como-sacar-no-prime-opinion-paypal-codigo-bonus/) mostra onde inseri-lo.",
+            "Esses quatro exemplos mostram por que o número da manchete não basta. Um código de $0.50 com janela de sete dias e um campo claro em Configurações pode ser mais fácil de resgatar que uma oferta de $10 que exige um primeiro saque, um país específico e uma atividade mínima. Leia a coluna de condições antes da coluna de recompensa."
+          ]
+        },
+        {
+          "heading": "Como usar um código de convite sem perder o bônus",
+          "paragraphs": [
+            "A ordem dos passos importa mais que o código em si. A maioria dos programas atribui a indicação na criação da conta e alguns permitem uma janela de correção; um código inserido depois dessa janela costuma ser rejeitado. Antes de instalar qualquer coisa, confirme que o link ou o código pertence ao app oficial, não a um clone com ícone parecido.",
+            "Use os passos abaixo como checklist. Eles funcionam para os quatro programas acima e para a maioria dos programas de indicação com campo de cadastro."
+          ]
+        },
+        {
+          "heading": "Onde encontrar seu próprio código, número ou ID de convite",
+          "paragraphs": [
+            "Se quiser convidar alguém, procure uma aba chamada Convidar, Indicar, Indicações, Convide e ganhe ou Comunidade. Os apps costumam mostrar o código e um botão de compartilhar na mesma tela. No AttaPoll a seção é Convidar e ganhar; no Pawns.app o código aparece na área Comunidade; no Prime Opinion a página de indicações lista o link e o bônus.",
+            "Seu código foi feito para ser compartilhado; sua senha, o acesso ao e-mail e seus documentos de identidade não. Envie o código pelo menu de compartilhar do app ou copie o link oficial. Evite prints que mostrem seu saldo, seu e-mail ou o menu da conta, porque esses dados não são necessários para resgatar um código.",
+            "Se um amigo perguntar onde inserir seu código, envie também o link oficial. O link elimina erros de digitação e mostra os termos atuais; o código é a alternativa quando o link não é aplicado automaticamente."
+          ]
+        },
+        {
+          "heading": "O código de convite não funciona? As causas mais comuns",
+          "paragraphs": [
+            "Um código rejeitado geralmente é um problema de prazo ou elegibilidade, não um app quebrado. As causas mais comuns são uma conta que já existia, um código inserido depois do prazo, um país onde a campanha não está disponível, um erro de digitação ou caractere parecido, um link aberto em outro navegador ou perfil e um código que aquela conta já usou. Autoindicação e contas duplicadas também são rejeitadas, e podem colocar o saldo em risco.",
+            "Confira os termos oficiais sobre a janela de entrada e a ação que qualifica antes de falar com o suporte. Se o código foi aceito mas o bônus não apareceu, procure um status pendente ou uma retenção de verificação; alguns programas liberam a recompensa só depois que o amigo conclui uma primeira tarefa ou saque. Guarde um print da tela de aceitação e a data, porque o suporte vai pedir os dois.",
+            "Se o app não oferece nenhum campo de código, a campanha pode ser só por link ou indisponível na sua região. Não instale uma versão modificada nem um «gerador de códigos» de terceiros para forçar a barra; esses arquivos são uma via comum de malware e não podem criar uma indicação legítima."
+          ]
+        },
+        {
+          "heading": "Segurança: quando um código de convite é um sinal de alerta",
+          "paragraphs": [
+            "Um código de convite legítimo é gratuito, público e opcional. Trate como golpe qualquer pedido para pagar por um código, enviar uma senha, instalar um APK de um chat ou compartilhar a tela do seu banco. Páginas falsas de «hack de código de convite» e geradores costumam pedir login ou telefone; nenhum gerador pode adicionar um bônus que a plataforma não autorizou.",
+            "Códigos públicos de desconhecidos não são perigosos por si só — o código foi feito para ser compartilhado —, mas a página ao redor pode ser. Confira se o link leva ao domínio da empresa, se a ficha do app corresponde ao desenvolvedor e se o bônus prometido aparece nos termos oficiais. Se a oferta só existe em um vídeo ou mensagem, trate como não verificada.",
+            "Respeite também as regras do programa. Usar seu próprio código, criar várias contas ou falsificar uma indicação pode anular o bônus e congelar o saldo. Bônus podem ter consequências fiscais dependendo de onde você mora; este guia não é aconselhamento fiscal. A abordagem mais segura é chata: uma conta real, um código de uma fonte confiável e os termos lidos antes de gastar a recompensa."
+          ]
+        },
+        {
+          "heading": "Códigos de convite pagam mesmo? O que os nossos testes mostraram",
+          "paragraphs": [
+            "Sim, mas normalmente menos do que a manchete sugere. No nosso próprio teste do AttaPoll, novembro de 2026 mostrou $0.83 em crédito de indicações e $0 em pesquisas e jogos; o pagamento de $3.32 veio de atividade anterior mais esse crédito. O comprovante é público na nossa [prova de pagamento do AttaPoll pelo PayPal](/pt/attapoll-pagou-paypal-comprovante/). É um bom contraste com a realidade: um código pode acrescentar um pouco, mas não transforma um app de recompensas em salário.",
+            "A melhor pergunta é se você usaria o app sem o bônus. Se a resposta for sim, o código é um empurrão grátis. Se o código for a única razão para se cadastrar, compare antes o tempo, o saque mínimo e a forma de pagamento. Nosso [comparativo de apps de recompensas](/pt/apps-recompensas-dinheiro-pontos-credito/) separa dinheiro, pontos e crédito de loja para que o bônus da manchete não esconda o pagamento real."
+          ]
+        }
+      ],
+      "steps": [
+        "Pegue o código com a pessoa ou página que te convidou e confirme o nome e o desenvolvedor oficial do app.",
+        "Abra a ficha oficial da loja ou o link de convite; se usar um link, confira se o domínio pertence à empresa.",
+        "Crie uma conta nova com seus próprios dados; não reutilize uma conta antiga nem crie duplicatas.",
+        "Insira o código exatamente como aparece, sem espaços nem cerquilha, e confira caracteres parecidos como 0 e O.",
+        "Complete a ação exigida nos termos: cadastro, primeira oferta, primeira pesquisa ou primeiro saque.",
+        "Confirme que o bônus aparece como pendente ou creditado antes de continuar; tire um print da confirmação.",
+        "Guarde o código, a data e os termos até a recompensa ser paga, especialmente se houver uma retenção de verificação."
+      ],
+      "stepsSectionIndex": 4,
+      "tables": [
+        {
+          "heading": "Vocabulário do código de convite de relance",
+          "columns": [
+            "Termo",
+            "O que significa",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Código de convite",
+              "Identificador curto de quem te convidou",
+              "cgfky (AttaPoll)"
+            ],
+            [
+              "Código de indicação",
+              "O mesmo mecanismo com outro nome no app",
+              "DL70959891 (TikTok Lite)"
+            ],
+            [
+              "Link de convite",
+              "URL que leva o código e costuma aplicá-lo sozinho",
+              "attapoll.app/join/cgfky"
+            ],
+            [
+              "ID de indicação",
+              "Identificador da conta para indicações; pode ser numérico",
+              "6823713 (Pawns.app)"
+            ],
+            [
+              "Número do código de convite",
+              "Um código formado só por dígitos",
+              "6823713"
+            ],
+            [
+              "Código promocional ou bônus",
+              "Oferta de campanha que não está ligada a uma pessoa",
+              "3C7GKG (Freecash)"
+            ],
+            [
+              "Opcional",
+              "O campo pode ficar vazio; o código não é obrigatório",
+              "—"
+            ]
+          ],
+          "afterSectionIndex": 0
+        },
+        {
+          "heading": "Quatro códigos verificados e as condições que importam",
+          "columns": [
+            "Programa",
+            "Código",
+            "O que o código oferece",
+            "Condição principal",
+            "Onde inserir"
+          ],
+          "rows": [
+            [
+              "AttaPoll",
+              "cgfky",
+              "$0.50 para cada parte nos EUA; o valor varia por país",
+              "Inserir em até 7 dias após o cadastro; um código por conta",
+              "Configurações"
+            ],
+            [
+              "Freecash",
+              "3C7GKG",
+              "Bônus de indicação mostrado na caixa de boas-vindas",
+              "Inserir depois do cadastro e antes de abrir a caixa de boas-vindas",
+              "Campo de código de convite"
+            ],
+            [
+              "Pawns.app",
+              "6823713",
+              "Bônus de $3 dividido em $1 após cada um dos três primeiros saques elegíveis",
+              "Regras e prazos se aplicam; os valores podem variar",
+              "Área de convite ou indicações"
+            ],
+            [
+              "Prime Opinion",
+              "ALNTFL",
+              "+10% nos ganhos de pesquisas por 24 horas",
+              "Contas novas; valem as condições da campanha",
+              "Campo de código de bônus"
+            ]
+          ],
+          "afterSectionIndex": 3
+        }
+      ],
+      "pros": [
+        "É gratuito em apps legítimos e não tem custo para o novo usuário.",
+        "O link de convite pode preencher o código e evitar erros de digitação.",
+        "Programas que publicam o prazo e a ação que qualifica são fáceis de verificar.",
+        "Usar um código apoia quem te convidou sem custo adicional."
+      ],
+      "cons": [
+        "A maioria dos bônus é pequena, condicional e limitada a contas novas.",
+        "Muitos apps permitem um código por conta e não o alteram depois do cadastro.",
+        "Restrições de país, campanha e prazo podem deixar o código inutilizável.",
+        "Códigos públicos podem estar desatualizados ou cercados de promessas enganosas.",
+        "Autoindicação e contas duplicadas podem violar os termos e congelar saldos."
+      ],
+      "faq": [
+        {
+          "q": "O que é um código de convite em palavras simples?",
+          "a": "É um código curto de uma pessoa ou página que te convida para um app. Ao inseri-lo no cadastro, ele liga sua conta nova a esse convite e pode liberar um bônus de boas-vindas para as duas partes."
+        },
+        {
+          "q": "É a mesma coisa que um código promocional?",
+          "a": "Não. O código de convite identifica quem te convidou e geralmente exige uma conta nova. O código promocional é uma oferta de campanha que qualquer pessoa pode usar e costuma ser aplicado no pagamento."
+        },
+        {
+          "q": "O que significa «código de convite opcional»?",
+          "a": "Que o formulário de cadastro aceita o campo vazio. Você pode criar a conta sem código; se tiver um válido, inseri-lo pode ativar o bônus."
+        },
+        {
+          "q": "Onde encontro meu código de convite?",
+          "a": "Procure Convidar, Indicar, Indicações ou Convide e ganhe no menu ou no perfil do app. O código e o link de compartilhamento costumam aparecer juntos; em alguns apps o ID de indicação é numérico."
+        },
+        {
+          "q": "Posso adicionar um código depois do cadastro?",
+          "a": "Às vezes. O AttaPoll aceita um código em Configurações nos sete dias seguintes ao cadastro, e o Freecash aceita a inserção manual antes de abrir a caixa de boas-vindas. Muitos outros apps bloqueiam o código no cadastro, então confira os termos."
+        },
+        {
+          "q": "Os códigos de convite expiram?",
+          "a": "O código pode continuar válido enquanto a campanha muda. O bônus, os países e o prazo podem mudar ou terminar, então valem os termos que você vê no cadastro."
+        },
+        {
+          "q": "É seguro usar o código de um desconhecido?",
+          "a": "O código em si foi feito para ser compartilhado e costuma ser seguro. Confira se o link leva ao domínio oficial, nunca pague por um código e não compartilhe sua senha nem seus documentos."
+        },
+        {
+          "q": "Posso usar meu próprio código?",
+          "a": "Não. Autoindicação e contas duplicadas normalmente vão contra as regras e podem anular o bônus ou congelar o saldo."
+        },
+        {
+          "q": "Quanto vale um código de convite?",
+          "a": "Bônus de boas-vindas comuns vão de cerca de $0.50 a $10, e alguns programas adicionam uma porcentagem dos ganhos futuros. O valor depende do app, do país e da campanha."
+        },
+        {
+          "q": "O que é um número de código de convite?",
+          "a": "É simplesmente um código de convite formado só por dígitos, como 6823713 no Pawns.app. Não é seu telefone, o número do cartão nem o de um documento."
+        }
+      ],
+      "verdict": "Um código de convite é um identificador gratuito que liga uma conta nova à pessoa que a convidou. É opcional, não é um código promocional e vale o que valem os termos por trás dele. Use quando você realmente for entrar em um app, insira antes do prazo e nunca pague por ele. Os quatro códigos deste guia são reais e documentados, mas o bônus é sempre menor e mais condicional do que o anúncio sugere.",
+      "imageAlt": "Tela de convite do AttaPoll com o código de convite cgfky e um link para compartilhar.",
+      "caption": "A tela de convite do AttaPoll: o código cgfky e o link para compartilhar aparecem juntos. Um link de convite costuma levar o mesmo código.",
+      "imageKey": "attapoll-convite",
+      "imageWide": false,
+      "relatedIds": [
+        "attapoll-convite",
+        "freecash-bonus-cashout",
+        "pawns-cashout",
+        "primeopinion-cashout",
+        "compare"
+      ],
+      "sources": [
+        {
+          "title": "AttaPoll: programa de indicações",
+          "url": "https://attapoll.com/pt-br/embaixadores/"
+        },
+        {
+          "title": "Freecash: como funciona o sistema de afiliados",
+          "url": "https://freecash.com/academy/en/support/account/rewards/how-affiliate-system-works"
+        },
+        {
+          "title": "Pawns.app: perguntas sobre indicações (central de ajuda)",
+          "url": "https://help.pawns.app/en/collections/7167393-referral-questions"
+        },
+        {
+          "title": "Prime Opinion: termos e condições",
+          "url": "https://primeopinion.com/en-us/terms"
+        },
+        {
+          "title": "FTC: como evitar um golpe",
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+        }
+      ]
+    },
+    {
       "id": "attapoll-pagamento",
       "app": "attapoll",
       "category": "rewards",
@@ -16468,12 +17369,14 @@ export const articles:Record<Locale,Article[]>={
       "title": "Melhores Apps que Pagam (2026): Dinheiro no PayPal, Pontos ou Crédito?",
       "description": "Comparativo 2026 de apps de recompensas: Google Opinion Rewards, Microsoft Rewards e Freecash lado a lado por tipo de pagamento e saque mínimo.",
       "intro": "Dois apps podem anunciar recompensas e entregar coisas muito diferentes. Crédito de Play, pontos de fidelidade e saques sujeitos a ofertas têm usos distintos. Identifique o que você realmente poderá usar antes de comparar os maiores números da tela.",
+      "modifiedDate": "2026-12-03",
       "sections": [
         {
           "heading": "Três modelos, três decisões diferentes",
           "paragraphs": [
             "Dois aplicativos podem falar em recompensas e entregar coisas completamente distintas. No Android, o [Google Opinion Rewards](/pt/google-opinion-rewards-como-funciona/) paga crédito na Google Play. O [Microsoft Rewards](/pt/guia-pontos-microsoft-rewards/) acumula pontos ligados a um catálogo regional. Já plataformas como [Freecash](/pt/freecash-ofertas-convites/), [Swagbucks](/pt/como-funciona-swagbucks-e-confiavel-paga/) e [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) oferecem resgates em PayPal ou gift cards conforme regras próprias.",
-            "Comparar esses apps olhando apenas o maior número estampado na tela leva a frustração. Para decidir bem, verifique primeiro em que formato você recebe, onde consegue usar ou sacar no seu país e quais etapas separam a tarefa do resgate."
+            "Comparar esses apps olhando apenas o maior número estampado na tela leva a frustração. Para decidir bem, verifique primeiro em que formato você recebe, onde consegue usar ou sacar no seu país e quais etapas separam a tarefa do resgate.",
+            "Antes de comparar ofertas de cadastro, vale saber o que o campo do código está pedindo. Nosso [guia do código de convite](/pt/o-que-e-codigo-de-convite-significado-e-exemplos/) separa códigos, links, ID e códigos promocionais, e mostra quais condições realmente decidem a recompensa."
           ]
         },
         {
@@ -22878,7 +23781,7 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
     ]
   }
 };
-const defaultSourcesFor=(article:Article)=>article.id==='compare'?[...apps.opinion.sources.slice(0,1),...apps.microsoft.sources.slice(0,1),...apps.freecash.sources.slice(0,1),...apps.swagbucks.sources.slice(0,1)]:article.id==='opinion-vs-primeopinion-attapoll'?[...apps.opinion.sources,...apps.primeopinion.sources,...apps.attapoll.sources]:article.id==='short-drama-apps-compared'?[...apps.dramastack.sources.slice(0,2),...apps.cashdrama.sources.slice(0,1),...apps.dramagood.sources.slice(0,2),...apps.pinedrama.sources.slice(0,2),...apps.dramabox.sources.slice(0,2),...apps.tiktoklite.sources.slice(0,2),...apps.primeopinion.sources.slice(0,2),...apps.pawns.sources.slice(0,2),...apps.freecash.sources.slice(0,1),...apps.attapoll.sources.slice(0,2)]:article.id==='nordvpn-vs-surfshark'?[...apps.nordvpn.sources,...apps.surfshark.sources]:article.id==='swagbucks-vs-freecash'?[...apps.swagbucks.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='pawns-vs-freecash'?[...apps.pawns.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='primeopinion-vs-swagbucks'?[...apps.primeopinion.sources.slice(0,3),...apps.swagbucks.sources.slice(0,2)]:article.id==='pinedrama-vs-dramastack'?[...apps.pinedrama.sources,...apps.dramastack.sources.slice(0,2)]:article.id==='cashdrama-proofs'?[...apps.cashdrama.sources,...apps.dramastack.sources.slice(0,2)]:(article.app==='attapoll'||article.app==='tiktoklite'||article.app==='dramagood'||article.app==='cashfortunedrama')&&article.sources?.length?[]:apps[article.app].sources;
+const defaultSourcesFor=(article:Article)=>article.id==='compare'?[...apps.opinion.sources.slice(0,1),...apps.microsoft.sources.slice(0,1),...apps.freecash.sources.slice(0,1),...apps.swagbucks.sources.slice(0,1)]:article.id==='opinion-vs-primeopinion-attapoll'?[...apps.opinion.sources,...apps.primeopinion.sources,...apps.attapoll.sources]:article.id==='short-drama-apps-compared'?[...apps.dramastack.sources.slice(0,2),...apps.cashdrama.sources.slice(0,1),...apps.dramagood.sources.slice(0,2),...apps.pinedrama.sources.slice(0,2),...apps.dramabox.sources.slice(0,2),...apps.tiktoklite.sources.slice(0,2),...apps.primeopinion.sources.slice(0,2),...apps.pawns.sources.slice(0,2),...apps.freecash.sources.slice(0,1),...apps.attapoll.sources.slice(0,2)]:article.id==='nordvpn-vs-surfshark'?[...apps.nordvpn.sources,...apps.surfshark.sources]:article.id==='swagbucks-vs-freecash'?[...apps.swagbucks.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='pawns-vs-freecash'?[...apps.pawns.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='primeopinion-vs-swagbucks'?[...apps.primeopinion.sources.slice(0,3),...apps.swagbucks.sources.slice(0,2)]:article.id==='pinedrama-vs-dramastack'?[...apps.pinedrama.sources,...apps.dramastack.sources.slice(0,2)]:article.id==='cashdrama-proofs'?[...apps.cashdrama.sources,...apps.dramastack.sources.slice(0,2)]:(article.id==='referral-code-guide'||article.app==='attapoll'||article.app==='tiktoklite'||article.app==='dramagood'||article.app==='cashfortunedrama')&&article.sources?.length?[]:apps[article.app].sources;
 
 export const sourcesFor=(article:Article)=>{
  const all=[...(article.sources||[]),...defaultSourcesFor(article),...article.sections.flatMap(section=>[...(section.source?[section.source]:[]),...(section.sources||[])])];
