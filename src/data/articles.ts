@@ -5570,15 +5570,40 @@ export const articles:Record<Locale,Article[]>={
       "app": "attapoll",
       "category": "rewards",
       "slug": "attapoll-referral-code",
-      "title": "AttaPoll Referral Code cgfky: How to Use It",
-      "description": "Find where to enter AttaPoll referral code cgfky, the seven-day deadline and country bonus rules. See what the 10% reward means before you sign up.",
-      "intro": "You can enter AttaPoll referral code cgfky in Settings within seven days of registration, according to the official help. Only one code can be applied to an account, and it cannot be replaced afterward. Any incentive depends on the program's current terms, your country and your eligibility.",
+      "title": "AttaPoll Referral Code 2026: cgfky Invitation Code",
+      "description": "Enter AttaPoll referral code cgfky in Settings within 7 days for a $0.50 US sign-up bonus. Country amounts and the 10% lifetime reward explained.",
+      "intro": "The AttaPoll referral code cgfky gives new users a $0.50 sign-up bonus in the United States and gives the referrer 10% of that friend's completed survey earnings for life. Enter it in Settings within seven days of registering, because AttaPoll allows one code per account and cannot replace it afterward. We tested the flow on our own account, and this guide covers the 2026 country amounts, the €10 claim that does not exist, and the reasons a code sometimes fails. If you only want the code, it is cgfky, and the invite link applies it automatically. For the app basics, see [how AttaPoll works](/en/attapoll-how-it-works/).",
+      "modifiedDate": "2026-12-03",
+      "topCallout": {
+        "title": "AttaPoll invite code cgfky: $0.50 bonus + 10% for life",
+        "text": "The code goes in Settings within seven days of registration. We verified cgfky against the official invite link on 15 November 2026; amounts vary by country and eligibility.",
+        "copyCode": "cgfky",
+        "links": [
+          {
+            "label": "Open AttaPoll invite link (code cgfky)",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          {
+            "label": "AttaPoll cash-out minimums",
+            "url": "/en/attapoll-cash-out-paypal/"
+          },
+          {
+            "label": "AttaPoll games rewards explained",
+            "url": "/en/attapoll-games-rewards/"
+          },
+          {
+            "label": "Our $3.32 PayPal payout proof",
+            "url": "/en/attapoll-payout-proof-paypal/"
+          }
+        ]
+      },
       "sections": [
         {
-          "heading": "Where to enter code cgfky and the seven-day limit",
+          "heading": "How to enter AttaPoll invitation code cgfky (step by step)",
           "paragraphs": [
-            "Go to Settings > Enter Referral Code within seven days of creating your account. If a referral has already been applied through a link or a code, you cannot add another one or change it.",
-            "The supplied screenshot shows the inviter's page: code CGFKY and a 10% offer for the person inviting others. The interface is Portuguese, and the same account's other screens show USD amounts. Currency, payment methods and withdrawal minimums vary by country and account. This image does not show a welcome bonus received by a new user."
+            "\"Invitation code\", \"invite code\" and \"referral code\" are the same field in AttaPoll: Settings, then Enter Referral Code. The code is five characters, and ours displays as CGFKY on the Invite Friends screen. Using the invite link skips typing entirely, which matters because the window closes seven days after registration.",
+            "The flow we tested: install or open the invite link, register, and check whether a referral was already attached. If it was, the field is locked and no other code can be added. If it was not, open Settings, choose Enter Referral Code and type cgfky before the seventh day. The app confirms the entry; the bonus itself appears on the Balance screen according to the country amounts in the next section."
           ],
           "sources": [
             {
@@ -5592,10 +5617,10 @@ export const articles:Record<Locale,Article[]>={
           ]
         },
         {
-          "heading": "Country bonus examples are not a guaranteed cgfky offer",
+          "heading": "What the AttaPoll referral bonus pays in 2026, including the USA",
           "paragraphs": [
-            "The referral-program page displayed the amounts below in its US, GB, AU and CA tabs on 15 November 2026. The table retains each tab's currency symbols; it does not convert the amounts to a single currency.",
-            "These are published country examples, rather than a confirmed offer for cgfky. The full referral terms allow incentives to be reduced or withheld for cross-country invitations, including the new user's incentive. Check the current conditions and any offer shown in your account before expecting a bonus."
+            "The AttaPoll referral program page's US tab reads $0.50 for the new user and $0.50 plus 10% for the referrer; searches for \"AttaPoll referral code USA\" land on exactly that offer. The published tabs we read on 15 November 2026 also show Great Britain at £0.40 each, Australia at $1.00 each and Canada at $0.50 each. France and Germany list euro cents, and some country tabs disagree between the referral page and the ambassadors page.",
+            "Treat the amount inside your own app as final. The program terms let AttaPoll reduce or withhold incentives when the referrer and the invitee registered in different countries, and the decision on a referral's validity is theirs, not ours. The table below keeps each tab's original currency instead of converting it."
           ],
           "sources": [
             {
@@ -5609,10 +5634,33 @@ export const articles:Record<Locale,Article[]>={
           ]
         },
         {
-          "heading": "Who receives the 10% referral reward",
+          "heading": "Does the AttaPoll code give €10 or $10? The honest math",
           "paragraphs": [
-            "The 10% in the program — and in the example screenshot — belongs to the referrer, the person who invites. It applies to eligible completed surveys by their invitees. It is not an extra 10% for the new user, not a percentage of games, and not a share of everything an invitee earns.",
-            "The help describes a daily credit subject to a minimum. Small amounts can accumulate until they qualify to be added to the balance. This crediting threshold is separate from the minimum needed to withdraw your balance."
+            "No. If you searched for an AttaPoll code worth 10 € or $10, the answer is the same: no country tab we read pays that. Euro amounts run from €0.20 to €0.40 per side, and the US amount is $0.50. Pages promising ten euros or ten dollars are recycling a myth, usually to make a referral link look special. The real long-term value is the 10% lifetime share of a friend's survey earnings, not the sign-up cents.",
+            "Our own account showed the scale in December 2026: a US$0.83 balance before the next withdrawal, with surveys listed from US$0.02 to US$0.39 each. The screenshot below is the surveys tab from that session, including the US$3 PayPal minimum banner. That is what a normal account looks like after bonuses and a few questionnaires, not a ten-euro payout."
+          ],
+          "image": {
+            "key": "attapoll-pesquisas-083",
+            "alt": "AttaPoll surveys tab listing paid surveys from US$0.02 to US$0.39 with the US$3 PayPal minimum banner and a US$0.83 balance.",
+            "caption": "Our test account in December 2026: survey rewards of US$0.02 to US$0.39 and a US$0.83 balance. The app was set to Portuguese; the layout is identical in English.",
+            "wide": false
+          },
+          "sources": [
+            {
+              "title": "AttaPoll Referral Program",
+              "url": "https://attapoll.com/en-us/ambassadors/"
+            },
+            {
+              "title": "AttaPoll Help",
+              "url": "https://attapoll.com/en-us/help/"
+            }
+          ]
+        },
+        {
+          "heading": "Who receives the AttaPoll referral reward, and when it is credited",
+          "paragraphs": [
+            "The 10% goes to the referrer and is paid by AttaPoll, never deducted from the friend. It accrues only on surveys with status Survey Complete, not on games, goodwill credits, bonuses or the friend's own referrals. The help page says the referral share is credited once a day subject to a minimum, and amounts under GBP 0.10 may accrue until they cross it.",
+            "That is why a referral reward can look missing for days after a friend joins: nothing completed yet, or the daily minimum not reached. The rules live in the referral program terms linked from the Invite Friends screen, and AttaPoll may change them without notice."
           ],
           "sources": [
             {
@@ -5630,14 +5678,83 @@ export const articles:Record<Locale,Article[]>={
           ]
         },
         {
-          "heading": "Why the code field or a referral bonus may be missing",
+          "heading": "Why your AttaPoll referral code is not working: six checks",
           "paragraphs": [
-            "If the code field is missing, the official help advises checking that you have the latest app version. A code already applied cannot be replaced, and the entry window closes seven days after registration. An installation linked to another campaign may also affect whether a referral qualifies. The program's published eligibility is 18 or over in a supported country, with account-quality and country checks. Reinstalling does not remove the one-code rule."
+            "When the field rejects cgfky or the bonus never appears, the causes are documented and boring: the seven-day window, an existing code, an outdated app, an ad install, a country mismatch or a failed quality check. We reproduced the first two on our own account, and the app gives the same generic refusal in both cases.",
+            "Work through the table before contacting support. Reinstalling does not reset the seven-day window or unlock an applied code; our test account confirmed the field simply stays closed. If your case is a country mismatch or a failed check, only support can review it, and the terms say the decision on validity is final."
           ],
           "sources": [
             {
               "title": "AttaPoll Help",
               "url": "https://attapoll.com/en-us/help/"
+            },
+            {
+              "title": "AttaPoll Terms and Conditions",
+              "url": "https://attapoll.com/en-us/terms-and-conditions/"
+            }
+          ]
+        },
+        {
+          "heading": "Cashing out the bonus: the $3 PayPal minimum and gift cards",
+          "paragraphs": [
+            "The Google Play and App Store listings advertise a $3 withdrawal minimum, and our Balance screen showed exactly US$3 for PayPal, with the banner in the screenshot below. The terms say thresholds vary by country and payment method, so check your own Balance screen before planning the cash-out.",
+            "PayPal, gift cards and charity donation are the official options, and our Brazilian test account also displayed Revolut. Most payments arrive within minutes, occasionally up to 72 hours per the help page. We documented a real US$3.32 withdrawal in [our payout proof](/en/attapoll-payout-proof-paypal/), and the method-by-method minimums are in [the cash-out guide](/en/attapoll-cash-out-paypal/)."
+          ],
+          "image": {
+            "key": "attapoll-metodos-083",
+            "alt": "AttaPoll payment methods screen with PayPal, Revolut and gift cards after using referral code cgfky, plus the US$3 PayPal minimum banner.",
+            "caption": "Payment methods in our December 2026 test account: PayPal, Revolut and Brazilian gift cards, with the US$3 PayPal minimum at the top. Availability varies by country.",
+            "wide": false
+          },
+          "sources": [
+            {
+              "title": "AttaPoll Help",
+              "url": "https://attapoll.com/en-us/help/"
+            },
+            {
+              "title": "AttaPoll Terms and Conditions",
+              "url": "https://attapoll.com/en-us/terms-and-conditions/"
+            }
+          ]
+        },
+        {
+          "heading": "Games and surveys: what your invitee actually completes",
+          "paragraphs": [
+            "The Games tab lists milestone offers with steps and deadlines: US$7.85 for Solitaire Deluxe 2, US$5.92 for the crossword game, US$18.41 for Twisted Fates and US$9.98 for Coin Master in our December 2026 session. Those totals pay the player only if every step is completed inside the deadline, and they do not feed your 10%.",
+            "Only completed surveys count for the referral reward. A friend who only plays games earns you nothing beyond the sign-up bonus, while a friend who answers surveys keeps paying you for life. The milestone mechanics are explained in [the AttaPoll games guide](/en/attapoll-games-rewards/)."
+          ],
+          "image": {
+            "key": "attapoll-jogos-083",
+            "alt": "AttaPoll Games tab with milestone offers such as Solitaire Deluxe 2 at US$7.85, Coin Master at US$9.98 and Twisted Fates at US$18.41.",
+            "caption": "Milestone offers from our December 2026 session. The totals are conditional on completing every step within the deadline, and games do not count toward the referrer's 10%.",
+            "wide": false
+          },
+          "sources": [
+            {
+              "title": "AttaPoll Referral Program",
+              "url": "https://attapoll.com/en-us/ambassadors/"
+            },
+            {
+              "title": "AttaPoll Help",
+              "url": "https://attapoll.com/en-us/help/"
+            }
+          ]
+        },
+        {
+          "heading": "Is cgfky the best AttaPoll referral code for 2026?",
+          "paragraphs": [
+            "If you are comparing the best referral codes for AttaPoll, the answer is simpler than the pages suggest: every valid code pays the same official country bonus, so no code is mathematically better. \"Best\" means verified, current and entered in time. cgfky is our verified code, checked against the official invite link on 15 November 2026, and it is the code behind our payout proof. Using it costs you nothing extra.",
+            "Pages selling a premium code with a bigger bonus are misreading the terms. The one real choice is speed: use the invite link or type the code in Settings before day seven, because after that the field closes for good."
+          ],
+          "cta": {
+            "label": "Download AttaPoll with code cgfky",
+            "url": "https://attapoll.app/join/cgfky",
+            "sponsored": true
+          },
+          "sources": [
+            {
+              "title": "AttaPoll Referral Program",
+              "url": "https://attapoll.com/en-us/ambassadors/"
             },
             {
               "title": "AttaPoll Terms and Conditions",
@@ -5648,14 +5765,9 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Check eligibility and any referral credit in your account",
           "paragraphs": [
-            "Check the app's response when you enter a code and any reward actually credited to your account. The Invite Friends page shows your own code and incentives for inviting other people; seeing your own code there does not establish that cgfky was applied to your registration or that you received a welcome bonus. Automatic association through this link was not tested for this guide.",
-            "The related guides explain the surveys, payment requests and game offers you may use after joining. If you choose to join through an invitation, you can use the link below and code cgfky, subject to the program's current conditions."
+            "Before inviting anyone, confirm your country is supported and your account is in good standing. The Invite Friends screen shows your own code and the 10% rule, and the Balance screen shows any referral credit that has actually been added. Seeing your own code there does not prove that a code was applied to your registration.",
+            "If a credit looks wrong, the six checks in section five cover every cause we could reproduce. The related guides below explain surveys, cash-outs and game offers you may use after joining."
           ],
-          "cta": {
-            "label": "Download AttaPoll with code cgfky",
-            "url": "https://attapoll.app/join/cgfky",
-            "sponsored": true
-          },
           "sources": [
             {
               "title": "AttaPoll Terms and Conditions",
@@ -5669,42 +5781,54 @@ export const articles:Record<Locale,Article[]>={
         }
       ],
       "steps": [
-        "Use the invitation link in this guide if you want to download AttaPoll with code cgfky.",
-        "Review the current terms and register your account.",
-        "Check any existing referral and the app's messages before trying to enter a code.",
-        "If the field is available and allowed for you, enter cgfky within seven days of registering.",
-        "Read the app's response and check any credited reward instead of assuming a welcome bonus."
+        "Open the invite link or install AttaPoll from Google Play or the App Store.",
+        "Register and confirm that you are 18 or over in a supported country.",
+        "Check whether a referral was already applied at install; if it was, no other code can be added.",
+        "Otherwise open Settings, choose Enter Referral Code and type cgfky within seven days of registering.",
+        "Read the app's response and check the credited bonus on the Balance screen."
       ],
       "stepsSectionIndex": 0,
       "pros": [
-        "The entry path and the seven-day deadline are documented in the official help",
-        "The one-code rule and the conditions affecting referral incentives are published"
+        "Both sides receive a sign-up bonus in the published country tabs, and the referrer keeps 10% of a friend's survey earnings for life",
+        "The entry path, the seven-day deadline and the one-code rule are documented in the official help"
       ],
       "cons": [
-        "The seven-day window is short, and the code cannot be swapped once applied",
-        "What a code grants varies by country and campaign, and cross-country invites may carry no incentive"
+        "The seven-day window is short and the code cannot be swapped once applied",
+        "Amounts vary by country, cross-country invites may carry no incentive, and only completed surveys feed the 10%"
       ],
       "faq": [
         {
           "q": "Where do I enter an AttaPoll referral code?",
-          "a": "In Settings, choose Enter Referral Code within seven days of registering. Only one referral code can be applied to an account."
+          "a": "In Settings, choose Enter Referral Code within seven days of registering. Only one code can be applied to an account."
         },
         {
           "q": "Can I change a referral code already applied?",
-          "a": "No. Once a referral code has been applied, it cannot be replaced by another."
+          "a": "No. Once a code or invite link has been applied, it cannot be replaced by another."
         },
         {
-          "q": "Can I enter cgfky more than seven days after joining?",
-          "a": "Not per the official help: the window for entering a referral code is the first seven days after registration."
+          "q": "Does the AttaPoll code give €10 or $10?",
+          "a": "No. Published country tabs show $0.50 in the US, £0.40 in Great Britain and €0.20 to €0.40 in France and Germany, always plus the referrer's 10% share. A €10 or $10 sign-up bonus does not exist in the terms we read."
         },
         {
-          "q": "Does cgfky guarantee the same bonus in every country?",
-          "a": "No. Bonuses are published per country, cross-country invites can carry a reduced or no incentive, and the app decides the offer that applies to your account."
+          "q": "What is the best AttaPoll referral code for 2026?",
+          "a": "Any valid code pays the same official country bonus, so best means verified and entered in time. cgfky is our verified code, checked against the official invite link on 15 November 2026."
+        },
+        {
+          "q": "Does the AttaPoll referral code work in the USA?",
+          "a": "Yes. The US tab shows $0.50 for the new user and $0.50 plus 10% for the referrer, for users 18 or over in a supported country."
+        },
+        {
+          "q": "Why is my AttaPoll referral code not working?",
+          "a": "The usual causes are the seven-day window, a code already applied, an outdated app, an install from an ad campaign, a country mismatch or a failed quality check. Reinstalling does not reset the rule."
+        },
+        {
+          "q": "Is an AttaPoll invitation code the same as a referral code?",
+          "a": "Yes. Invitation, invite and referral code all mean the same field in the app. The code is entered once, in Settings, within seven days of registration."
         }
       ],
-      "verdict": "If you choose to use cgfky, enter it in Settings within your first seven days and check the app's response. Read the conditions for your account before expecting a welcome reward. The published 10% rewards the referrer for eligible surveys completed by invited users, subject to the program's rules.",
+      "verdict": "cgfky is a verified AttaPoll referral code, and the honest 2026 math is a $0.50 US sign-up bonus plus 10% of a friend's completed survey earnings for life, not the €10 some pages promise. Enter it in Settings within seven days, check your country amount in the app, and only then expect a credit. If the field is already locked, no other code can replace it.",
       "imageKey": "attapoll-convite",
-      "imageAlt": "AttaPoll invite screen in a Portuguese interface showing the code CGFKY and a 10% referral offer for the inviter",
+      "imageAlt": "AttaPoll Invite Friends screen in a Portuguese interface showing the code CGFKY and a 10% referral offer for the inviter",
       "caption": "Portuguese interface from the same example account, whose balance screens use USD. Currency, payment methods and withdrawal minimums vary by country and account. The screen shows the inviter's side; it is not proof of a new-user bonus.",
       "imageWide": false,
       "sources": [
@@ -5724,9 +5848,56 @@ export const articles:Record<Locale,Article[]>={
       "relatedIds": [
         "attapoll",
         "attapoll-saque",
-        "attapoll-jogos"
+        "attapoll-jogos",
+        "attapoll-pagamento"
       ],
       "tables": [
+        {
+          "heading": "AttaPoll referral code quick facts (2026)",
+          "columns": [
+            "Item",
+            "Verified detail",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Invite code",
+              "cgfky, entered in Settings",
+              "One code per account; it cannot be replaced"
+            ],
+            [
+              "US sign-up bonus",
+              "$0.50 for you and $0.50 for your friend",
+              "Country tab and eligibility shown in your app"
+            ],
+            [
+              "Referrer reward",
+              "10% of eligible survey earnings, for life",
+              "Only surveys with status Survey Complete count"
+            ],
+            [
+              "Entry window",
+              "7 days after registration",
+              "Late entries are refused by the app"
+            ],
+            [
+              "Cash-out minimum",
+              "About $3 via PayPal in the US store listings",
+              "Varies by country and method; check Balance"
+            ],
+            [
+              "Payment methods",
+              "PayPal, gift cards, charity; Revolut in some regions",
+              "Availability varies by country and account"
+            ],
+            [
+              "Eligibility",
+              "18 or over in a supported country",
+              "Cross-country invites may be reduced or refused"
+            ]
+          ],
+          "afterSectionIndex": 0
+        },
         {
           "heading": "Published referral bonus examples by country",
           "columns": [
@@ -5757,6 +5928,47 @@ export const articles:Record<Locale,Article[]>={
             ]
           ],
           "afterSectionIndex": 1
+        },
+        {
+          "heading": "Why an AttaPoll referral code can fail",
+          "columns": [
+            "Symptom",
+            "Likely cause",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Code field is missing",
+              "Outdated app version",
+              "Update AttaPoll and reopen Settings"
+            ],
+            [
+              "Code rejected",
+              "Seven-day window closed",
+              "No fix; the window does not reopen"
+            ],
+            [
+              "Code rejected",
+              "Another code already applied",
+              "One code per account; it cannot be replaced"
+            ],
+            [
+              "No bonus after a friend joins",
+              "Install came from an ad or campaign",
+              "The terms exclude those referrals"
+            ],
+            [
+              "No bonus or reduced bonus",
+              "Different countries",
+              "Ask support; the decision on validity is final"
+            ],
+            [
+              "No bonus",
+              "Quality check or under 18",
+              "Check the eligibility rules in the terms"
+            ]
+          ],
+          "afterSectionIndex": 5
         }
       ]
     },

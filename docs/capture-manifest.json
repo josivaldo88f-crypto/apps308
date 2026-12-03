@@ -315,5 +315,47 @@
     },
     "privacy": "Gallery toolbar cropped; no personal data on screen",
     "note": "PayPal, Revolut and Brazilian gift cards (Carrefour, Assai, Casas Bahia, Renner, C&A, Centauro)."
+  },
+{
+    "app": "attapoll-pesquisas-083",
+    "captureMethod": "Android screenshot (AttaPoll surveys tab)",
+    "captured": "2026-12-03",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 110,
+      "width": 1220,
+      "height": 2562
+    },
+    "privacy": "Status bar cropped; no personal data on screen",
+    "note": "Surveys tab: US$0.02-US$0.39 offers, US$3 PayPal minimum banner and US$0.83 balance."
+  },
+  {
+    "app": "attapoll-jogos-083",
+    "captureMethod": "Android screenshot (AttaPoll games tab)",
+    "captured": "2026-12-03",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 110,
+      "width": 1220,
+      "height": 2562
+    },
+    "privacy": "Status bar cropped; no personal data on screen",
+    "note": "Games tab: Solitaire Deluxe 2 US$7.85, Wordscapes US$5.92, Twisted Fates US$18.41, Coin Master US$9.98; US$0.83 balance."
+  },
+  {
+    "app": "attapoll-metodos-083",
+    "captureMethod": "Android screenshot (AttaPoll payment methods)",
+    "captured": "2026-12-03",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 110,
+      "width": 1220,
+      "height": 2562
+    },
+    "privacy": "Status bar cropped; no personal data on screen",
+    "note": "Payment methods: PayPal, Revolut and Brazilian gift cards with the US$3 PayPal minimum banner."
   }
 ]
