@@ -71,6 +71,7 @@
 .cover-runteam .screen-2 { width: 34%; height: auto; right: 14%; top: 107px; transform: rotate(-8deg); }
 .large.cover-runteam .screen-2 { top: 131px; }
 .large .mark-runteam .runteam-logo { font-size: 30px; }
+.cover-blooppop{background:linear-gradient(135deg,#14102e 0%,#2a1a5e 100%);--cover-accent:#8b7bff}.cover-blooppop .cover-copy{color:#f3f1ff}.cover-blooppop .cover-tagline{color:#cfc8ff}.mark-blooppop{background:#0d0a24;border:1px solid #5b4bc4;border-radius:12px;color:#fff}.mark-blooppop .blooppop-logo{font:850 25px/1 var(--sans);letter-spacing:-1px;position:relative}.mark-blooppop .blooppop-logo>span{position:absolute;font-size:11px;right:-9px;top:-4px;color:#8b7bff}
 .copy-row code { user-select: text; }
 .article-callout .copy-row { margin-top: 10px; }
 .article-callout .copy-row button { min-height: 44px; }

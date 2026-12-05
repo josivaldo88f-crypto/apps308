@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-11-23",
+  "lastReviewed": "2026-12-04",
   "programs": {
     "lens": {
       "status": "not-verified",
@@ -113,6 +113,14 @@
       "verifiedAt": "2026-11-16",
       "codeType": "referral-registration-link",
       "evidence": "Official TikTok Lite referral link https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/ resolving to invite_code=DL70959891 and reward/cashout screens from com.zhiliaoapp.musically.go captured on 2026-11-16."
+    },
+    "blooppop": {
+      "status": "verified",
+      "code": "xaw6mm",
+      "referralUrl": "https://blooppop.silentgujranwala.com/invite.br.html?code=xaw6mm",
+      "verifiedAt": "2026-12-04",
+      "codeType": "referral-registration-link",
+      "evidence": "Invite code xaw6mm and invite URL provided by the site owner; invite URL returned HTTP 200 on 2026-12-04; in-app Task screen shows Invite Friend (+R$22.5 in diamonds) and the diamond withdrawal screen lists 1,800 diamonds per invited friend. No new-account signup test was performed."
     }
   }
 }

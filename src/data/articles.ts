@@ -11,6 +11,172 @@ export interface ArticleImage { key:string;alt:string;caption:string;wide?:boole
 export interface Article { id:string;app:string;category:string;slug:string;title:string;description:string;intro:string;modifiedDate?:string;topCallout?:ArticleCallout;sections:{heading:string;callout?:ArticleCallout;paragraphs:string[];image?:ArticleImage;source?:{title:string;url:string};sources?:{title:string;url:string}[];cta?:{label:string;url:string;sponsored?:boolean}}[];steps:string[];stepsSectionIndex?:number;tables?:{heading:string;columns:string[];rows:string[][];afterSectionIndex:number}[];pros:string[];cons:string[];faq:{q:string;a:string}[];verdict:string;imageAlt:string;caption:string;imageKey?:string;imageSectionIndex?:number;imageWide?:boolean;secondImage?:ArticleImage;sources?:{title:string;url:string}[];relatedIds?:string[]; }
 export const articles:Record<Locale,Article[]>={
   "en": [
+{
+      "id": "blooppop",
+      "app": "blooppop",
+      "category": "rewards",
+      "slug": "bloop-pop-earn-money-invite-code",
+      "title": "Bloop Pop: how it works, how to earn money and invite code xaw6mm",
+      "description": "Bloop Pop invite code xaw6mm: how to play on Android, earn diamonds and money with tasks and levels, and the 200-ticket lock to cash out R$50 (~$9).",
+      "intro": "Bloop Pop is a free brick-breaking game where you earn diamonds and money by playing, completing tasks and inviting friends with the code xaw6mm. You aim, launch the ball and smash the blocks to clear each level, and the app shows your money and diamond balances at the top of the screen. The cash withdrawal screen lists R$50 (~$9), R$100, R$200 and R$400, and its withdrawal button requires 200 tickets, so check the current rules in the app before counting on a payout.",
+      "sections": [
+        {
+          "heading": "How Bloop Pop works",
+          "paragraphs": [
+            "Bloop Pop is a brick-breaking adventure: you aim, launch the ball and smash through blocks, creating combos when one shot breaks several blocks. Special blocks and boosters can change a difficult board, and each level brings a new layout with different numbers and colors.",
+            "The screenshot in this guide shows Level 4, with 9 lives and a timer, and balances of R$0 in money and R$27 (~$5) in diamonds. The game is free, contains ads and was updated on 20 October 2026, with a 4.5 rating from 52,711 ratings on Google Play."
+          ],
+          "source": {
+            "title": "Bloop Pop · Silent Gujranwala · Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
+          }
+        },
+        {
+          "heading": "How to earn diamonds and money",
+          "paragraphs": [
+            "The Task screen lists the ways to earn: watch videos, pass levels, open gifts, refill energy, use an item, stay online and invite friends. In the screenshot, most tasks show +R$4.5 (~$0.83) in diamonds each, while inviting a friend shows +R$22.5 (~$4.17) in diamonds.",
+            "The gift pop-up says Money reward and that the surprise pack is here, with 30 remaining today and a Claim button that plays a video. The pop-up does not state a fixed amount, so treat its promise as the text on the screen, not as a guaranteed payout."
+          ],
+          "image": {
+            "key": "blooppop-tarefas",
+            "alt": "Bloop Pop Task screen with Watch Video, Pass Level, Open Gift, Refill Energy, Use Item, Online Time and Invite Friend tasks",
+            "caption": "The Task screen: most tasks show +R$4.5 in diamonds, and inviting a friend shows +R$22.5.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "How to cash out",
+          "paragraphs": [
+            "There are two withdrawal screens. The money screen shows My Money at R$0, My Tickets at 0, and the amounts R$50 (~$9), R$100, R$200 and R$400, with a withdrawal button that requires 200 tickets. It also says that holding more than 800 medals removes the ticket limit for withdrawals.",
+            "The diamond screen shows an amount received of R$0.02 (less than $0.01) in the screenshot, with 67.5 diamonds per day from daily tasks and 1,800 diamonds per invited friend. Its rules say you can earn money and diamonds by opening a treasure chest or completing a task, that only email addresses ending in gmail.com can withdraw, and that requests are usually processed within 1 hour, or within 1-3 business days after approval for larger withdrawals or special circumstances.",
+            "The diamond amount on the screen is what the app displayed, not proof of a payment to this account. Withdrawal conditions vary by account, so confirm the current limits, the ticket balance and the account requirements inside the app before playing for a payout."
+          ],
+          "image": {
+            "key": "blooppop-saque-dinheiro",
+            "alt": "Bloop Pop Money Withdrawal screen with R$0, 0 tickets, and R$50, R$100, R$200 and R$400 amounts",
+            "caption": "The Money Withdrawal screen: R$0, 0 tickets, and a withdrawal button that requires 200 tickets.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Invite code xaw6mm",
+          "paragraphs": [
+            "The invite code for this guide is xaw6mm. Open the invite link, follow the page to install the app and create your account, then look for the invite section (Invite or Invite Friend) in the app and enter the code if a code field appears.",
+            "The screenshots in this guide do not show the code-entry screen, so the exact path must be checked in the installed app. Inviting friends is also a task on the Task screen, worth +R$22.5 in diamonds per friend in the screenshot, and the diamond withdrawal screen lists 1,800 diamonds per invited friend."
+          ],
+          "image": {
+            "key": "blooppop-saque-diamantes",
+            "alt": "Bloop Pop Diamond withdrawal screen showing R$0.02 received, 67.5 diamonds per day from daily tasks and 1,800 diamonds per invited friend",
+            "caption": "The Diamond withdrawal screen: R$0.02 received, and 1,800 diamonds listed per invited friend.",
+            "wide": false
+          },
+          "cta": {
+            "label": "Use invite code xaw6mm",
+            "url": "https://blooppop.silentgujranwala.com/invite.br.html?code=xaw6mm",
+            "sponsored": true
+          }
+        }
+      ],
+      "steps": [
+        "Open the invite link at the end of the invite-code section above.",
+        "Follow the page to install Bloop Pop and create your account with your real details.",
+        "Look for the invite section (Invite or Invite Friend) in the app.",
+        "If a code field appears, enter xaw6mm.",
+        "Check in the app whether the code was accepted and which conditions apply to your account."
+      ],
+      "stepsSectionIndex": 3,
+      "tables": [
+        {
+          "heading": "Bloop Pop quick facts",
+          "columns": [
+            "Item",
+            "What the screen shows"
+          ],
+          "rows": [
+            [
+              "Invite code",
+              "xaw6mm"
+            ],
+            [
+              "Game",
+              "Brick-breaking; Level 4 in the screenshot; 9 lives"
+            ],
+            [
+              "Balance in the screenshot",
+              "Money R$0; diamonds R$27 (~$5)"
+            ],
+            [
+              "Tasks",
+              "R$4.5 (~$0.83) in diamonds each; inviting a friend R$22.5 (~$4.17)"
+            ],
+            [
+              "Money withdrawal",
+              "R$50 (~$9), R$100, R$200 or R$400; withdrawal button requires 200 tickets"
+            ],
+            [
+              "Diamond withdrawal",
+              "Screen shows R$0.02 received; 67.5 per day from tasks; 1,800 per invited friend"
+            ],
+            [
+              "Withdrawal account",
+              "Only Gmail addresses, according to the in-app rules"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "Free game, simple to understand and play at your own pace",
+        "Tasks and amounts are shown on screen before you spend time on them",
+        "The invite code is short and the invite link opens the invite page"
+      ],
+      "cons": [
+        "Money withdrawal requires 200 tickets and a minimum of R$50 (~$9)",
+        "In the screenshots, money was R$0, tickets were 0 and the diamond amount shown was R$0.02",
+        "Withdrawal conditions and deadlines vary by account and must be checked in the app"
+      ],
+      "faq": [
+        {
+          "q": "What is the Bloop Pop invite code?",
+          "a": "xaw6mm. Use the invite button at the end of the invite-code section of this guide; the link applies that code."
+        },
+        {
+          "q": "What is the minimum amount to withdraw?",
+          "a": "For money, R$50 (~$9), with 200 tickets; the screen also lists R$100, R$200 and R$400. For diamonds, the withdrawal screen in the screenshot shows R$0.02 received; the current limits appear in the app and can vary."
+        },
+        {
+          "q": "Do I need to invite friends to withdraw?",
+          "a": "Not according to the screens: the money withdrawal requires 200 tickets, and the app says that holding more than 800 medals removes the ticket limit. Inviting friends is one of the tasks, worth R$22.5 in diamonds per friend in the screenshot, and tickets are linked to playing and to Talent on the withdrawal screen."
+        },
+        {
+          "q": "Where do I enter the code xaw6mm?",
+          "a": "Open the invite link, install the app and look for the invite section (Invite or Invite Friend). If a code field appears, enter xaw6mm. The screenshots in this guide do not show the code-entry screen, so check the exact path in the installed app."
+        }
+      ],
+      "verdict": "If you want a free game to try, Bloop Pop shows its rules and amounts on screen before the withdrawal step. Do not count on it as income: money withdrawal depends on collecting 200 tickets and reaching at least R$50, and the conditions are the ones shown in the app. If you join through an invite, use the code xaw6mm from the button in the invite-code section and check whether it was accepted on your account.",
+      "imageKey": "blooppop",
+      "imageAlt": "Bloop Pop game at Level 4, with colorful blocks, R$0 in money, R$27 in diamonds and 9 lives",
+      "caption": "The game at Level 4: colorful blocks to smash with the ball, with R$0 in money and R$27 in diamonds in the screenshot.",
+      "secondImage": {
+        "key": "blooppop-presente",
+        "alt": "Bloop Pop Gift pop-up with Money reward, 30 remaining today and a Claim button",
+        "caption": "The Gift pop-up: Money reward, 30 remaining today, and a Claim button that plays a video.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Bloop Pop · Silent Gujranwala · Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
+        }
+      ],
+      "relatedIds": [
+        "referral-code-guide",
+        "attapoll-convite",
+        "freecash"
+      ],
+      "imageWide": false,
+      "modifiedDate": "2026-12-04"
+    },
     {
       "id": "referral-code-guide",
       "app": "compare",
@@ -7949,6 +8115,172 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "es": [
+{
+      "id": "blooppop",
+      "app": "blooppop",
+      "category": "rewards",
+      "slug": "bloop-pop-ganar-dinero-codigo-invitacion",
+      "title": "Bloop Pop: cómo funciona, cómo ganar dinero y código de invitación xaw6mm",
+      "description": "Código de invitación Bloop Pop xaw6mm: cómo jugar en Android, ganar diamantes y dinero, y el bloqueo de 200 tickets para retirar R$50 (~$9).",
+      "intro": "Bloop Pop es un juego gratuito de romper bloques en el que ganas diamantes y dinero jugando, completando tareas e invitando amigos con el código xaw6mm. Apuntas, lanzas la bola y rompes los bloques para superar cada nivel, y la app muestra tus saldos de dinero y diamantes en la parte superior de la pantalla. La pantalla de retiro de dinero muestra R$50 (~$9), R$100, R$200 y R$400, y su botón de retiro exige 200 tickets, así que revisa las reglas actuales en la app antes de contar con un pago.",
+      "sections": [
+        {
+          "heading": "Cómo funciona Bloop Pop",
+          "paragraphs": [
+            "Bloop Pop es una aventura de romper bloques: apuntas, lanzas la bola y rompes los bloques, creando combos cuando un solo disparo rompe varios bloques. Los bloques especiales y los potenciadores pueden cambiar un tablero difícil, y cada nivel trae un diseño nuevo con números y colores distintos.",
+            "La captura de esta guía muestra el nivel 4, con 9 vidas y un temporizador, y saldos de R$0 en dinero y R$27 (~$5) en diamantes. El juego es gratuito, contiene anuncios y se actualizó el 20 de octubre de 2026, con una valoración de 4,5 sobre 52.711 valoraciones en Google Play."
+          ],
+          "source": {
+            "title": "Bloop Pop · Silent Gujranwala · Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
+          }
+        },
+        {
+          "heading": "Cómo ganar diamantes y dinero",
+          "paragraphs": [
+            "La pantalla de tareas muestra las formas de ganar: ver vídeos, superar niveles, abrir regalos, recargar energía, usar un objeto, permanecer en línea e invitar amigos. En la captura, la mayoría de las tareas muestra +R$4,5 (~$0,83) en diamantes cada una, mientras que invitar a un amigo muestra +R$22,5 (~$4,17) en diamantes.",
+            "La ventana emergente del regalo dice Money reward y que el paquete sorpresa está aquí, con 30 restantes hoy y un botón Claim que reproduce un vídeo. La ventana no indica una cantidad fija, así que trata su promesa como el texto de la pantalla, no como un pago garantizado."
+          ],
+          "image": {
+            "key": "blooppop-tarefas",
+            "alt": "Pantalla de tareas de Bloop Pop con ver vídeos, superar niveles, abrir regalos, recargar energía, usar objetos, tiempo en línea e invitar amigos",
+            "caption": "La pantalla de tareas: la mayoría muestra +R$4,5 en diamantes, e invitar a un amigo muestra +R$22,5.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Cómo retirar el dinero",
+          "paragraphs": [
+            "Hay dos pantallas de retiro. La pantalla de dinero muestra Mi dinero en R$0, Mis tickets en 0 y las cantidades R$50 (~$9), R$100, R$200 y R$400, con un botón de retiro que exige 200 tickets. También dice que tener más de 800 medallas elimina el límite de tickets para los retiros.",
+            "La pantalla de diamantes muestra una cantidad recibida de R$0,02 (menos de $0,01) en la captura, con 67,5 diamantes al día por tareas diarias y 1.800 diamantes por amigo invitado. Sus reglas dicen que puedes ganar dinero y diamantes abriendo un cofre del tesoro o completando una tarea, que solo las direcciones de correo que terminan en gmail.com pueden retirar, y que las solicitudes suelen procesarse en 1 hora, o en 1-3 días laborables tras la aprobación en retiros mayores o circunstancias especiales.",
+            "La cantidad de diamantes de la pantalla es lo que mostraba la app, no una prueba de pago a esta cuenta. Las condiciones de retiro varían según la cuenta, así que confirma los límites actuales, el saldo de tickets y los requisitos de la cuenta dentro de la app antes de jugar para retirar."
+          ],
+          "image": {
+            "key": "blooppop-saque-dinheiro",
+            "alt": "Pantalla de retiro de dinero de Bloop Pop con R$0, 0 tickets y cantidades de R$50, R$100, R$200 y R$400",
+            "caption": "La pantalla de retiro de dinero: R$0, 0 tickets y un botón de retiro que exige 200 tickets.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Código de invitación xaw6mm",
+          "paragraphs": [
+            "El código de invitación de esta guía es xaw6mm. Abre el enlace de invitación, sigue la página para instalar la app y crea tu cuenta, luego busca la sección de invitaciones (Invite o Invite Friend) en la app e introduce el código si aparece un campo para ello.",
+            "Las capturas de esta guía no muestran la pantalla donde se introduce el código, así que el camino exacto debe comprobarse en la app instalada. Invitar amigos también es una tarea de la pantalla de tareas, con +R$22,5 en diamantes por amigo en la captura, y la pantalla de retiro de diamantes indica 1.800 diamantes por amigo invitado."
+          ],
+          "image": {
+            "key": "blooppop-saque-diamantes",
+            "alt": "Pantalla de retiro de diamantes de Bloop Pop con R$0,02 recibidos, 67,5 diamantes al día por tareas diarias y 1.800 diamantes por amigo invitado",
+            "caption": "La pantalla de retiro de diamantes: R$0,02 recibidos y 1.800 diamantes por amigo invitado.",
+            "wide": false
+          },
+          "cta": {
+            "label": "Usar el código de invitación xaw6mm",
+            "url": "https://blooppop.silentgujranwala.com/invite.br.html?code=xaw6mm",
+            "sponsored": true
+          }
+        }
+      ],
+      "steps": [
+        "Abre el enlace de invitación al final de la sección del código de invitación.",
+        "Sigue la página para instalar Bloop Pop y crea tu cuenta con tus datos reales.",
+        "Busca la sección de invitaciones (Invite o Invite Friend) en la app.",
+        "Si aparece un campo para el código, introduce xaw6mm.",
+        "Comprueba en la app si el código fue aceptado y qué condiciones se aplican a tu cuenta."
+      ],
+      "stepsSectionIndex": 3,
+      "tables": [
+        {
+          "heading": "Bloop Pop en resumen",
+          "columns": [
+            "Elemento",
+            "Lo que muestra la pantalla"
+          ],
+          "rows": [
+            [
+              "Código de invitación",
+              "xaw6mm"
+            ],
+            [
+              "Juego",
+              "Romper bloques; nivel 4 en la captura; 9 vidas"
+            ],
+            [
+              "Saldo en la captura",
+              "Dinero R$0; diamantes R$27 (~$5)"
+            ],
+            [
+              "Tareas",
+              "R$4,5 (~$0,83) en diamantes cada una; invitar a un amigo R$22,5 (~$4,17)"
+            ],
+            [
+              "Retiro de dinero",
+              "R$50 (~$9), R$100, R$200 o R$400; el botón de retiro exige 200 tickets"
+            ],
+            [
+              "Retiro de diamantes",
+              "La pantalla muestra R$0,02 recibidos; 67,5 al día por tareas; 1.800 por amigo invitado"
+            ],
+            [
+              "Cuenta para retirar",
+              "Solo direcciones Gmail, según las reglas de la app"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "Juego gratuito, sencillo de entender y de jugar a tu ritmo",
+        "Las tareas y las cantidades se muestran en pantalla antes de dedicarles tiempo",
+        "El código de invitación es corto y el enlace abre la página de invitación"
+      ],
+      "cons": [
+        "El retiro de dinero exige 200 tickets y un mínimo de R$50 (~$9)",
+        "En las capturas, el dinero estaba en R$0, los tickets en 0 y la cantidad de diamantes mostrada era R$0,02",
+        "Las condiciones de retiro y los plazos varían según la cuenta y deben comprobarse en la app"
+      ],
+      "faq": [
+        {
+          "q": "¿Cuál es el código de invitación de Bloop Pop?",
+          "a": "xaw6mm. Usa el botón de invitación al final de la sección del código de invitación de esta guía; el enlace aplica ese código."
+        },
+        {
+          "q": "¿Cuál es la cantidad mínima para retirar?",
+          "a": "Para dinero, R$50 (~$9), con 200 tickets; la pantalla también muestra R$100, R$200 y R$400. Para diamantes, la pantalla de retiro de la captura muestra R$0,02 recibidos; los límites actuales aparecen en la app y pueden variar."
+        },
+        {
+          "q": "¿Necesito invitar amigos para retirar?",
+          "a": "No según las pantallas: el retiro de dinero exige 200 tickets, y la app dice que tener más de 800 medallas elimina el límite de tickets. Invitar amigos es una de las tareas, con R$22,5 en diamantes por amigo en la captura, y los tickets están ligados a jugar y a Talent en la pantalla de retiro."
+        },
+        {
+          "q": "¿Dónde introduzco el código xaw6mm?",
+          "a": "Abre el enlace de invitación, instala la app y busca la sección de invitaciones (Invite o Invite Friend). Si aparece un campo para el código, introduce xaw6mm. Las capturas de esta guía no muestran la pantalla donde se introduce el código, así que comprueba el camino exacto en la app instalada."
+        }
+      ],
+      "verdict": "Si quieres un juego gratuito para probar, Bloop Pop muestra sus reglas y cantidades en pantalla antes del paso del retiro. No cuentes con él como ingreso: el retiro de dinero depende de reunir 200 tickets y llegar al menos a R$50, y las condiciones son las que muestra la app. Si entras por invitación, usa el código xaw6mm desde el botón de la sección de invitación y comprueba si fue aceptado en tu cuenta.",
+      "imageKey": "blooppop",
+      "imageAlt": "Juego Bloop Pop en el nivel 4, con bloques de colores, R$0 en dinero, R$27 en diamantes y 9 vidas",
+      "caption": "El juego en el nivel 4: bloques de colores para romper con la bola, con R$0 en dinero y R$27 en diamantes en la captura.",
+      "secondImage": {
+        "key": "blooppop-presente",
+        "alt": "Ventana emergente Gift de Bloop Pop con Money reward, 30 restantes hoy y un botón Claim",
+        "caption": "La ventana Gift: Money reward, 30 restantes hoy y un botón Claim que reproduce un vídeo.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Bloop Pop · Silent Gujranwala · Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
+        }
+      ],
+      "relatedIds": [
+        "referral-code-guide",
+        "attapoll-convite",
+        "freecash"
+      ],
+      "imageWide": false,
+      "modifiedDate": "2026-12-04"
+    },
     {
       "id": "referral-code-guide",
       "app": "compare",
@@ -15744,6 +16076,172 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "pt": [
+{
+      "id": "blooppop",
+      "app": "blooppop",
+      "category": "rewards",
+      "slug": "bloop-pop-ganhar-dinheiro-codigo-convite",
+      "title": "Bloop Pop: como funciona, como ganhar dinheiro e código de convite xaw6mm",
+      "description": "Código de convite Bloop Pop xaw6mm: veja como jogar no Android, ganhar diamantes e dinheiro com tarefas e níveis, e a trava de 200 tickets para sacar R$50.",
+      "intro": "O Bloop Pop é um jogo gratuito de quebrar blocos em que você ganha diamantes e dinheiro jogando, completando tarefas e convidando amigos com o código xaw6mm. Você mira, lança a bola e quebra os blocos para passar de nível, e o app mostra os saldos de dinheiro e diamantes no topo da tela. A tela de saque de dinheiro mostra R$50, R$100, R$200 e R$400, e o botão de saque exige 200 tickets, então confira as regras atuais no app antes de contar com um pagamento.",
+      "sections": [
+        {
+          "heading": "Como funciona",
+          "paragraphs": [
+            "O Bloop Pop é um jogo de quebrar blocos: você mira, lança a bola e quebra os blocos, criando combos quando um só lançamento quebra vários blocos. Blocos especiais e impulsionadores podem mudar uma fase difícil, e cada nível traz um layout novo, com números e cores diferentes.",
+            "A captura deste guia mostra o Level 4, com 9 vidas e um temporizador, e saldos de R$0 em dinheiro e R$27 em diamantes. O jogo é gratuito, tem anúncios e foi atualizado em 20 de outubro de 2026, com nota 4,5 em 52.711 avaliações na Google Play."
+          ],
+          "source": {
+            "title": "Bloop Pop · Silent Gujranwala · Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
+          }
+        },
+        {
+          "heading": "Como ganhar diamantes e dinheiro",
+          "paragraphs": [
+            "A tela de tarefas mostra as formas de ganhar: assistir a vídeos, passar de nível, abrir presentes, recarregar energia, usar um item, ficar online e convidar amigos. Na captura, a maioria das tarefas mostra +R$4,5 em diamantes cada uma, enquanto convidar um amigo mostra +R$22,5 em diamantes.",
+            "A janela do presente diz Money reward e que o pacote surpresa chegou, com 30 restantes hoje e um botão Claim que exibe um vídeo. A janela não informa um valor fixo, então trate a promessa como o texto da tela, não como um pagamento garantido."
+          ],
+          "image": {
+            "key": "blooppop-tarefas",
+            "alt": "Tela de tarefas do Bloop Pop com assistir a vídeos, passar de nível, abrir presentes, recarregar energia, usar item, tempo online e convidar amigos",
+            "caption": "A tela de tarefas: a maioria mostra +R$4,5 em diamantes, e convidar um amigo mostra +R$22,5.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Como sacar",
+          "paragraphs": [
+            "São duas telas de saque. A tela de dinheiro mostra My Money em R$0, My Tickets em 0 e os valores R$50, R$100, R$200 e R$400, com um botão de saque que exige 200 tickets. Ela também diz que ter mais de 800 medalhas tira o limite de tickets dos saques.",
+            "A tela de diamantes mostra um valor recebido de R$0,02 na captura, com 67,5 diamantes por dia em tarefas diárias e 1,8 mil diamantes por amigo convidado. As regras dela dizem que dá para ganhar dinheiro e diamantes abrindo um baú do tesouro ou completando uma tarefa, que só endereços de e-mail terminados em gmail.com podem sacar, e que os pedidos costumam ser processados em até 1 hora, ou em 1 a 3 dias úteis após a aprovação em saques maiores ou circunstâncias especiais.",
+            "O valor de diamantes da tela é o que o app exibia, não uma prova de pagamento para esta conta. As condições de saque variam por conta, então confira os limites atuais, o saldo de tickets e os requisitos da conta dentro do app antes de jogar pensando no saque."
+          ],
+          "image": {
+            "key": "blooppop-saque-dinheiro",
+            "alt": "Tela de saque de dinheiro do Bloop Pop com R$0, 0 tickets e os valores R$50, R$100, R$200 e R$400",
+            "caption": "A tela de saque de dinheiro: R$0, 0 tickets e um botão de saque que exige 200 tickets.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Código de convite xaw6mm",
+          "paragraphs": [
+            "O código de convite deste guia é xaw6mm. Abra o link de convite, siga a página para instalar o app e criar a conta, depois procure a seção de convite (Invite ou Invite Friend) no app e digite o código se aparecer um campo para isso.",
+            "As capturas deste guia não mostram a tela de inserção do código, então o caminho exato precisa ser conferido no app instalado. Convidar amigos também é uma tarefa da tela de tarefas, valendo +R$22,5 em diamantes por amigo na captura, e a tela de saque de diamantes indica 1,8 mil diamantes por amigo convidado."
+          ],
+          "image": {
+            "key": "blooppop-saque-diamantes",
+            "alt": "Tela de saque de diamantes do Bloop Pop com R$0,02 recebidos, 67,5 diamantes por dia em tarefas diárias e 1,8 mil diamantes por amigo convidado",
+            "caption": "A tela de saque de diamantes: R$0,02 recebidos e 1,8 mil diamantes por amigo convidado.",
+            "wide": false
+          },
+          "cta": {
+            "label": "Usar o código xaw6mm",
+            "url": "https://blooppop.silentgujranwala.com/invite.br.html?code=xaw6mm",
+            "sponsored": true
+          }
+        }
+      ],
+      "steps": [
+        "Abra o link de convite no final da seção de código de convite acima.",
+        "Siga a página para instalar o Bloop Pop e criar a conta com seus dados reais.",
+        "Procure a seção de convite (Invite ou Invite Friend) no app.",
+        "Se aparecer um campo para o código, digite xaw6mm.",
+        "Confira no app se o código foi aceito e quais condições valem para a sua conta."
+      ],
+      "stepsSectionIndex": 3,
+      "tables": [
+        {
+          "heading": "Bloop Pop em resumo",
+          "columns": [
+            "Item",
+            "O que a tela mostra"
+          ],
+          "rows": [
+            [
+              "Código de convite",
+              "xaw6mm"
+            ],
+            [
+              "Jogo",
+              "Quebra-blocos; Level 4 na captura; 9 vidas"
+            ],
+            [
+              "Saldo na captura",
+              "Dinheiro R$0; diamantes R$27"
+            ],
+            [
+              "Tarefas",
+              "R$4,5 em diamantes cada uma; convidar um amigo R$22,5"
+            ],
+            [
+              "Saque de dinheiro",
+              "R$50, R$100, R$200 ou R$400; botão de saque exige 200 tickets"
+            ],
+            [
+              "Saque de diamantes",
+              "Tela exibe R$0,02 recebidos; 67,5 por dia em tarefas; 1,8 mil por amigo convidado"
+            ],
+            [
+              "Conta para saque",
+              "Somente e-mail Gmail, segundo as regras do app"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "Jogo gratuito, simples de entender e de jogar no seu ritmo",
+        "Tarefas e valores aparecem na tela antes de você gastar tempo com eles",
+        "O código de convite é curto e o link abre a página de convite"
+      ],
+      "cons": [
+        "O saque de dinheiro exige 200 tickets e no mínimo R$50",
+        "Nas capturas, o dinheiro estava em R$0, os tickets em 0 e o valor de diamantes exibido era R$0,02",
+        "As condições de saque e os prazos variam por conta e precisam ser conferidos no app"
+      ],
+      "faq": [
+        {
+          "q": "Qual é o código de convite do Bloop Pop?",
+          "a": "xaw6mm. Use o botão de convite no final da seção de código de convite deste guia; o link aplica esse código."
+        },
+        {
+          "q": "Qual é o valor mínimo para sacar?",
+          "a": "Para dinheiro, R$50, com 200 tickets; a tela também mostra R$100, R$200 e R$400. Para diamantes, a tela de saque da captura exibe R$0,02 recebidos; os limites atuais aparecem no app e podem variar."
+        },
+        {
+          "q": "Preciso convidar amigos para sacar?",
+          "a": "Não pelas telas: o saque de dinheiro exige 200 tickets, e o app diz que ter mais de 800 medalhas tira o limite de tickets. Convidar amigos é uma das tarefas, valendo R$22,5 em diamantes por amigo na captura, e os tickets estão ligados a jogar e ao Talent na tela de saque."
+        },
+        {
+          "q": "Onde coloco o código xaw6mm?",
+          "a": "Abra o link de convite, instale o app e procure a seção de convite (Invite ou Invite Friend). Se aparecer um campo para o código, digite xaw6mm. As capturas deste guia não mostram a tela de inserção do código, então confira o caminho exato no app instalado."
+        }
+      ],
+      "verdict": "Se você quer um jogo gratuito para testar, o Bloop Pop mostra as regras e os valores na tela antes do passo do saque. Não conte com ele como renda: o saque de dinheiro depende de juntar 200 tickets e chegar a pelo menos R$50, e as condições são as que o app mostra. Se for entrar pelo convite, use o código xaw6mm pelo botão da seção de convite e confira se ele foi aceito na sua conta.",
+      "imageKey": "blooppop",
+      "imageAlt": "Jogo Bloop Pop no Level 4, com blocos coloridos, R$0 em dinheiro, R$27 em diamantes e 9 vidas",
+      "caption": "O jogo no Level 4: blocos coloridos para quebrar com a bola, com R$0 em dinheiro e R$27 em diamantes na captura.",
+      "secondImage": {
+        "key": "blooppop-presente",
+        "alt": "Janela Gift do Bloop Pop com Money reward, 30 restantes hoje e botão Claim",
+        "caption": "A janela Gift: Money reward, 30 restantes hoje e um botão Claim que exibe um vídeo.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Bloop Pop · Silent Gujranwala · Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
+        }
+      ],
+      "relatedIds": [
+        "referral-code-guide",
+        "attapoll-convite",
+        "freecash"
+      ],
+      "imageWide": false,
+      "modifiedDate": "2026-12-04"
+    },
     {
       "id": "referral-code-guide",
       "app": "compare",
@@ -23779,7 +24277,18 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
       {"title":"Run Team on Google Play (DotVerse, com.runteam.android)","url":runTeamStore},
       {"title":"Run Team official site","url":"https://runteamgame.com/"}
     ]
-  }
+  },
+"blooppop": {
+    "name": "Bloop Pop",
+    "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop",
+    "os": "Android",
+    "sources": [
+      {
+        "title": "Bloop Pop · Silent Gujranwala · Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
+      }
+    ]
+  },
 };
 const defaultSourcesFor=(article:Article)=>article.id==='compare'?[...apps.opinion.sources.slice(0,1),...apps.microsoft.sources.slice(0,1),...apps.freecash.sources.slice(0,1),...apps.swagbucks.sources.slice(0,1)]:article.id==='opinion-vs-primeopinion-attapoll'?[...apps.opinion.sources,...apps.primeopinion.sources,...apps.attapoll.sources]:article.id==='short-drama-apps-compared'?[...apps.dramastack.sources.slice(0,2),...apps.cashdrama.sources.slice(0,1),...apps.dramagood.sources.slice(0,2),...apps.pinedrama.sources.slice(0,2),...apps.dramabox.sources.slice(0,2),...apps.tiktoklite.sources.slice(0,2),...apps.primeopinion.sources.slice(0,2),...apps.pawns.sources.slice(0,2),...apps.freecash.sources.slice(0,1),...apps.attapoll.sources.slice(0,2)]:article.id==='nordvpn-vs-surfshark'?[...apps.nordvpn.sources,...apps.surfshark.sources]:article.id==='swagbucks-vs-freecash'?[...apps.swagbucks.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='pawns-vs-freecash'?[...apps.pawns.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='primeopinion-vs-swagbucks'?[...apps.primeopinion.sources.slice(0,3),...apps.swagbucks.sources.slice(0,2)]:article.id==='pinedrama-vs-dramastack'?[...apps.pinedrama.sources,...apps.dramastack.sources.slice(0,2)]:article.id==='cashdrama-proofs'?[...apps.cashdrama.sources,...apps.dramastack.sources.slice(0,2)]:(article.id==='referral-code-guide'||article.app==='attapoll'||article.app==='tiktoklite'||article.app==='dramagood'||article.app==='cashfortunedrama')&&article.sources?.length?[]:apps[article.app].sources;
 
