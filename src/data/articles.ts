@@ -12,6 +12,182 @@ export interface Article { id:string;app:string;category:string;slug:string;titl
 export const articles:Record<Locale,Article[]>={
   "en": [
 {
+      "id": "tiktoklite-cofrinho",
+      "app": "tiktoklite",
+      "category": "rewards",
+      "slug": "tiktok-lite-piggy-bank-earn-107",
+      "title": "TikTok Lite Piggy Bank: Earn R$107 in the Event",
+      "description": "TikTok Lite Piggy Bank event: collect R$107 (~$19) to cash out. In the 6 December capture the bar showed R$106, with R$1 left. Rules and steps inside.",
+      "intro": "The new TikTok Lite promotion is the Piggy Bank event: collect R$107 to cash out, and in the capture from 6 December 2026 the bar already showed R$106, with only R$1 left. The reward unlocks when the bar reaches 100%, and progress depends on inviting friends through the event link. If you already use TikTok Lite, see the [invite code guide](/en/tiktok-lite-invite-code/) to understand the difference between the regular invite and this event.",
+      "topCallout": {
+        "title": "Piggy Bank event: R$107, limited time only",
+        "text": "In the capture, 13 hours and 37 minutes remained before the deadline. The timer inside the app is what counts: if it runs out before the bar reaches 100%, the event ends.",
+        "links": [
+          {
+            "label": "Open the Piggy Bank event link",
+            "url": "https://www.tiktok.com/d/4/ZS955QoJP9t8U-IOCuT/",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "What the TikTok Lite Piggy Bank event is",
+          "paragraphs": [
+            "The Piggy Bank is the new TikTok Lite promotion in which you collect R$107 to cash out. The event screen shows a piggy bank wearing a Santa hat, the goal at the top — collect R$107 to cash out — and the amount collected in the middle of the screen.",
+            "In the capture from 6 December 2026 at 06:48, the piggy bank showed R$106, with the bar almost full and the message R$1 left underneath. The green button on the screen reads Invite and earn more, with an option to share the QR code below it.",
+            "Below the button, the app shows a feed of other users who reportedly won R$107 recently. Treat that as an in-app notice, not a guarantee: what decides your reward is your own bar reaching 100% before the deadline."
+          ]
+        },
+        {
+          "heading": "How to join the Piggy Bank, step by step",
+          "paragraphs": [
+            "Piggy Bank progress depends on inviting friends and completing the tasks shown on the Break the piggy bank screen. Watching videos alone is not enough: the last real of the bar usually requires an accepted invite.",
+            "Start from the event link on your phone, because that is what ties your participation to the event. Then use the Invite and earn more button inside the app to send the invite and follow the bar."
+          ],
+          "cta": {
+            "label": "Enter the TikTok Lite Piggy Bank event",
+            "url": "https://www.tiktok.com/d/4/ZS955QoJP9t8U-IOCuT/",
+            "sponsored": true
+          }
+        },
+        {
+          "heading": "Event rules: who you can invite",
+          "paragraphs": [
+            "According to the Break the piggy bank screen in TikTok Lite itself, when you reach 100% on the progress bar you unlock rewards worth R$107, added to your balance as points. To move forward, you need to complete tasks such as sharing activity links and inviting friends to sign up.",
+            "You may need to invite new users, or users who have not used TikTok Lite for 30 days. When inviting a new user, remind them to sign up in the app through your invite link, QR code or invite code within 24 hours after downloading. The person must be at least 18 years old to take part in the activity.",
+            "After inviting, remind your friends to open the app and complete the steps the event asks for. If the guest does not join through your link within 24 hours, or recently used TikTok Lite, the invite may not count toward your bar."
+          ],
+          "sources": [
+            {
+              "title": "TikTok Support: Referral Program",
+              "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+            },
+            {
+              "title": "TikTok Terms of Service",
+              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+            }
+          ]
+        },
+        {
+          "heading": "Why the bar stalls at R$106",
+          "paragraphs": [
+            "Being only R$1 short does not mean the next video will complete the Piggy Bank. Near 100%, progress from simple tasks slows down and the event starts to depend on accepted invites, which is what the Invite and earn more button points to.",
+            "If you do not have a new friend, or one inactive on TikTok Lite for 30 days, do not count on the R$107 as guaranteed. Check the timer on the event screen and only count the reward once the bar reaches 100% and the amount appears in your balance as points."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "TikTok Lite Piggy Bank at a glance",
+          "columns": [
+            "Item",
+            "What the screen shows"
+          ],
+          "rows": [
+            [
+              "Event goal",
+              "R$107 (~$19) to cash out"
+            ],
+            [
+              "Amount in the capture",
+              "R$106 on 6 December 2026 at 06:48"
+            ],
+            [
+              "Left to complete",
+              "R$1"
+            ],
+            [
+              "Time left in the capture",
+              "13 hours and 37 minutes"
+            ],
+            [
+              "How to move forward",
+              "Invite friends and complete event tasks"
+            ],
+            [
+              "Who you can invite",
+              "A new user, or someone who has not used TikTok Lite for 30 days"
+            ],
+            [
+              "Guest deadline",
+              "Sign up through the link, QR or code within 24 hours after downloading"
+            ],
+            [
+              "Minimum age",
+              "18 years old"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Open the event link on your phone to reach the Piggy Bank page in TikTok Lite.",
+        "Check that the app is the official TikTok Lite by TikTok Pte. Ltd., and sign in to your account.",
+        "On the Piggy Bank screen, check your bar, the amount collected and the time left in the event.",
+        "Tap Invite and earn more and send the invite to a new friend, or to someone who has not used TikTok Lite for 30 days.",
+        "Ask them to sign up through your invite link, QR code or invite code within 24 hours after downloading, and to be at least 18 years old.",
+        "Follow the bar until it reaches 100% and check that the R$107 appears in your balance as points before the deadline ends."
+      ],
+      "stepsSectionIndex": 1,
+      "pros": [
+        "Goal and progress are visible on screen, with the amount collected and time left",
+        "Entry through the event link, with no code to type",
+        "R$107 reward is added to the balance as points when you reach 100%"
+      ],
+      "cons": [
+        "The last R$1 depends on accepted invites, not only on watching videos",
+        "Only new guests, or guests inactive on TikTok Lite for 30 days, count",
+        "Short deadline: only 13 hours and 37 minutes remained in the capture"
+      ],
+      "faq": [
+        {
+          "q": "Does the TikTok Lite Piggy Bank really pay R$107?",
+          "a": "The event promises R$107 in rewards when the progress bar reaches 100%, with the amount added to the balance as points. It is not a guaranteed payout just for opening the app: you need to complete the bar with tasks and invites before the deadline shown on the screen."
+        },
+        {
+          "q": "My Piggy Bank is only R$1 short. Why does it not complete?",
+          "a": "Near 100%, progress from simple tasks slows down and the event starts to depend on accepted invites. You need to invite a new user, or someone who has not used TikTok Lite for 30 days, and they need to sign up through your link, QR or code within 24 hours after downloading."
+        },
+        {
+          "q": "Who can I invite to the TikTok Lite Piggy Bank?",
+          "a": "According to the Break the piggy bank screen, you may need to invite new users, or users who have not used TikTok Lite for 30 days. The person must be at least 18 years old and sign up through your invite link, QR code or invite code within 24 hours after downloading."
+        },
+        {
+          "q": "Does the TikTok Lite Piggy Bank event have a deadline?",
+          "a": "Yes. In the capture from 6 December 2026 at 06:48, the timer showed 13 hours and 37 minutes left. The deadline inside the app is what counts, and the rules and amounts can change with each campaign."
+        },
+        {
+          "q": "Do I need code DL70959891 to join the Piggy Bank?",
+          "a": "No. The Piggy Bank is entered through the event link. Code DL70959891 belongs to the regular TikTok Lite invite program, explained in the invite code guide, and follows its own new-account and eligible-device rules."
+        }
+      ],
+      "verdict": "The Piggy Bank is worth trying if you have a new friend, or one inactive on TikTok Lite for 30 days, to invite while the timer is still running: the R$107 goal is on screen and progress is visible. Without an eligible guest, do not count on the last R$1, and only count the reward once the bar reaches 100% and the amount appears in your balance.",
+      "imageKey": "tiktoklite-cofrinho",
+      "imageAlt": "TikTok Lite Piggy Bank event screen showing R$106, with R$1 left to reach the R$107 cashout",
+      "caption": "Piggy Bank event captured on 6 December 2026 at 06:48: R$106 on the bar, R$1 left to R$107, and 13 hours and 37 minutes remaining.",
+      "imageWide": false,
+      "sources": [
+        {
+          "title": "TikTok Support: Referral Program",
+          "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+        },
+        {
+          "title": "TikTok Lite on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=en"
+        },
+        {
+          "title": "TikTok Terms of Service",
+          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+        }
+      ],
+      "relatedIds": [
+        "tiktoklite-convite",
+        "tiktoklite-baixar",
+        "tiktoklite"
+      ]
+    },
+{
       "id": "blooppop",
       "app": "blooppop",
       "category": "rewards",
@@ -8116,6 +8292,182 @@ export const articles:Record<Locale,Article[]>={
   ],
   "es": [
 {
+      "id": "tiktoklite-cofrinho",
+      "app": "tiktoklite",
+      "category": "rewards",
+      "slug": "cofrinho-tiktok-lite-ganar-107-reales",
+      "title": "Cofrinho TikTok Lite: gana R$107 en el evento",
+      "description": "Evento Cofrinho de TikTok Lite: junta R$107 (~$19) para retirar. En la captura del 6 de diciembre, la barra marcaba R$106 y faltaba R$1. Reglas y pasos.",
+      "intro": "La nueva promoción de TikTok Lite es el evento Cofrinho: junta R$107 para retirar y, en la captura del 6 de diciembre de 2026, la barra ya marcaba R$106, con solo R$1 restante. La recompensa se libera al llegar al 100% de la barra, y el avance depende de invitar amigos con el enlace del evento. Si ya usas TikTok Lite, consulta la [guía del código de invitación](/es/codigo-invitacion-tiktok-lite/) para entender la diferencia entre la invitación común y este evento.",
+      "topCallout": {
+        "title": "Evento Cofrinho: R$107 por tiempo limitado",
+        "text": "En la captura quedaban 13 horas y 37 minutos para el fin del plazo. El temporizador dentro de la aplicación es el que vale: si llega a cero antes de que la barra alcance el 100%, el evento termina.",
+        "links": [
+          {
+            "label": "Abrir el enlace del evento Cofrinho",
+            "url": "https://www.tiktok.com/d/4/ZS955QoJP9t8U-IOCuT/",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Qué es el evento Cofrinho de TikTok Lite",
+          "paragraphs": [
+            "El Cofrinho es la nueva promoción de TikTok Lite en la que juntas R$107 para retirar. La pantalla del evento muestra una hucha con gorro de Papá Noel, la meta en la parte superior — Junta R$107 para retirar — y el monto acumulado en el centro de la pantalla.",
+            "En la captura del 6 de diciembre de 2026 a las 06:48, la hucha marcaba R$106, con la barra casi llena y el aviso Falta R$1 justo debajo. El botón verde de la pantalla dice Invita y gana más, y debajo aparece la opción de compartir el código QR.",
+            "Debajo del botón, la aplicación muestra una lista de otros usuarios que supuestamente ganaron R$107 recientemente. Tómalo como un aviso de la aplicación, no como una garantía: lo que decide tu premio es que tu propia barra llegue al 100% dentro del plazo."
+          ]
+        },
+        {
+          "heading": "Cómo participar en el Cofrinho, paso a paso",
+          "paragraphs": [
+            "El avance del Cofrinho depende de invitar amigos y de completar las tareas que el evento muestra en la pantalla Romper la hucha. No basta con ver videos solo: el último real de la barra suele exigir una invitación aceptada.",
+            "Empieza por el enlace del evento en el celular, porque es lo que vincula tu participación. Después, usa el botón Invita y gana más dentro de la aplicación para enviar la invitación y seguir la barra."
+          ],
+          "cta": {
+            "label": "Entrar al evento Cofrinho de TikTok Lite",
+            "url": "https://www.tiktok.com/d/4/ZS955QoJP9t8U-IOCuT/",
+            "sponsored": true
+          }
+        },
+        {
+          "heading": "Reglas del evento: a quién puedes invitar",
+          "paragraphs": [
+            "Según la pantalla Romper la hucha del propio TikTok Lite, al llegar al 100% en la barra de progreso desbloqueas recompensas por R$107, que se añaden a tu saldo como puntos. Para avanzar, hay que completar tareas como compartir enlaces de actividades e invitar amigos a registrarse.",
+            "Puede ser necesario invitar a usuarios nuevos o a usuarios que no usan TikTok Lite desde hace 30 días. Al invitar a un usuario nuevo, recuérdale que se registre en la aplicación con tu enlace de invitación, código QR o código de invitación dentro de las 24 horas posteriores a la descarga. La persona debe tener al menos 18 años para participar en la actividad.",
+            "Después de invitar, recuérdales a tus amigos que abran la aplicación y completen los pasos que pida el evento. Si el invitado no entra por tu enlace dentro de las 24 horas, o si usó TikTok Lite recientemente, la invitación puede no contar para tu barra."
+          ],
+          "sources": [
+            {
+              "title": "Soporte de TikTok: Programa de referidos",
+              "url": "https://support.tiktok.com/es/using-tiktok/growing-your-audience/tiktok-referral-program"
+            },
+            {
+              "title": "Términos de servicio de TikTok",
+              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/es"
+            }
+          ]
+        },
+        {
+          "heading": "Por qué la barra se queda en R$106",
+          "paragraphs": [
+            "Que falte solo R$1 no significa que el próximo video completará el Cofrinho. Cerca del 100%, el progreso por tareas simples disminuye y el evento pasa a depender de invitaciones aceptadas, que es lo que indica el botón Invita y gana más.",
+            "Si no tienes un amigo nuevo o inactivo en TikTok Lite desde hace 30 días para invitar, no cuentes con los R$107 como garantizados. Revisa el temporizador en la pantalla del evento y solo considera el premio cuando la barra llegue al 100% y el monto aparezca en tu saldo como puntos."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Cofrinho de TikTok Lite en resumen",
+          "columns": [
+            "Dato",
+            "Lo que muestra la pantalla"
+          ],
+          "rows": [
+            [
+              "Meta del evento",
+              "R$107 (~$19) para retirar"
+            ],
+            [
+              "Monto en la captura",
+              "R$106 el 6 de diciembre de 2026 a las 06:48"
+            ],
+            [
+              "Falta para completar",
+              "R$1"
+            ],
+            [
+              "Tiempo restante en la captura",
+              "13 horas y 37 minutos"
+            ],
+            [
+              "Para avanzar",
+              "Invitar amigos y completar tareas del evento"
+            ],
+            [
+              "A quién puedes invitar",
+              "Usuario nuevo o sin usar TikTok Lite desde hace 30 días"
+            ],
+            [
+              "Plazo del invitado",
+              "Registrarse por el enlace, QR o código dentro de las 24 h posteriores a la descarga"
+            ],
+            [
+              "Edad mínima",
+              "18 años"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Abre el enlace del evento en el celular para entrar a la página del Cofrinho en TikTok Lite.",
+        "Comprueba que la aplicación sea el TikTok Lite oficial, de TikTok Pte. Ltd., e inicia sesión en tu cuenta.",
+        "En la pantalla del Cofrinho, revisa tu barra, el monto acumulado y el tiempo restante del evento.",
+        "Toca Invita y gana más y envía la invitación a un amigo nuevo o que no usa TikTok Lite desde hace 30 días.",
+        "Pídele que se registre con tu enlace de invitación, código QR o código de invitación dentro de las 24 horas posteriores a la descarga, con al menos 18 años.",
+        "Sigue la barra hasta llegar al 100% y comprueba que los R$107 entren a tu saldo como puntos antes de que termine el plazo."
+      ],
+      "stepsSectionIndex": 1,
+      "pros": [
+        "La meta y el progreso aparecen en pantalla, con el monto acumulado y el tiempo restante",
+        "Entrada por el enlace del evento, sin tener que escribir un código",
+        "La recompensa de R$107 se añade al saldo como puntos al completar el 100%"
+      ],
+      "cons": [
+        "El último R$1 depende de invitaciones aceptadas, no solo de ver videos",
+        "Solo cuentan invitados nuevos o inactivos en TikTok Lite desde hace 30 días",
+        "Evento con plazo corto: en la captura quedaban solo 13 horas y 37 minutos"
+      ],
+      "faq": [
+        {
+          "q": "¿El Cofrinho de TikTok Lite paga R$107 de verdad?",
+          "a": "El evento promete R$107 en recompensas al llegar al 100% en la barra de progreso, con el monto añadido al saldo como puntos. No es un retiro garantizado solo por abrir la aplicación: hay que completar la barra con tareas e invitaciones dentro del plazo que muestra la pantalla."
+        },
+        {
+          "q": "Me falta solo R$1 en el Cofrinho. ¿Por qué no se completa?",
+          "a": "Cerca del 100%, el progreso por tareas simples disminuye y el evento pasa a depender de invitaciones aceptadas. Hay que invitar a un usuario nuevo o que no usa TikTok Lite desde hace 30 días, y debe registrarse con tu enlace, QR o código dentro de las 24 horas posteriores a la descarga."
+        },
+        {
+          "q": "¿A quién puedo invitar al Cofrinho de TikTok Lite?",
+          "a": "Según la pantalla Romper la hucha, puede ser necesario invitar a usuarios nuevos o a usuarios que no usan TikTok Lite desde hace 30 días. La persona debe tener al menos 18 años y registrarse con tu enlace de invitación, código QR o código de invitación dentro de las 24 horas posteriores a la descarga."
+        },
+        {
+          "q": "¿El evento Cofrinho de TikTok Lite tiene fecha límite?",
+          "a": "Sí. En la captura del 6 de diciembre de 2026 a las 06:48, el temporizador marcaba 13 horas y 37 minutos restantes. El plazo dentro de la aplicación es el que vale, y las reglas y los montos pueden cambiar en cada campaña."
+        },
+        {
+          "q": "¿Necesito el código DL70959891 para participar en el Cofrinho?",
+          "a": "No. Al Cofrinho se entra por el enlace del evento. El código DL70959891 es del programa de invitación común de TikTok Lite, explicado en la guía del código de invitación, y sigue sus propias reglas de cuenta nueva y dispositivo elegible."
+        }
+      ],
+      "verdict": "El Cofrinho vale el intento si tienes un amigo nuevo o inactivo en TikTok Lite desde hace 30 días para invitar mientras el temporizador sigue corriendo: la meta de R$107 está en pantalla y el progreso es visible. Sin un invitado elegible, no cuentes con el último R$1, y solo considera el premio cuando la barra llegue al 100% y el monto aparezca en tu saldo.",
+      "imageKey": "tiktoklite-cofrinho",
+      "imageAlt": "Pantalla del evento Cofrinho de TikTok Lite con R$106, con R$1 restante para los R$107 del retiro",
+      "caption": "Evento Cofrinho capturado el 6 de diciembre de 2026 a las 06:48: R$106 en la barra, falta R$1 para R$107 y quedan 13 horas y 37 minutos.",
+      "imageWide": false,
+      "sources": [
+        {
+          "title": "Soporte de TikTok: Programa de referidos",
+          "url": "https://support.tiktok.com/es/using-tiktok/growing-your-audience/tiktok-referral-program"
+        },
+        {
+          "title": "TikTok Lite en Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=es"
+        },
+        {
+          "title": "Términos de servicio de TikTok",
+          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/es"
+        }
+      ],
+      "relatedIds": [
+        "tiktoklite-convite",
+        "tiktoklite-baixar",
+        "tiktoklite"
+      ]
+    },
+{
       "id": "blooppop",
       "app": "blooppop",
       "category": "rewards",
@@ -16076,6 +16428,182 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "pt": [
+{
+      "id": "tiktoklite-cofrinho",
+      "app": "tiktoklite",
+      "category": "rewards",
+      "slug": "cofrinho-tiktok-lite-ganhar-107-reais",
+      "title": "Cofrinho TikTok Lite: Ganhe R$ 107 no Evento",
+      "description": "Evento Cofrinho do TikTok Lite: junte R$ 107 (~$19) para sacar. Na captura de 6 de dezembro, a barra marcava R$ 106 e faltava só R$ 1. Veja as regras.",
+      "intro": "A nova promoção do TikTok Lite é o evento Cofrinho: junte R$ 107 para fazer o saque e, na captura de 6 de dezembro de 2026, a barra já marcava R$ 106, faltando só R$ 1. O prêmio é liberado ao chegar a 100% da barra, e o avanço depende de convidar amigos pelo link do evento. Se você já usa o TikTok Lite, confira também o [guia do código de convite](/pt/codigo-convite-tiktok-lite/) para entender a diferença entre o convite comum e este evento.",
+      "topCallout": {
+        "title": "Evento Cofrinho: R$ 107 com tempo limitado",
+        "text": "Na captura, restavam 13h37min para o fim do prazo. O temporizador dentro do aplicativo é o que vale: se ele zerar antes de a barra chegar a 100%, o evento termina.",
+        "links": [
+          {
+            "label": "Abrir o link do evento Cofrinho",
+            "url": "https://www.tiktok.com/d/4/ZS955QoJP9t8U-IOCuT/",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "O que é o evento Cofrinho do TikTok Lite",
+          "paragraphs": [
+            "O Cofrinho é a nova promoção do TikTok Lite em que você junta R$ 107 para fazer o saque. A tela do evento mostra um cofrinho de porquinho com gorro de Natal, a meta escrita no topo — Junte R$ 107 para fazer o saque — e o valor acumulado no meio da tela.",
+            "Na captura feita em 6 de dezembro de 2026, às 06:48, o cofrinho marcava R$ 106, com a barra quase cheia e o aviso Falta(m) R$ 1 logo abaixo. O botão verde da tela é Convidar e ganhar mais, e abaixo dele aparece a opção Compartilhar o código QR.",
+            "Abaixo do botão, o aplicativo exibe uma lista de outros usuários que teriam ganhado R$ 107 recentemente. Trate isso como um aviso do aplicativo, não como garantia: o que decide o seu prêmio é a sua própria barra chegar a 100% dentro do prazo."
+          ]
+        },
+        {
+          "heading": "Como participar do Cofrinho passo a passo",
+          "paragraphs": [
+            "O avanço do Cofrinho depende de convidar amigos e de concluir as tarefas que o evento mostra na tela Quebrar cofrinho. Não basta assistir a vídeos sozinho: o último real da barra costuma exigir um convite aceito.",
+            "Comece pelo link do evento no celular, porque é ele que vincula a sua participação. Depois, use o botão Convidar e ganhar mais dentro do aplicativo para enviar o convite e acompanhar a barra."
+          ],
+          "cta": {
+            "label": "Entrar no evento Cofrinho do TikTok Lite",
+            "url": "https://www.tiktok.com/d/4/ZS955QoJP9t8U-IOCuT/",
+            "sponsored": true
+          }
+        },
+        {
+          "heading": "Regras do evento: quem pode ser convidado",
+          "paragraphs": [
+            "Segundo a tela Quebrar cofrinho do próprio TikTok Lite, ao chegar a 100% na barra de progresso você desbloqueia recompensas no valor de R$ 107, adicionadas ao saldo como pontos. Para avançar, é preciso concluir tarefas como compartilhar links de atividades e convidar amigos para se inscreverem.",
+            "Pode ser necessário convidar usuários novos ou usuários que não usam o TikTok Lite há 30 dias. Ao convidar um usuário novo, lembre-o de se inscrever no aplicativo pelo seu link de convite, código QR ou código de convite em até 24 horas após o download. A pessoa precisa ter pelo menos 18 anos para participar da atividade.",
+            "Depois de convidar, lembre seus amigos de acessar o aplicativo e concluir as etapas que o evento pedir. Se o convidado não entrar pelo seu link em até 24 horas, ou se já usou o TikTok Lite recentemente, o convite pode não contar para a sua barra."
+          ],
+          "sources": [
+            {
+              "title": "Suporte do TikTok: Programa de indicação",
+              "url": "https://support.tiktok.com/pt/using-tiktok/growing-your-audience/tiktok-referral-program"
+            },
+            {
+              "title": "Termos de Serviço do TikTok",
+              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/pt"
+            }
+          ]
+        },
+        {
+          "heading": "Por que a barra trava em R$ 106",
+          "paragraphs": [
+            "Faltar só R$ 1 não significa que o próximo vídeo vai completar o Cofrinho. Perto dos 100%, o progresso por tarefas simples diminui e o evento passa a depender de convites aceitos, que é o que o botão Convidar e ganhar mais indica.",
+            "Se você não tem um amigo novo ou inativo há 30 dias para convidar, não conte com os R$ 107 como garantidos. Confira o temporizador na tela do evento e só considere o prêmio quando a barra chegar a 100% e o valor aparecer no saldo como pontos."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Cofrinho TikTok Lite em resumo",
+          "columns": [
+            "Item",
+            "O que a tela mostra"
+          ],
+          "rows": [
+            [
+              "Meta do evento",
+              "R$ 107 (~$19) para fazer o saque"
+            ],
+            [
+              "Valor na captura",
+              "R$ 106 em 6 de dezembro de 2026, às 06:48"
+            ],
+            [
+              "Falta para completar",
+              "R$ 1"
+            ],
+            [
+              "Tempo restante na captura",
+              "13h37min"
+            ],
+            [
+              "Para avançar",
+              "Convidar amigos e concluir tarefas do evento"
+            ],
+            [
+              "Quem pode ser convidado",
+              "Usuário novo ou sem usar o TikTok Lite há 30 dias"
+            ],
+            [
+              "Prazo do convidado",
+              "Inscrever-se pelo link, QR ou código em até 24h após o download"
+            ],
+            [
+              "Idade mínima",
+              "18 anos"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Abra o link do evento no celular para entrar na página do Cofrinho no TikTok Lite.",
+        "Confira se o aplicativo é o TikTok Lite oficial, da TikTok Pte. Ltd., e faça login na sua conta.",
+        "Na tela do Cofrinho, confira a sua barra, o valor acumulado e o tempo restante do evento.",
+        "Toque em Convidar e ganhar mais e envie o convite para um amigo novo ou que não usa o TikTok Lite há 30 dias.",
+        "Peça para ele se inscrever pelo seu link de convite, código QR ou código de convite em até 24 horas após o download, com pelo menos 18 anos.",
+        "Acompanhe a barra até chegar a 100% e confira se os R$ 107 entraram no saldo como pontos antes de o prazo acabar."
+      ],
+      "stepsSectionIndex": 1,
+      "pros": [
+        "Meta e progresso aparecem na tela, com valor acumulado e tempo restante",
+        "Entrada pelo link do evento, sem precisar digitar código",
+        "Recompensa de R$ 107 é adicionada ao saldo como pontos ao completar 100%"
+      ],
+      "cons": [
+        "O último R$ 1 depende de convites aceitos, não só de assistir a vídeos",
+        "Só contam convidados novos ou inativos no TikTok Lite há 30 dias",
+        "Evento com prazo curto: na captura, restavam apenas 13h37min"
+      ],
+      "faq": [
+        {
+          "q": "O Cofrinho do TikTok Lite paga R$ 107 mesmo?",
+          "a": "O evento promete R$ 107 em recompensas ao chegar a 100% na barra de progresso, com o valor adicionado ao saldo como pontos. Não é um saque garantido só por abrir o aplicativo: é preciso completar a barra com tarefas e convites dentro do prazo mostrado na tela."
+        },
+        {
+          "q": "Falta só R$ 1 no meu Cofrinho. Por que ele não completa?",
+          "a": "Perto dos 100%, o progresso por tarefas simples diminui e o evento passa a depender de convites aceitos. É preciso convidar um usuário novo ou que não usa o TikTok Lite há 30 dias, e ele precisa se inscrever pelo seu link, QR ou código em até 24 horas após o download."
+        },
+        {
+          "q": "Quem eu posso convidar para o Cofrinho do TikTok Lite?",
+          "a": "Segundo a tela Quebrar cofrinho, pode ser necessário convidar usuários novos ou usuários que não usam o TikTok Lite há 30 dias. A pessoa precisa ter pelo menos 18 anos e se inscrever pelo seu link de convite, código QR ou código de convite em até 24 horas após o download."
+        },
+        {
+          "q": "O evento Cofrinho do TikTok Lite tem prazo para acabar?",
+          "a": "Sim. Na captura de 6 de dezembro de 2026, às 06:48, o temporizador marcava 13h37min restantes. O prazo dentro do aplicativo é o que vale, e as regras e os valores podem mudar a cada campanha."
+        },
+        {
+          "q": "Preciso do código DL70959891 para participar do Cofrinho?",
+          "a": "Não. O Cofrinho é entrado pelo link do evento. O código DL70959891 é do programa de convite comum do TikTok Lite, explicado no guia do código de convite, e segue regras próprias de conta nova e aparelho elegível."
+        }
+      ],
+      "verdict": "O Cofrinho vale a tentativa se você tem um amigo novo ou inativo há 30 dias para convidar e o temporizador ainda está correndo: a meta de R$ 107 está na tela e o progresso é visível. Sem um convidado elegível, não conte com o último R$ 1, e só considere o prêmio quando a barra chegar a 100% e o valor aparecer no saldo.",
+      "imageKey": "tiktoklite-cofrinho",
+      "imageAlt": "Tela do evento Cofrinho do TikTok Lite com R$ 106, faltando R$ 1 para os R$ 107 do saque",
+      "caption": "Evento Cofrinho capturado em 6 de dezembro de 2026, às 06:48: R$ 106 na barra, falta R$ 1 para R$ 107 e 13h37min restantes.",
+      "imageWide": false,
+      "sources": [
+        {
+          "title": "Suporte do TikTok: Programa de indicação",
+          "url": "https://support.tiktok.com/pt/using-tiktok/growing-your-audience/tiktok-referral-program"
+        },
+        {
+          "title": "TikTok Lite na Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=pt_BR"
+        },
+        {
+          "title": "Termos de Serviço do TikTok",
+          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/pt"
+        }
+      ],
+      "relatedIds": [
+        "tiktoklite-convite",
+        "tiktoklite-baixar",
+        "tiktoklite"
+      ]
+    },
 {
       "id": "blooppop",
       "app": "blooppop",
