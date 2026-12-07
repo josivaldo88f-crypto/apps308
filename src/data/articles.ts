@@ -353,6 +353,166 @@ export const articles:Record<Locale,Article[]>={
       "imageWide": false,
       "modifiedDate": "2026-12-04"
     },
+{
+      "id": "banco-inter-invite-code",
+      "app": "bancointer",
+      "category": "rewards",
+      "slug": "banco-inter-invite-code",
+      "title": "Banco Inter Invite Code: 2DGB2AU2",
+      "description": "Banco Inter invite code 2DGB2AU2: open your account and earn 200 Inter Loop points. See where to enter the code and the official campaign rules.",
+      "intro": "The Banco Inter invite code is 2DGB2AU2: opening an account with it earns you 200 points in Inter Loop, under the official rules of the Indique e Ganhe referral campaign. The code is typed during account opening, in the field that appears right after you create your access password, and the prize is only for people who are not Inter clients yet. Banco Inter is a Brazilian digital bank, so the account and the app are in Portuguese and aimed at residents of Brazil. This guide shows where to enter the code, how many points each account type earns and the campaign rules; for the concept itself, see our [referral code guide](/en/what-is-a-referral-code-meaning-examples/).",
+      "sections": [
+        {
+          "heading": "How Inter's Indique e Ganhe campaign works",
+          "paragraphs": [
+            "Indique e Ganhe is Banco Inter's referral campaign: every client has a personal code in the Indique e Ganhe tab of the Super App, and anyone who opens an account entering that code joins the campaign. In the capture in this guide, the screen shows the code 2DGB2AU2 and a referral counter at zero.",
+            "The same screen shows the referrer's prize table: 1,000 points per referred individual account and 2,000 points per business (PJ) account. Those points go to the person who refers; the prize for the person opening the account with the code is different, as the next section explains."
+          ],
+          "source": {
+            "title": "Banco Inter · official site",
+            "url": "https://www.inter.co/"
+          }
+        },
+        {
+          "heading": "How many points the new account earns with the code",
+          "paragraphs": [
+            "Under the campaign regulation, a referred person who completes the account opening earns 200 Inter Loop points when opening an individual (PF) account. A referred MEI account also earns the new client 200 points, and a referred business (PJ) account earns 500 points.",
+            "The referred prize is paid only once per person: after becoming a client, you cannot use another invite code on the same account. Points are credited within up to 10 days after the opening is completed, as long as the account was approved and is active and ready to use.",
+            "Existing clients earn on the other side of the table when they refer friends: 1,000 points per referred individual or MEI account and 2,000 points per business account, with a campaign cap of 40,000 points per CPF (Brazilian tax ID)."
+          ]
+        },
+        {
+          "heading": "Where to enter the Banco Inter invite code",
+          "paragraphs": [
+            "The code is entered during the account opening, not after the account exists. According to the regulation, the invite code field appears during the final part of the opening process, right after you create your access password.",
+            "If the field is skipped or filled in incorrectly, the referral does not count for the campaign. Check the code 2DGB2AU2 character by character before finishing: 2, D, G, B, 2, A, U, 2."
+          ]
+        },
+        {
+          "heading": "Banco Inter invite code: campaign rules",
+          "paragraphs": [
+            "The campaign has been in force since 1 November 2026 for an indefinite period. The regulation allows Inter to revoke it at any time with at least 10 days' prior notice to participants, so the current terms in the app are the ones that count.",
+            "Only people who are not Inter clients yet can be referred, and each person can be referred only once. For the prize to count, the referred person must sign up, open the account with the code and have the account approved, without restrictions, during the campaign period."
+          ],
+          "cta": {
+            "label": "Open an Inter account with code 2DGB2AU2",
+            "url": "https://inter-co.onelink.me/Qyu7/ste2n6tb",
+            "sponsored": true
+          }
+        }
+      ],
+      "steps": [
+        "Start opening your account in the Inter app with your real details.",
+        "Go through the sign-up until you create your access password.",
+        "In the invite code field that appears after the password step, type 2DGB2AU2.",
+        "Finish the opening and wait for the account review and approval.",
+        "Once the account is open and active, watch for the 200 Inter Loop points; they are credited within up to 10 days after the opening is completed."
+      ],
+      "stepsSectionIndex": 2,
+      "tables": [
+        {
+          "heading": "Banco Inter Indique e Ganhe at a glance",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Invite code",
+              "2DGB2AU2"
+            ],
+            [
+              "Points for a new individual account",
+              "200 Inter Loop points"
+            ],
+            [
+              "Points for a referred MEI account",
+              "200 Inter Loop points"
+            ],
+            [
+              "Points for a referred business account",
+              "500 Inter Loop points"
+            ],
+            [
+              "Points for the referrer",
+              "1,000 per individual or MEI account; 2,000 per business account; 40,000 cap per CPF"
+            ],
+            [
+              "Where to enter the code",
+              "During account opening, in the field after creating the password"
+            ],
+            [
+              "Credit deadline",
+              "Within up to 10 days after the opening is completed"
+            ],
+            [
+              "Campaign period",
+              "Since 1 November 2026, for an indefinite period"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "Opening the account with the code earns 200 Inter Loop points",
+        "The code is typed during the sign-up itself, at no cost",
+        "The campaign has been running since 1 November 2026 with no end date in the current regulation"
+      ],
+      "cons": [
+        "Only for people who are not Inter clients yet and are opening their first account",
+        "The referred prize is paid only once per person",
+        "Points arrive only after the account is approved and active, within up to 10 days"
+      ],
+      "faq": [
+        {
+          "q": "What is the Banco Inter invite code?",
+          "a": "2DGB2AU2. Enter it during the account opening, in the field that appears after you create your access password, or start from the button in the rules section of this guide."
+        },
+        {
+          "q": "How many points does the new client earn?",
+          "a": "200 Inter Loop points for an individual account. A referred MEI account also earns 200 points, and a referred business (PJ) account earns 500 points, according to the campaign regulation."
+        },
+        {
+          "q": "When do the points arrive?",
+          "a": "Within up to 10 days after the account opening is completed, provided the account was approved and is active. The referred prize is paid only once per person."
+        },
+        {
+          "q": "Where do I type the referral code?",
+          "a": "During the account opening, in the invite code field shown during the final part of the process, right after creating the access password. It cannot be added later to an existing account."
+        },
+        {
+          "q": "Can existing Inter clients use the code?",
+          "a": "No. Only non-clients opening a new account can be referred, and only once. Existing clients take part by referring others and earn 1,000 points per referred individual account, up to 40,000 points per CPF."
+        },
+        {
+          "q": "Does the Banco Inter invite code expire?",
+          "a": "The campaign has been in force since 1 November 2026 for an indefinite period. The regulation allows Inter to revoke it with at least 10 days' notice, so check the current terms in the app before opening the account."
+        }
+      ],
+      "verdict": "If you are opening a Banco Inter account anyway, typing the code 2DGB2AU2 in the field after the password step costs nothing and earns 200 Inter Loop points once the account is approved and active. Just do not count on the points before that: the prize is one-time, only for new clients, and lands within up to 10 days. Use the button in the rules section to start the opening with the code from this guide.",
+      "imageKey": "bancointer",
+      "imageAlt": "Inter Indique e Ganhe screen showing code 2DGB2AU2, zero referrals and the points table per referral",
+      "caption": "The Indique e Ganhe screen: code 2DGB2AU2 and the referrer's prizes — 1,000 points per individual account and 2,000 per business account.",
+      "secondImage": {
+        "key": "bancointer-inicio",
+        "alt": "Inter app home screen with hidden balance and Pix, pay and cards shortcuts",
+        "caption": "The Inter Super App home screen, where the Indique e Ganhe tab lives; the balance is hidden in the capture.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Banco Inter · official site",
+          "url": "https://www.inter.co/"
+        }
+      ],
+      "relatedIds": [
+        "referral-code-guide",
+        "blooppop",
+        "attapoll-convite"
+      ],
+      "imageWide": false,
+      "modifiedDate": "2026-12-07"
+    },
     {
       "id": "referral-code-guide",
       "app": "compare",
@@ -8633,6 +8793,166 @@ export const articles:Record<Locale,Article[]>={
       "imageWide": false,
       "modifiedDate": "2026-12-04"
     },
+{
+      "id": "banco-inter-invite-code",
+      "app": "bancointer",
+      "category": "rewards",
+      "slug": "codigo-invitacion-banco-inter",
+      "title": "Código de Invitación Banco Inter: 2DGB2AU2",
+      "description": "Código de invitación de Banco Inter 2DGB2AU2: abre tu cuenta y gana 200 puntos en Inter Loop. Mira dónde escribir el código y las reglas oficiales.",
+      "intro": "El código de invitación de Banco Inter es 2DGB2AU2: quien abre la cuenta con ese código gana 200 puntos en Inter Loop, según el reglamento oficial de la campaña Indique e Ganhe. El código se escribe durante la apertura de la cuenta, en el campo que aparece justo después de crear la contraseña de acceso, y el premio es solo para quienes aún no son clientes de Inter. Banco Inter es un banco digital brasileño, por lo que la cuenta y la app están en portugués y pensadas para residentes en Brasil. En esta guía mostramos dónde escribir el código, cuántos puntos recibe cada tipo de cuenta y las reglas de la campaña; para el concepto en sí, consulta nuestra [guía sobre códigos de referido](/es/que-es-un-codigo-de-referido-significado-y-ejemplos/).",
+      "sections": [
+        {
+          "heading": "Cómo funciona el Indique e Ganhe de Inter",
+          "paragraphs": [
+            "Indique e Ganhe es la campaña de referidos de Banco Inter: cada cliente tiene un código propio en la pestaña Indique e Ganhe del Super App, y quien abre la cuenta informando ese código participa en la campaña. En la captura de esta guía, la pantalla muestra el código 2DGB2AU2 y el contador de referidos en cero.",
+            "La misma pantalla muestra la tabla de premios de quien refiere: 1.000 puntos por cada cuenta de persona física referida y 2.000 puntos por cuenta PJ (empresa). Esos puntos son para quien invita; el premio de quien abre la cuenta con el código es otro, como explica la siguiente sección."
+          ],
+          "source": {
+            "title": "Banco Inter · sitio oficial",
+            "url": "https://www.inter.co/"
+          }
+        },
+        {
+          "heading": "Cuántos puntos gana quien abre la cuenta con el código",
+          "paragraphs": [
+            "Según el reglamento de la campaña, la persona referida que completa la apertura recibe 200 puntos en Inter Loop si abre una cuenta de persona física. La cuenta MEI referida también le rinde 200 puntos, y la cuenta PJ (empresa) referida, 500 puntos.",
+            "El premio del referido se paga una sola vez por persona: después de ser cliente, no se puede usar otro código de invitación en la misma cuenta. Los puntos se acreditan en hasta 10 días tras concluir la apertura, siempre que la cuenta haya sido aprobada y esté activa y apta para operar.",
+            "Quien ya es cliente gana por el otro lado de la tabla al referir amigos: 1.000 puntos por cuenta de persona física o MEI referida y 2.000 puntos por cuenta PJ, con un límite total de 40.000 puntos por CPF en la campaña."
+          ]
+        },
+        {
+          "heading": "Dónde escribir el código de invitación de Banco Inter",
+          "paragraphs": [
+            "El código se escribe durante la apertura de la cuenta, no después de tenerla. Según el reglamento, el campo del código de invitación aparece durante la parte final del proceso de apertura, justo después de crear la contraseña de acceso.",
+            "Si el campo se salta o se completa mal, el referido no cuenta para la campaña. Revisa el código 2DGB2AU2 carácter por carácter antes de terminar: 2, D, G, B, 2, A, U, 2."
+          ]
+        },
+        {
+          "heading": "Código de invitación Banco Inter: reglas de la campaña",
+          "paragraphs": [
+            "La campaña está vigente desde el 1 de noviembre de 2026 por plazo indeterminado. El reglamento permite a Inter revocarla en cualquier momento con un aviso previo mínimo de 10 días a los participantes, así que las condiciones que valen son siempre las del reglamento actual en la app.",
+            "Solo puede ser referido quien aún no es cliente de Inter, y cada persona solo puede ser referida una vez. Para que el premio cuente, el referido debe registrarse, abrir la cuenta con el código y tener la cuenta aprobada, sin restricciones, dentro del período de vigencia."
+          ],
+          "cta": {
+            "label": "Abrir la cuenta en Inter con el código 2DGB2AU2",
+            "url": "https://inter-co.onelink.me/Qyu7/ste2n6tb",
+            "sponsored": true
+          }
+        }
+      ],
+      "steps": [
+        "Inicia la apertura de la cuenta en la app de Inter con tus datos reales.",
+        "Avanza en el registro hasta crear tu contraseña de acceso.",
+        "En el campo de código de invitación que aparece después de la contraseña, escribe 2DGB2AU2.",
+        "Completa la apertura y espera el análisis y la aprobación de la cuenta.",
+        "Con la cuenta abierta y activa, sigue los 200 puntos en Inter Loop; el crédito llega en hasta 10 días tras concluir la apertura."
+      ],
+      "stepsSectionIndex": 2,
+      "tables": [
+        {
+          "heading": "Banco Inter Indique e Ganhe en resumen",
+          "columns": [
+            "Ítem",
+            "Detalle"
+          ],
+          "rows": [
+            [
+              "Código de invitación",
+              "2DGB2AU2"
+            ],
+            [
+              "Puntos para quien abre cuenta personal",
+              "200 puntos en Inter Loop"
+            ],
+            [
+              "Puntos para cuenta MEI referida",
+              "200 puntos en Inter Loop"
+            ],
+            [
+              "Puntos para cuenta PJ referida",
+              "500 puntos en Inter Loop"
+            ],
+            [
+              "Puntos para quien refiere",
+              "1.000 por cuenta personal o MEI; 2.000 por cuenta PJ; límite de 40.000 por CPF"
+            ],
+            [
+              "Dónde escribir el código",
+              "En la apertura de la cuenta, en el campo posterior a crear la contraseña"
+            ],
+            [
+              "Plazo del crédito",
+              "Hasta 10 días después de concluir la apertura"
+            ],
+            [
+              "Vigencia",
+              "Desde el 1 de noviembre de 2026, por plazo indeterminado"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "Abrir la cuenta con el código gana 200 puntos en Inter Loop",
+        "El código se escribe en la propia apertura, sin costo",
+        "La campaña rige desde el 1 de noviembre de 2026 y no tiene fecha de fin en el reglamento actual"
+      ],
+      "cons": [
+        "Solo vale para quien aún no es cliente de Inter y abre su primera cuenta",
+        "El premio del referido se paga una sola vez por persona",
+        "Los puntos llegan solo después de que la cuenta sea aprobada y esté activa, en hasta 10 días"
+      ],
+      "faq": [
+        {
+          "q": "¿Cuál es el código de invitación de Banco Inter?",
+          "a": "2DGB2AU2. Escríbelo durante la apertura de la cuenta, en el campo que aparece después de crear la contraseña de acceso, o empieza desde el botón de la sección de reglas de esta guía."
+        },
+        {
+          "q": "¿Cuántos puntos gana el nuevo cliente?",
+          "a": "200 puntos en Inter Loop para una cuenta personal. Una cuenta MEI referida también gana 200 puntos, y una cuenta PJ (empresa) referida gana 500 puntos, según el reglamento de la campaña."
+        },
+        {
+          "q": "¿Cuándo llegan los puntos?",
+          "a": "En hasta 10 días después de concluir la apertura de la cuenta, siempre que la cuenta haya sido aprobada y esté activa. El premio del referido se paga una sola vez por persona."
+        },
+        {
+          "q": "¿Dónde se escribe el código de referido?",
+          "a": "Durante la apertura de la cuenta, en el campo de código de invitación que se muestra en la parte final del proceso, justo después de crear la contraseña de acceso. No se puede agregar después a una cuenta existente."
+        },
+        {
+          "q": "¿Quien ya es cliente de Inter puede usar el código?",
+          "a": "No. Solo puede ser referido quien no es cliente y abre una cuenta nueva, y solo una vez. Quien ya es cliente participa refiriendo a otros y gana 1.000 puntos por cuenta personal referida, hasta 40.000 puntos por CPF."
+        },
+        {
+          "q": "¿El código de invitación de Banco Inter vence?",
+          "a": "La campaña está vigente desde el 1 de noviembre de 2026 por plazo indeterminado. El reglamento permite a Inter revocarla con un aviso mínimo de 10 días, así que revisa las condiciones actuales en la app antes de abrir la cuenta."
+        }
+      ],
+      "verdict": "Si vas a abrir una cuenta en Banco Inter de todos modos, escribir el código 2DGB2AU2 en el campo posterior a la contraseña no cuesta nada y rinde 200 puntos en Inter Loop cuando la cuenta queda aprobada y activa. Solo no cuentes con los puntos antes de eso: el premio es único, solo para nuevos clientes y llega en hasta 10 días. Usa el botón de la sección de reglas para iniciar la apertura con el código de esta guía.",
+      "imageKey": "bancointer",
+      "imageAlt": "Pantalla Indique e Ganhe de Inter con el código 2DGB2AU2, cero referidos y la tabla de puntos por referido",
+      "caption": "La pantalla Indique e Ganhe: código 2DGB2AU2 y los premios de quien refiere — 1.000 puntos por cuenta personal y 2.000 por cuenta PJ.",
+      "secondImage": {
+        "key": "bancointer-inicio",
+        "alt": "Pantalla inicial de la app de Inter con el saldo oculto y accesos de Pix, pagar y tarjetas",
+        "caption": "La pantalla inicial del Super App Inter, donde está la pestaña Indique e Ganhe; el saldo está oculto en la captura.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Banco Inter · sitio oficial",
+          "url": "https://www.inter.co/"
+        }
+      ],
+      "relatedIds": [
+        "referral-code-guide",
+        "blooppop",
+        "attapoll-convite"
+      ],
+      "imageWide": false,
+      "modifiedDate": "2026-12-07"
+    },
     {
       "id": "referral-code-guide",
       "app": "compare",
@@ -16770,6 +17090,166 @@ export const articles:Record<Locale,Article[]>={
       "imageWide": false,
       "modifiedDate": "2026-12-04"
     },
+{
+      "id": "banco-inter-invite-code",
+      "app": "bancointer",
+      "category": "rewards",
+      "slug": "codigo-convite-banco-inter",
+      "title": "Código de Convite Banco Inter: 2DGB2AU2",
+      "description": "Código de convite Banco Inter 2DGB2AU2: abra a conta e ganhe 200 pontos no Inter Loop. Veja onde digitar o código e as regras oficiais da campanha.",
+      "intro": "O código de convite do Banco Inter é 2DGB2AU2: quem abre a conta usando o código ganha 200 pontos no Inter Loop, segundo o regulamento da campanha Indique e Ganhe. O código, também chamado de código de indicação, é digitado durante a abertura da conta, no campo que aparece depois da criação da senha de acesso, e o prêmio só vale para quem ainda não é cliente. Neste guia, mostramos onde digitar o código, quantos pontos cada tipo de conta recebe e as regras oficiais da campanha; se quiser entender o conceito, veja também o nosso [guia sobre código de convite](/pt/o-que-e-codigo-de-convite-significado-e-exemplos/).",
+      "sections": [
+        {
+          "heading": "Como funciona o Indique e Ganhe do Inter",
+          "paragraphs": [
+            "O Indique e Ganhe é a campanha de indicação do Banco Inter: cada cliente tem um código próprio na aba Indique e Ganhe do Super App, e quem abre a conta informando esse código participa da campanha. Na captura deste guia, a tela mostra o código 2DGB2AU2 e o contador de indicações em zero.",
+            "A captura também mostra a tabela de premiação de quem indica: 1.000 pontos por conta pessoa física indicada e 2.000 pontos por conta PJ. Esses pontos são de quem convida; o prêmio de quem abre a conta com o código é outro, detalhado na próxima seção."
+          ],
+          "source": {
+            "title": "Banco Inter · site oficial",
+            "url": "https://www.inter.co/"
+          }
+        },
+        {
+          "heading": "Quantos pontos ganha quem abre a conta com o código",
+          "paragraphs": [
+            "Pelo regulamento da campanha, quem é indicado e conclui a abertura da conta recebe 200 pontos no Inter Loop se abrir uma conta pessoa física. A conta MEI indicada também rende 200 pontos a quem foi indicado, e a conta PJ indicada rende 500 pontos.",
+            "O prêmio de indicado é pago uma única vez por pessoa: depois de virar cliente, não dá para usar outro código de convite na mesma conta. Os pontos são creditados em até 10 dias após a conclusão da abertura, desde que a conta tenha sido aprovada e esteja ativa e apta para movimentação.",
+            "Quem já é cliente e indica amigos ganha pelo outro lado da tabela: 1.000 pontos por conta pessoa física ou MEI indicada e 2.000 pontos por conta PJ, com limite total de 40.000 pontos por CPF na campanha."
+          ]
+        },
+        {
+          "heading": "Onde digitar o código de indicação do Banco Inter",
+          "paragraphs": [
+            "O código é digitado durante a abertura da conta, e não depois dela aberta. Segundo o regulamento, o campo do código de indicação aparece durante a conclusão do processo de abertura, logo após a criação da senha de acesso.",
+            "Se o campo for pulado ou preenchido errado, a indicação não é considerada para a campanha. Confira o código 2DGB2AU2 caractere por caractere antes de concluir: 2, D, G, B, 2, A, U, 2."
+          ]
+        },
+        {
+          "heading": "Código de convite Banco Inter: regras da campanha",
+          "paragraphs": [
+            "A campanha está em vigor desde 1º de novembro de 2026, por prazo indeterminado. O regulamento permite ao Inter revogar a campanha a qualquer momento, com aviso prévio mínimo de 10 dias aos participantes, então as condições válidas são sempre as do regulamento atual no app.",
+            "Só pode ser indicado quem ainda não é correntista do Inter, e cada pessoa só pode ser indicada uma vez. Para o prêmio valer, o indicado precisa se cadastrar, abrir a conta com o código e ter a conta aprovada, sem ressalvas, dentro do período de vigência."
+          ],
+          "cta": {
+            "label": "Abrir a conta no Inter com o código 2DGB2AU2",
+            "url": "https://inter-co.onelink.me/Qyu7/ste2n6tb",
+            "sponsored": true
+          }
+        }
+      ],
+      "steps": [
+        "Comece a abertura da conta no app do Inter com seus dados reais.",
+        "Avance o cadastro até criar a sua senha de acesso.",
+        "No campo de código de indicação que aparece depois da senha, digite 2DGB2AU2.",
+        "Conclua a abertura e aguarde a análise e a aprovação da conta.",
+        "Com a conta aberta e ativa, acompanhe os 200 pontos no Inter Loop; o crédito ocorre em até 10 dias após a conclusão da abertura."
+      ],
+      "stepsSectionIndex": 2,
+      "tables": [
+        {
+          "heading": "Banco Inter Indique e Ganhe em resumo",
+          "columns": [
+            "Item",
+            "Detalhe"
+          ],
+          "rows": [
+            [
+              "Código de convite",
+              "2DGB2AU2"
+            ],
+            [
+              "Pontos para quem abre conta PF",
+              "200 pontos no Inter Loop"
+            ],
+            [
+              "Pontos para conta MEI indicada",
+              "200 pontos no Inter Loop"
+            ],
+            [
+              "Pontos para conta PJ indicada",
+              "500 pontos no Inter Loop"
+            ],
+            [
+              "Pontos para quem indica",
+              "1.000 por conta PF ou MEI; 2.000 por conta PJ; limite de 40.000 por CPF"
+            ],
+            [
+              "Onde digitar o código",
+              "Na abertura da conta, no campo após a criação da senha"
+            ],
+            [
+              "Prazo do crédito",
+              "Até 10 dias após a conclusão da abertura"
+            ],
+            [
+              "Vigência",
+              "Desde 1º de novembro de 2026, por prazo indeterminado"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "Quem abre a conta com o código ganha 200 pontos no Inter Loop",
+        "O código é digitado na própria abertura da conta, sem custo",
+        "A campanha vale desde 1º de novembro de 2026 e não tem data para acabar no regulamento atual"
+      ],
+      "cons": [
+        "Só vale para quem ainda não é cliente e abre a primeira conta",
+        "O prêmio de indicado é pago uma única vez por pessoa",
+        "Os pontos só caem depois que a conta é aprovada e fica ativa, em até 10 dias"
+      ],
+      "faq": [
+        {
+          "q": "Qual é o código de convite do Banco Inter?",
+          "a": "2DGB2AU2. Digite o código durante a abertura da conta, no campo que aparece depois da criação da senha de acesso, ou comece pelo botão da seção de regras deste guia."
+        },
+        {
+          "q": "Quantos pontos ganha quem abre a conta?",
+          "a": "200 pontos no Inter Loop para conta pessoa física. A conta MEI indicada também rende 200 pontos a quem foi indicado, e a conta PJ indicada rende 500 pontos, conforme o regulamento da campanha."
+        },
+        {
+          "q": "Quando os pontos caem?",
+          "a": "Em até 10 dias após a conclusão da abertura da conta, desde que a conta tenha sido aprovada e esteja ativa. O prêmio de indicado é pago uma única vez por pessoa."
+        },
+        {
+          "q": "Onde digito o código de indicação?",
+          "a": "Durante a abertura da conta, no campo de código de indicação exibido na parte final do processo, logo após a criação da senha de acesso. Não é possível adicionar o código depois a uma conta já aberta."
+        },
+        {
+          "q": "Quem já é cliente do Inter pode usar o código?",
+          "a": "Não. Só pode ser indicado quem ainda não é correntista e abre uma conta nova, e somente uma vez. Quem já é cliente participa indicando outras pessoas e ganha 1.000 pontos por conta pessoa física indicada, até o limite de 40.000 pontos por CPF."
+        },
+        {
+          "q": "O código de convite do Banco Inter expira?",
+          "a": "A campanha está em vigor desde 1º de novembro de 2026, por prazo indeterminado. O regulamento permite ao Inter revogá-la com aviso prévio mínimo de 10 dias, então confira as condições atuais no app antes de abrir a conta."
+        }
+      ],
+      "verdict": "Se você já ia abrir uma conta no Inter, digitar o código 2DGB2AU2 no campo que aparece depois da senha não custa nada e rende 200 pontos no Inter Loop quando a conta é aprovada e fica ativa. Só não conte com os pontos antes disso: o prêmio é único, vale só para novos clientes e cai em até 10 dias. Use o botão da seção de regras para começar a abertura com o código deste guia.",
+      "imageKey": "bancointer",
+      "imageAlt": "Tela Indique e Ganhe do Inter com o código 2DGB2AU2, 0 indicações e a tabela de pontos por indicação",
+      "caption": "A tela Indique e Ganhe: código 2DGB2AU2 e a premiação de quem indica — 1.000 pontos por conta PF e 2.000 por conta PJ.",
+      "secondImage": {
+        "key": "bancointer-inicio",
+        "alt": "Tela inicial do app do Inter com saldo oculto, atalhos de Pix, pagar e cartões",
+        "caption": "A tela inicial do Super App Inter, onde fica a aba Indique e Ganhe; o saldo está oculto na captura.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "Banco Inter · site oficial",
+          "url": "https://www.inter.co/"
+        }
+      ],
+      "relatedIds": [
+        "referral-code-guide",
+        "blooppop",
+        "attapoll-convite"
+      ],
+      "imageWide": false,
+      "modifiedDate": "2026-12-07"
+    },
     {
       "id": "referral-code-guide",
       "app": "compare",
@@ -24817,6 +25297,17 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
       }
     ]
   },
+"bancointer": {
+    "name": "Banco Inter",
+    "url": "https://www.inter.co/",
+    "os": "Android, iOS",
+    "sources": [
+      {
+        "title": "Banco Inter \u00b7 site oficial",
+        "url": "https://www.inter.co/"
+      }
+    ]
+  }
 };
 const defaultSourcesFor=(article:Article)=>article.id==='compare'?[...apps.opinion.sources.slice(0,1),...apps.microsoft.sources.slice(0,1),...apps.freecash.sources.slice(0,1),...apps.swagbucks.sources.slice(0,1)]:article.id==='opinion-vs-primeopinion-attapoll'?[...apps.opinion.sources,...apps.primeopinion.sources,...apps.attapoll.sources]:article.id==='short-drama-apps-compared'?[...apps.dramastack.sources.slice(0,2),...apps.cashdrama.sources.slice(0,1),...apps.dramagood.sources.slice(0,2),...apps.pinedrama.sources.slice(0,2),...apps.dramabox.sources.slice(0,2),...apps.tiktoklite.sources.slice(0,2),...apps.primeopinion.sources.slice(0,2),...apps.pawns.sources.slice(0,2),...apps.freecash.sources.slice(0,1),...apps.attapoll.sources.slice(0,2)]:article.id==='nordvpn-vs-surfshark'?[...apps.nordvpn.sources,...apps.surfshark.sources]:article.id==='swagbucks-vs-freecash'?[...apps.swagbucks.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='pawns-vs-freecash'?[...apps.pawns.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='primeopinion-vs-swagbucks'?[...apps.primeopinion.sources.slice(0,3),...apps.swagbucks.sources.slice(0,2)]:article.id==='pinedrama-vs-dramastack'?[...apps.pinedrama.sources,...apps.dramastack.sources.slice(0,2)]:article.id==='cashdrama-proofs'?[...apps.cashdrama.sources,...apps.dramastack.sources.slice(0,2)]:(article.id==='referral-code-guide'||article.app==='attapoll'||article.app==='tiktoklite'||article.app==='dramagood'||article.app==='cashfortunedrama')&&article.sources?.length?[]:apps[article.app].sources;
 

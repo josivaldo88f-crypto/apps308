@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-07",
   "programs": {
     "lens": {
       "status": "not-verified",
@@ -121,6 +121,14 @@
       "verifiedAt": "2026-12-04",
       "codeType": "referral-registration-link",
       "evidence": "Invite code xaw6mm and invite URL provided by the site owner; invite URL returned HTTP 200 on 2026-12-04; in-app Task screen shows Invite Friend (+R$22.5 in diamonds) and the diamond withdrawal screen lists 1,800 diamonds per invited friend. No new-account signup test was performed."
+    },
+    "bancointer": {
+      "status": "verified",
+      "code": "2DGB2AU2",
+      "referralUrl": "https://inter-co.onelink.me/Qyu7/ste2n6tb",
+      "verifiedAt": "2026-12-07",
+      "codeType": "referral-registration-link",
+      "evidence": "Invite code 2DGB2AU2 shown on the Indique e Ganhe screen captured from the site owner's Inter account on 2026-12-07; OneLink provided by the site owner. Campaign terms from the official Banco Inter regulation 'Indique e Ganhe – Conta Digital Pessoa Física', edition 4.0, updated 2026-10-21: a referred individual account earns 200 Inter Loop points, credited within up to 10 days after the account opening is completed. No new-account signup test was performed."
     }
   }
 }
