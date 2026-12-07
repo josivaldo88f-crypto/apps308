@@ -385,7 +385,8 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Where to enter the Banco Inter invite code",
           "paragraphs": [
             "The code is entered during the account opening, not after the account exists. According to the regulation, the invite code field appears during the final part of the opening process, right after you create your access password.",
-            "If the field is skipped or filled in incorrectly, the referral does not count for the campaign. Check the code 2DGB2AU2 character by character before finishing: 2, D, G, B, 2, A, U, 2."
+            "If the field is skipped or filled in incorrectly, the referral does not count for the campaign. Check the code 2DGB2AU2 character by character before finishing: 2, D, G, B, 2, A, U, 2.",
+            "Prefer to see it in practice? In the video [Banco Inter Invite Code: 2DGB2AU2 - Earn 200 Points](https://youtu.be/Ygva2EKLlts) we show the Indique e Ganhe screen in the app and where the code goes during account opening."
           ]
         },
         {
@@ -8825,7 +8826,8 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Dónde escribir el código de invitación de Banco Inter",
           "paragraphs": [
             "El código se escribe durante la apertura de la cuenta, no después de tenerla. Según el reglamento, el campo del código de invitación aparece durante la parte final del proceso de apertura, justo después de crear la contraseña de acceso.",
-            "Si el campo se salta o se completa mal, el referido no cuenta para la campaña. Revisa el código 2DGB2AU2 carácter por carácter antes de terminar: 2, D, G, B, 2, A, U, 2."
+            "Si el campo se salta o se completa mal, el referido no cuenta para la campaña. Revisa el código 2DGB2AU2 carácter por carácter antes de terminar: 2, D, G, B, 2, A, U, 2.",
+            "¿Prefieres verlo en la práctica? En el video [Código de Invitación Banco Inter: 2DGB2AU2 - Gana 200 Puntos](https://youtu.be/Ygva2EKLlts) mostramos la pantalla Indique e Ganhe en la app y dónde va el código en la apertura de la cuenta."
           ]
         },
         {
@@ -17122,7 +17124,8 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Onde digitar o código de indicação do Banco Inter",
           "paragraphs": [
             "O código é digitado durante a abertura da conta, e não depois dela aberta. Segundo o regulamento, o campo do código de indicação aparece durante a conclusão do processo de abertura, logo após a criação da senha de acesso.",
-            "Se o campo for pulado ou preenchido errado, a indicação não é considerada para a campanha. Confira o código 2DGB2AU2 caractere por caractere antes de concluir: 2, D, G, B, 2, A, U, 2."
+            "Se o campo for pulado ou preenchido errado, a indicação não é considerada para a campanha. Confira o código 2DGB2AU2 caractere por caractere antes de concluir: 2, D, G, B, 2, A, U, 2.",
+            "Prefere ver na prática? No vídeo [Código de Convite Banco Inter: 2DGB2AU2 - Ganhe 200 Pontos](https://youtu.be/Ygva2EKLlts) mostramos a tela do Indique e Ganhe no app e onde o código entra na abertura da conta."
           ]
         },
         {
