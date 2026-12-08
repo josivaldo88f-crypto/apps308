@@ -12,6 +12,202 @@ export interface Article { id:string;app:string;category:string;slug:string;titl
 export const articles:Record<Locale,Article[]>={
   "en": [
 {
+      "id": "tiktoklite-gire-ganhe",
+      "app": "tiktoklite",
+      "category": "rewards",
+      "slug": "tiktok-lite-spin-and-win-extra-spin-180",
+      "title": "Spin and Win: Get an Extra Spin Toward R$180 on TikTok Lite",
+      "description": "TikTok Lite Spin and Win: enter through the link, get an extra spin and build toward R$180 (~$32). The real round reached R$178.45. See the rules.",
+      "intro": "The TikTok Lite Spin and Win promotion is a prize wheel with an R$180 (~$32) goal: entering through the event link starts you with an extra spin, and every spin adds amounts to the bar toward the cashout. In the real round recorded for this guide, the wheel started at R$137.98, rose with a R$29.98 surprise prize and an R$4.50 extra spin, and ended at R$178.45, only R$1.55 short. If you already use TikTok Lite, see the [invite code guide](/en/tiktok-lite-invite-code/) to understand how this event differs from the regular invite.",
+      "modifiedDate": "2026-12-08",
+      "topCallout": {
+        "title": "Spin and Win: an extra spin when you enter through the link",
+        "text": "The R$180 goal splits into R$100 in instant rewards and R$80 in the Prize Combo, unlocked when friends complete the event tasks. The timer on the event screen is what counts.",
+        "links": [
+          {
+            "label": "Enter Spin and Win with an extra spin",
+            "url": "https://www.tiktok.com/d/4/ZS95XB76jMSw4-cpy7T/",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "What the TikTok Lite Spin and Win event is",
+          "paragraphs": [
+            "Spin and Win is the new TikTok Lite promotion built around a prize wheel: the screen shows the Spin and Win title, the event timer, your accumulated amount and the R$180 (~$32) goal to cash out.",
+            "The wheel has four spaces visible in the recording: R$5.99, R$18, R$119.98 and a mystery gift. Each spin lands on one space and the amount joins the bar; when your spins run out, the app offers ways to earn more, such as the More spins button and the Prize Combo.",
+            "It is a different promotion from the [Piggy Bank event](/en/tiktok-lite-piggy-bank-earn-107/), which collects R$107 on a task bar: here, the wheel moves the amount, spin by spin."
+          ]
+        },
+        {
+          "heading": "The real round: from R$137.98 to R$178.45",
+          "paragraphs": [
+            "The recorded round started with R$137.98 collected, R$42.02 left to reach R$180, and 2 spins remaining on the Spin button.",
+            "The first spin landed on the mystery gift and added R$29.98, taking the total to R$167.96. The second spin added R$5.99 and the bar reached R$173.95, with R$6.05 left.",
+            "With no spins left, sharing the event unlocked 1 more spin. That extra spin added R$4.50 and the round ended at R$178.45, only R$1.55 to cash out, as the second capture in this guide shows.",
+            "Prefer to see it in practice? In the video [TikTok Lite Spin and Win: I Reached R$178.45 on the Wheel](https://youtu.be/8VGqZufIrw0) we show the full round, spin by spin, down to the last R$1.55."
+          ]
+        },
+        {
+          "heading": "How to start with an extra spin",
+          "paragraphs": [
+            "Entering the event through the link starts you with one extra spin on the wheel, before your first tap on the Spin button. That extra spin can add the first amount to your bar without waiting for the daily tasks.",
+            "Open the link on your phone, check that the app is the official TikTok Lite and sign in to your account. On the Spin and Win screen, check the extra spin in the spins counter below the Spin button."
+          ],
+          "cta": {
+            "label": "Enter Spin and Win with an extra spin",
+            "url": "https://www.tiktok.com/d/4/ZS95XB76jMSw4-cpy7T/",
+            "sponsored": true
+          }
+        },
+        {
+          "heading": "How the R$180 splits: R$100 instant and R$80 in the Combo",
+          "paragraphs": [
+            "The event screen itself explains the split: of the R$180 (~$32) total, R$100 is instant rewards, added by the wheel spins, and R$80 forms the Prize Combo.",
+            "The Combo unlocks when the friends you invite complete the event tasks. In other words, the wheel alone does not deliver the full R$180: the Combo part depends on completed invites, as the Prize Combo button next to the Spin button indicates.",
+            "Treat the goal as a total to build, not as an instant payout. Always check the timer and the rules inside your own app, because amounts and deadlines change with each campaign."
+          ]
+        },
+        {
+          "heading": "Rules: who can take part in Spin and Win",
+          "paragraphs": [
+            "Under the TikTok Lite invite promotion rules, you may need to invite new users, or users who have not used TikTok Lite for 30 days. When inviting a new user, remind them to sign up through the invite link, QR code or invite code within 24 hours after downloading the app, and to be at least 18 years old to take part in the activity.",
+            "Apply the same logic to the Prize Combo: your friend needs to join through your link and complete the tasks the event asks for. If they already use TikTok Lite every day, or take longer than 24 hours to sign up, the task may not count toward your bar."
+          ],
+          "sources": [
+            {
+              "title": "TikTok Support: Referral Program",
+              "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+            },
+            {
+              "title": "TikTok Terms of Service",
+              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Spin and Win at a glance",
+          "columns": [
+            "Item",
+            "What the screen shows"
+          ],
+          "rows": [
+            [
+              "Event goal",
+              "R$180 (~$32) to cash out"
+            ],
+            [
+              "How the goal splits",
+              "R$100 in instant rewards + R$80 in the Prize Combo"
+            ],
+            [
+              "Link benefit",
+              "1 extra spin on the wheel"
+            ],
+            [
+              "Start of the real round",
+              "R$137.98, with R$42.02 left and 2 spins remaining"
+            ],
+            [
+              "Mystery prize",
+              "+R$29.98, total of R$167.96"
+            ],
+            [
+              "Second spin",
+              "+R$5.99, total of R$173.95"
+            ],
+            [
+              "Extra spin from sharing",
+              "+1 spin, which added R$4.50"
+            ],
+            [
+              "End of the real round",
+              "R$178.45, only R$1.55 left"
+            ],
+            [
+              "Who counts for the Combo",
+              "New friends, or friends inactive for 30 days, signing up within 24 hours and aged 18 or over"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Open the event link on your phone to reach the Spin and Win screen with the extra spin already included.",
+        "Check that the app is the official TikTok Lite by TikTok Pte. Ltd., and sign in to your account.",
+        "On the wheel screen, check your accumulated amount, how much is left to reach R$180 and how many spins you have.",
+        "Tap Spin and follow each amount added to the bar.",
+        "When your spins run out, share the event or use the More spins button to unlock new spins.",
+        "Invite new friends, or friends inactive on TikTok Lite for 30 days, to complete the tasks and unlock the R$80 Prize Combo."
+      ],
+      "stepsSectionIndex": 2,
+      "pros": [
+        "Goal and progress always visible: accumulated amount, amount left and spins remaining",
+        "Entering through the link starts you with an extra spin on the wheel",
+        "In the real round, the bar rose from R$137.98 to R$178.45 in three spins"
+      ],
+      "cons": [
+        "The R$180 does not come from the wheel alone: R$80 depends on your friends' Prize Combo",
+        "Near the goal, spin values drop: the extra spin added R$4.50 and R$1.55 was still left",
+        "Invites only count from new users, or users inactive for 30 days, signing up within 24 hours"
+      ],
+      "faq": [
+        {
+          "q": "What is TikTok Lite Spin and Win?",
+          "a": "It is the TikTok Lite promotion built around a prize wheel: each spin adds an amount to the bar toward the R$180 (~$32) cashout goal. The wheel has spaces of R$5.99, R$18, R$119.98 and a mystery gift, and the total splits into R$100 in instant rewards and R$80 in the Prize Combo."
+        },
+        {
+          "q": "How do I get an extra spin on TikTok Lite?",
+          "a": "Entering the event through the link starts you with an extra spin. Inside the event, sharing the promotion also unlocked 1 more spin in the recorded round, and the More spins button shows the other ways to earn spins."
+        },
+        {
+          "q": "Does the free TikTok Lite spin always land on the same amount?",
+          "a": "No. In the real round in this guide, the spins added R$29.98 on the mystery gift, R$5.99 on the second spin and R$4.50 on the extra spin. The amount depends on the space the wheel stops on, and values tend to get smaller near the goal."
+        },
+        {
+          "q": "Is the Spin and Win R$180 paid all at once?",
+          "a": "No. The event screen splits the total: R$100 is instant rewards, added by the spins, and R$80 is the Prize Combo, unlocked when invited friends complete the tasks. Without completing the Combo, the bar does not reach the full R$180."
+        },
+        {
+          "q": "Who can take part in the TikTok Lite promotion?",
+          "a": "The invite promotion rules ask for new friends, or friends who have not used TikTok Lite for 30 days, signing up through the link within 24 hours after downloading the app and aged at least 18. The conditions shown on your own app screen are the ones that apply to your account."
+        }
+      ],
+      "verdict": "Spin and Win is worth a try if you enter through the link to start with the extra spin and have new friends, or friends inactive for 30 days, to complete the Combo: the real round reached R$178.45 in three spins. Just do not count the R$180 as guaranteed: the round still ended R$1.55 short, and the R$80 Combo depends on your friends' tasks before the event deadline.",
+      "imageKey": "tiktoklite-gire-ganhe",
+      "imageAlt": "TikTok Lite Spin and Win wheel screen showing R$137.98 collected, with R$42.02 left to reach the R$180 goal and 2 spins remaining",
+      "caption": "Start of the round recorded on 8 December 2026: R$137.98 on the bar, only R$42.02 left to cash out and 2 spins remaining.",
+      "imageWide": false,
+      "secondImage": {
+        "key": "tiktoklite-gire-ganhe-final",
+        "alt": "TikTok Lite Spin and Win screen showing R$178.45, only R$1.55 left to reach the R$180 goal",
+        "caption": "End of the round: after the R$29.98 mystery prize, the R$5.99 spin and the R$4.50 extra spin, the bar reached R$178.45, only R$1.55 short.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "TikTok Support: Referral Program",
+          "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+        },
+        {
+          "title": "TikTok Lite on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=en"
+        },
+        {
+          "title": "TikTok Terms of Service",
+          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+        }
+      ],
+      "relatedIds": [
+        "tiktoklite-cofrinho",
+        "tiktoklite-convite",
+        "tiktoklite"
+      ]
+},
+{
       "id": "tiktoklite-cofrinho",
       "app": "tiktoklite",
       "category": "rewards",
@@ -8453,6 +8649,202 @@ export const articles:Record<Locale,Article[]>={
   ],
   "es": [
 {
+      "id": "tiktoklite-gire-ganhe",
+      "app": "tiktoklite",
+      "category": "rewards",
+      "slug": "gira-y-gana-tiktok-lite-giro-extra-180-reales",
+      "title": "Gira y Gana: giro extra y hasta R$180 en TikTok Lite",
+      "description": "Gira y Gana de TikTok Lite: entra con el enlace, gana un giro extra y suma hasta R$180 (~$32). La ronda real llegó a R$178,45. Mira las reglas.",
+      "intro": "La promoción de TikTok Lite Gira y Gana es una ruleta de premios con meta de R$180 (~$32): quien entra con el enlace del evento ya empieza con un giro extra, y cada giro suma valores a la barra hasta el retiro. En la ronda real grabada para esta guía, la ruleta empezó en R$137,98, subió con un premio sorpresa de R$29,98 y un giro extra de R$4,50, y terminó en R$178,45, con solo R$1,55 restantes. Si ya usas TikTok Lite, consulta la [guía del código de invitación](/es/codigo-invitacion-tiktok-lite/) para entender la diferencia entre la invitación común y este evento.",
+      "modifiedDate": "2026-12-08",
+      "topCallout": {
+        "title": "Gira y Gana: giro extra para quien entra con el enlace",
+        "text": "La meta de R$180 se divide en R$100 en recompensas al instante y R$80 en el Combo de Premios, liberado cuando los amigos completan las tareas. El temporizador del evento en la pantalla es el que vale.",
+        "links": [
+          {
+            "label": "Entrar en Gira y Gana con giro extra",
+            "url": "https://www.tiktok.com/d/4/ZS95XB76jMSw4-cpy7T/",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Qué es el Gira y Gana de TikTok Lite",
+          "paragraphs": [
+            "Gira y Gana es la nueva promoción de TikTok Lite en formato de ruleta: la pantalla muestra el título Gira y Gana, el temporizador del evento, el valor acumulado y la meta de R$180 (~$32) para retirar.",
+            "La ruleta tiene cuatro casillas visibles en la grabación: R$5,99, R$18, R$119,98 y un regalo de valor sorpresa. Cada giro se detiene en una casilla y el valor entra en la barra; cuando los giros se acaban, la aplicación ofrece caminos para conseguir más, como el botón Más giros y el Combo de Premios.",
+            "Es una promoción distinta del [evento Cofrinho](/es/cofrinho-tiktok-lite-ganar-107-reales/), que junta R$107 en una barra de tareas: aquí, quien mueve el valor es la ruleta, giro a giro."
+          ]
+        },
+        {
+          "heading": "La ronda real: de R$137,98 a R$178,45",
+          "paragraphs": [
+            "La ronda grabada empezó con R$137,98 acumulados, con R$42,02 restantes para los R$180, y con 2 giros restantes en el botón Girar.",
+            "El primer giro se detuvo en el regalo sorpresa y sumó R$29,98, llevando el total a R$167,96. El segundo giro sumó R$5,99 y la barra llegó a R$173,95, con R$6,05 restantes.",
+            "Sin giros, compartir el evento liberó 1 giro más. Ese giro extra sumó R$4,50 y la ronda terminó en R$178,45, solo R$1,55 para retirar, como muestra la segunda captura de esta guía.",
+            "¿Prefieres verlo en la práctica? En el video [Gira y Gana TikTok Lite: llegué a R$178,45 en la ruleta](https://youtu.be/8VGqZufIrw0) mostramos la ronda completa, giro a giro, hasta que faltó solo R$1,55."
+          ]
+        },
+        {
+          "heading": "Cómo empezar con un giro extra",
+          "paragraphs": [
+            "Quien entra en el evento con el enlace ya empieza con un giro más en la ruleta, antes del primer toque en el botón Girar. Ese giro extra puede sumar el primer valor a la barra sin esperar las tareas del día.",
+            "Abre el enlace en el móvil, confirma que la aplicación es el TikTok Lite oficial y entra en tu cuenta. En la pantalla de Gira y Gana, comprueba el giro disponible en el contador de giros restantes, debajo del botón Girar."
+          ],
+          "cta": {
+            "label": "Entrar en Gira y Gana con giro extra",
+            "url": "https://www.tiktok.com/d/4/ZS95XB76jMSw4-cpy7T/",
+            "sponsored": true
+          }
+        },
+        {
+          "heading": "Cómo se dividen los R$180: R$100 al instante y R$80 en el Combo",
+          "paragraphs": [
+            "La propia pantalla del evento explica la división: del total de R$180 (~$32), R$100 son recompensas al instante, sumadas por los giros de la ruleta, y R$80 forman el Combo de Premios.",
+            "El Combo se libera cuando los amigos que invites completen las tareas del evento. Es decir, la ruleta sola no entrega los R$180 enteros: la parte del Combo depende de invitaciones completadas, como indica el botón Combo de Premios junto al botón Girar.",
+            "Trata la meta como un total por construir, no como un pago inmediato. Comprueba siempre el temporizador y las reglas dentro de tu aplicación, porque los valores y plazos cambian en cada campaña."
+          ]
+        },
+        {
+          "heading": "Reglas: quién puede participar en Gira y Gana",
+          "paragraphs": [
+            "En las reglas de las promociones de invitación de TikTok Lite, puede ser necesario invitar a usuarios nuevos, o a usuarios que no usan TikTok Lite desde hace 30 días. Al invitar a un usuario nuevo, recuérdale que debe registrarse con el enlace de invitación, el código QR o el código de invitación en hasta 24 horas después de descargar la aplicación, y tener al menos 18 años para participar en la actividad.",
+            "Aplica la misma lógica al Combo de Premios: el amigo debe entrar con tu enlace y completar las tareas que pida el evento. Si ya usa TikTok Lite todos los días, o tarda más de 24 horas en registrarse, la tarea puede no contar para tu barra."
+          ],
+          "sources": [
+            {
+              "title": "TikTok Support: Referral Program",
+              "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+            },
+            {
+              "title": "TikTok Terms of Service",
+              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Gira y Gana en resumen",
+          "columns": [
+            "Ítem",
+            "Lo que muestra la pantalla"
+          ],
+          "rows": [
+            [
+              "Meta del evento",
+              "R$180 (~$32) para retirar"
+            ],
+            [
+              "Cómo se divide la meta",
+              "R$100 en recompensas al instante + R$80 en el Combo de Premios"
+            ],
+            [
+              "Beneficio de entrar con el enlace",
+              "1 giro extra en la ruleta"
+            ],
+            [
+              "Inicio de la ronda real",
+              "R$137,98, con R$42,02 restantes y 2 giros"
+            ],
+            [
+              "Premio sorpresa",
+              "+R$29,98, total de R$167,96"
+            ],
+            [
+              "Segundo giro",
+              "+R$5,99, total de R$173,95"
+            ],
+            [
+              "Giro extra al compartir",
+              "+1 giro, que sumó R$4,50"
+            ],
+            [
+              "Fin de la ronda real",
+              "R$178,45, con solo R$1,55 restantes"
+            ],
+            [
+              "Quién cuenta para el Combo",
+              "Amigos nuevos o inactivos desde hace 30 días, registro en hasta 24 horas y 18 años o más"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Abre el enlace del evento en el móvil para llegar a la pantalla de Gira y Gana ya con el giro extra.",
+        "Comprueba que la aplicación es el TikTok Lite oficial, de TikTok Pte. Ltd., y entra en tu cuenta.",
+        "En la pantalla de la ruleta, mira el valor acumulado, cuánto falta para los R$180 y cuántos giros tienes.",
+        "Toca Girar y sigue cada valor sumado a la barra.",
+        "Cuando los giros se acaben, comparte el evento o usa el botón Más giros para liberar nuevos giros.",
+        "Invita a amigos nuevos, o inactivos en TikTok Lite desde hace 30 días, para que completen las tareas y liberen el Combo de Premios de R$80."
+      ],
+      "stepsSectionIndex": 2,
+      "pros": [
+        "Meta y progreso siempre visibles: valor acumulado, cuánto falta y giros restantes",
+        "Quien entra con el enlace ya empieza con un giro extra en la ruleta",
+        "En la ronda real, la barra subió de R$137,98 a R$178,45 en tres giros"
+      ],
+      "cons": [
+        "Los R$180 no vienen solo de la ruleta: R$80 dependen del Combo de Premios de los amigos",
+        "Cerca de la meta, los valores por giro bajan: el giro extra sumó R$4,50 y aún faltó R$1,55",
+        "Las invitaciones solo cuentan de usuarios nuevos o inactivos desde hace 30 días, con registro en hasta 24 horas"
+      ],
+      "faq": [
+        {
+          "q": "¿Qué es el Gira y Gana de TikTok Lite?",
+          "a": "Es la promoción de TikTok Lite en formato de ruleta: cada giro suma un valor a la barra hasta la meta de R$180 (~$32) para retirar. La ruleta tiene casillas de R$5,99, R$18, R$119,98 y un regalo sorpresa, y el total se divide en R$100 en recompensas al instante y R$80 en el Combo de Premios."
+        },
+        {
+          "q": "¿Cómo ganar un giro extra en TikTok Lite?",
+          "a": "Entrando en el evento con el enlace, ya empiezas con un giro extra. Dentro del evento, compartir la promoción también liberó 1 giro más en la ronda grabada, y el botón Más giros muestra los otros caminos para conseguir nuevos giros."
+        },
+        {
+          "q": "¿El giro gratis de TikTok Lite cae siempre en el mismo valor?",
+          "a": "No. En la ronda real de esta guía, los giros sumaron R$29,98 en el regalo sorpresa, R$5,99 en el segundo giro y R$4,50 en el giro extra. El valor depende de la casilla en la que se detenga la ruleta, y cerca de la meta los valores tienden a ser menores."
+        },
+        {
+          "q": "¿Los R$180 de Gira y Gana se pagan de una vez?",
+          "a": "No. La pantalla del evento divide el total: R$100 son recompensas al instante, sumadas por los giros, y R$80 son el Combo de Premios, liberado cuando los amigos invitados completan las tareas. Sin completar el Combo, la barra no cierra los R$180."
+        },
+        {
+          "q": "¿Quién puede participar en la promoción de TikTok Lite?",
+          "a": "Las reglas de las promociones de invitación piden amigos nuevos, o que no usan TikTok Lite desde hace 30 días, con registro con el enlace en hasta 24 horas después de descargar la aplicación y al menos 18 años. Las condiciones mostradas en la pantalla de tu aplicación son las que valen para tu cuenta."
+        }
+      ],
+      "verdict": "Gira y Gana vale el intento si entras con el enlace para salir ya con el giro extra y tienes amigos nuevos, o inactivos desde hace 30 días, para completar el Combo: la ronda real llegó a R$178,45 en tres giros. Solo no cuentes los R$180 como garantizados: al final de la ronda aún faltaron R$1,55, y los R$80 del Combo dependen de las tareas de los amigos dentro del plazo del evento.",
+      "imageKey": "tiktoklite-gire-ganhe",
+      "imageAlt": "Pantalla de Gira y Gana de TikTok Lite con R$137,98 acumulados, con R$42,02 restantes para la meta de R$180 y 2 giros restantes",
+      "caption": "Inicio de la ronda grabada el 8 de diciembre de 2026: R$137,98 en la barra, solo R$42,02 para retirar y 2 giros restantes.",
+      "imageWide": false,
+      "secondImage": {
+        "key": "tiktoklite-gire-ganhe-final",
+        "alt": "Pantalla de Gira y Gana de TikTok Lite con R$178,45, con solo R$1,55 restantes para la meta de R$180",
+        "caption": "Fin de la ronda: después del premio sorpresa de R$29,98, del giro de R$5,99 y del giro extra de R$4,50, la barra llegó a R$178,45, con solo R$1,55 restantes.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "TikTok Support: Referral Program",
+          "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+        },
+        {
+          "title": "TikTok Lite on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=en"
+        },
+        {
+          "title": "TikTok Terms of Service",
+          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+        }
+      ],
+      "relatedIds": [
+        "tiktoklite-cofrinho",
+        "tiktoklite-convite",
+        "tiktoklite"
+      ]
+},
+{
       "id": "tiktoklite-cofrinho",
       "app": "tiktoklite",
       "category": "rewards",
@@ -16750,6 +17142,202 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "pt": [
+{
+      "id": "tiktoklite-gire-ganhe",
+      "app": "tiktoklite",
+      "category": "rewards",
+      "slug": "gire-e-ganhe-tiktok-lite-giro-extra-180-reais",
+      "title": "Gire e Ganhe: ganhe giro extra e chegue a R$ 180 no TikTok Lite",
+      "description": "Gire e Ganhe do TikTok Lite: entre pelo link, ganhe um giro extra e some até R$ 180. Na rodada real, a roleta chegou a R$ 178,45. Veja as regras.",
+      "intro": "A promoção do TikTok Lite Gire e Ganhe é uma roleta de prêmios com meta de R$ 180: quem entra pelo link do evento já começa com um giro extra, e cada giro soma valores à barra até o saque. Na rodada real gravada para este guia, a roleta começou em R$ 137,98, subiu com um prêmio surpresa de R$ 29,98 e um giro extra de R$ 4,50, e terminou em R$ 178,45, faltando só R$ 1,55. Se você quer entender a diferença para o convite comum, veja o [guia do código de convite](/pt/codigo-convite-tiktok-lite/).",
+      "modifiedDate": "2026-12-08",
+      "topCallout": {
+        "title": "Gire e Ganhe: giro extra para quem entra pelo link",
+        "text": "A meta de R$ 180 se divide em R$ 100 em recompensas na hora e R$ 80 no Combo de Prêmios, liberado quando os amigos completam as tarefas. O cronômetro do evento na tela é o que vale.",
+        "links": [
+          {
+            "label": "Entrar no Gire e Ganhe com giro extra",
+            "url": "https://www.tiktok.com/d/4/ZS95XB76jMSw4-cpy7T/",
+            "sponsored": true
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "O que é o Gire e Ganhe do TikTok Lite",
+          "paragraphs": [
+            "O Gire e Ganhe é a nova promoção do TikTok Lite em formato de roleta: a tela mostra o título Gire e Ganhe, o cronômetro do evento, o valor acumulado e a meta de R$ 180 para fazer o saque.",
+            "A roleta tem quatro casas visíveis na gravação: R$ 5,99, R$ 18, R$ 119,98 e um presente de valor surpresa. Cada giro para em uma casa e o valor entra na barra; quando os giros acabam, o aplicativo oferece caminhos para conseguir mais, como o botão Mais giros e o Combo de Prêmios.",
+            "É uma promoção diferente do [evento Cofrinho](/pt/cofrinho-tiktok-lite-ganhar-107-reais/), que junta R$ 107 numa barra de tarefas: aqui, quem faz o valor andar é a roleta, giro a giro."
+          ]
+        },
+        {
+          "heading": "A rodada real: de R$ 137,98 a R$ 178,45",
+          "paragraphs": [
+            "A rodada gravada começou com R$ 137,98 acumulados, faltando R$ 42,02 para os R$ 180, e com 2 giros restantes no botão Girar.",
+            "O primeiro giro parou no presente surpresa e somou R$ 29,98, levando o total a R$ 167,96. O segundo giro somou R$ 5,99 e a barra foi para R$ 173,95, faltando R$ 6,05.",
+            "Com os giros zerados, compartilhar o evento liberou mais 1 giro. Esse giro extra somou R$ 4,50 e a rodada terminou em R$ 178,45, só mais R$ 1,55 para sacar, como mostra a segunda captura deste guia.",
+            "Prefere ver na prática? No vídeo [Gire e Ganhe TikTok Lite: cheguei a R$ 178,45 na roleta](https://youtu.be/8VGqZufIrw0) mostramos a rodada completa, giro a giro, até faltar só R$ 1,55."
+          ]
+        },
+        {
+          "heading": "Como começar com um giro extra",
+          "paragraphs": [
+            "Quem entra no evento pelo link já começa com um giro a mais na roleta, antes mesmo do primeiro toque no botão Girar. É esse giro extra que pode somar o primeiro valor à barra sem esperar as tarefas do dia.",
+            "Abra o link no celular, confirme que o aplicativo é o TikTok Lite oficial e entre na sua conta. Na tela do Gire e Ganhe, confira o giro disponível no contador de giros restantes, logo abaixo do botão Girar."
+          ],
+          "cta": {
+            "label": "Entrar no Gire e Ganhe com giro extra",
+            "url": "https://www.tiktok.com/d/4/ZS95XB76jMSw4-cpy7T/",
+            "sponsored": true
+          }
+        },
+        {
+          "heading": "Como os R$ 180 se dividem: R$ 100 na hora e R$ 80 no Combo",
+          "paragraphs": [
+            "A própria tela do evento explica a divisão: do total de R$ 180, R$ 100 são recompensas na hora, somadas pelos giros da roleta, e R$ 80 formam o Combo de Prêmios.",
+            "O Combo é liberado quando os amigos que você convidar completarem as tarefas do evento. Ou seja, a roleta sozinha não entrega os R$ 180 inteiros: a parte do Combo depende de convites concluídos, como indica o botão Combo de Prêmios ao lado do botão Girar.",
+            "Trate a meta como um total a construir, não como pagamento imediato. Confira sempre o cronômetro e as regras dentro do seu aplicativo, porque valores e prazos mudam a cada campanha."
+          ]
+        },
+        {
+          "heading": "Regras: quem pode participar do Gire e Ganhe",
+          "paragraphs": [
+            "Nas regras das promoções de convite do TikTok Lite, pode ser necessário convidar usuários novos, ou usuários que não usam o TikTok Lite há 30 dias. Ao convidar um usuário novo, lembre que ele precisa se cadastrar pelo link do convite, pelo código QR ou pelo código de convite em até 24 horas após baixar o aplicativo, e ter pelo menos 18 anos para participar da atividade.",
+            "Aplique a mesma lógica ao Combo de Prêmios: o amigo precisa entrar pelo seu link e completar as tarefas que o evento pedir. Se ele já usa o TikTok Lite todos os dias, ou demorar mais de 24 horas para se cadastrar, a tarefa pode não contar para a sua barra."
+          ],
+          "sources": [
+            {
+              "title": "TikTok Support: Referral Program",
+              "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+            },
+            {
+              "title": "TikTok Terms of Service",
+              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Gire e Ganhe em resumo",
+          "columns": [
+            "Item",
+            "O que a tela mostra"
+          ],
+          "rows": [
+            [
+              "Meta do evento",
+              "R$ 180 (~$32) para fazer o saque"
+            ],
+            [
+              "Como a meta se divide",
+              "R$ 100 em recompensas na hora + R$ 80 no Combo de Prêmios"
+            ],
+            [
+              "Benefício de entrar pelo link",
+              "1 giro extra na roleta"
+            ],
+            [
+              "Início da rodada real",
+              "R$ 137,98, faltando R$ 42,02, com 2 giros restantes"
+            ],
+            [
+              "Prêmio surpresa",
+              "+R$ 29,98, total de R$ 167,96"
+            ],
+            [
+              "Segundo giro",
+              "+R$ 5,99, total de R$ 173,95"
+            ],
+            [
+              "Giro extra ao compartilhar",
+              "+1 giro, que somou R$ 4,50"
+            ],
+            [
+              "Fim da rodada real",
+              "R$ 178,45, faltando só R$ 1,55"
+            ],
+            [
+              "Quem conta para o Combo",
+              "Amigos novos ou inativos há 30 dias, cadastro em até 24 horas e 18 anos ou mais"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Abra o link do evento no celular para chegar à tela do Gire e Ganhe já com o giro extra.",
+        "Confira que o aplicativo é o TikTok Lite oficial, da TikTok Pte. Ltd., e entre na sua conta.",
+        "Na tela da roleta, veja o valor acumulado, quanto falta para os R$ 180 e quantos giros você tem.",
+        "Toque em Girar e acompanhe cada valor somado à barra.",
+        "Quando os giros acabarem, compartilhe o evento ou use o botão Mais giros para liberar novos giros.",
+        "Convide amigos novos, ou inativos no TikTok Lite há 30 dias, para completarem as tarefas e liberarem o Combo de Prêmios de R$ 80."
+      ],
+      "stepsSectionIndex": 2,
+      "pros": [
+        "Meta e progresso sempre visíveis: valor acumulado, quanto falta e giros restantes",
+        "Quem entra pelo link já começa com um giro extra na roleta",
+        "Na rodada real, a barra subiu de R$ 137,98 a R$ 178,45 em três giros"
+      ],
+      "cons": [
+        "Os R$ 180 não vêm só da roleta: R$ 80 dependem do Combo de Prêmios dos amigos",
+        "Perto da meta, os valores por giro caem: o giro extra somou R$ 4,50 e ainda faltou R$ 1,55",
+        "Convites só contam de usuários novos ou inativos há 30 dias, com cadastro em até 24 horas"
+      ],
+      "faq": [
+        {
+          "q": "O que é o Gire e Ganhe do TikTok Lite?",
+          "a": "É a promoção do TikTok Lite em formato de roleta: cada giro soma um valor à barra até a meta de R$ 180 para saque. A roleta tem casas de R$ 5,99, R$ 18, R$ 119,98 e um presente surpresa, e o total se divide em R$ 100 em recompensas na hora e R$ 80 no Combo de Prêmios."
+        },
+        {
+          "q": "Como ganhar um giro extra no TikTok Lite?",
+          "a": "Entrando no evento pelo link, você já começa com um giro extra. Dentro do evento, compartilhar a promoção também liberou mais 1 giro na rodada gravada, e o botão Mais giros mostra os outros caminhos para conseguir novos giros."
+        },
+        {
+          "q": "O giro grátis do TikTok Lite cai sempre no mesmo valor?",
+          "a": "Não. Na rodada real deste guia, os giros somaram R$ 29,98 no presente surpresa, R$ 5,99 no segundo giro e R$ 4,50 no giro extra. O valor depende da casa em que a roleta para, e perto da meta os valores tendem a ser menores."
+        },
+        {
+          "q": "Os R$ 180 do Gire e Ganhe são pagos de uma vez?",
+          "a": "Não. A tela do evento divide o total: R$ 100 são recompensas na hora, somadas pelos giros, e R$ 80 são o Combo de Prêmios, liberado quando os amigos convidados completam as tarefas. Sem completar o Combo, a barra não fecha os R$ 180."
+        },
+        {
+          "q": "Quem pode participar da promoção do TikTok Lite?",
+          "a": "As regras das promoções de convite pedem amigos novos, ou que não usam o TikTok Lite há 30 dias, com cadastro pelo link em até 24 horas após baixar o aplicativo e pelo menos 18 anos. As condições exibidas na tela do seu aplicativo são as que valem para a sua conta."
+        }
+      ],
+      "verdict": "O Gire e Ganhe vale a tentativa se você entrar pelo link para já sair com o giro extra e tiver amigos novos, ou inativos há 30 dias, para completar o Combo: a rodada real chegou a R$ 178,45 em três giros. Só não conte os R$ 180 como garantidos: no fim da rodada ainda faltaram R$ 1,55, e os R$ 80 do Combo dependem das tarefas dos amigos dentro do prazo do evento.",
+      "imageKey": "tiktoklite-gire-ganhe",
+      "imageAlt": "Tela do Gire e Ganhe do TikTok Lite com R$ 137,98 acumulados, faltando R$ 42,02 para a meta de R$ 180, e 2 giros restantes",
+      "caption": "Início da rodada gravada em 8 de dezembro de 2026: R$ 137,98 na barra, só mais R$ 42,02 para sacar e 2 giros restantes.",
+      "imageWide": false,
+      "secondImage": {
+        "key": "tiktoklite-gire-ganhe-final",
+        "alt": "Tela do Gire e Ganhe do TikTok Lite com R$ 178,45, faltando só R$ 1,55 para a meta de R$ 180",
+        "caption": "Fim da rodada: depois do prêmio surpresa de R$ 29,98, do giro de R$ 5,99 e do giro extra de R$ 4,50, a barra chegou a R$ 178,45, faltando só R$ 1,55.",
+        "wide": false
+      },
+      "sources": [
+        {
+          "title": "TikTok Support: Referral Program",
+          "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
+        },
+        {
+          "title": "TikTok Lite on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=en"
+        },
+        {
+          "title": "TikTok Terms of Service",
+          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
+        }
+      ],
+      "relatedIds": [
+        "tiktoklite-cofrinho",
+        "tiktoklite-convite",
+        "tiktoklite"
+      ]
+},
 {
       "id": "tiktoklite-cofrinho",
       "app": "tiktoklite",
