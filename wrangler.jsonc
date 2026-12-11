@@ -1,0 +1,12 @@
+{
+  // Config do Worker "apps308" — site estático Astro (output: 'static').
+  // O conteúdo do site é publicado como Assets estáticos a partir de dist/.
+  // Rotas (www.apps308.com/*) ficam no painel do Cloudflare e são preservadas nos deploys.
+  "name": "apps308",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

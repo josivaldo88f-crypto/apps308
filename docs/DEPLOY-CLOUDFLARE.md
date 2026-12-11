@@ -1,5 +1,7 @@
 # Deploy do apps308 no Cloudflare Pages
 
+Atualização 11/12/2026: o projeto passou a publicar via Workers Builds (build + `npx wrangler deploy`) como Worker "apps308" com Assets estáticos. A configuração está na raiz em `wrangler.jsonc` (`assets.directory: ./dist`, `html_handling: auto-trailing-slash`, `not_found_handling: 404-page`) — ela evita a auto-configuração do wrangler (que rodava `astro add cloudflare` sem interação e quebrava o build estático com @astrojs/cloudflare@15). Rotas www.apps308.com/* permanecem no painel e são preservadas nos deploys.
+
 O projeto é Astro SSG. Não requer banco de dados, funções, adaptador SSR ou segredos de produção.
 
 ## Integração pelo GitHub
