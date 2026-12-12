@@ -12,6 +12,215 @@ export interface Article { id:string;app:string;category:string;slug:string;titl
 export const articles:Record<Locale,Article[]>={
   "en": [
 {
+      "id": "melolo",
+      "app": "melolo",
+      "category": "rewards",
+      "slug": "does-melolo-pay-real-money",
+      "title": "Does Melolo Pay Real Money? (2026 Cashout Test)",
+      "description": "Melolo pays small amounts via Pix in Brazil: 33,000 coins = R$1 (~$0.18), and cashing out R$2.50 (~$0.44) needs 7 straight days of login. See our proof.",
+      "intro": "Yes, Melolo pays real money, but only small amounts: on the Brazilian account used for this guide, the reward history shows a completed R$0.50 (~$0.09) cash withdrawal on November 22, 2026, and the cashout screen converts 33,000 coins into R$1 (~$0.18). The same account now holds R$4.26 (~$0.75), but the cashout button only unlocks the R$2.50 (~$0.44) and R$25 (~$4.40) levels after 7 consecutive days of login, paid through Pix, Brazil's instant payment system. Melolo is ByteDance's short drama app, and its rewards and payout methods vary by country, so check the Rewards tab on your own account before counting on cash. To compare it with similar apps, see our [short drama apps comparison](/en/short-drama-apps-that-claim-to-pay-real-money-compared/).",
+      "topCallout": {
+        "title": "Quick take: Melolo pays, but only cents a day",
+        "text": "On this account, the visible tasks add up to about R$0.25 (~$0.04) a day. To compare it with other apps that pay small amounts:",
+        "links": [
+          {
+            "label": "TikTok Lite rewards and cashout",
+            "url": "/en/tiktok-lite-rewards-cashout/"
+          },
+          {
+            "label": "Does PineDrama pay real money?",
+            "url": "/en/pinedrama-rewards-does-it-pay-cash-withdrawal/"
+          },
+          {
+            "label": "Short drama apps compared",
+            "url": "/en/short-drama-apps-that-claim-to-pay-real-money-compared/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Does Melolo pay? What the reward history shows",
+          "paragraphs": [
+            "The test account's reward history (Histórico de recompensas), on the cash tab, lists two entries: a completed cash withdrawal (Saque em dinheiro concluído) of R$0.50 (~$0.09) on November 22, 2026, and an automatic coin exchange (Troca automática de moedas) of +R$0.0416 (less than $0.01) on December 10, 2026. The app notes that it only lists the last 30 days, so older entries do not appear.",
+            "That R$0.50 withdrawal shows the program pays, but it is not the amount you will see: the account's current cashout screen offers R$2.50 (~$0.44) and R$25.00 (~$4.40), and both require logging in for 7 days in a row. In short, Melolo pays cents, and the next cashout depends on keeping the login streak.",
+            "The screenshots are from December 11, 2026, on a Brazilian account with the app in Portuguese. Amounts, cashout levels and even Pix availability can change by account, country and app version, so open your own Rewards tab before counting on any money."
+          ]
+        },
+        {
+          "heading": "How much Melolo coins are worth and how to earn them",
+          "paragraphs": [
+            "The cashout screen shows an estimated balance (Saldo estimado) of R$4.26 = 140,580 coins, which works out to exactly 33,000 coins per R$1 (~$0.18), or about R$0.03 per 1,000 coins. The exchange is automatic: the history logs +R$0.0416 from coins on December 10, 2026, roughly 1,370 coins at that rate.",
+            "The ways to earn are in the Rewards tab (Recompensa). The 30-day daily check-in in the screenshot pays 264 coins on day 1, 1,056 on day 2 (the day of the screenshot), 396 on days 3 and 4 and 528 on day 5, and says there are 5 days left until the day 7 grand prize (D7), whose value is not shown.",
+            "The drama watching challenge (Desafio de assistir a dramas) adds up to 6,054 coins across three goals: watch for 1 minute (1,402), watch 29 episodes (1,798) and finish 1 season (2,854). Below it, the daily viewing bonus (Bônus diário de visualização) stood at 0 of 1,218 coins, with a Claim (Resgatar) button next to it.",
+            "Adding the day's check-in, the challenge and the daily bonus, the visible tasks reach 8,328 coins, about R$0.25 (~$0.04). At that pace, going from R$4.26 to the R$25 level would take more than 80 days, and the goals change from day to day. The rate is close to [PineDrama](/en/pinedrama-rewards-does-it-pay-cash-withdrawal/), where 30,000 points are worth R$1 in Brazil."
+          ],
+          "image": {
+            "key": "melolo-recompensas",
+            "alt": "Melolo Rewards tab in Portuguese with 1,762 coins, a R$4.26 balance, a 30-day daily check-in, a 6,054-coin drama challenge and a 0 of 1,218 daily bonus",
+            "caption": "The Rewards tab: 1,762 coins, a R$4.26 (~$0.75) balance, a 30-day check-in and a 6,054-coin drama challenge.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "How to cash out on Melolo: R$2.50 and R$25 levels",
+          "paragraphs": [
+            "On the cashout screen (Selecione o nível de saque), the app showed two levels, R$2.50 (~$0.44) and R$25.00 (~$4.40), with the same condition: log in for 7 consecutive days (Faça login por 7 dias consecutivos), followed by the number 2. That number matches the account's check-in, which was on its second day in a row.",
+            "That is why the Get my rewards button (Obter minhas recompensas) was greyed out, even with R$4.26 in the balance, above the R$2.50 level. By the on-screen rule, cashout only unlocks on the seventh straight day of login, and since the rule says consecutive days, missing a day may reset the count.",
+            "Below the button, the Withdraw line with the Pix logo shows the payout method, and the footer asks you to read the program's Terms and Conditions before taking part. Read those terms inside the app: the general terms of service published on melolo.org do not mention coins or cashouts."
+          ],
+          "image": {
+            "key": "melolo-saque",
+            "alt": "Melolo cashout screen in Portuguese with an estimated balance of R$4.26 equal to 140,580 coins, R$2.50 and R$25.00 levels that require 7 consecutive days of login, and a greyed-out Get my rewards button",
+            "caption": "The cashout screen: R$4.26 = 140,580 coins, R$2.50 and R$25.00 levels, and the button still greyed out.",
+            "wide": false
+          },
+          "source": {
+            "title": "Melolo: Terms of Service (melolo.org)",
+            "url": "https://www.melolo.org/page/service-terms"
+          }
+        },
+        {
+          "heading": "Melolo suspicious account or Pix unavailable",
+          "paragraphs": [
+            "Not every account can cash out. In recent Google Play reviews from December 2026, one user says they have not been able to check in for months because their account was flagged as suspicious, and that support only sends automated replies. Another review says that after an update, Pix showed as unavailable for withdrawals and the bank option started asking for RFC or CURP, which are Mexican ID numbers.",
+            "Melolo does not publish the program's anti-fraud rules, so there is no way to know exactly what flags an account. Avoid what usually gets accounts blocked in reward apps, such as several accounts on one device, emulators and VPNs, and keep the app updated.",
+            "If your account is blocked or Pix disappears, save screenshots of your balance, the cashout screen and the history, and contact support. Melolo's Google Play page lists a developer contact email, but the reviews suggest replies can take a long time."
+          ],
+          "source": {
+            "title": "Melolo – Curtas & Reels · POLIGON · Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.worldance.drama"
+          }
+        },
+        {
+          "heading": "Is Melolo legit? Who is behind the app",
+          "paragraphs": [
+            "Melolo is ByteDance's first short drama app outside China. It launched in mid-November 2024, first in markets such as Indonesia and the Philippines, as a free app with original and partner short series.",
+            "On Google Play in Brazil, the app is listed as Melolo – Curtas & Reels and offered by POLIGON PTE. LTD., based in Singapore. On December 11, 2026, the page showed a 4.8 rating from 3.75 million reviews, more than 100 million downloads, #3 among top free entertainment apps, and in-app purchases from R$5.80 to R$157.99 (~$1 to ~$28) per item.",
+            "The store description talks about free short dramas dubbed in Portuguese and surprises while you watch, but it does not promise money. Treat the coins as a bonus for people who already watch the series, not as income."
+          ],
+          "source": {
+            "title": "TechNode: ByteDance to expand its micro drama business with launch of Melolo app",
+            "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
+          }
+        }
+      ],
+      "steps": [
+        "Open Melolo and tap Rewards (Recompensa) in the middle of the bottom bar.",
+        "Do the check-in and the day's tasks; coins turn into cash automatically.",
+        "Open the app 7 days in a row, without skipping one, to meet the login rule on the cashout screen.",
+        "In the balance area, tap Manage Pix (Gerenciar Pix) and check your payout details.",
+        "On the cashout screen, pick R$2.50 or R$25.00 and tap Get my rewards (Obter minhas recompensas).",
+        "Check the request in the reward history, on the cash tab."
+      ],
+      "stepsSectionIndex": 2,
+      "tables": [
+        {
+          "heading": "Melolo at a glance",
+          "columns": [
+            "Item",
+            "What the screens show"
+          ],
+          "rows": [
+            [
+              "Coin value",
+              "33,000 coins = R$1 (~$0.18); R$4.26 = 140,580 coins"
+            ],
+            [
+              "Test account balance",
+              "R$4.26 (~$0.75) and 1,762 coins on Dec 11, 2026"
+            ],
+            [
+              "Cashout levels",
+              "R$2.50 (~$0.44) and R$25.00 (~$4.40)"
+            ],
+            [
+              "Cashout condition",
+              "Log in for 7 consecutive days (counter at 2)"
+            ],
+            [
+              "Payout method",
+              "Pix (Brazil's instant payment system)"
+            ],
+            [
+              "Past cashout",
+              "R$0.50 (~$0.09), completed on Nov 22, 2026"
+            ],
+            [
+              "Coin exchange",
+              "Automatic: +R$0.0416 on Dec 10, 2026"
+            ],
+            [
+              "Visible daily tasks",
+              "8,328 coins, about R$0.25 (~$0.04)"
+            ],
+            [
+              "Google Play listing",
+              "Melolo – Curtas & Reels by POLIGON PTE. LTD. (com.worldance.drama)"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "Made by a large company, ByteDance, with more than 100 million downloads on Google Play",
+        "Shows the conversion on screen: 33,000 coins = R$1 (~$0.18)",
+        "Pays via Pix in Brazil, with a completed cashout in the test account's history",
+        "The series are free to watch, even if you ignore the coins"
+      ],
+      "cons": [
+        "Pays cents: the visible tasks earn about R$0.25 (~$0.04) a day",
+        "Cashout requires 7 straight days of login, and the R$0.50 level no longer appears on this account",
+        "Google Play reviews report accounts flagged as suspicious and Pix shown as unavailable",
+        "Rewards and payout methods vary by country; these screens are from Brazil"
+      ],
+      "faq": [
+        {
+          "q": "Does Melolo pay real money?",
+          "a": "Yes, but small amounts. On the test account, the history shows a completed R$0.50 (~$0.09) cash withdrawal on November 22, 2026, and the cashout screen now offers R$2.50 (~$0.44) and R$25.00 (~$4.40) via Pix after 7 straight days of login."
+        },
+        {
+          "q": "How many Melolo coins equal R$1?",
+          "a": "33,000 coins equal R$1 (~$0.18). The cashout screen shows R$4.26 = 140,580 coins, and the app exchanges coins for cash automatically."
+        },
+        {
+          "q": "What is the Melolo minimum cashout?",
+          "a": "On this Brazilian account, R$2.50 (~$0.44), after logging in for 7 consecutive days. The other level is R$25.00 (~$4.40) with the same condition. The history shows an earlier R$0.50 cashout, but that amount no longer appears on the list."
+        },
+        {
+          "q": "Does Melolo pay in the US or through PayPal?",
+          "a": "We could not confirm it. Our screenshots come from a Brazilian account that pays through Pix, and reward features and payout methods can differ by country. Open the Rewards tab on your own account to see what is offered where you live."
+        },
+        {
+          "q": "Why is the Melolo cashout button greyed out?",
+          "a": "Because the 7-consecutive-day login rule has not been met yet. In the screenshot, the counter was at 2 and the Get my rewards button was greyed out, even with R$4.26 (~$0.75) in the balance."
+        },
+        {
+          "q": "Is there a Melolo invite code?",
+          "a": "The reward screens used in this guide do not show an invite code field or an invite friends task. If that option appears on your account, read the rules inside the app before entering any code."
+        },
+        {
+          "q": "Is Melolo owned by ByteDance?",
+          "a": "Yes. Melolo is ByteDance's short drama app, launched in November 2024. On Google Play it is offered by POLIGON PTE. LTD., based in Singapore."
+        }
+      ],
+      "verdict": "Melolo pays, but it is a small extra for people who already watch short dramas, not a way to make money. On the test account, the app logged a R$0.50 (~$0.09) cashout and now requires 7 straight days of login to unlock R$2.50 (~$0.44) or R$25 (~$4.40) via Pix, with 33,000 coins worth R$1 (~$0.18). Outside Brazil, check whether the Rewards tab and cashout even appear on your account before spending time on it.",
+      "imageKey": "melolo-historico",
+      "imageAlt": "Melolo reward history in Portuguese with an automatic coin exchange of +R$0.0416 on 10/12/2026 and a completed R$0.50 cash withdrawal on 22/11/2026",
+      "caption": "The test account's history: a completed R$0.50 (~$0.09) cashout on Nov 22, 2026 and an automatic coin exchange on Dec 10, 2026.",
+      "sources": [
+        {
+          "title": "TechNode: ByteDance to expand its micro drama business with launch of Melolo app",
+          "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
+        }
+      ],
+      "relatedIds": [
+        "short-drama-apps-compared",
+        "pinedrama-rewards",
+        "tiktoklite"
+      ],
+      "modifiedDate": "2026-12-11"
+    },
+{
       "id": "tiktoklite-gol-premios",
       "app": "tiktoklite",
       "category": "rewards",
@@ -8243,7 +8452,7 @@ export const articles:Record<Locale,Article[]>={
       "slug": "short-drama-apps-that-claim-to-pay-real-money-compared",
       "title": "Short Drama Apps Claiming to Pay Money (2026): DramaStack, CashDrama & More",
       "description": "We compared short drama apps promising cash rewards (DramaStack, CashDrama, Cash Fortune Drama, DramaGood, PineDrama). See payout locks, screenshots, and real alternatives.",
-      "modifiedDate": "2026-11-18",
+      "modifiedDate": "2026-12-11",
       "intro": "Short vertical drama apps flooding social ads promise $100 to $3,000 payouts—or instant PIX and PayPal cash—just for watching mini-series. After inspecting DramaStack, CashDrama, Cash Fortune Drama, DramaGood, PineDrama, and DramaBox screen by screen, the gap is clear: four do not pay at all, DramaBox is strictly freemium streaming, and only PineDrama offers a limited regional program that pays symbolic cents (30,000 points = R$ 1, roughly ~$0.18 USD).",
       "topCallout": {
         "title": "Skip $100–$500 short-drama cashout locks: verified apps that actually pay",
@@ -8318,7 +8527,8 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: symbolic regional cents vs. pure streaming",
           "paragraphs": [
             "Unlike those clones, [PineDrama](/en/pinedrama-reviews-tiktok-short-dramas-app/) (com.ss.android.ttmd.video) is an official TikTok product and publishes its math openly where the promotional tab exists: in Brazil, 30,000 points equal R$ 1 (~$0.18 USD), with PIX cashout tiers of R$ 0.10 (one-time), R$ 0.50, R$ 1.00, and R$ 2.00. However, watching 30 daily 30-second ads (15 minutes of commercials) yields at most 12,000 points (~R$ 0.40), and the Rewards tab is absent in most US, European, and Spanish-speaking markets—see our [PineDrama download, TikTok login & PC availability guide](/en/pinedrama-app-download-login-pc-shows-guide/) to verify official mobile store packages.",
-            "DramaBox (com.storymatrix.drama), meanwhile, never pretends to pay cash. Its Reward Coins (+10 to +30 per ad) exist solely to unlock locked episodes inside a freemium catalog of 16,000+ dramas, which you can collect without paying via our [how to get free DramaBox coins guide](/en/how-to-get-free-dramabox-coins-unlock-episodes/) or compare against paid plans in our [DramaBox recharge vs. VIP pricing guide](/en/dramabox-recharge-coin-prices-vs-vip-subscription/)."
+            "DramaBox (com.storymatrix.drama), meanwhile, never pretends to pay cash. Its Reward Coins (+10 to +30 per ad) exist solely to unlock locked episodes inside a freemium catalog of 16,000+ dramas, which you can collect without paying via our [how to get free DramaBox coins guide](/en/how-to-get-free-dramabox-coins-unlock-episodes/) or compare against paid plans in our [DramaBox recharge vs. VIP pricing guide](/en/dramabox-recharge-coin-prices-vs-vip-subscription/).",
+            "Another big-brand option is [Melolo](/en/does-melolo-pay-real-money/), ByteDance's short drama app. On a Brazilian test account, its reward history showed a completed R$ 0.50 (~$0.09) cashout, the cashout screen converted 33,000 coins into R$ 1 (~$0.18), and the next levels of R$ 2.50 and R$ 25 required 7 consecutive days of login. Like PineDrama, it pays cents, and its rewards vary by country."
           ],
           "image": {
             "key": "pinedrama-cashout",
@@ -8405,6 +8615,12 @@ export const articles:Record<Locale,Article[]>={
               "Limited regional cents only"
             ],
             [
+              "Melolo",
+              "R$ 2.50 / R$ 25 PIX (33,000 coins = R$ 1)",
+              "ByteDance app; R$ 0.50 cashout completed on a Brazilian test account; next levels need 7 straight days of login",
+              "Pays small cents (Brazil)"
+            ],
+            [
               "DramaBox",
               "Reward Coins (+10 to +30 per ad)",
               "Freemium streaming (16,000+ dramas); coins only unlock episodes inside the app",
@@ -8488,6 +8704,7 @@ export const articles:Record<Locale,Article[]>={
         "cashfortunedrama",
         "dramagood",
         "pinedrama-rewards",
+        "melolo",
         "primeopinion",
         "pawns",
         "tiktoklite"
@@ -8851,6 +9068,215 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "es": [
+{
+      "id": "melolo",
+      "app": "melolo",
+      "category": "rewards",
+      "slug": "melolo-paga-de-verdad",
+      "title": "¿Melolo Paga de Verdad? Probamos el Retiro (2026)",
+      "description": "Melolo paga poco por Pix en Brasil: 33.000 monedas = R$ 1 (~US$ 0,18) y retirar R$ 2,50 (~US$ 0,44) exige entrar 7 días seguidos. Mira la prueba.",
+      "intro": "Sí, Melolo paga dinero real, pero poco: en la cuenta brasileña usada en esta guía, el historial muestra un retiro en efectivo de R$ 0,50 (~US$ 0,09 / ~0,08 € / ~$1,60 MXN) completado el 22 de noviembre de 2026, y la pantalla de retiro convierte 33.000 monedas en R$ 1 (~US$ 0,18 / ~0,15 € / ~$3,25 MXN). Hoy la misma cuenta tiene R$ 4,26 (~US$ 0,75 / ~$14 MXN), pero el botón de retiro solo libera los niveles de R$ 2,50 (~US$ 0,44) y R$ 25 (~US$ 4,40 / ~$81 MXN) después de 7 días seguidos de inicio de sesión, con pago por Pix, el sistema de pagos instantáneos de Brasil. Melolo es la app de microdramas de ByteDance, y las recompensas y los métodos de retiro cambian según el país, así que revisa la pestaña de recompensas de tu cuenta antes de contar con el dinero. Para compararla con apps parecidas, mira nuestro [comparativo de apps de novelas que pagan por ver videos](/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/).",
+      "topCallout": {
+        "title": "En resumen: Melolo paga, pero son centavos al día",
+        "text": "En esta cuenta, las tareas visibles suman unos R$ 0,25 (~US$ 0,04) al día. Para compararla con otras apps que pagan montos pequeños:",
+        "links": [
+          {
+            "label": "TikTok Lite: puntos, tareas y retiro",
+            "url": "/es/tiktok-lite-recompensas-retiro/"
+          },
+          {
+            "label": "¿PineDrama paga por ver videos?",
+            "url": "/es/pinedrama-paga-dinero-real-como-retirar/"
+          },
+          {
+            "label": "Comparativo de apps de novelas",
+            "url": "/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "¿Melolo paga de verdad? Lo que muestra el historial",
+          "paragraphs": [
+            "El historial de recompensas (Histórico de recompensas) de la cuenta de prueba, en la pestaña de dinero, muestra dos líneas: un retiro en efectivo completado (Saque em dinheiro concluído) de R$ 0,50 (~US$ 0,09) el 22/11/2026 y un cambio automático de monedas (Troca automática de moedas) de + R$ 0,0416 (menos de US$ 0,01) el 10/12/2026. La propia app avisa que solo muestra los registros de los últimos 30 días, así que los movimientos más antiguos no aparecen.",
+            "Ese retiro de R$ 0,50 demuestra que el programa paga, pero no es el monto que vas a encontrar: en la pantalla de retiro actual de esta cuenta, los niveles son R$ 2,50 (~US$ 0,44) y R$ 25,00 (~US$ 4,40), y los dos exigen iniciar sesión 7 días seguidos. En pocas palabras, Melolo paga centavos y el siguiente retiro depende de mantener la racha.",
+            "Las capturas son del 11 de diciembre de 2026, de una cuenta brasileña con la app en portugués. Los montos, los niveles de retiro y hasta la disponibilidad de Pix pueden cambiar según la cuenta, el país y la versión de la app, así que revisa tu propia pestaña de recompensas antes de contar con el dinero."
+          ]
+        },
+        {
+          "heading": "Cuánto valen las monedas de Melolo y cómo ganarlas",
+          "paragraphs": [
+            "La pantalla de retiro muestra un saldo estimado (Saldo estimado) de R$ 4,26 = 140.580 monedas, lo que da exactamente 33.000 monedas por R$ 1 (~US$ 0,18), o unos R$ 0,03 por cada 1.000 monedas. El cambio es automático: el historial registra + R$ 0,0416 que vinieron de monedas el 10/12/2026, unas 1.370 monedas con esa conversión.",
+            "Las formas de ganar están en la pestaña de recompensas (Recompensa). El check-in diario de 30 días de la captura da 264 monedas el día 1, 1.056 el día 2 (el día de la captura), 396 los días 3 y 4 y 528 el día 5, y avisa que faltan 5 días para el gran premio del día 7 (D7), cuyo valor no aparece en pantalla.",
+            "El desafío de ver dramas (Desafio de assistir a dramas) suma 6.054 monedas en tres metas: ver durante 1 minuto (1.402), ver 29 episodios (1.798) y terminar 1 temporada (2.854). Más abajo, el bono diario de visualización (Bônus diário de visualização) estaba en 0 de 1.218 monedas, con un botón Resgatar al lado.",
+            "Si sumas el check-in del día, el desafío y el bono diario, las tareas visibles llegan a 8.328 monedas, unos R$ 0,25 (~US$ 0,04). A ese ritmo, pasar de R$ 4,26 al nivel de R$ 25 llevaría más de 80 días, y las metas cambian de un día a otro. La conversión se parece a la de [PineDrama](/es/pinedrama-paga-dinero-real-como-retirar/), donde 30.000 puntos valen R$ 1 en Brasil."
+          ],
+          "image": {
+            "key": "melolo-recompensas",
+            "alt": "Pestaña de recompensas de Melolo en portugués con 1.762 monedas, saldo de R$ 4,26, check-in diario de 30 días, desafío de ver dramas de 6.054 monedas y bono diario de 0 de 1.218",
+            "caption": "La pestaña de recompensas: 1.762 monedas, R$ 4,26 (~US$ 0,75) de saldo, check-in de 30 días y el desafío de 6.054 monedas.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Cómo retirar en Melolo: niveles de R$ 2,50 y R$ 25",
+          "paragraphs": [
+            "En la pantalla de retiro (Selecione o nível de saque), la app mostró dos niveles, R$ 2,50 (~US$ 0,44) y R$ 25,00 (~US$ 4,40), con la misma condición: iniciar sesión 7 días consecutivos (Faça login por 7 dias consecutivos), seguida del número 2. Ese número coincide con el check-in de la cuenta, que iba en su segundo día seguido.",
+            "Por eso el botón Obtener mis recompensas (Obter minhas recompensas) aparecía apagado, aunque el saldo de R$ 4,26 ya superaba el nivel de R$ 2,50. Según la regla de la pantalla, el retiro solo se libera el séptimo día seguido de inicio de sesión y, como la regla habla de días consecutivos, saltarte un día puede reiniciar la cuenta.",
+            "Debajo del botón, la línea Withdraw con el logo de Pix muestra el método de pago, y el pie de página pide leer los Términos y condiciones del programa antes de participar. Léelos dentro de la app: los términos generales publicados en melolo.org no mencionan monedas ni retiros."
+          ],
+          "image": {
+            "key": "melolo-saque",
+            "alt": "Pantalla de retiro de Melolo en portugués con saldo estimado de R$ 4,26 igual a 140.580 monedas, niveles de R$ 2,50 y R$ 25,00 con inicio de sesión 7 días consecutivos y el botón de cobro apagado",
+            "caption": "La pantalla de retiro: R$ 4,26 = 140.580 monedas, niveles de R$ 2,50 y R$ 25,00 y el botón todavía apagado.",
+            "wide": false
+          },
+          "source": {
+            "title": "Melolo: Términos del servicio (melolo.org)",
+            "url": "https://www.melolo.org/page/service-terms"
+          }
+        },
+        {
+          "heading": "Melolo: cuenta sospechosa o Pix no disponible",
+          "paragraphs": [
+            "No todas las cuentas pueden retirar. En reseñas recientes de Google Play, de diciembre de 2026, un usuario cuenta que lleva meses sin poder hacer el check-in porque su cuenta fue marcada como sospechosa, y que el soporte solo envía respuestas automáticas. Otra reseña dice que, tras una actualización, Pix apareció como no disponible para retiros y la opción bancaria empezó a pedir RFC o CURP, datos de México.",
+            "Melolo no publica las reglas antifraude del programa, así que no hay forma de saber qué marca exactamente una cuenta como sospechosa. Evita lo que suele bloquear cuentas en apps de recompensas, como tener varias cuentas en el mismo teléfono, usar emuladores o VPN, y mantén la app actualizada.",
+            "Si tu cuenta queda bloqueada o desaparece la opción de cobro, guarda capturas del saldo, de la pantalla de retiro y del historial, y contacta al soporte. La ficha de Melolo en Google Play muestra un correo de contacto del desarrollador, pero las reseñas indican que la respuesta puede tardar."
+          ],
+          "source": {
+            "title": "Melolo – Curtas & Reels · POLIGON · Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.worldance.drama"
+          }
+        },
+        {
+          "heading": "¿Melolo es confiable? Quién está detrás de la app",
+          "paragraphs": [
+            "Melolo es la primera app de microdramas de ByteDance fuera de China. Se lanzó a mediados de noviembre de 2024, primero en mercados como Indonesia y Filipinas, como una app gratuita de series cortas con contenido original y de socios.",
+            "En Google Play de Brasil, la app aparece como Melolo – Curtas & Reels y la ofrece POLIGON PTE. LTD., con sede en Singapur. El 11/12/2026, la ficha mostraba una nota de 4,8 con 3,75 millones de reseñas, más de 100 millones de descargas, el puesto 3 entre las apps gratis de entretenimiento y compras dentro de la app de R$ 5,80 a R$ 157,99 (~US$ 1 a ~US$ 28) por artículo.",
+            "La descripción de la tienda habla de microdramas gratis con doblaje al portugués y de sorpresas mientras ves, pero no promete dinero. Toma las monedas como un extra para quien ya ve las series, no como un ingreso."
+          ],
+          "source": {
+            "title": "TechNode: ByteDance to expand its micro drama business with launch of Melolo app",
+            "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
+          }
+        }
+      ],
+      "steps": [
+        "Abre Melolo y toca Recompensa, en el centro de la barra inferior.",
+        "Haz el check-in y las tareas del día; las monedas se cambian por dinero automáticamente.",
+        "Entra en la app 7 días seguidos, sin saltarte ninguno, para cumplir la regla de inicio de sesión de la pantalla de retiro.",
+        "En la zona del saldo, toca Gerenciar Pix y revisa tus datos de cobro.",
+        "En la pantalla de retiro, elige R$ 2,50 o R$ 25,00 y toca Obter minhas recompensas.",
+        "Revisa la solicitud en el historial de recompensas, en la pestaña de dinero."
+      ],
+      "stepsSectionIndex": 2,
+      "tables": [
+        {
+          "heading": "Melolo en resumen",
+          "columns": [
+            "Dato",
+            "Lo que muestran las pantallas"
+          ],
+          "rows": [
+            [
+              "Conversión",
+              "33.000 monedas = R$ 1 (~US$ 0,18); R$ 4,26 = 140.580 monedas"
+            ],
+            [
+              "Saldo de la cuenta de prueba",
+              "R$ 4,26 (~US$ 0,75 / ~$14 MXN) y 1.762 monedas el 11/12/2026"
+            ],
+            [
+              "Niveles de retiro",
+              "R$ 2,50 (~US$ 0,44) y R$ 25,00 (~US$ 4,40 / ~$81 MXN)"
+            ],
+            [
+              "Condición para retirar",
+              "Iniciar sesión 7 días consecutivos (contador en 2)"
+            ],
+            [
+              "Método de pago",
+              "Pix (sistema de pagos instantáneos de Brasil)"
+            ],
+            [
+              "Retiro ya registrado",
+              "R$ 0,50 (~US$ 0,09), completado el 22/11/2026"
+            ],
+            [
+              "Cambio de monedas",
+              "Automático: + R$ 0,0416 el 10/12/2026"
+            ],
+            [
+              "Tareas visibles del día",
+              "8.328 monedas, unos R$ 0,25 (~US$ 0,04)"
+            ],
+            [
+              "Ficha en Google Play",
+              "Melolo – Curtas & Reels, de POLIGON PTE. LTD. (com.worldance.drama)"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "App de una empresa grande, ByteDance, con más de 100 millones de descargas en Google Play",
+        "Muestra la conversión en pantalla: 33.000 monedas = R$ 1 (~US$ 0,18)",
+        "Paga por Pix en Brasil, con un retiro completado en el historial de la cuenta de prueba",
+        "Las series son gratis, aunque no te interesen las monedas"
+      ],
+      "cons": [
+        "Paga centavos: las tareas visibles dan unos R$ 0,25 (~US$ 0,04) al día",
+        "El retiro exige 7 días seguidos de inicio de sesión, y el nivel de R$ 0,50 ya no aparece en esta cuenta",
+        "En Google Play hay reseñas sobre cuentas marcadas como sospechosas y Pix no disponible",
+        "Las recompensas y los métodos de retiro cambian según el país; estas pantallas son de Brasil"
+      ],
+      "faq": [
+        {
+          "q": "¿Melolo paga de verdad?",
+          "a": "Sí, pero montos pequeños. En la cuenta de prueba, el historial muestra un retiro de R$ 0,50 (~US$ 0,09) completado el 22/11/2026, y la pantalla de retiro ofrece hoy R$ 2,50 (~US$ 0,44) y R$ 25,00 (~US$ 4,40) por Pix tras 7 días seguidos de inicio de sesión."
+        },
+        {
+          "q": "¿Cuántas monedas de Melolo son R$ 1?",
+          "a": "33.000 monedas son R$ 1 (~US$ 0,18 / ~$3,25 MXN). La pantalla de retiro muestra R$ 4,26 = 140.580 monedas, y la app cambia las monedas por dinero automáticamente."
+        },
+        {
+          "q": "¿Cuál es el retiro mínimo de Melolo?",
+          "a": "En esta cuenta brasileña, R$ 2,50 (~US$ 0,44 / ~$8 MXN), después de iniciar sesión 7 días consecutivos. El otro nivel es de R$ 25,00 (~US$ 4,40 / ~$81 MXN), con la misma condición. El historial muestra un retiro anterior de R$ 0,50, pero ese monto ya no aparece en la lista."
+        },
+        {
+          "q": "¿Melolo paga en México o por PayPal?",
+          "a": "No pudimos confirmarlo. Nuestras capturas son de una cuenta brasileña que cobra por Pix, y una reseña de Google Play menciona una opción bancaria que pide RFC o CURP, datos de México. Abre la pestaña de recompensas de tu cuenta para ver qué métodos aparecen en tu país."
+        },
+        {
+          "q": "¿Por qué el botón de retiro de Melolo está apagado?",
+          "a": "Porque todavía no se cumple la regla de iniciar sesión 7 días consecutivos. En la captura, el contador estaba en 2 y el botón Obter minhas recompensas aparecía apagado, aunque el saldo era de R$ 4,26 (~US$ 0,75)."
+        },
+        {
+          "q": "¿Melolo tiene código de invitación?",
+          "a": "Las pantallas de recompensas usadas en esta guía no muestran un campo de código de invitación ni una tarea de invitar amigos. Si esa opción aparece en tu cuenta, lee las reglas dentro de la app antes de usar un código."
+        },
+        {
+          "q": "¿Melolo es de ByteDance?",
+          "a": "Sí. Melolo es la app de microdramas de ByteDance, lanzada en noviembre de 2024. En Google Play la ofrece POLIGON PTE. LTD., con sede en Singapur."
+        }
+      ],
+      "verdict": "Melolo paga, pero es un extra pequeño para quien ya ve microdramas, no una forma de ganar dinero. En la cuenta de prueba, la app registró un retiro de R$ 0,50 (~US$ 0,09) y hoy pide 7 días seguidos de inicio de sesión para liberar R$ 2,50 (~US$ 0,44) o R$ 25 (~US$ 4,40) por Pix, con 33.000 monedas por R$ 1. Fuera de Brasil, revisa si la pestaña de recompensas y el retiro aparecen en tu cuenta antes de invertir tiempo.",
+      "imageKey": "melolo-historico",
+      "imageAlt": "Historial de recompensas de Melolo en portugués con un cambio automático de monedas de + R$ 0,0416 el 10/12/2026 y un retiro en efectivo completado de R$ 0,50 el 22/11/2026",
+      "caption": "El historial de la cuenta de prueba: retiro de R$ 0,50 (~US$ 0,09) completado el 22/11/2026 y cambio automático de monedas el 10/12/2026.",
+      "sources": [
+        {
+          "title": "TechNode: ByteDance to expand its micro drama business with launch of Melolo app",
+          "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
+        }
+      ],
+      "relatedIds": [
+        "short-drama-apps-compared",
+        "pinedrama-rewards",
+        "tiktoklite"
+      ],
+      "modifiedDate": "2026-12-11"
+    },
 {
       "id": "tiktoklite-gol-premios",
       "app": "tiktoklite",
@@ -16940,7 +17366,7 @@ export const articles:Record<Locale,Article[]>={
       "slug": "apps-de-novelas-cortas-que-pagan-por-ver-videos",
       "title": "Apps de Novelas: ¿Pagan por Ver Videos? Test (2026)",
       "description": "Comparamos DramaStack, CashDrama, Cash Fortune Drama, DramaGood y PineDrama: qué apps de mininovelas bloquean el retiro y cuáles sí pagan dinero real.",
-      "modifiedDate": "2026-11-26",
+      "modifiedDate": "2026-12-11",
       "intro": "Decenas de apps de novelas cortas verticales prometen entre $100 y $3,000 USD —o retiros instantáneos por PIX y PayPal— solo por ver capítulos cortos. Tras revisar pantalla por pantalla DramaStack, CashDrama, Cash Fortune Drama, DramaGood, PineDrama y DramaBox en 2026, el resultado es claro: cuatro no pagan dinero real, DramaBox es solo streaming freemium y únicamente PineDrama ofrece centavos simbólicos en mercados promocionales concretos (30.000 puntos = R$ 1 / ~$0,18 USD), sin pestaña de cobro en la mayoría de países hispanos.",
       "topCallout": {
         "title": "Evita mínimos imposibles de $100–$500 en apps de novelas: alternativas que sí pagan",
@@ -17015,7 +17441,8 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: centavos regionales vs. streaming puro",
           "paragraphs": [
             "A diferencia de esas apps, [PineDrama](/es/pinedrama-opiniones-es-confiable-que-es/) (com.ss.android.ttmd.video) pertenece a TikTok y muestra la conversión real donde el programa existe: en Brasil, 30.000 puntos equivalen a R$ 1 BRL (~$0,18 USD, ~$3,60 MXN o ~$750 COP), con retiros por PIX desde R$ 0,10 hasta R$ 2,00. Aun así, ver 30 anuncios diarios de 30 segundos (15 minutos de publicidad) deja como máximo 12.000 puntos (~R$ 0,40), y la pestaña de dinero no aparece en la mayoría de países hispanos —consulta nuestra guía para [descargar PineDrama oficial, iniciar sesión y disponibilidad en PC](/es/descargar-pinedrama-app-pc-iniciar-sesion/).",
-            "DramaBox (com.storymatrix.drama), por su parte, nunca promete efectivo: sus monedas (+10 a +30 por anuncio) sirven solo para desbloquear episodios dentro de su catálogo freemium de más de 16.000 dramas, que puedes reunir sin tarjeta siguiendo nuestro tutorial sobre [cómo ver DramaBox gratis y conseguir monedas](/es/como-ver-dramabox-gratis-conseguir-monedas/) o comparar con planes de pago en la guía de [precio de monedas y recarga vs. VIP en DramaBox](/es/dramabox-precio-monedas-recarga-vs-suscripcion-vip/)."
+            "DramaBox (com.storymatrix.drama), por su parte, nunca promete efectivo: sus monedas (+10 a +30 por anuncio) sirven solo para desbloquear episodios dentro de su catálogo freemium de más de 16.000 dramas, que puedes reunir sin tarjeta siguiendo nuestro tutorial sobre [cómo ver DramaBox gratis y conseguir monedas](/es/como-ver-dramabox-gratis-conseguir-monedas/) o comparar con planes de pago en la guía de [precio de monedas y recarga vs. VIP en DramaBox](/es/dramabox-precio-monedas-recarga-vs-suscripcion-vip/).",
+            "Otra opción de una marca grande es [Melolo](/es/melolo-paga-de-verdad/), la app de microdramas de ByteDance. En una cuenta de prueba brasileña, el historial mostró un retiro de R$ 0,50 (~US$ 0,09) completado, la pantalla de retiro convertía 33.000 monedas en R$ 1 (~US$ 0,18) y los siguientes niveles, de R$ 2,50 y R$ 25, exigían 7 días seguidos de inicio de sesión. Como PineDrama, paga centavos y sus recompensas cambian según el país."
           ],
           "image": {
             "key": "pinedrama-cashout",
@@ -17102,6 +17529,12 @@ export const articles:Record<Locale,Article[]>={
               "Solo centavos en regiones activas"
             ],
             [
+              "Melolo",
+              "R$ 2,50 / R$ 25 PIX (33.000 monedas = R$ 1)",
+              "App de ByteDance; retiro de R$ 0,50 completado en una cuenta brasileña; los siguientes niveles piden 7 días seguidos de inicio de sesión",
+              "Paga centavos (Brasil)"
+            ],
+            [
               "DramaBox",
               "Reward Coins (+10 a +30 por anuncio)",
               "Streaming freemium (16.000+ dramas); monedas solo para desbloquear capítulos internos",
@@ -17185,6 +17618,7 @@ export const articles:Record<Locale,Article[]>={
         "cashfortunedrama",
         "dramagood",
         "pinedrama-rewards",
+        "melolo",
         "primeopinion",
         "pawns",
         "tiktoklite"
@@ -17548,6 +17982,219 @@ export const articles:Record<Locale,Article[]>={
     }
   ],
   "pt": [
+{
+      "id": "melolo",
+      "app": "melolo",
+      "category": "rewards",
+      "slug": "melolo-paga-mesmo",
+      "title": "Melolo Paga Mesmo? Saque via Pix e a Trava de 7 Dias",
+      "description": "No Melolo, 33.000 moedas valem R$ 1, e o saque via Pix de R$ 2,50 ou R$ 25 exige 7 dias seguidos de login. Veja o saque de R$ 0,50 que fizemos.",
+      "intro": "Sim, o Melolo paga, mas pouco: na conta usada neste guia, o histórico do app mostra um saque em dinheiro de R$ 0,50 concluído em 22 de novembro de 2026, e a tela de saque converte 33.000 moedas em R$ 1. Hoje a mesma conta tem R$ 4,26 de saldo, mas o botão de saque só libera os níveis de R$ 2,50 e R$ 25 depois de 7 dias seguidos de login, com pagamento via Pix. O Melolo (Melolo – Curtas & Reels, na Google Play) é o app de minidramas da ByteDance, dona do TikTok, e as moedas são um extra: antes de tudo, ele é um streaming gratuito de séries curtas dubladas. Para comparar com outros apps do tipo, veja o nosso [comparativo de apps de novelas que prometem pagar](/pt/apps-de-novelas-curtas-que-pagam-comparativo/).",
+      "topCallout": {
+        "title": "Resumo: o Melolo paga, mas são centavos por dia",
+        "text": "Pelas telas desta conta, as tarefas visíveis rendem cerca de R$ 0,25 por dia. Para comparar com outros apps que pagam via Pix no Brasil, veja estes guias:",
+        "links": [
+          {
+            "label": "TikTok Lite: pontos e saque a partir de R$ 0,50",
+            "url": "/pt/tiktok-lite-recompensas-saque/"
+          },
+          {
+            "label": "PineDrama paga mesmo no Pix?",
+            "url": "/pt/pinedrama-paga-mesmo-como-sacar-pix/"
+          },
+          {
+            "label": "Comparativo de apps de novelas",
+            "url": "/pt/apps-de-novelas-curtas-que-pagam-comparativo/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Melolo paga mesmo? O que o histórico mostra",
+          "paragraphs": [
+            "O Histórico de recompensas da conta de teste, na aba Recompensa em dinheiro, mostra duas linhas: Saque em dinheiro concluído, de R$ 0,50, em 22/11/2026, e Troca automática de moedas, de + R$ 0,0416, em 10/12/2026. O próprio app avisa que só mostra os registros dos últimos 30 dias, então movimentações mais antigas não aparecem.",
+            "Esse saque de R$ 0,50 mostra que o programa paga, mas não é o valor que você vai encontrar: na tela de saque atual desta conta, os níveis são R$ 2,50 e R$ 25,00, e os dois exigem login por 7 dias seguidos. Ou seja, o Melolo paga centavos, e o próximo saque depende de manter a sequência de dias.",
+            "As capturas são de 11 de dezembro de 2026, de uma conta brasileira com o app em português. Os valores, os níveis de saque e até a disponibilidade do Pix podem mudar por conta, país e versão do app, então confira a sua própria aba Recompensa antes de contar com o dinheiro."
+          ]
+        },
+        {
+          "heading": "Quanto valem as moedas do Melolo e como ganhar",
+          "paragraphs": [
+            "A tela de saque mostra Saldo estimado de R$ 4,26 = 140.580 moedas, o que dá exatamente 33.000 moedas por R$ 1, ou cerca de R$ 0,03 a cada 1.000 moedas. A troca é automática: o histórico registra + R$ 0,0416 vindos de moedas em 10/12/2026, o equivalente a umas 1.370 moedas nessa conversão.",
+            "As formas de ganhar ficam na aba Recompensa. O Check-in diário de 30 dias da captura dá 264 moedas no dia 1, 1.056 no dia 2 (o dia da captura), 396 nos dias 3 e 4 e 528 no dia 5, e avisa que faltam 5 dias para o grande prêmio do dia 7 (D7), cujo valor não aparece na tela.",
+            "O Desafio de assistir a dramas soma 6.054 moedas em três metas: assistir por 1 minuto (1.402), assistir a 29 episódios (1.798) e terminar 1 temporada (2.854). Logo abaixo, o Bônus diário de visualização estava em 0 de 1.218 moedas, com um botão Resgatar ao lado.",
+            "Somando o check-in do dia, o desafio e o bônus diário, as tarefas visíveis chegam a 8.328 moedas, cerca de R$ 0,25. Nesse ritmo, sair de R$ 4,26 e chegar ao nível de R$ 25 levaria mais de 80 dias, e as metas mudam de um dia para o outro. A conversão é parecida com a do [PineDrama](/pt/pinedrama-paga-mesmo-como-sacar-pix/), em que 30.000 pontos valem R$ 1."
+          ],
+          "image": {
+            "key": "melolo-recompensas",
+            "alt": "Aba Recompensa do Melolo com 1.762 moedas, saldo de R$ 4,26, check-in diário de 30 dias, desafio de assistir a dramas de 6.054 moedas e bônus diário de 0 de 1.218",
+            "caption": "A aba Recompensa: 1.762 moedas, R$ 4,26 de saldo, check-in de 30 dias e o desafio de dramas de 6.054 moedas.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Como sacar no Melolo via Pix: níveis de R$ 2,50 e R$ 25",
+          "paragraphs": [
+            "Na tela de saque (Selecione o nível de saque), o app mostrou dois valores, R$ 2,50 e R$ 25,00, com a mesma condição: Faça login por 7 dias consecutivos, seguida do número 2. Esse número bate com o check-in da conta, que estava no segundo dia seguido.",
+            "Por isso o botão Obter minhas recompensas aparecia apagado, mesmo com R$ 4,26 de saldo, acima do nível de R$ 2,50. Pela regra da tela, o saque só libera no sétimo dia seguido de login, e, como a regra fala em dias consecutivos, faltar um dia pode zerar a contagem.",
+            "Abaixo do botão, a linha Withdraw com o logo do Pix mostra o método de pagamento, e o rodapé pede que você leia os Termos e condições do programa antes de participar. Leia esses termos dentro do app: os termos gerais publicados no site melolo.org não falam de moedas nem de saques."
+          ],
+          "image": {
+            "key": "melolo-saque",
+            "alt": "Tela de saque do Melolo com saldo estimado de R$ 4,26 igual a 140.580 moedas, níveis de R$ 2,50 e R$ 25,00 com login por 7 dias consecutivos e botão Obter minhas recompensas apagado",
+            "caption": "A tela de saque: R$ 4,26 = 140.580 moedas, níveis de R$ 2,50 e R$ 25,00 e o botão ainda apagado.",
+            "wide": false
+          },
+          "source": {
+            "title": "Melolo: Termos de Serviço (melolo.org)",
+            "url": "https://www.melolo.org/page/service-terms"
+          }
+        },
+        {
+          "heading": "Melolo: conta suspeita ou Pix indisponível",
+          "paragraphs": [
+            "Nem toda conta consegue sacar. Em avaliações recentes na Google Play, de dezembro de 2026, um usuário conta que não consegue fazer o check-in há meses porque a conta foi identificada como suspeita, e que o suporte só manda respostas automáticas. Outra avaliação diz que, depois de uma atualização, o Pix apareceu como indisponível para saque e a opção bancária passou a pedir RFC ou CURP, documentos do México.",
+            "O Melolo não publica as regras antifraude do programa, então não dá para saber exatamente o que marca uma conta como suspeita. Evite o que costuma travar contas em apps de recompensa, como várias contas no mesmo aparelho, emuladores e VPN, e mantenha o app atualizado.",
+            "Se a sua conta for bloqueada ou o Pix sumir, guarde prints do saldo, da tela de saque e do histórico e procure o suporte. A página do Melolo na Google Play lista um e-mail de contato do desenvolvedor, mas os relatos indicam que a resposta pode demorar."
+          ],
+          "source": {
+            "title": "Melolo – Curtas & Reels · POLIGON · Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.worldance.drama"
+          }
+        },
+        {
+          "heading": "Melolo é confiável? Quem está por trás do app",
+          "paragraphs": [
+            "O Melolo é o primeiro app de minidramas da ByteDance fora da China. Ele foi lançado em meados de novembro de 2024, primeiro em mercados como Indonésia e Filipinas, como um app gratuito de séries curtas com conteúdo original e de parceiros.",
+            "Na Google Play do Brasil, o app se chama Melolo – Curtas & Reels e é oferecido pela POLIGON PTE. LTD., de Singapura. Em 11/12/2026, a página mostrava nota 4,8 com 3,75 milhões de avaliações, mais de 100 milhões de downloads, o 3º lugar entre os apps gratuitos de entretenimento e compras no app de R$ 5,80 a R$ 157,99 por item. Na App Store, ele aparece como Melolo - Dramas Curtos & TV, do mesmo desenvolvedor.",
+            "A descrição da loja fala em minidramas grátis com dublagem em português e em surpresas enquanto você assiste, mas não promete dinheiro. Por isso, trate as moedas como um bônus para quem já assiste às séries, não como renda."
+          ],
+          "source": {
+            "title": "TechNode: ByteDance lança o Melolo, app de minidramas",
+            "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
+          }
+        }
+      ],
+      "steps": [
+        "Abra o Melolo e toque em Recompensa, no meio da barra inferior.",
+        "Faça o check-in e as tarefas do dia; as moedas viram reais automaticamente.",
+        "Entre no app por 7 dias seguidos, sem pular nenhum, até cumprir a regra de login da tela de saque.",
+        "Na área do Saldo, toque em Gerenciar Pix e confira os dados de recebimento.",
+        "Na tela de saque, escolha R$ 2,50 ou R$ 25,00 e toque em Obter minhas recompensas.",
+        "Confira o pedido no Histórico de recompensas, na aba Recompensa em dinheiro."
+      ],
+      "stepsSectionIndex": 2,
+      "tables": [
+        {
+          "heading": "Melolo em resumo",
+          "columns": [
+            "Item",
+            "O que as telas mostram"
+          ],
+          "rows": [
+            [
+              "Conversão",
+              "33.000 moedas = R$ 1 (R$ 4,26 = 140.580 moedas)"
+            ],
+            [
+              "Saldo da conta de teste",
+              "R$ 4,26 e 1.762 moedas em 11/12/2026"
+            ],
+            [
+              "Níveis de saque",
+              "R$ 2,50 e R$ 25,00"
+            ],
+            [
+              "Condição para sacar",
+              "Login por 7 dias consecutivos (contador em 2)"
+            ],
+            [
+              "Forma de pagamento",
+              "Pix"
+            ],
+            [
+              "Saque já registrado",
+              "R$ 0,50, concluído em 22/11/2026"
+            ],
+            [
+              "Troca de moedas",
+              "Automática: + R$ 0,0416 em 10/12/2026"
+            ],
+            [
+              "Tarefas visíveis no dia",
+              "8.328 moedas, cerca de R$ 0,25"
+            ],
+            [
+              "App na Google Play",
+              "Melolo – Curtas & Reels, da POLIGON PTE. LTD. (com.worldance.drama)"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "pros": [
+        "App de uma empresa grande, a ByteDance, com mais de 100 milhões de downloads na Google Play",
+        "Mostra a conversão na tela: 33.000 moedas = R$ 1",
+        "Paga via Pix, com saque concluído no histórico da conta de teste",
+        "As séries são grátis e dubladas em português, mesmo sem contar com as moedas"
+      ],
+      "cons": [
+        "Paga centavos: as tarefas visíveis rendem cerca de R$ 0,25 por dia",
+        "O saque exige 7 dias seguidos de login, e o nível de R$ 0,50 não aparece mais nesta conta",
+        "Há relatos na Google Play de contas marcadas como suspeitas e de Pix indisponível",
+        "Tem compras no app de R$ 5,80 a R$ 157,99 por item"
+      ],
+      "faq": [
+        {
+          "q": "O Melolo paga mesmo?",
+          "a": "Paga, mas valores baixos. Na conta de teste, o histórico mostra um saque em dinheiro de R$ 0,50 concluído em 22/11/2026, e a tela de saque oferece hoje R$ 2,50 e R$ 25,00 via Pix, depois de 7 dias seguidos de login."
+        },
+        {
+          "q": "Quantas moedas valem R$ 1 no Melolo?",
+          "a": "33.000 moedas. A tela de saque mostra R$ 4,26 = 140.580 moedas, e o app troca as moedas por reais automaticamente."
+        },
+        {
+          "q": "Qual é o valor mínimo para sacar no Melolo?",
+          "a": "Na tela desta conta, R$ 2,50, com a condição de login por 7 dias consecutivos. O outro nível é de R$ 25,00, com a mesma condição. O histórico mostra um saque anterior de R$ 0,50, mas esse valor não aparece mais na lista."
+        },
+        {
+          "q": "Por que o botão de saque do Melolo está apagado?",
+          "a": "Porque a condição de login por 7 dias consecutivos ainda não foi cumprida. Na captura, o contador estava em 2 e o botão Obter minhas recompensas aparecia apagado, mesmo com R$ 4,26 de saldo."
+        },
+        {
+          "q": "O que fazer se a conta do Melolo for marcada como suspeita?",
+          "a": "Guarde prints do saldo e do histórico e procure o suporte; a página do Melolo na Google Play lista um e-mail do desenvolvedor. Avaliações de dezembro de 2026 relatam check-in bloqueado por meses e respostas automáticas, então não conte com uma solução rápida."
+        },
+        {
+          "q": "O Melolo tem código de convite?",
+          "a": "As telas de recompensa usadas neste guia não mostram campo de código de convite nem tarefa de convidar amigos. Se essa opção aparecer na sua conta, leia as regras dentro do app antes de usar um código."
+        },
+        {
+          "q": "O Melolo é da ByteDance?",
+          "a": "Sim. O Melolo é o app de minidramas da ByteDance, dona do TikTok, lançado em novembro de 2024. Na Google Play, ele aparece em nome da POLIGON PTE. LTD., de Singapura."
+        }
+      ],
+      "verdict": "O Melolo paga, mas é um extra para quem já assiste a minidramas, não uma forma de ganhar dinheiro. Na conta de teste, o app registrou um saque de R$ 0,50 e hoje pede 7 dias seguidos de login para liberar R$ 2,50 ou R$ 25 via Pix, com 33.000 moedas valendo R$ 1. Se você quer juntar mais rápido, compare com o TikTok Lite e o PineDrama, que também pagam via Pix no Brasil.",
+      "imageKey": "melolo-historico",
+      "imageAlt": "Histórico de recompensas do Melolo com troca automática de moedas de + R$ 0,0416 em 10/12/2026 e saque em dinheiro concluído de R$ 0,50 em 22/11/2026",
+      "caption": "O histórico da conta de teste: saque de R$ 0,50 concluído em 22/11/2026 e troca automática de moedas em 10/12/2026.",
+      "sources": [
+        {
+          "title": "TechNode: ByteDance to expand its micro drama business with launch of Melolo app",
+          "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
+        },
+        {
+          "title": "Melolo - Dramas Curtos & TV · POLIGON PTE. LTD. · App Store",
+          "url": "https://apps.apple.com/br/app/melolo-dramas-curtos-tv/id6737513497"
+        }
+      ],
+      "relatedIds": [
+        "short-drama-apps-compared",
+        "pinedrama-rewards",
+        "tiktoklite"
+      ],
+      "modifiedDate": "2026-12-11"
+    },
 {
       "id": "tiktoklite-gol-premios",
       "app": "tiktoklite",
@@ -25623,7 +26270,7 @@ export const articles:Record<Locale,Article[]>={
       "slug": "apps-de-novelas-curtas-que-pagam-comparativo",
       "title": "Apps de Novelas que Prometem Pagar (2026): DramaStack, CashDrama ou PineDrama?",
       "description": "Comparativo real dos apps de novelas curtas que dizem pagar no PIX (DramaStack, CashDrama, Cash Fortune Drama, DramaGood e PineDrama) vs. apps que realmente pagam.",
-      "modifiedDate": "2026-11-18",
+      "modifiedDate": "2026-12-11",
       "intro": "Os anúncios de aplicativos de novelas curtas verticais prometem saques fáceis de R$ 240 a $3.000 no PIX e no PayPal apenas para assistir a episódios rápidos. Depois de testar e inspecionar tela por tela DramaStack, CashDrama, Cash Fortune Drama, DramaGood, PineDrama e DramaBox em 2026, o resultado é objetivo: quatro não pagam, o DramaBox é apenas streaming freemium sem saque e só o PineDrama tem programa promocional limitado pagando centavos (30.000 pontos = R$ 1 / ~$0,18 USD).",
       "topCallout": {
         "title": "Fuja das travas de R$ 240 a $3.000: apps verificados que realmente pagam no PIX e PayPal",
@@ -25698,7 +26345,8 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: centavos no PIX vs. streaming sem saque",
           "paragraphs": [
             "Ao contrário dos clones acima, o [PineDrama](/pt/pinedrama-e-confiavel-review-completo/) (com.ss.android.ttmd.video) é oficial do TikTok e mostra a matemática real na tela do Brasil: 30.000 pontos = R$ 1 (~$0,18 USD), com Central de resgate no PIX em R$ 0,10 (único), R$ 0,50, R$ 1,00 e R$ 2,00. O limite está no retorno por hora: assistir a todos os 30 anúncios diários de 30 segundos (15 minutos de propaganda) rende no máximo 12.000 pontos (~R$ 0,40), e fora de mercados promocionais a aba nem existe — veja também nosso passo a passo de [como baixar o PineDrama, fazer login e disponibilidade no PC](/pt/como-baixar-pinedrama-pc-login-novelas/).",
-            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular pontos gratuitos em [como assistir DramaBox grátis e ganhar moedas](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) e compare os custos no guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-preco-moedas-recarga-vs-assinatura-vip/)."
+            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular pontos gratuitos em [como assistir DramaBox grátis e ganhar moedas](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) e compare os custos no guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-preco-moedas-recarga-vs-assinatura-vip/).",
+            "Outra opção de marca grande é o [Melolo](/pt/melolo-paga-mesmo/), app de minidramas da ByteDance. Na conta de teste, o histórico mostrou um saque de R$ 0,50 concluído, a tela de saque convertia 33.000 moedas em R$ 1 e os próximos níveis, de R$ 2,50 e R$ 25, exigiam 7 dias seguidos de login. Assim como o PineDrama, ele paga centavos."
           ],
           "image": {
             "key": "pinedrama-cashout",
@@ -25785,6 +26433,12 @@ export const articles:Record<Locale,Article[]>={
               "Paga centavos limitados"
             ],
             [
+              "Melolo",
+              "R$ 2,50 / R$ 25 PIX (33.000 moedas = R$ 1)",
+              "App da ByteDance; saque de R$ 0,50 concluído na conta de teste; próximos níveis exigem 7 dias seguidos de login",
+              "Paga centavos"
+            ],
+            [
               "DramaBox",
               "Reward Coins (+10 a +30 por anúncio)",
               "Streaming freemium (16 mil+ séries); moedas só desbloqueiam capítulos dentro do app",
@@ -25868,6 +26522,7 @@ export const articles:Record<Locale,Article[]>={
         "cashfortunedrama",
         "dramagood",
         "pinedrama-rewards",
+        "melolo",
         "primeopinion",
         "pawns",
         "tiktoklite"
@@ -26505,6 +27160,21 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
       {
         "title": "Banco Inter \u00b7 site oficial",
         "url": "https://www.inter.co/"
+      }
+    ]
+  },
+"melolo": {
+    "name": "Melolo",
+    "url": "https://play.google.com/store/apps/details?id=com.worldance.drama",
+    "os": "Android, iOS",
+    "sources": [
+      {
+        "title": "Melolo – Curtas & Reels · POLIGON · Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.worldance.drama"
+      },
+      {
+        "title": "Melolo: Terms of Service (melolo.org)",
+        "url": "https://www.melolo.org/page/service-terms"
       }
     ]
   }

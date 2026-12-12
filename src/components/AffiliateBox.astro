@@ -77,6 +77,11 @@ const subtext:Record<string,Record<Locale,string>>={
     es:'Código de invitación cgfky — revisa las condiciones del programa y el plazo de siete días en la app.',
     pt:'Código de convite cgfky — confira as condições do programa e o prazo de sete dias para indicação manual diretamente no aplicativo.'
   },
+  melolo:{
+    en:'Official Google Play listing (POLIGON) — check the developer, in-app purchases and the rewards rules for your country before collecting coins.',
+    es:'Ficha oficial en Google Play (POLIGON) — revisa el desarrollador, las compras dentro de la app y las reglas de recompensas de tu país antes de juntar monedas.',
+    pt:'Página oficial na Google Play (POLIGON) — confira o desenvolvedor, as compras no app e as regras de recompensa antes de juntar moedas.'
+  },
   tiktoklite:{
     en:'Invite code DL70959891 (#DL70959891) — available for eligible new accounts and devices; check local campaign rules in the Rewards tab.',
     es:'Código de invitación DL70959891 (#DL70959891) — válido para cuentas y dispositivos nuevos elegibles; revisa las reglas locales en la pestaña de Recompensas.',
@@ -91,5 +96,5 @@ const store={en:'Get it on Google Play',es:'Descargar en Google Play',pt:'Baixar
     {subtext[app]&&<p class="access-sub">{subtext[app][locale]}</p>}
   </div>
   {hasCodeCopy&&program?.code&&<CopyCode code={program.code} locale={locale}/>}
-  <a class="access-button" href={hasInvite?targetUrl!:apps[app].url} rel={hasInvite?'sponsored noopener':'noopener'}>{hasInvite?(open[app]?.[locale]||t.visit):(app==='dramastack'||app==='cashdrama'||app==='dramabox'||app==='dramagood')?store[locale]:t.visit}<Icon name="arrow" size={17}/></a>
+  <a class="access-button" href={hasInvite?targetUrl!:apps[app].url} rel={hasInvite?'sponsored noopener':'noopener'}>{hasInvite?(open[app]?.[locale]||t.visit):(app==='dramastack'||app==='cashdrama'||app==='dramabox'||app==='dramagood'||app==='melolo')?store[locale]:t.visit}<Icon name="arrow" size={17}/></a>
 </aside>

@@ -316,7 +316,7 @@
     "privacy": "Gallery toolbar cropped; no personal data on screen",
     "note": "PayPal, Revolut and Brazilian gift cards (Carrefour, Assai, Casas Bahia, Renner, C&A, Centauro)."
   },
-{
+  {
     "app": "attapoll-pesquisas-083",
     "captureMethod": "Android screenshot (AttaPoll surveys tab)",
     "captured": "2026-12-03",
@@ -357,5 +357,47 @@
     },
     "privacy": "Status bar cropped; no personal data on screen",
     "note": "Payment methods: PayPal, Revolut and Brazilian gift cards with the US$3 PayPal minimum banner."
+  },
+  {
+    "app": "melolo-recompensas",
+    "captureMethod": "Android screenshot sent by the site owner (900x2000 JPEG)",
+    "captured": "2026-12-11",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 100,
+      "width": 900,
+      "height": 1690
+    },
+    "privacy": "Status bar and bottom navigation cropped; no name, Pix key or other personal data on screen",
+    "note": "Rewards tab: 1,762 coins, R$4.26 balance with Pix, 30-day check-in (day 1 264, today 1,056, then 396, 396, 528; 5 days to the D7 prize), drama challenge 6,054 coins (1 minute 1,402; 29 episodes 1,798; finish 1 season 2,854), daily viewing bonus 0/1,218."
+  },
+  {
+    "app": "melolo-saque",
+    "captureMethod": "Android screenshot sent by the site owner (900x2000 JPEG)",
+    "captured": "2026-12-11",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 100,
+      "width": 900,
+      "height": 1220
+    },
+    "privacy": "Status bar and bottom navigation cropped; no name, Pix key or other personal data on screen",
+    "note": "Withdrawal screen: estimated balance R$4.26 = 140,580 coins (33,000 coins = R$1); levels R$2.50 and R$25.00, both \"Faça login por 7 dias consecutivos\" with the counter at 2; Obter minhas recompensas button greyed out; Withdraw via Pix."
+  },
+  {
+    "app": "melolo-historico",
+    "captureMethod": "Android screenshot sent by the site owner (900x2000 JPEG)",
+    "captured": "2026-12-11",
+    "sourceLanguage": "pt",
+    "crop": {
+      "left": 0,
+      "top": 100,
+      "width": 900,
+      "height": 740
+    },
+    "privacy": "Status bar and bottom navigation cropped; no name, Pix key or other personal data on screen",
+    "note": "Reward history, cash tab: automatic coin exchange +R$0.0416 on 10/12/2026 and completed cash withdrawal -R$0.50 on 22/11/2026; only the last 30 days are listed."
   }
 ]

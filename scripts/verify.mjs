@@ -19,6 +19,8 @@ const arrowWinEarnRoutes=new Set(['en/arrow-win-money-making-game/index.html','e
 const arrowWinEarnInviteUrl='https://aw.shareearn1.com/?code=V15TT';
 const arrowWinEarnPlayUrl='https://play.google.com/store/apps/details?id=com.qrgame.arrowwin&amp;referrer=code%3DV15TT';
 const runTeamRoutes=new Set(['en/run-team-invite-code/index.html','es/codigo-de-invitacion-run-team/index.html','pt/codigo-de-convite-run-team/index.html']);
+const meloloRoutes=new Set(['en/does-melolo-pay-real-money/index.html','es/melolo-paga-de-verdad/index.html','pt/melolo-paga-mesmo/index.html']);
+const meloloStore='https://play.google.com/store/apps/details?id=com.worldance.drama';
 const runTeamInviteUrl='https://d3oi8atn0xpwup.cloudfront.net/rt/index_3.html?id=67080261';
 const attr=(tag,name)=>tag.match(new RegExp(`(?:^|\\s)${name}="([^"]*)"`))?.[1];
 function targetFile(url){const pathname=decodeURIComponent(url.pathname);return path.join(root,pathname.endsWith('/')?pathname+'index.html':pathname);}
@@ -82,10 +84,17 @@ for(const [file,html] of htmls){
   assert.equal(scripts.length,1,relative+' script only for invite copy button');
   assert.equal((html.match(/<figure class="article-figure"/g)||[]).length,7,relative+' seven editorial screenshots');
  }
+ if(meloloRoutes.has(relative)){
+  assert(articleSchema,relative+' Melolo article schema');
+  assert(schemas.some(s=>s['@type']==='SoftwareApplication'&&s.url===meloloStore),relative+' verified Melolo store schema');
+  assert.equal((html.match(/<figure class="article-figure[" ]/g)||[]).length,3,relative+' three Melolo screenshots');
+  assert(html.includes(`href="${meloloStore}"`),relative+' Melolo Google Play link');
+ }
  for(const m of html.matchAll(/<img\b[^>]*>/g)){assert(attr(m[0],'alt'),relative+' alt');assert(attr(m[0],'width')&&attr(m[0],'height'),relative+' dimensions');assert(attr(m[0],'loading')==='lazy',relative+' lazy image');imageCount++;}
  for(const schema of schemas)assert(!schema.aggregateRating,relative+' no invented ratings');
 }
-assert.equal(articleCount,192,'192 localized articles');
+assert.equal(articleCount,195,'195 localized articles');
+for(const route of meloloRoutes)assert(htmls.has(path.join(root,route)),route+' generated');
 for(const route of arrowWinRoutes.keys())assert(htmls.has(path.join(root,route)),route+' generated');
 const sitemap=await readFile(path.join(root,'sitemap-0.xml'),'utf8');assert(sitemap.includes('x-default'),'sitemap x-default');for(const lang of ['en','es','pt'])assert(sitemap.includes(`hreflang="${lang}"`),'sitemap '+lang);
 const sitemapEntries=new Map([...sitemap.matchAll(/<url>(.*?)<\/url>/gs)].map(match=>[match[1].match(/<loc>(.*?)<\/loc>/)?.[1],match[1]]));
