@@ -2,7 +2,6 @@ import type { Locale } from './i18n';
 import affiliateData from './affiliates.json';
 
 const arrowWinStore = 'https://play.google.com/store/apps/details?id=com.qrgame.arrowwin';
-const arrowWinInvite = affiliateData.programs.arrowwin;
 const runTeamStore = 'https://play.google.com/store/apps/details?id=com.runteam.android';
 const runTeamInvite = affiliateData.programs.runteam;
 
@@ -1836,7 +1835,7 @@ export const articles:Record<Locale,Article[]>={
       "title": "Arrow Win: Money-Making Game App, Code V15TT & Cashout",
       "description": "Arrow Win uses two wallets: 10,000 coins ≈ R$1 (~$0.18–$0.20) and 200 green bills for R$20 (~$3.60–$4). See real screens, code V15TT and download link.",
       "intro": "Arrow Win is a free Android money-making game app with arrow puzzles and two wallets: gold coins (cashout from R$0.30 / ~$0.06) and green bills (minimum R$20 / ~$3.80 for 200 bills). Install via the referral link with code V15TT to unlock the starter reward and check the real conversion math below.",
-      "modifiedDate": "2026-11-27",
+      "modifiedDate": "2026-12-14",
       "topCallout": {
         "title": "Arrow Win download & invite code V15TT",
         "text": "Copy invite code V15TT, install Arrow Win through the referral link or Google Play, and submit the code in the referral field to claim the starter in-game reward.",
@@ -1860,7 +1859,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Arrow Win (Android package com.qrgame.arrowwin, published by COOLYA on Google Play) is a casual puzzle game built around clearing tangled arrows from a board. You earn in-game balances by finishing levels, completing daily missions, and watching video ads.",
             "Unlike single-currency reward apps, Arrow Win runs a two-wallet system. Gold coins come from daily tasks and minigames, while green bills accumulate from levels, timed events, and referrals, each with its own withdrawal thresholds.",
-            "If you have not installed the game yet, check the [Arrow Win Android download guide](/en/arrow-win-download/) to verify the official Google Play publisher before downloading."
+            "To download it, open Google Play on Android and look for the name Arrow Win with the developer COOLYA; the listing address contains the package ID com.qrgame.arrowwin. If you searched for Arowin, it is the same game. We could not confirm an App Store (iPhone) version, so this guide covers the verified Android listing only. On first launch, the game shows the Arrow Win logo, a green chameleon and a loading bar before the home screen."
           ]
         },
         {
@@ -1923,7 +1922,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "How do you apply invite code V15TT for the starter bonus?",
           "paragraphs": [
             "Installing Arrow Win through the referral link passes code V15TT automatically. You can also enter V15TT in uppercase inside the in-game referral form to confirm the credit on your account.",
-            "For exact button locations and screenshots of the form, follow our [Arrow Win invite code guide](/en/arrow-win-invite-code/).",
+            "The next two sections show the exact form and the screen that appears after you submit the code. Our captures show the Portuguese interface, so look for the labels in quotation marks.",
             "By Level 3 in our captures, the account displays 86 coins and 41.06 green bills after early gameplay and starter bonuses."
           ],
           "cta": {
@@ -1935,6 +1934,32 @@ export const articles:Record<Locale,Article[]>={
             "key": "arrow-win-home-en",
             "alt": "Arrow Win Level 3 home screen in English showing 86 coins and 41.06 green bills",
             "caption": "Level 3 progress screen showing both active balances: 86 coins and 41.06 green bills.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Where to enter the Arrow Win referral code (Indicador form)",
+          "paragraphs": [
+            "On the home screen, tap “Indicador” (Referrer) on the right side, just above and to the right of the orange “Jogar” (Play) button. Do not confuse it with the “Convidar” (Invite) shortcut next to “Tarefas” (Tasks) and “Minijogo” (Minigame): “Convidar” is for inviting other people, while “Indicador” registers the code of the person who invited you.",
+            "Enter V15TT in uppercase in the field under “ID de indicação” (Referral ID). If the keyboard stays open, tap “OK” on the keyboard to confirm the entry, then tap “Enviar” (Submit) in the game. The form asks only for the code, with no personal data."
+          ],
+          "image": {
+            "key": "arrow-win-id-de-indicacao",
+            "alt": "Arrow Win referral ID form with V15TT entered above the Enviar button",
+            "caption": "V15TT entered in “ID de indicação” (Referral ID), above “Enviar” (Submit).",
+            "wide": false
+          }
+        },
+        {
+          "heading": "What appears after submitting V15TT, and what if the code is not accepted",
+          "paragraphs": [
+            "After the code was submitted, our recording shows an in-game reward animation: the title “Legal!” over a pile of coins marked R$ 1,500, with “Clique para FECHAR (3s)” (Tap to CLOSE, 3s) at the bottom. That value is the in-game balance on the reward screen, not a real-money cashout, and reward eligibility depends on the app and the account.",
+            "If the code is not accepted, check that the text is exactly V15TT, in uppercase, in the field opened by “Indicador”, and confirm it with “OK” on the keyboard before tapping “Enviar”. If the game answers with a different message, the cause is likely account eligibility: the app defines which accounts can claim referral rewards, so check the rules shown inside the game before trying again."
+          ],
+          "image": {
+            "key": "arrow-win-recompensa-na-tela",
+            "alt": "Arrow Win reward screen after submitting the code, with the Legal! title and coins marked R$ 1,500",
+            "caption": "After submission, the animation shows “Legal!”, coins with R$ 1,500 in-game, and “Clique para FECHAR (3s)”.",
             "wide": false
           }
         },
@@ -1997,6 +2022,10 @@ export const articles:Record<Locale,Article[]>={
               "V15TT (referral link or in-game referral ID form)"
             ],
             [
+              "Where to enter the code",
+              "“Indicador” (Referrer) → “ID de indicação” (Referral ID) → “Enviar” (Submit)"
+            ],
+            [
               "Wallet 1 (Coins)",
               "10,000 coins ≈ R$1 (~$0.18–$0.20) · Min R$0.30 (3,000 coins, 1/day)"
             ],
@@ -2055,7 +2084,7 @@ export const articles:Record<Locale,Article[]>={
               "Fixed 10:1 bill-to-R$ ratio"
             ]
           ],
-          "afterSectionIndex": 6
+          "afterSectionIndex": 8
         }
       ],
       "steps": [
@@ -2065,7 +2094,7 @@ export const articles:Record<Locale,Article[]>={
         "Play arrow-removal levels and finish DAILY tasks to grow both your coin and green-bill balances.",
         "Once you reach 3,000 coins (R$0.30 / ~$0.06) or 200 green bills (R$20 / ~$3.80), add a payout method under Withdrawal method > Add account."
       ],
-      "stepsSectionIndex": 5,
+      "stepsSectionIndex": 7,
       "pros": [
         "Free Android download on Google Play with simple, lightweight puzzle gameplay.",
         "Transparent coin conversion rate printed directly on the cashout screen (10,000 coins ≈ R$1 / ~$0.18–$0.20).",
@@ -2086,6 +2115,14 @@ export const articles:Record<Locale,Article[]>={
         {
           "q": "What is the Arrow Win invite code for the reward?",
           "a": "The invite code is V15TT. Install through the referral link or enter V15TT in uppercase inside the in-game referral ID field."
+        },
+        {
+          "q": "Where do I enter the Arrow Win referral code?",
+          "a": "On the home screen, tap “Indicador” (Referrer), enter V15TT in “ID de indicação” (Referral ID), tap “OK” on the keyboard if it stays open, and then tap “Enviar” (Submit)."
+        },
+        {
+          "q": "Where can I download Arrow Win, and is it on iPhone?",
+          "a": "Download it from Google Play on Android: look for Arrow Win by COOLYA, package com.qrgame.arrowwin. We could not confirm an App Store listing for this game."
         },
         {
           "q": "What is the minimum withdrawal in Arrow Win?",
@@ -2111,158 +2148,8 @@ export const articles:Record<Locale,Article[]>={
       "imageAlt": "Arrow Win loading screen displaying the game logo, green chameleon, and 100% progress bar",
       "caption": "Arrow Win Android splash screen (package com.qrgame.arrowwin).",
       "relatedIds": [
-        "arrow-win-invite",
-        "arrow-win-download",
         "freecash"
       ]
-    },
-    {
-      "id": "arrow-win-invite",
-      "app": "arrowwin",
-      "category": "rewards",
-      "slug": "arrow-win-invite-code",
-      "title": "Arrow Win Invite Code and Where to Enter It",
-      "description": "V15TT is the Arrow Win invite code. See where to enter it in the game, what appears after submission, and what to check if the code is not accepted.",
-      "intro": "V15TT is the Arrow Win invite code. Use it in the referral ID field inside the Android game. The guide shows the form, the reward screen after submission, and what to check if the code is not accepted.",
-      "modifiedDate": "2026-11-26",
-      "topCallout": {
-        "title": "Arrow Win referral code",
-        "copyCode": arrowWinInvite.code,
-        "links": [
-          { "label": "Download app", "url": arrowWinStore }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Where to enter the Arrow Win referral code",
-          "paragraphs": ["Enter the code on the game’s home screen. The screenshots show the Portuguese interface, so look for the labels in quotation marks."]
-        },
-        {
-          "heading": "Open the referral form from the home screen",
-          "paragraphs": ["Tap “Indicador” (Referrer) on the right side of the home screen. Its icon shows an ID card just above and to the right of “Jogar” (Play).", "Do not confuse it with the “Convidar” (Invite) shortcut, which also appears on the home screen next to “Tarefas” (Tasks) and “Minijogo” (Minigame): the form in this guide opens from “Indicador”, to register the code of the person who invited you."]
-        },
-        {
-          "heading": "Enter the referral ID and tap Submit",
-          "paragraphs": ["Enter V15TT in the field under “ID de indicação” (Referral ID). If the keyboard stays open, tap “OK” on the keyboard to confirm your entry. Then tap “Enviar” (Submit) in the game."],
-          "image": {
-            "key": "arrow-win-id-de-indicacao",
-            "alt": "Arrow Win referral ID form with V15TT entered above the Enviar button",
-            "caption": "At 00:37, V15TT is in “ID de indicação” (Referral ID), above “Enviar” (Submit).",
-            "wide": false
-          }
-        },
-        {
-          "heading": "What the game showed after submission",
-          "paragraphs": [
-            "After the code was submitted, the recording shows an in-game reward animation: the title “Legal!” over a pile of coins marked R$ 1,500, with “Clique para FECHAR (3s)” (Tap to CLOSE, 3s) at the bottom.",
-            "That value is the in-game balance shown on the reward screen. The recording does not show a real-money cashout, and reward eligibility depends on the app and the account: treat the animation as a record of what appeared on that device, not as a payment promise.",
-            "If you searched for the Arowin invite code and still need the game, the [Arrow Win download guide](/en/arrow-win-download/) shows how to identify its Google Play listing."
-          ],
-          "image": {
-            "key": "arrow-win-recompensa-na-tela",
-            "alt": "Arrow Win reward screen after submitting the code, with the Legal! title and coins marked R$ 1,500",
-            "caption": "After submission, the animation shows “Legal!”, coins with R$ 1,500 in-game, and “Clique para FECHAR (3s)”.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "If the code is not accepted",
-          "paragraphs": [
-            "Check that the text is exactly V15TT, in uppercase, in the “ID de indicação” (Referral ID) field opened by “Indicador”. The recording shows two simple precautions: confirm the entry with “OK” on the keyboard before tapping “Enviar” (Submit), and do not leave the code half entered.",
-            "If the game answers with a different message, the cause may be account eligibility: the recording covers a single device, and the app itself defines which accounts can claim referral rewards. In that case, check the official Google Play listing and the rules shown inside the game before trying again."
-          ]
-        }
-      ],
-      "tables": [{
-        "heading": "Referral code at a glance",
-        "columns": ["Item", "What to look for"],
-        "rows": [["Invite code", "V15TT"], ["Home screen button", "“Indicador” (Referrer)"], ["Entry field", "“ID de indicação” (Referral ID)"], ["Submit button", "“Enviar” (Submit)"], ["Screen after submission", "“Legal!” animation with coins and R$ 1,500 in-game"], ["Closing the reward", "“Clique para FECHAR (3s)” (Tap to CLOSE)"]],
-        "afterSectionIndex": 0
-      }],
-      "steps": ["Open Arrow Win and tap “Indicador” (Referrer).", "Type or paste V15TT in the “ID de indicação” (Referral ID) field.", "Tap “OK” on the keyboard if needed, then tap “Enviar” (Submit).", "Tap “Clique para FECHAR (3s)” to return to the home screen."],
-      "stepsSectionIndex": 0,
-      "pros": ["You can copy the code or type it directly into the game.", "The screenshots show where to find the button and the form.", "The reward screen after submission is documented in a screenshot."],
-      "cons": ["The recording covers one device.", "The animation value is in-game balance, not a confirmed cash withdrawal."],
-      "faq": [
-        { "q": "What is the Arrow Win invite code?", "a": "V15TT is the invite code, also called a referral code, shown in this guide." },
-        { "q": "Where do I enter the Arrow Win referral code?", "a": "On the home screen, tap “Indicador” (Referrer), enter V15TT in “ID de indicação” (Referral ID), and tap “Enviar” (Submit)." },
-        { "q": "What do I do if the keyboard stays open?", "a": "Tap “OK” on the keyboard to confirm V15TT, then tap “Enviar” (Submit) in Arrow Win." },
-        { "q": "What appears after submitting V15TT?", "a": "The recording shows the “Legal!” animation with a pile of coins marked R$ 1,500 and “Clique para FECHAR (3s)” (Tap to CLOSE). It is the in-game balance on that screen; the recording does not confirm a real-money cashout." },
-        { "q": "Does V15TT work on any account?", "a": "The recording shows submission on a single device. Referral reward eligibility depends on the app and the account; there is no guarantee that every account receives the same reward." },
-        { "q": "Is it safe to enter the referral code in Arrow Win?", "a": "The form shown in the recording asks only for the code, with no personal data. Download the game only from COOLYA’s official Google Play listing and avoid modified APKs that promise extra coins." }
-      ],
-      "verdict": "Copy V15TT, open “Indicador” (Referrer) in Arrow Win, and submit it from the referral ID form. The recording shows the reward animation after submission; the value shown is in-game balance, and eligibility depends on the account.",
-      "imageKey": "arrow-win-botao-indicador",
-      "imageSectionIndex": 1,
-      "imageWide": false,
-      "imageAlt": "Arrow Win home screen with the Indicador button to the right of the level path",
-      "caption": "At 00:02, the “Indicador” (Referrer) button is on the right, above “Jogar” (Play).",
-      "relatedIds": ["arrow-win-earn", "arrow-win-download"]
-    },
-    {
-      "id": "arrow-win-download",
-      "app": "arrowwin",
-      "category": "rewards",
-      "slug": "arrow-win-download",
-      "title": "Arrow Win Download for Android and First Launch",
-      "description": "Download Arrow Win by COOLYA from Google Play. Check the Android app name and developer, then see the loading screen and home menu before your first game.",
-      "intro": "Download Arrow Win from Google Play on Android. The listing is for Arrow Win by COOLYA.",
-      "modifiedDate": "2026-11-23",
-      "topCallout": {
-        "title": "Arrow Win for Android",
-        "links": [
-          { "label": "Download app", "url": arrowWinStore }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "How to identify Arrow Win on Google Play",
-          "paragraphs": [
-            "If you searched for Arowin, look for the name Arrow Win and the developer COOLYA. The address of the Google Play listing contains the package ID com.qrgame.arrowwin.",
-            "Check the install option in Google Play on the Android device you plan to use."
-          ]
-        },
-        {
-          "heading": "The loading screen",
-          "paragraphs": ["When the game opens, look for the Arrow Win logo, a green chameleon, and a loading bar."]
-        },
-        {
-          "heading": "What you’ll see on the home screen",
-          "paragraphs": ["The recording shows a path of numbered levels and the orange “Jogar” (Play) button below it. Along the sides are shortcuts for “Tarefas” (Tasks), “Minijogo” (Minigame), and “Convidar” (Invite)."],
-          "image": {
-            "key": "arrow-win-tela-inicial",
-            "alt": "Arrow Win home screen with the level path and orange Jogar button",
-            "caption": "The home screen shows the level path, the green chameleon, and “Jogar” (Play).",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Where to enter the invite code",
-          "paragraphs": ["After installing, use the [Arrow Win invite code guide](/en/arrow-win-invite-code/) to see where to enter V15TT."]
-        }
-      ],
-      "tables": [{
-        "heading": "Android listing details",
-        "columns": ["Field", "What to check"],
-        "rows": [["App", "Arrow Win"], ["Developer", "COOLYA"], ["Store", "Google Play"], ["Package ID", "com.qrgame.arrowwin"]],
-        "afterSectionIndex": 0
-      }],
-      "steps": ["Open the Arrow Win listing in Google Play on your Android device.", "Check that the developer is COOLYA, then tap Install if it’s available.", "Open the game when installation finishes. Look for the green chameleon on the loading screen."],
-      "stepsSectionIndex": 0,
-      "pros": ["The Google Play listing identifies the game by name, developer, and package ID.", "The screenshots show what to look for when opening the app."],
-      "cons": ["The install option depends on your Google Play account and device.", "An App Store listing for this game was not confirmed."],
-      "faq": [
-        { "q": "Where can I download Arrow Win for Android?", "a": "Open the listing for Arrow Win by COOLYA in Google Play. Its Android package ID is com.qrgame.arrowwin." },
-        { "q": "Is Arrow Win available for iPhone?", "a": "We could not confirm an App Store listing for COOLYA’s Arrow Win. This guide covers the verified Android listing." },
-        { "q": "What appears when I first open Arrow Win?", "a": "Look for the Arrow Win logo, a green chameleon, and a loading bar. The home screen shows a level path and the orange “Jogar” (Play) button." }
-      ],
-      "verdict": "Open the Google Play listing for Arrow Win by COOLYA and check the install option on your Android device.",
-      "imageKey": "arrow-win-abertura",
-      "imageSectionIndex": 1,
-      "imageWide": false,
-      "imageAlt": "Arrow Win loading screen with the game logo and a green chameleon",
-      "caption": "The game opens with the Arrow Win logo, a green chameleon, and a loading bar.",
-      "relatedIds": ["arrow-win-earn", "arrow-win-invite"]
     },
     {
       "id": "lens",
@@ -5430,7 +5317,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Is DramaBox free or paid? How locked episodes work",
           "paragraphs": [
             "DramaBox uses a freemium coin-and-subscription model. You can start any series without paying, because the opening episodes are unlocked for free. Once you reach the paywall, remaining episodes require Reward Coins or an active Membership.",
-            "You do not have to buy a subscription right away: our guide on [how to get free DramaBox coins](/en/how-to-get-free-dramabox-coins-unlock-episodes/) shows how the Earn Rewards screen lets you collect coins by watching video ads (+10 to +30 coins per ad), claiming the 7-day check-in (+10 to +50 coins), and completing one-time account tasks (+190 coins total). However, unlocking a full 60-to-100 episode series purely with free coins takes patience and daily ad viewing, so check our [DramaBox recharge vs. VIP subscription cost guide](/en/dramabox-recharge-coin-prices-vs-vip-subscription/) and the [DramaBox subscription pricing and cancellation rules](/en/dramabox-subscription-cost-how-to-cancel/) before paying."
+            "You do not have to buy a subscription right away: our guide on [how to get free DramaBox coins](/en/how-to-get-free-dramabox-coins-unlock-episodes/) shows how the Earn Rewards screen lets you collect coins by watching video ads (+10 to +30 coins per ad), claiming the 7-day check-in (+10 to +50 coins), and completing one-time account tasks (+190 coins total). However, unlocking a full 60-to-100 episode series purely with free coins takes patience and daily ad viewing, so check our [DramaBox subscription cost, coin prices and cancellation guide](/en/dramabox-subscription-cost-how-to-cancel/) before paying."
           ]
         },
         {
@@ -5520,7 +5407,6 @@ export const articles:Record<Locale,Article[]>={
       },
       "relatedIds": [
         "dramabox-coins",
-        "dramabox-recharge",
         "dramabox-subscription",
         "pinedrama"
       ]
@@ -5545,7 +5431,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "How far free coins go—and avoiding fake generators",
           "paragraphs": [
-            "Combining the Day 1 check-in (+10), one-time social/login tasks (+190 coins), the +30-coin ad button, and the 30 daily 10-coin videos (+300 coins) yields over 500 free Reward Coins on your first active day—enough to unlock a solid batch of locked chapters without entering payment details. Still, because a single mini-series often runs 60 to 100 episodes, free-only viewers usually pace their watching across several days—or compare one-time coin packs against a weekly pass in our [DramaBox recharge and VIP pricing breakdown](/en/dramabox-recharge-coin-prices-vs-vip-subscription/).",
+            "Combining the Day 1 check-in (+10), one-time social/login tasks (+190 coins), the +30-coin ad button, and the 30 daily 10-coin videos (+300 coins) yields over 500 free Reward Coins on your first active day—enough to unlock a solid batch of locked chapters without entering payment details. Still, because a single mini-series often runs 60 to 100 episodes, free-only viewers usually pace their watching across several days—or compare one-time coin packs against a weekly pass in our [DramaBox recharge and VIP pricing breakdown](/en/dramabox-subscription-cost-how-to-cancel/).",
             "Never trust websites or YouTube videos claiming 'unlimited DramaBox coins generator' or modified APKs. Reward Coins are tracked server-side on StoryMatrix accounts, and modded apps risk malware or account suspension. For genuinely alternate short dramas, check our [PineDrama app review](/en/pinedrama-reviews-tiktok-short-dramas-app/) and our [2026 short drama apps comparison](/en/short-drama-apps-that-claim-to-pay-real-money-compared/)."
           ],
           "source": {
@@ -5603,7 +5489,6 @@ export const articles:Record<Locale,Article[]>={
       },
       "relatedIds": [
         "dramabox",
-        "dramabox-recharge",
         "dramabox-subscription",
         "pinedrama"
       ],
@@ -5656,83 +5541,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "dramabox",
       "category": "rewards",
       "slug": "dramabox-subscription-cost-how-to-cancel",
-      "title": "DramaBox Subscription Cost & How to Cancel Membership (Android & iPhone)",
-      "description": "DramaBox membership pricing (weekly vs. annual plans), auto-renewal rules, and exact steps to cancel your DramaBox subscription on Google Play and iPhone.",
-      "modifiedDate": "2026-11-18",
-      "intro": "DramaBox's Join Membership screen offers unlimited access to 16,000+ series, 1080p quality, offline downloads, and daily member points—but its default billing cycle is a recurring weekly or annual plan with auto-renewal enabled. Knowing the real cost and how to cancel before the 24-hour renewal window prevents surprise charges.",
-      "sections": [
-        {
-          "heading": "DramaBox Recharge & Coin Pack Prices vs. Weekly VIP Subscription Cost",
-          "paragraphs": [
-            "Pricing is localized by app store region, and the inspected Join Membership screen lists Weekly and Annual VIP plans rather than a standard monthly tier. In our Brazil Google Play inspection, DramaBox displayed a Weekly Membership promo at R$ 34.99/week for the first 3 weeks (rising to R$ 45.99/week afterward) and an Annual Membership at R$ 459.99/year (about R$ 8.83/week). In the US and other regions, store tiers typically follow similar introductory-discount weekly and annual structures. If you only want to finish one series through a one-time coin recharge without recurring billing, compare [DramaBox Top Up coin packs vs. VIP membership](/en/dramabox-recharge-coin-prices-vs-vip-subscription/) first.",
-            "The Subscription Deals rules explicitly state: 'Users who successfully subscribe through this activity will have auto-renewal enabled by default' and renewal is charged automatically within 24 hours before the end of the current period."
-          ],
-          "source": {
-            "title": "DramaBox on Apple App Store (StoryMatrix)",
-            "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219"
-          }
-        },
-        {
-          "heading": "How to cancel DramaBox subscription on Android & iPhone",
-          "paragraphs": [
-            "Deleting the DramaBox app from your phone does NOT cancel your subscription. Because billing is handled by Google Play or Apple, you must cancel directly in your store's Subscriptions menu at least 24 hours before the next billing date.",
-            "On Android, open the Google Play Store app, tap your profile icon -> Payments & subscriptions -> Subscriptions -> DramaBox -> Cancel subscription. On iPhone/iPad, open Settings -> tap your Apple ID name -> Subscriptions -> DramaBox -> Cancel Subscription. After canceling, you can still watch using [free DramaBox Reward Coins from daily check-ins and ads](/en/how-to-get-free-dramabox-coins-unlock-episodes/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Check whether you subscribed via Google Play (Android) or Apple App Store (iPhone) and confirm the exact renewal date.",
-        "On Android: open Google Play Store -> Profile icon -> Payments & subscriptions -> Subscriptions -> DramaBox -> Cancel subscription.",
-        "On iPhone: open Settings -> [Your Name] -> Subscriptions -> DramaBox -> Cancel Subscription.",
-        "Keep the cancellation confirmation email/screenshot—you retain access until the end of the current paid period."
-      ],
-      "pros": [
-        "Membership removes episode locks across 16,000+ series and enables 1080p quality and downloads.",
-        "Subscriptions are managed through Google Play or Apple, making cancellation straightforward without contacting support."
-      ],
-      "cons": [
-        "Weekly renewal pricing is high compared to mainstream monthly streaming services, especially after the 3-week intro discount ends.",
-        "Auto-renewal is enabled by default and charges within 24 hours before the period ends."
-      ],
-      "faq": [
-        {
-          "q": "How do I cancel my DramaBox subscription?",
-          "a": "Do not just uninstall the app. Cancel in Google Play Store (Profile -> Payments & subscriptions -> Subscriptions -> DramaBox) on Android, or in iPhone Settings -> Apple ID -> Subscriptions -> DramaBox at least 24 hours before renewal."
-        },
-        {
-          "q": "How much is DramaBox per week, month, or coin recharge?",
-          "a": "Prices vary by country, app store, and active promos. On our inspected Android screen (Brazil), Join Membership offered a Weekly plan at R$ 34.99/week for 3 weeks (then R$ 45.99/week) and an Annual plan at R$ 459.99/year (~R$ 8.83/week), with no standard monthly VIP plan displayed on that screen. One-time Top Up coin recharge bundles also show localized pricing directly inside the app's Wallet/Top Up tab before checkout."
-        },
-        {
-          "q": "Is DramaBox membership worth it?",
-          "a": "Only if you plan to binge multiple full series within a short window and remember to cancel before renewal. Casual viewers can watch free episodes and unlock more using Reward Coins."
-        }
-      ],
-      "verdict": "If you subscribe to DramaBox for a weekend binge, cancel immediately in Google Play or Apple Subscriptions so auto-renewal does not bill a full-price second week.",
-      "imageAlt": "DramaBox Join Membership screen showing Weekly Membership and Annual Membership pricing and benefits",
-      "caption": "DramaBox's Join Membership screen compares the Weekly plan (3-week intro discount) and Annual plan with 1080p and downloads.",
-      "imageKey": "dramabox-membership",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramabox-subscription",
-        "alt": "DramaBox Subscription Deals rules showing auto-renewal enabled by default and 24-hour Google Play cancellation terms",
-        "caption": "The Subscription Deals rules confirm auto-renewal is enabled by default and billed via Google Play within 24 hours of renewal.",
-        "wide": false
-      },
-      "relatedIds": [
-        "dramabox",
-        "dramabox-recharge",
-        "dramabox-coins",
-        "pinedrama"
-      ]
-    },
-    {
-      "id": "dramabox-recharge",
-      "app": "dramabox",
-      "category": "rewards",
-      "slug": "dramabox-recharge-coin-prices-vs-vip-subscription",
-      "title": "DramaBox Recharge & Coin Prices vs. VIP Subscription (2026 Cost Guide)",
-      "description": "Should you buy DramaBox coin packs (Top Up), pay for a Weekly/Annual VIP membership, or unlock episodes with free ad coins? Compare real costs and renewal rules.",
+      "title": "DramaBox Subscription Cost, Coin Prices & How to Cancel (2026)",
+      "description": "DramaBox prices compared: coin packs (Top Up) vs. Weekly/Annual VIP, auto-renewal rules, and exact steps to cancel your DramaBox subscription on Android and iPhone.",
+      "modifiedDate": "2026-12-14",
       "intro": "When a DramaBox series locks after its free opening episodes, the Profile screen gives you three distinct paths forward: buy one-time coin packs under Top Up (DramaBox recharge), unlock everything with a Weekly or Annual Join Membership plan, or collect free Reward Coins through ads and daily check-ins. Understanding how each option prices out—and which one triggers auto-renewal—keeps you from overspending on a 60-to-100 episode mini-series.",
       "topCallout": {
         "title": "Compare DramaBox free coins & cancellation rules before paying",
@@ -5741,10 +5552,6 @@ export const articles:Record<Locale,Article[]>={
           {
             "label": "How to get free DramaBox coins (+10 to +60 tasks)",
             "url": "/en/how-to-get-free-dramabox-coins-unlock-episodes/"
-          },
-          {
-            "label": "DramaBox subscription cost & how to cancel",
-            "url": "/en/dramabox-subscription-cost-how-to-cancel/"
           }
         ]
       },
@@ -5776,7 +5583,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Billing differences by store, 24-hour cancellation window & fake recharge scams",
           "paragraphs": [
-            "DramaBox pricing can look different on two phones even in the same city because Google Play (Android) and the Apple App Store (iOS) apply regional taxes, local currency tiers, and timed promo countdowns (like the 24-hour Join Membership discount banner). Always verify the final Google Play or Apple checkout sheet before tapping confirm. If you choose a Weekly or Annual plan, DramaBox's Subscription Deals rules state that auto-renewal is enabled by default and bills automatically within 24 hours before the current period expires—and deleting the app does not stop charges, so follow our [DramaBox cancellation steps](/en/dramabox-subscription-cost-how-to-cancel/) immediately after subscribing.",
+            "DramaBox pricing can look different on two phones even in the same city because Google Play (Android) and the Apple App Store (iOS) apply regional taxes, local currency tiers, and timed promo countdowns (like the 24-hour Join Membership discount banner). Always verify the final Google Play or Apple checkout sheet before tapping confirm. If you choose a Weekly or Annual plan, DramaBox's Subscription Deals rules state that auto-renewal is enabled by default and bills automatically within 24 hours before the current period expires—and deleting the app does not stop charges, so follow the cancellation steps in the next section immediately after subscribing.",
             "Just as important, ignore third-party websites, social ads, or Telegram bots advertising 'cheap DramaBox recharge,' 'unlimited coin generators,' or 'DramaBox mod APK' files. Reward Coins and VIP access are validated server-side on StoryMatrix accounts, so unofficial sites and modified APKs cannot add real coins and expose your device or login to theft."
           ],
           "image": {
@@ -5789,6 +5596,13 @@ export const articles:Record<Locale,Article[]>={
             "title": "DramaBox on Apple App Store (StoryMatrix)",
             "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219"
           }
+        },
+        {
+          "heading": "How to cancel DramaBox subscription on Android & iPhone",
+          "paragraphs": [
+            "Deleting the DramaBox app from your phone does NOT cancel your subscription. Because billing is handled by Google Play or Apple, you must cancel directly in your store's Subscriptions menu at least 24 hours before the next billing date.",
+            "On Android, open the Google Play Store app, tap your profile icon -> Payments & subscriptions -> Subscriptions -> DramaBox -> Cancel subscription. On iPhone/iPad, open Settings -> tap your Apple ID name -> Subscriptions -> DramaBox -> Cancel Subscription."
+          ]
         },
         {
           "heading": "Free coins math vs. alternatives without an expensive VIP plan",
@@ -5866,6 +5680,10 @@ export const articles:Record<Locale,Article[]>={
       ],
       "faq": [
         {
+          "q": "How do I cancel my DramaBox subscription?",
+          "a": "Do not just uninstall the app. Cancel in Google Play Store (Profile -> Payments & subscriptions -> Subscriptions -> DramaBox) on Android, or in iPhone Settings -> Apple ID -> Subscriptions -> DramaBox at least 24 hours before renewal."
+        },
+        {
           "q": "How much is DramaBox?",
           "a": "DramaBox is free to download with free opening episodes on every series. Paid pricing depends on your country and store: in our verified Brazil Google Play capture, Weekly VIP started at R$ 34.99/week for 3 weeks (then R$ 45.99/week) and Annual VIP was R$ 459.99/year (~R$ 8.83/week), while one-time Top Up coin pack prices appear dynamically inside Profile -> Top Up."
         },
@@ -5894,7 +5712,6 @@ export const articles:Record<Locale,Article[]>={
       "relatedIds": [
         "dramabox",
         "dramabox-coins",
-        "dramabox-subscription",
         "pinedrama",
         "short-drama-apps-compared"
       ]
@@ -7845,13 +7662,13 @@ export const articles:Record<Locale,Article[]>={
       "app": "dramagood",
       "category": "rewards",
       "slug": "dramagood-app-review",
-      "title": "DramaGood Review (2026): Does It Pay Real Money?",
-      "description": "We tested DramaGood: the wallet stops at R$ 106.60 (~$20) and cashout starts at R$ 240 (~$45). See the withdrawal lock and what Google Play says.",
-      "modifiedDate": "2026-11-26",
-      "intro": "DramaGood promises money for watching short vertical dramas: banners celebrating withdrawals of R$ 240 to R$ 1,000 cross the screen, the tasks tab dangles R$ 7,777 prizes and the wallet shows R$ 106.60 from the first session. We tested the app on November 16, 2026, and the answer is direct: it doesn't pay. The balance climbs fast at the start and stalls short of the required minimum, and no official document from the developer mentions cash payouts. Amounts below are in Brazilian reais because we tested the app's Portuguese version in Brazil.",
+      "title": "Does Drama Good (DramaGood) Pay Real Money? (2026 Test)",
+      "description": "We tested Drama Good (DramaGood): wallet stalls at R$ 106.60 (~$20), cashout starts at R$ 240 (~$45). See the withdrawal lock and what Google Play says.",
+      "modifiedDate": "2026-12-11",
+      "intro": "DramaGood (also searched as Drama Good) promises money for watching short vertical dramas: banners celebrating withdrawals of R$ 240 to R$ 1,000 cross the screen, the tasks tab dangles R$ 7,777 prizes and the wallet shows R$ 106.60 from the first session. We tested the app on November 16, 2026, and the answer is direct: it doesn't pay. The balance climbs fast at the start and stalls short of the required minimum, and no official document from the developer mentions cash payouts. Amounts below are in Brazilian reais because we tested the app's Portuguese version in Brazil.",
       "sections": [
         {
-          "heading": "What is DramaGood, and what does Google Play say?",
+          "heading": "What is Drama Good (DramaGood), and what does Google Play say?",
           "paragraphs": [
             "DramaGood is an Android app for vertical short dramas, published on Google Play by the developer Short Drama Workgroup under the package com.drama.good.shortplay.atsab. The catalog follows the microdrama pattern: a few minutes per episode in vertical format, organized in tabs such as Topo, Popular, Novo, Homens and Mulheres. The home screen in our test showed popular titles such as O Segredo da Minha Esposa and A Filha Perdida da Família Bilionária, plus releases like A Herdeira Esperada and Pesadelo no Campus — the titles appear in Portuguese because that is the version we tested.",
             "The telling detail is what the official listing does not say. The Play Store description covers watching short dramas and collecting in-app items and viewing benefits — it never mentions Pix, withdrawals or real money. The Privacy Policy published at drama-good.com/privacy.html, effective January 12, 2026, describes the service as streaming and lists the collection of device identifiers (IMEI, Android ID), IP address, approximate location and viewing history, but does not mention any cash reward program."
@@ -7937,6 +7754,14 @@ export const articles:Record<Locale,Article[]>={
         {
           "q": "Is DramaGood a scam?",
           "a": "It promises payouts it cannot sustain and simulates withdrawals with banners that have no verifiable proof. The real product is the drama catalog; the money is bait for ad views."
+        },
+        {
+          "q": "Is Drama Good real or fake?",
+          "a": "The app is real — it streams short dramas — but the money side is not: in our November 16, 2026 test the balance stalled at R$ 106.60 (~$20 USD) against a R$ 240 (~$45 USD) minimum, and no official document mentions cash payouts."
+        },
+        {
+          "q": "Can you withdraw money from Drama Good?",
+          "a": "Not in our test. The cashout screen lists options from R$ 240 to R$ 1,600, but the wallet stayed at R$ 106.60 (~$20 USD), R$ 133.40 short of the first one, and neither the Google Play listing nor the Privacy Policy describes a withdrawal program."
         }
       ],
       "verdict": "DramaGood does not pay. The app does deliver a short-drama catalog, but the money side is a facade: a balance that climbs to R$ 106.60 and stalls, a R$ 240 minimum that is never reached, withdrawal banners without proof, and no payment program cited on Google Play or in the Privacy Policy. Treat it as free entertainment — never as a source of income.",
@@ -8527,7 +8352,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: symbolic regional cents vs. pure streaming",
           "paragraphs": [
             "Unlike those clones, [PineDrama](/en/pinedrama-reviews-tiktok-short-dramas-app/) (com.ss.android.ttmd.video) is an official TikTok product and publishes its math openly where the promotional tab exists: in Brazil, 30,000 points equal R$ 1 (~$0.18 USD), with PIX cashout tiers of R$ 0.10 (one-time), R$ 0.50, R$ 1.00, and R$ 2.00. However, watching 30 daily 30-second ads (15 minutes of commercials) yields at most 12,000 points (~R$ 0.40), and the Rewards tab is absent in most US, European, and Spanish-speaking markets—see our [PineDrama download, TikTok login & PC availability guide](/en/pinedrama-app-download-login-pc-shows-guide/) to verify official mobile store packages.",
-            "DramaBox (com.storymatrix.drama), meanwhile, never pretends to pay cash. Its Reward Coins (+10 to +30 per ad) exist solely to unlock locked episodes inside a freemium catalog of 16,000+ dramas, which you can collect without paying via our [how to get free DramaBox coins guide](/en/how-to-get-free-dramabox-coins-unlock-episodes/) or compare against paid plans in our [DramaBox recharge vs. VIP pricing guide](/en/dramabox-recharge-coin-prices-vs-vip-subscription/).",
+            "DramaBox (com.storymatrix.drama), meanwhile, never pretends to pay cash. Its Reward Coins (+10 to +30 per ad) exist solely to unlock locked episodes inside a freemium catalog of 16,000+ dramas, which you can collect without paying via our [how to get free DramaBox coins guide](/en/how-to-get-free-dramabox-coins-unlock-episodes/) or compare against paid plans in our [DramaBox recharge vs. VIP pricing guide](/en/dramabox-subscription-cost-how-to-cancel/).",
             "Another big-brand option is [Melolo](/en/does-melolo-pay-real-money/), ByteDance's short drama app. On a Brazilian test account, its reward history showed a completed R$ 0.50 (~$0.09) cashout, the cashout screen converted 33,000 coins into R$ 1 (~$0.18), and the next levels of R$ 2.50 and R$ 25 required 7 consecutive days of login. Like PineDrama, it pays cents, and its rewards vary by country."
           ],
           "image": {
@@ -10893,7 +10718,7 @@ export const articles:Record<Locale,Article[]>={
       "title": "Arrow Win: App y Juego Para Ganar Dinero (Código V15TT)",
       "description": "Arrow Win usa dos saldos: 10.000 monedas ≈ R$1 (~$0,18 USD) y mínimo de 200 billetes para R$20 (~$3,80 USD). Mira pantallas reales, código V15TT y descarga.",
       "intro": "Arrow Win es una app para ganar dinero gratis en Android con rompecabezas de flechas y dos billeteras: monedas (retiro desde R$0,30 / ~$0,06 USD) y billetes verdes (mínimo R$20 / ~$3,80 USD con 200 billetes). Instala desde el enlace de invitación con el código V15TT para activar la recompensa inicial y revisa las cifras reales.",
-      "modifiedDate": "2026-11-27",
+      "modifiedDate": "2026-12-14",
       "topCallout": {
         "title": "Descarga de Arrow Win y código de invitación V15TT",
         "text": "Copia el código V15TT, descarga Arrow Win desde el enlace oficial de invitación o Google Play e ingrésalo en el campo de referido para recibir la recompensa inicial.",
@@ -10917,7 +10742,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Arrow Win (paquete Android com.qrgame.arrowwin, publicado por COOLYA en Google Play) es un juego para ganar dinero basado en niveles de lógica. Acumulas recompensas internas al despejar flechas del tablero, completar misiones diarias y ver anuncios.",
             "El sistema funciona con doble billetera. Las monedas doradas se obtienen en tareas diarias y minijuegos, mientras que los billetes verdes suben con niveles, eventos y referidos, cada uno con sus propias reglas de retiro.",
-            "Si todavía no lo instalaste, revisa nuestra [guía para descargar Arrow Win en Google Play](/es/descargar-arrow-win/) y comprueba el desarrollador oficial."
+            "Para descargarlo, abre Google Play en Android y busca el nombre Arrow Win con el desarrollador COOLYA; la dirección de la ficha contiene el paquete com.qrgame.arrowwin. Si buscaste Arowin, es el mismo juego. No pudimos confirmar una versión en App Store (iPhone), así que esta guía cubre solo la ficha verificada de Android. Al abrirlo por primera vez aparecen el logotipo de Arrow Win, un camaleón verde y una barra de carga antes de la pantalla principal."
           ]
         },
         {
@@ -10980,7 +10805,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "¿Cómo activar el código de invitación V15TT para ganar la recompensa?",
           "paragraphs": [
             "Al instalar el juego mediante el enlace oficial de invitación ya llevas asociado el código V15TT. Aun así, conviene verificar el menú de referido dentro de la app para confirmar el registro.",
-            "Ingresa V15TT en mayúsculas y pulsa enviar. Puedes ver las capturas exactas del formulario en nuestra [guía del código de invitación de Arrow Win](/es/codigo-de-invitacion-arrow-win/).",
+            "Las dos secciones siguientes muestran el formulario exacto y la pantalla que aparece después del envío. Nuestras capturas muestran la interfaz en portugués, así que busca las etiquetas entre comillas.",
             "En la captura del Nivel 3, la cuenta ya marca 86 monedas y 41,06 billetes verdes tras las primeras partidas y bonos iniciales."
           ],
           "cta": {
@@ -10992,6 +10817,32 @@ export const articles:Record<Locale,Article[]>={
             "key": "arrow-win-home-en",
             "alt": "Pantalla principal de Arrow Win en el Nivel 3 con 86 monedas y 41,06 billetes verdes",
             "caption": "Progreso en el Nivel 3 mostrando ambos saldos activos: 86 monedas y 41,06 billetes.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Dónde ingresar el código de referido de Arrow Win (formulario Indicador)",
+          "paragraphs": [
+            "En la pantalla principal, pulsa “Indicador” (Referente) a la derecha, justo arriba y a la derecha del botón naranja “Jogar” (Jugar). No lo confundas con el atajo “Convidar” (Invitar), junto a “Tarefas” (Tareas) y “Minijogo” (Minijuego): “Convidar” sirve para invitar a otras personas, mientras que “Indicador” registra el código de quien te invitó.",
+            "Escribe V15TT en mayúsculas en el campo “ID de indicação” (ID de referido). Si el teclado sigue abierto, pulsa “OK” para confirmar y luego toca “Enviar” en el juego. El formulario pide solo el código, sin datos personales."
+          ],
+          "image": {
+            "key": "arrow-win-id-de-indicacao",
+            "alt": "Formulario de ID de referido de Arrow Win con V15TT escrito sobre el botón Enviar",
+            "caption": "V15TT escrito en “ID de indicação” (ID de referido), sobre el botón “Enviar”.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Qué aparece después de enviar V15TT y qué hacer si el código no es aceptado",
+          "paragraphs": [
+            "Tras enviar el código, nuestra grabación muestra una animación de recompensa dentro del juego: el título “Legal!” sobre una pila de monedas marcada con R$ 1.500 y “Clique para FECHAR (3s)” (Toca para CERRAR, 3 s) abajo. Ese valor es saldo del juego en la pantalla de recompensa, no un retiro en dinero real, y la elegibilidad depende de la app y de la cuenta.",
+            "Si el código no es aceptado, revisa que el texto sea exactamente V15TT, en mayúsculas, en el campo que abre “Indicador”, y confírmalo con “OK” en el teclado antes de tocar “Enviar”. Si el juego responde con otro mensaje, la causa probable es la elegibilidad de la cuenta: la app define qué cuentas pueden recibir recompensas por referido, así que revisa las reglas dentro del juego antes de intentarlo de nuevo."
+          ],
+          "image": {
+            "key": "arrow-win-recompensa-na-tela",
+            "alt": "Pantalla de recompensa de Arrow Win tras enviar el código, con el título Legal! y monedas marcadas con R$ 1.500",
+            "caption": "Tras el envío, la animación muestra “Legal!”, monedas con R$ 1.500 en el juego y “Clique para FECHAR (3s)”.",
             "wide": false
           }
         },
@@ -11054,6 +10905,10 @@ export const articles:Record<Locale,Article[]>={
               "V15TT (enlace de referido o menú de invitación)"
             ],
             [
+              "Dónde ingresar el código",
+              "“Indicador” → “ID de indicação” (ID de referido) → “Enviar”"
+            ],
+            [
               "Cartera 1 (Monedas)",
               "10.000 monedas ≈ R$1 (~$0,18–$0,20 USD) · Mín. R$0,30 (3.000, 1/día)"
             ],
@@ -11112,7 +10967,7 @@ export const articles:Record<Locale,Article[]>={
               "Relación fija 10 billetes = R$1"
             ]
           ],
-          "afterSectionIndex": 6
+          "afterSectionIndex": 8
         }
       ],
       "steps": [
@@ -11122,7 +10977,7 @@ export const articles:Record<Locale,Article[]>={
         "Supera niveles del rompecabezas y completa las tareas DAILY para sumar monedas y billetes.",
         "Al alcanzar 3.000 monedas (R$0,30 / ~$0,06 USD) o 200 billetes (R$20 / ~$3,80 USD), agrega tu cuenta en Withdrawal method > Add account."
       ],
-      "stepsSectionIndex": 5,
+      "stepsSectionIndex": 7,
       "pros": [
         "Descarga gratuita en Google Play con rompecabezas ligero y fácil de entender.",
         "Tasa de conversión visible directamente en la pantalla de monedas (10.000 monedas ≈ R$1 / ~$0,18–$0,20 USD).",
@@ -11143,6 +10998,14 @@ export const articles:Record<Locale,Article[]>={
         {
           "q": "¿Cuál es el código de invitación de Arrow Win?",
           "a": "El código es V15TT. Puedes instalar desde el enlace oficial de invitación o escribir V15TT en mayúsculas en el formulario de referido dentro del juego."
+        },
+        {
+          "q": "¿Dónde pongo el código V15TT en Arrow Win?",
+          "a": "En la pantalla principal, pulsa “Indicador”, escribe V15TT en “ID de indicação” (ID de referido), pulsa “OK” en el teclado si sigue abierto y toca “Enviar”."
+        },
+        {
+          "q": "¿Dónde descargo Arrow Win? ¿Está para iPhone?",
+          "a": "Descárgalo en Google Play para Android: busca Arrow Win de COOLYA, paquete com.qrgame.arrowwin. No pudimos confirmar una ficha en App Store para este juego."
         },
         {
           "q": "¿Cuál es el retiro mínimo en Arrow Win?",
@@ -11168,158 +11031,8 @@ export const articles:Record<Locale,Article[]>={
       "imageAlt": "Pantalla de carga de Arrow Win con el logotipo del juego, el camaleón verde y la barra al 100%",
       "caption": "Pantalla de inicio de Arrow Win en Android (paquete com.qrgame.arrowwin).",
       "relatedIds": [
-        "arrow-win-invite",
-        "arrow-win-download",
         "freecash"
       ]
-    },
-    {
-      "id": "arrow-win-invite",
-      "app": "arrowwin",
-      "category": "rewards",
-      "slug": "codigo-de-invitacion-arrow-win",
-      "title": "Código de invitación de Arrow Win y dónde ingresarlo",
-      "description": "V15TT es el código de invitación de Arrow Win. Mira dónde ingresarlo, qué aparece después del envío y qué revisar si el código no es aceptado.",
-      "intro": "V15TT es el código de invitación de Arrow Win. Puedes ingresarlo en el campo de referido dentro del juego de Android. La guía muestra el formulario, la pantalla de recompensa tras el envío y qué revisar si el código no es aceptado.",
-      "modifiedDate": "2026-11-26",
-      "topCallout": {
-        "title": "Código de invitación de Arrow Win",
-        "copyCode": arrowWinInvite.code,
-        "links": [
-          { "label": "Descargar app", "url": arrowWinStore }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Dónde se ingresa el código de referido de Arrow Win",
-          "paragraphs": ["El formulario se abre desde la pantalla principal del juego. Las capturas muestran la interfaz en portugués. Busca los nombres entre comillas para ubicar cada opción."]
-        },
-        {
-          "heading": "Abre el formulario desde la pantalla principal",
-          "paragraphs": ["Pulsa “Indicador”, el botón para indicar quién te invitó. El ícono de la tarjeta con las letras ID está a la derecha, un poco más arriba que “Jogar” (Jugar).", "No lo confundas con el acceso “Convidar” (Invitar), que también aparece en la pantalla principal junto a “Tarefas” (Tareas) y “Minijogo” (Minijuego): el formulario de esta guía se abre en “Indicador”, para registrar el código de quien te invitó."]
-        },
-        {
-          "heading": "Ingresa el código de invitación y envíalo",
-          "paragraphs": ["Escribe V15TT en el campo de “ID de indicação” (ID de referido). Si el teclado sigue abierto, pulsa “OK” en el teclado para confirmar. Después, toca “Enviar” en el juego."],
-          "image": {
-            "key": "arrow-win-id-de-indicacao",
-            "alt": "Formulario de referido de Arrow Win con V15TT escrito encima del botón Enviar",
-            "caption": "En el segundo 00:37, V15TT aparece en “ID de indicação” (ID de referido), encima de “Enviar”.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Qué apareció después del envío",
-          "paragraphs": [
-            "Tras enviar el código, la grabación muestra una animación de recompensa dentro del juego: el título “Legal!” sobre una pila de monedas con el valor R$ 1,500 y, abajo, el aviso “Clique para FECHAR (3s)” (Toca para CERRAR, 3 s).",
-            "Ese valor es el saldo interno que muestra el juego en la pantalla de recompensa. La grabación no muestra un retiro en dinero real, y la elegibilidad de recompensas depende de la app y de la cuenta: toma la animación como registro de lo que apareció en ese dispositivo, no como promesa de pago.",
-            "Si buscaste el código para Arowin y aún no tienes el juego, consulta [cómo descargar Arrow Win](/es/descargar-arrow-win/) e identificar su ficha en Google Play."
-          ],
-          "image": {
-            "key": "arrow-win-recompensa-na-tela",
-            "alt": "Pantalla de recompensa de Arrow Win tras enviar el código, con el título Legal! y monedas marcadas R$ 1,500",
-            "caption": "Tras el envío, la animación muestra “Legal!”, monedas con R$ 1,500 del juego y “Clique para FECHAR (3s)”.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Si el código no es aceptado",
-          "paragraphs": [
-            "Comprueba que el texto esté exactamente como V15TT, en mayúsculas, en el campo “ID de indicação” (ID de referido) abierto por “Indicador”. La grabación muestra dos cuidados simples: confirmar el texto con “OK” en el teclado antes de tocar “Enviar” y no dejar el código a medias.",
-            "Si el juego responde con un mensaje diferente, la causa puede estar en la elegibilidad de la cuenta: la grabación cubre un solo dispositivo, y la propia app define qué cuentas pueden canjear recompensas de referido. En ese caso, revisa la ficha oficial en Google Play y las reglas mostradas dentro del juego antes de intentar de nuevo."
-          ]
-        }
-      ],
-      "tables": [{
-        "heading": "Datos del código de invitación",
-        "columns": ["Elemento", "Qué buscar"],
-        "rows": [["Código de invitación", "V15TT"], ["Acceso al formulario", "“Indicador”"], ["Campo del código", "“ID de indicação” (ID de referido)"], ["Botón de envío", "“Enviar”"], ["Pantalla tras el envío", "Animación “Legal!” con monedas y R$ 1,500 del juego"], ["Cerrar la recompensa", "“Clique para FECHAR (3s)” (Toca para CERRAR)"]],
-        "afterSectionIndex": 0
-      }],
-      "steps": ["Abre Arrow Win y pulsa “Indicador” en la pantalla principal.", "Escribe o pega V15TT en “ID de indicação” (ID de referido).", "Si hace falta, pulsa “OK” en el teclado. Luego toca “Enviar”.", "Toca “Clique para FECHAR (3s)” para volver a la pantalla principal."],
-      "stepsSectionIndex": 0,
-      "pros": ["Puedes copiar el código o escribirlo directamente en el juego.", "Las capturas ubican el acceso y el campo del código.", "La pantalla de recompensa tras el envío está documentada en captura."],
-      "cons": ["La grabación muestra un solo dispositivo.", "El valor de la animación es saldo del juego, no un retiro en dinero confirmado."],
-      "faq": [
-        { "q": "¿Cuál es el código de invitación de Arrow Win?", "a": "V15TT es el código de invitación o código de referido que se muestra en esta guía." },
-        { "q": "¿Dónde pongo el código V15TT en Arrow Win?", "a": "Pulsa “Indicador” en la pantalla principal, escribe V15TT en “ID de indicação” (ID de referido) y toca “Enviar”." },
-        { "q": "¿Qué hago si el teclado sigue abierto?", "a": "Pulsa “OK” en el teclado para confirmar V15TT. Luego toca “Enviar” en Arrow Win." },
-        { "q": "¿Qué aparece después de enviar V15TT?", "a": "La grabación muestra la animación “Legal!” con una pila de monedas marcadas R$ 1,500 y el aviso “Clique para FECHAR (3s)”. Es el saldo interno del juego en esa pantalla; la grabación no confirma un retiro en dinero real." },
-        { "q": "¿El código V15TT funciona en cualquier cuenta?", "a": "La grabación muestra el envío en un solo dispositivo. La elegibilidad de recompensas de referido depende de la app y de la cuenta; no hay garantía de que toda cuenta reciba la misma recompensa." },
-        { "q": "¿Es seguro ingresar el código de referido en Arrow Win?", "a": "El formulario mostrado en la grabación pide solo el código, sin datos personales. Descarga el juego únicamente desde la ficha oficial de COOLYA en Google Play y desconfía de APKs modificados que prometen monedas extra." }
-      ],
-      "verdict": "Copia V15TT, abre “Indicador” en Arrow Win e ingresa el código en el formulario de referido. La grabación muestra la animación de recompensa tras el envío; el valor mostrado es saldo del juego, y la elegibilidad depende de la cuenta.",
-      "imageKey": "arrow-win-botao-indicador",
-      "imageSectionIndex": 1,
-      "imageWide": false,
-      "imageAlt": "Pantalla principal de Arrow Win con el botón Indicador a la derecha de los niveles",
-      "caption": "En el segundo 00:02, “Indicador” aparece a la derecha, por encima de “Jogar” (Jugar).",
-      "relatedIds": ["arrow-win-earn", "arrow-win-download"]
-    },
-    {
-      "id": "arrow-win-download",
-      "app": "arrowwin",
-      "category": "rewards",
-      "slug": "descargar-arrow-win",
-      "title": "Descargar Arrow Win en Android y reconocer el juego",
-      "description": "Descarga Arrow Win de COOLYA en Google Play. Identifica la ficha correcta de Android y mira las pantallas de carga e inicio que aparecen al abrir el juego.",
-      "intro": "Puedes descargar Arrow Win en Google Play para Android. La ficha identifica el juego como Arrow Win y al desarrollador como COOLYA.",
-      "modifiedDate": "2026-11-23",
-      "topCallout": {
-        "title": "Arrow Win para Android",
-        "links": [
-          { "label": "Descargar app", "url": arrowWinStore }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Cómo identificar Arrow Win en Google Play",
-          "paragraphs": [
-            "Si buscaste Arowin, comprueba que la ficha indique Arrow Win y COOLYA. La dirección de Google Play contiene el identificador de paquete com.qrgame.arrowwin.",
-            "Abre la ficha con tu cuenta de Google Play en el dispositivo donde planeas jugar para ver si aparece la opción de instalar."
-          ]
-        },
-        {
-          "heading": "Qué aparece mientras carga el juego",
-          "paragraphs": ["Al abrir el juego aparece el logotipo de Arrow Win con un camaleón verde y una barra de carga."]
-        },
-        {
-          "heading": "Cómo reconocer la pantalla principal",
-          "paragraphs": ["La grabación muestra un recorrido con niveles numerados y el botón naranja “Jogar” (Jugar) debajo. A los lados aparecen “Tarefas” (Tareas), “Minijogo” (Minijuego) y “Convidar” (Invitar)."],
-          "image": {
-            "key": "arrow-win-tela-inicial",
-            "alt": "Pantalla principal de Arrow Win con los niveles y el botón naranja Jogar",
-            "caption": "La pantalla principal muestra los niveles, el camaleón verde y el botón “Jogar” (Jugar).",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Dónde usar el código de invitación",
-          "paragraphs": ["Después de instalar el juego, consulta la [guía del código de invitación de Arrow Win](/es/codigo-de-invitacion-arrow-win/) para ver dónde ingresar V15TT."]
-        }
-      ],
-      "tables": [{
-        "heading": "Datos de la ficha de Android",
-        "columns": ["Dato", "Qué comprobar"],
-        "rows": [["Nombre del juego", "Arrow Win"], ["Desarrollador", "COOLYA"], ["Tienda", "Google Play"], ["Identificador de paquete", "com.qrgame.arrowwin"]],
-        "afterSectionIndex": 0
-      }],
-      "steps": ["Abre la ficha de Arrow Win en Google Play desde tu dispositivo Android.", "Comprueba que el desarrollador sea COOLYA y toca Instalar si está disponible.", "Abre el juego al terminar la instalación y busca el camaleón verde en la pantalla de carga."],
-      "stepsSectionIndex": 0,
-      "pros": ["Puedes reconocer la ficha por el nombre, el desarrollador y el identificador.", "Las capturas muestran las primeras pantallas del juego."],
-      "cons": ["La opción de instalar depende de tu cuenta y dispositivo.", "La ficha de este juego en la App Store sigue sin confirmarse."],
-      "faq": [
-        { "q": "¿Dónde puedo descargar Arrow Win para Android?", "a": "En la ficha de Google Play de Arrow Win, publicado por COOLYA. El identificador de paquete es com.qrgame.arrowwin." },
-        { "q": "¿Está disponible Arrow Win para iPhone?", "a": "No pudimos confirmar una ficha de Arrow Win de COOLYA en la App Store. Esta guía cubre la ficha de Android que verificamos." },
-        { "q": "¿Qué aparece al abrir Arrow Win por primera vez?", "a": "Durante la carga verás el logotipo y un camaleón verde. En la pantalla principal aparecen los niveles y el botón naranja “Jogar” (Jugar)." }
-      ],
-      "verdict": "Busca Arrow Win de COOLYA en Google Play y comprueba la opción de instalación en tu Android.",
-      "imageKey": "arrow-win-abertura",
-      "imageSectionIndex": 1,
-      "imageWide": false,
-      "imageAlt": "Pantalla de carga de Arrow Win con el logotipo y un camaleón verde",
-      "caption": "Al abrir Arrow Win, verás el logotipo, un camaleón verde y la barra de carga.",
-      "relatedIds": ["arrow-win-earn", "arrow-win-invite"]
     },
     {
       "id": "lens",
@@ -14664,7 +14377,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "¿DramaBox es gratis o de paga? Así funcionan los episodios bloqueados",
           "paragraphs": [
             "DramaBox funciona bajo un modelo freemium. Puedes empezar cualquier serie gratis porque los primeros episodios vienen desbloqueados. Al llegar al límite gratuito, los capítulos siguientes requieren Reward Coins (monedas) o una membresía activa.",
-            "No es obligatorio pagar de inmediato: en nuestra guía para [conseguir monedas gratis en DramaBox](/es/como-ver-dramabox-gratis-conseguir-monedas/) mostramos cómo reunir Reward Coins viendo anuncios de video (10 a 30 monedas por anuncio), haciendo check-in diario y completando tareas. Eso sí, desbloquear una serie de 60 a 100 episodios solo con anuncios exige constancia, por lo que conviene comparar primero [el precio de las monedas vs. la suscripción VIP](/es/dramabox-precio-monedas-recarga-vs-suscripcion-vip/) y revisar [cuánto cuesta y cómo cancelar DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/)."
+            "No es obligatorio pagar de inmediato: en nuestra guía para [conseguir monedas gratis en DramaBox](/es/como-ver-dramabox-gratis-conseguir-monedas/) mostramos cómo reunir Reward Coins viendo anuncios de video (10 a 30 monedas por anuncio), haciendo check-in diario y completando tareas. Eso sí, desbloquear una serie de 60 a 100 episodios solo con anuncios exige constancia, por lo que conviene revisar primero [cuánto cuesta DramaBox, el precio de las monedas vs. VIP y cómo cancelar](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/)."
           ]
         },
         {
@@ -14721,7 +14434,6 @@ export const articles:Record<Locale,Article[]>={
       },
       "relatedIds": [
         "dramabox-coins",
-        "dramabox-recharge",
         "dramabox-subscription",
         "pinedrama"
       ]
@@ -14746,7 +14458,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Cuántos capítulos desbloquean y por qué evitar APKs modificados",
           "paragraphs": [
-            "Sumando el check-in del primer día (+10), las tareas únicas (+190 monedas en total), el anuncio de +30 monedas y los 30 videos diarios de 10 monedas (+300) puedes reunir más de 500 Reward Coins gratis en tu primer día activo para desbloquear varios capítulos sin tarjeta bancaria. Como muchas series tienen entre 60 y 100 episodios cortos, quienes ven gratis suelen avanzar algunos capítulos al día—o comparar si conviene una recarga puntual frente a la membresía en nuestra guía sobre [precio de monedas vs. suscripción VIP en DramaBox](/es/dramabox-precio-monedas-recarga-vs-suscripcion-vip/).",
+            "Sumando el check-in del primer día (+10), las tareas únicas (+190 monedas en total), el anuncio de +30 monedas y los 30 videos diarios de 10 monedas (+300) puedes reunir más de 500 Reward Coins gratis en tu primer día activo para desbloquear varios capítulos sin tarjeta bancaria. Como muchas series tienen entre 60 y 100 episodios cortos, quienes ven gratis suelen avanzar algunos capítulos al día—o comparar si conviene una recarga puntual frente a la membresía en nuestra guía sobre [precio de monedas vs. suscripción VIP en DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/).",
             "Desconfía de supuestos generadores de monedas o APKs modificados de DramaBox: el saldo de monedas se valida en los servidores de StoryMatrix y los archivos fuera de Google Play exponen tu teléfono a virus o robo de datos. Si buscas alternativas de dramas cortos, también puedes revisar nuestra guía de [PineDrama y opiniones reales](/es/pinedrama-opiniones-es-confiable-que-es/) y la [comparativa de apps de novelas cortas 2026](/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/)."
           ],
           "source": {
@@ -14804,7 +14516,6 @@ export const articles:Record<Locale,Article[]>={
       },
       "relatedIds": [
         "dramabox",
-        "dramabox-recharge",
         "dramabox-subscription",
         "pinedrama"
       ],
@@ -14857,83 +14568,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "dramabox",
       "category": "rewards",
       "slug": "dramabox-cuanto-cuesta-como-cancelar-suscripcion",
-      "title": "DramaBox: Cuánto Cuesta y Cómo Cancelar la Suscripción (Android y iPhone)",
-      "description": "Precios de membresía de DramaBox (plan semanal y anual), reglas de renovación automática y pasos exactos para cancelar tu suscripción en Google Play y iPhone.",
-      "modifiedDate": "2026-11-18",
-      "intro": "La membresía de DramaBox promete acceso ilimitado a más de 16.000 series en calidad 1080p y descargas offline, pero su cobro funciona con renovación automática activada por defecto. Conocer el precio real de los planes y saber cómo cancelar en Google Play o App Store evita cargos semanales inesperados.",
-      "sections": [
-        {
-          "heading": "Cuánto cuesta la suscripción de DramaBox (semanal y anual)",
-          "paragraphs": [
-            "Los precios se muestran en la moneda local de tu tienda. En nuestra inspección en Android (Brasil), la pantalla Join Membership ofreció el Plan Semanal en promoción por R$ 34,99/semana durante las primeras 3 semanas (subiendo luego a R$ 45,99/semana) y el Plan Anual por R$ 459,99/año. En México, España y EE. UU. las tarifas siguen la misma estructura semanal con descuento inicial y anual. Si prefieres pagar solo por capítulos concretos sin cobros recurrentes, compara antes la [recarga de monedas en DramaBox vs. la suscripción VIP](/es/dramabox-precio-monedas-recarga-vs-suscripcion-vip/).",
-            "Las reglas de la pantalla Subscription Deals indican explícitamente que la renovación automática queda activada por defecto al suscribirse y que el nuevo cobro se procesa dentro de las 24 horas previas al vencimiento del período."
-          ],
-          "source": {
-            "title": "DramaBox en Apple App Store (StoryMatrix)",
-            "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219"
-          }
-        },
-        {
-          "heading": "Cómo cancelar DramaBox en Google Play (Android) y iPhone",
-          "paragraphs": [
-            "Desinstalar la aplicación de DramaBox del teléfono NO cancela la suscripción ni detiene los cobros. Como el pago se gestiona mediante tu cuenta de Google o Apple, debes cancelar desde la tienda al menos 24 horas antes de la fecha de renovación.",
-            "En Android: abre Google Play Store -> toca tu foto de perfil -> Pagos y suscripciones -> Suscripciones -> DramaBox -> Cancelar suscripción. En iPhone: ve a Ajustes -> toca tu nombre (Apple ID) -> Suscripciones -> DramaBox -> Cancelar suscripción. Una vez cancelada la membresía, puedes seguir desbloqueando episodios con nuestra guía para [conseguir monedas gratis en DramaBox](/es/como-ver-dramabox-gratis-conseguir-monedas/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Verifica en qué tienda contrataste la membresía (Google Play en Android o App Store en iPhone).",
-        "En Android: abre Google Play Store -> Perfil -> Pagos y suscripciones -> Suscripciones -> DramaBox -> Cancelar suscripción.",
-        "En iPhone: entra en Ajustes -> tu nombre -> Suscripciones -> DramaBox -> Cancelar suscripción.",
-        "Guarda el comprobante de cancelación; mantendrás el acceso hasta que termine el período ya pagado."
-      ],
-      "pros": [
-        "Desbloquea al instante todas las series en 1080p sin esperar anuncios ni juntar monedas.",
-        "Se cancela directamente desde Google Play o Apple sin depender de soporte por correo."
-      ],
-      "cons": [
-        "El plan semanal es caro frente a plataformas de streaming mensuales, sobre todo tras acabar el descuento de las 3 primeras semanas.",
-        "La renovación automática viene activa por defecto y cobra dentro de las 24 horas anteriores al fin del ciclo."
-      ],
-      "faq": [
-        {
-          "q": "¿Cómo cancelar la suscripción de DramaBox?",
-          "a": "No basta con borrar la app. En Android entra en Google Play -> Perfil -> Pagos y suscripciones -> Suscripciones -> DramaBox -> Cancelar. En iPhone ve a Ajustes -> Apple ID -> Suscripciones -> DramaBox."
-        },
-        {
-          "q": "¿Qué pasa si desinstalo DramaBox sin cancelar?",
-          "a": "La renovación automática seguirá cobrando cada semana o año hasta que canceles la suscripción en Google Play o Apple App Store."
-        },
-        {
-          "q": "¿Vale la pena pagar la membresía de DramaBox?",
-          "a": "Solo si planeas ver varias series completas en pocos días y cancelas antes de la renovación. Para uso ocasional conviene usar episodios gratis y monedas por anuncios."
-        }
-      ],
-      "verdict": "Si pagas una semana de DramaBox para hacer maratón, cancela la renovación automática enseguida en Google Play o iPhone para evitar el cobro de la semana siguiente.",
-      "imageAlt": "Pantalla Join Membership de DramaBox con precios de plan semanal y anual",
-      "caption": "La pantalla Join Membership detalla el plan semanal (con descuento por 3 semanas), el plan anual y beneficios como 1080p y descargas.",
-      "imageKey": "dramabox-membership",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramabox-subscription",
-        "alt": "Reglas de Subscription Deals de DramaBox sobre renovación automática y cancelación en Google Play",
-        "caption": "Las reglas confirman que la renovación automática está activada por defecto y se cobra en las 24 horas previas al vencimiento.",
-        "wide": false
-      },
-      "relatedIds": [
-        "dramabox",
-        "dramabox-recharge",
-        "dramabox-coins",
-        "pinedrama"
-      ]
-    },
-    {
-      "id": "dramabox-recharge",
-      "app": "dramabox",
-      "category": "rewards",
-      "slug": "dramabox-precio-monedas-recarga-vs-suscripcion-vip",
-      "title": "Precio de Monedas en DramaBox vs. Suscripción VIP (Guía de Costos 2026)",
-      "description": "¿Conviene recargar monedas en DramaBox (Top Up) o pagar la suscripción VIP semanal/anual? Comparamos costos reales, renovación automática y monedas gratis.",
+      "title": "DramaBox: Cuánto Cuesta, Precio de Monedas vs. VIP y Cómo Cancelar (2026)",
+      "description": "Precios de DramaBox: recarga de monedas (Top Up) vs. plan VIP semanal/anual, renovación automática y pasos para cancelar la suscripción en Android y iPhone.",
+      "modifiedDate": "2026-12-14",
       "intro": "Cuando se acaban los capítulos gratuitos de una serie en DramaBox, la pantalla Profile te pone frente a tres caminos: comprar paquetes puntuales en Top Up (recarga de monedas), activar el plan VIP semanal o anual en Join Membership, o juntar monedas gratis con anuncios y check-in. Entender los números reales y qué opción activa cobros recurrentes evita pagar de más en una miniserie de 60 a 100 episodios.",
       "topCallout": {
         "title": "Revisa antes las monedas gratis y las reglas de cancelación de DramaBox",
@@ -14942,10 +14579,6 @@ export const articles:Record<Locale,Article[]>={
           {
             "label": "Cómo conseguir monedas gratis en DramaBox (+10 a +60)",
             "url": "/es/como-ver-dramabox-gratis-conseguir-monedas/"
-          },
-          {
-            "label": "Cuánto cuesta DramaBox y cómo cancelar la suscripción",
-            "url": "/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/"
           }
         ]
       },
@@ -14977,7 +14610,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Diferencias de precio por país o tienda, ventana de 24h y estafas de recarga barata",
           "paragraphs": [
-            "Dos usuarios pueden ver precios o descuentos distintos en DramaBox porque Google Play y Apple App Store aplican impuestos locales, tipos de cambio y temporizadores promocionales (como la cuenta regresiva de 24 horas en Join Membership). Revisa siempre el resumen final de Google Play o Apple antes de pagar. Si activas un plan VIP, las reglas de Subscription Deals confirman que la renovación automática viene activada por defecto y cobra dentro de las 24 horas previas al vencimiento; borrar la app no cancela el plan, así que sigue nuestra guía sobre [cómo cancelar la suscripción de DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/) apenas termines tu maratón.",
+            "Dos usuarios pueden ver precios o descuentos distintos en DramaBox porque Google Play y Apple App Store aplican impuestos locales, tipos de cambio y temporizadores promocionales (como la cuenta regresiva de 24 horas en Join Membership). Revisa siempre el resumen final de Google Play o Apple antes de pagar. Si activas un plan VIP, las reglas de Subscription Deals confirman que la renovación automática viene activada por defecto y cobra dentro de las 24 horas previas al vencimiento; borrar la app no cancela el plan, así que sigue los pasos para cancelar de la sección siguiente apenas termines tu maratón.",
             "Además, desconfía de páginas web, anuncios en redes o bots que prometen 'recarga barata de monedas en DramaBox', 'generador de monedas gratis' o archivos 'DramaBox mod APK'. Las monedas y el estado VIP se validan en los servidores de StoryMatrix, por lo que los sitios externos y APKs modificados no acreditan saldo real y ponen en riesgo tu cuenta o tu dispositivo."
           ],
           "image": {
@@ -14990,6 +14623,13 @@ export const articles:Record<Locale,Article[]>={
             "title": "DramaBox en Apple App Store (StoryMatrix)",
             "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219"
           }
+        },
+        {
+          "heading": "Cómo cancelar DramaBox en Google Play (Android) y iPhone",
+          "paragraphs": [
+            "Desinstalar la aplicación de DramaBox del teléfono NO cancela la suscripción ni detiene los cobros. Como el pago se gestiona mediante tu cuenta de Google o Apple, debes cancelar desde la tienda al menos 24 horas antes de la fecha de renovación.",
+            "En Android: abre Google Play Store -> toca tu foto de perfil -> Pagos y suscripciones -> Suscripciones -> DramaBox -> Cancelar suscripción. En iPhone: ve a Ajustes -> toca tu nombre (Apple ID) -> Suscripciones -> DramaBox -> Cancelar suscripción."
+          ]
         },
         {
           "heading": "Matemática de monedas gratis y alternativas para ver mininovelas sin pagar",
@@ -15067,6 +14707,10 @@ export const articles:Record<Locale,Article[]>={
       ],
       "faq": [
         {
+          "q": "¿Cómo cancelar la suscripción de DramaBox?",
+          "a": "No basta con borrar la app. En Android entra en Google Play -> Perfil -> Pagos y suscripciones -> Suscripciones -> DramaBox -> Cancelar. En iPhone ve a Ajustes -> Apple ID -> Suscripciones -> DramaBox."
+        },
+        {
           "q": "¿Cuánto cuesta DramaBox y cuánto valen sus monedas?",
           "a": "Descargarla y ver los primeros capítulos es gratis. En nuestra captura oficial en Android (Brasil), la suscripción semanal costó R$ 34,99/semana por 3 semanas (luego R$ 45,99/semana) y la anual R$ 459,99/año (~R$ 8,83/semana), mientras que los paquetes de monedas en Profile -> Top Up cambian según país, moneda y tienda."
         },
@@ -15095,7 +14739,6 @@ export const articles:Record<Locale,Article[]>={
       "relatedIds": [
         "dramabox",
         "dramabox-coins",
-        "dramabox-subscription",
         "pinedrama",
         "short-drama-apps-compared"
       ]
@@ -16758,13 +16401,13 @@ export const articles:Record<Locale,Article[]>={
       "app": "dramagood",
       "category": "rewards",
       "slug": "dramagood-paga-de-verdad",
-      "title": "¿DramaGood Paga de Verdad? Nuestro Test (2026)",
-      "description": "Probamos DramaGood: saldo de R$ 106,60 (~$20 USD), retiro mínimo de R$ 240 (~$45) y premios de R$ 7.777. Mira la traba del retiro y qué dice Google Play.",
-      "modifiedDate": "2026-11-26",
-      "intro": "DramaGood promete dinero por ver mininovelas cortas: banners de retiros de R$ 240 a R$ 1.000 cruzan la pantalla, la pestaña de tareas anuncia premios de R$ 7.777 y la cartera marca R$ 106,60 desde la primera sesión. Lo probamos el 16 de noviembre de 2026 y la respuesta es directa: no paga. El saldo sube rápido al inicio y se frena antes del mínimo exigido, y ningún documento oficial del desarrollador menciona retiros en efectivo. Los valores aparecen en reales brasileños (R$) porque el testeo se hizo en la versión en portugués de la app, en Brasil.",
+      "title": "¿Drama Good Paga de Verdad? La Traba de R$ 240 (2026)",
+      "description": "Probamos Drama Good (DramaGood): saldo de R$ 106,60 (~$20 USD), retiro mínimo de R$ 240 (~$45) y premios de R$ 7.777. Mira la traba y qué dice Google Play.",
+      "modifiedDate": "2026-12-11",
+      "intro": "DramaGood (también buscada como Drama Good) promete dinero por ver mininovelas cortas: banners de retiros de R$ 240 a R$ 1.000 cruzan la pantalla, la pestaña de tareas anuncia premios de R$ 7.777 y la cartera marca R$ 106,60 desde la primera sesión. Lo probamos el 16 de noviembre de 2026 y la respuesta es directa: no paga. El saldo sube rápido al inicio y se frena antes del mínimo exigido, y ningún documento oficial del desarrollador menciona retiros en efectivo. Los valores aparecen en reales brasileños (R$) porque el testeo se hizo en la versión en portugués de la app, en Brasil.",
       "sections": [
         {
-          "heading": "Qué es DramaGood y qué dice Google Play",
+          "heading": "Qué es Drama Good (DramaGood) y qué dice Google Play",
           "paragraphs": [
             "DramaGood es una aplicación Android de dramas cortos verticales, publicada en Google Play por el desarrollador Short Drama Workgroup bajo el paquete com.drama.good.shortplay.atsab. El catálogo sigue el patrón de las apps de microdrama: episodios de pocos minutos en formato vertical, con pestañas como Topo, Popular, Novo, Homens y Mulheres. En la pantalla inicial del testeo aparecían dramas populares como O Segredo da Minha Esposa y A Filha Perdida da Família Bilionária, además de estrenos como A Herdeira Esperada y Pesadelo no Campus — los títulos se muestran en portugués porque así estaba la app durante la prueba.",
             "El detalle importante está en lo que la ficha oficial no dice. La descripción en Google Play habla de ver dramas cortos y coleccionar artículos y ventajas de visualización dentro de la aplicación — no menciona Pix, retiros ni dinero real en ningún momento. La Política de Privacidad publicada en drama-good.com/privacy.html, con vigencia de 12 de enero de 2026, describe el servicio como streaming y enumera la recolección de identificadores del dispositivo (IMEI, Android ID), dirección IP, ubicación aproximada e historial de visualización, pero no cita ningún programa de recompensas en dinero."
@@ -16850,6 +16493,14 @@ export const articles:Record<Locale,Article[]>={
         {
           "q": "¿DramaGood es estafa?",
           "a": "Promete pagos que no puede sostener y simula retiros con banners sin respaldo. Lo real es el catálogo de mininovelas; el dinero es señuelo para que veas anuncios."
+        },
+        {
+          "q": "¿Drama Good es real o es mentira?",
+          "a": "La app existe y reproduce mininovelas, pero el dinero no es real: en el testeo del 16/11/2026 el saldo quedó en R$ 106,60 (~$20 USD) frente a un mínimo de R$ 240 (~$45 USD) y ningún documento oficial menciona pagos en efectivo."
+        },
+        {
+          "q": "¿Se puede retirar dinero de Drama Good?",
+          "a": "No en nuestra prueba. La pantalla de retiro muestra opciones de R$ 240 a R$ 1.600, pero la cartera se quedó en R$ 106,60, a R$ 133,40 del primer nivel, y ni Google Play ni la Política de Privacidad describen un programa de retiros."
         }
       ],
       "verdict": "DramaGood no paga. La app sí entrega el catálogo de mininovelas, pero la parte del dinero es fachada: un saldo que sube hasta R$ 106,60 y se detiene, un mínimo de R$ 240 que nunca se alcanza, banners de retiros sin respaldo y ningún programa de pagos citado en Google Play ni en la Política de Privacidad. Úsala solo como entretenimiento gratuito — nunca como fuente de ingresos.",
@@ -17441,7 +17092,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: centavos regionales vs. streaming puro",
           "paragraphs": [
             "A diferencia de esas apps, [PineDrama](/es/pinedrama-opiniones-es-confiable-que-es/) (com.ss.android.ttmd.video) pertenece a TikTok y muestra la conversión real donde el programa existe: en Brasil, 30.000 puntos equivalen a R$ 1 BRL (~$0,18 USD, ~$3,60 MXN o ~$750 COP), con retiros por PIX desde R$ 0,10 hasta R$ 2,00. Aun así, ver 30 anuncios diarios de 30 segundos (15 minutos de publicidad) deja como máximo 12.000 puntos (~R$ 0,40), y la pestaña de dinero no aparece en la mayoría de países hispanos —consulta nuestra guía para [descargar PineDrama oficial, iniciar sesión y disponibilidad en PC](/es/descargar-pinedrama-app-pc-iniciar-sesion/).",
-            "DramaBox (com.storymatrix.drama), por su parte, nunca promete efectivo: sus monedas (+10 a +30 por anuncio) sirven solo para desbloquear episodios dentro de su catálogo freemium de más de 16.000 dramas, que puedes reunir sin tarjeta siguiendo nuestro tutorial sobre [cómo ver DramaBox gratis y conseguir monedas](/es/como-ver-dramabox-gratis-conseguir-monedas/) o comparar con planes de pago en la guía de [precio de monedas y recarga vs. VIP en DramaBox](/es/dramabox-precio-monedas-recarga-vs-suscripcion-vip/).",
+            "DramaBox (com.storymatrix.drama), por su parte, nunca promete efectivo: sus monedas (+10 a +30 por anuncio) sirven solo para desbloquear episodios dentro de su catálogo freemium de más de 16.000 dramas, que puedes reunir sin tarjeta siguiendo nuestro tutorial sobre [cómo ver DramaBox gratis y conseguir monedas](/es/como-ver-dramabox-gratis-conseguir-monedas/) o comparar con planes de pago en la guía de [precio de monedas y recarga vs. VIP en DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/).",
             "Otra opción de una marca grande es [Melolo](/es/melolo-paga-de-verdad/), la app de microdramas de ByteDance. En una cuenta de prueba brasileña, el historial mostró un retiro de R$ 0,50 (~US$ 0,09) completado, la pantalla de retiro convertía 33.000 monedas en R$ 1 (~US$ 0,18) y los siguientes niveles, de R$ 2,50 y R$ 25, exigían 7 días seguidos de inicio de sesión. Como PineDrama, paga centavos y sus recompensas cambian según el país."
           ],
           "image": {
@@ -19812,7 +19463,7 @@ export const articles:Record<Locale,Article[]>={
       "title": "Arrow Win: Jogo Para Ganhar Dinheiro e Renda Extra",
       "description": "Arrow Win funciona com duas carteiras: 10.000 moedas ≈ R$ 1 e mínimo de 200 notas para R$ 20. Veja telas reais, código V15TT e link de download.",
       "intro": "Arrow Win é um aplicativo de ganhar dinheiro grátis para Android com quebra-cabeça de setas e duas carteiras: moedas (saque desde R$ 0,30) e notas verdes (mínimo R$ 20 com 200 notas). Use o link de convite e o código V15TT para liberar a recompensa inicial e confira a conversão real abaixo.",
-      "modifiedDate": "2026-11-27",
+      "modifiedDate": "2026-12-14",
       "topCallout": {
         "title": "Download do Arrow Win e código de convite V15TT",
         "text": "Copie o código V15TT, baixe o Arrow Win pelo link oficial de convite ou pela Google Play e insira o código no menu Indicador para receber a recompensa inicial do app.",
@@ -19836,7 +19487,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "O Arrow Win (pacote com.qrgame.arrowwin, publicado por COOLYA na Google Play) é um jogo para ganhar dinheiro baseado em fases de lógica. Em vez de pagar por tempo ocioso, o app recompensa o jogador por remover setas do tabuleiro, concluir metas diárias e assistir anúncios.",
             "Na prática, ele opera como um app de ganhar dinheiro com economia dupla. Você acumula moedas douradas em tarefas curtas e notas verdes em fases e convites, cada uma com regra própria de saque.",
-            "Se você ainda não instalou o aplicativo no celular, confira o [guia de como baixar o Arrow Win na Google Play](/pt/baixar-arrow-win/) para verificar o desenvolvedor correto e evitar clones."
+            "Para baixar, abra a Google Play no Android e procure o nome Arrow Win com o desenvolvedor COOLYA; o endereço da ficha contém o pacote com.qrgame.arrowwin. Se você buscou Arowin, é o mesmo jogo. Não conseguimos confirmar uma versão na App Store (iPhone), então este guia cobre só a ficha verificada do Android. Na primeira abertura aparecem o logotipo do Arrow Win, um camaleão verde e uma barra de carregamento antes da tela inicial."
           ]
         },
         {
@@ -19899,7 +19550,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Como ativar o código de convite V15TT para ganhar recompensa?",
           "paragraphs": [
             "Quem baixa o jogo pelo link oficial de convite já carrega a referência do código V15TT. Mesmo assim, vale conferir o menu de indicação dentro do app para garantir o registro na conta.",
-            "Na tela inicial, toque no atalho de indicação, digite V15TT em letras maiúsculas e confirme no botão de envio. Veja o passo a passo ilustrado de onde digitar no [guia do código de convite Arrow Win](/pt/codigo-de-convite-arrow-win/).",
+            "As duas seções a seguir mostram o formulário exato e a tela que aparece depois do envio, com os nomes que aparecem na interface em português.",
             "Nas capturas do Nível 3, o saldo já avançou para 86 moedas e 41,06 notas verdes após as primeiras jogadas e bônus iniciais."
           ],
           "cta": {
@@ -19911,6 +19562,32 @@ export const articles:Record<Locale,Article[]>={
             "key": "arrow-win-home-en",
             "alt": "Tela inicial do Arrow Win no Nível 3 exibindo 86 moedas e 41,06 em notas verdes",
             "caption": "Evolução no Nível 3 mostrando os dois saldos ativos: 86 moedas e 41,06 em notas.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Onde colocar o código de indicação do Arrow Win (botão Indicador)",
+          "paragraphs": [
+            "Na tela inicial, toque em “Indicador”, à direita, logo acima e à direita do botão laranja “Jogar”. Não confunda com o atalho “Convidar”, ao lado de “Tarefas” e “Minijogo”: “Convidar” serve para chamar outras pessoas, enquanto “Indicador” registra o código de quem convidou você.",
+            "Digite V15TT em letras maiúsculas no campo “ID de indicação”. Se o teclado continuar aberto, toque em “OK” para confirmar e depois em “Enviar” no jogo. O formulário pede só o código, sem dados pessoais."
+          ],
+          "image": {
+            "key": "arrow-win-id-de-indicacao",
+            "alt": "Formulário de ID de indicação do Arrow Win com V15TT preenchido acima do botão Enviar",
+            "caption": "V15TT preenchido em “ID de indicação”, acima do botão “Enviar”.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "O que aparece depois de enviar o V15TT e o que fazer se o código não for aceito",
+          "paragraphs": [
+            "Depois do envio, a gravação mostra uma animação de recompensa dentro do jogo: o título “Legal!” sobre uma pilha de moedas marcada com R$ 1.500 e “Clique para FECHAR (3s)” embaixo. Esse valor é saldo do jogo na tela de recompensa, não um saque em dinheiro, e a elegibilidade depende do app e da conta.",
+            "Se o código não for aceito, confira se o texto está exatamente como V15TT, em maiúsculas, no campo aberto por “Indicador”, e confirme com “OK” no teclado antes de tocar em “Enviar”. Se o jogo responder com outra mensagem, a causa provável é a elegibilidade da conta: o próprio app define quais contas podem receber a recompensa de indicação, então confira as regras dentro do jogo antes de tentar de novo."
+          ],
+          "image": {
+            "key": "arrow-win-recompensa-na-tela",
+            "alt": "Tela de recompensa do Arrow Win após enviar o código, com o título Legal! e moedas marcadas com R$ 1.500",
+            "caption": "Após o envio, a animação mostra “Legal!”, moedas com R$ 1.500 no jogo e “Clique para FECHAR (3s)”.",
             "wide": false
           }
         },
@@ -19973,6 +19650,10 @@ export const articles:Record<Locale,Article[]>={
               "V15TT (ativado via link ou menu Indicador)"
             ],
             [
+              "Onde inserir o código",
+              "“Indicador” → “ID de indicação” → “Enviar”"
+            ],
+            [
               "Carteira 1 (Moedas)",
               "10.000 moedas ≈ R$ 1 · Mínimo R$ 0,30 (3.000 moedas, 1/dia)"
             ],
@@ -20031,7 +19712,7 @@ export const articles:Record<Locale,Article[]>={
               "Proporção fixa de 10 notas por R$ 1"
             ]
           ],
-          "afterSectionIndex": 6
+          "afterSectionIndex": 8
         }
       ],
       "steps": [
@@ -20041,7 +19722,7 @@ export const articles:Record<Locale,Article[]>={
         "Avance nas fases do quebra-cabeça e complete as missões diárias (DAILY) para acumular moedas e notas.",
         "Ao atingir 3.000 moedas (R$ 0,30) ou 200 notas verdes (R$ 20), cadastre sua conta em Withdrawal method > Add account antes de solicitar o resgate."
       ],
-      "stepsSectionIndex": 5,
+      "stepsSectionIndex": 7,
       "pros": [
         "Download gratuito na Google Play oficial com jogabilidade leve de quebra-cabeça.",
         "Taxa de conversão das moedas exibida de forma clara na tela (10.000 moedas ≈ R$ 1).",
@@ -20062,6 +19743,14 @@ export const articles:Record<Locale,Article[]>={
         {
           "q": "Qual é o código de convite do Arrow Win para ganhar recompensa?",
           "a": "O código de convite é V15TT. Você pode instalar pelo link oficial de convite ou digitar V15TT em letras maiúsculas no campo de indicação dentro do aplicativo."
+        },
+        {
+          "q": "Onde coloco o código V15TT no Arrow Win?",
+          "a": "Na tela inicial, toque em “Indicador”, preencha “ID de indicação” com V15TT, toque em “OK” no teclado se ele continuar aberto e depois em “Enviar”."
+        },
+        {
+          "q": "Onde baixar o Arrow Win? Tem para iPhone?",
+          "a": "Baixe pela Google Play no Android: procure Arrow Win da COOLYA, pacote com.qrgame.arrowwin. Não conseguimos confirmar uma ficha na App Store para este jogo."
         },
         {
           "q": "Qual é o valor mínimo de saque no Arrow Win?",
@@ -20087,158 +19776,8 @@ export const articles:Record<Locale,Article[]>={
       "imageAlt": "Tela de carregamento do Arrow Win exibindo o logotipo do jogo, o camaleão verde e a barra em 100%",
       "caption": "Tela inicial de abertura do Arrow Win no Android (pacote com.qrgame.arrowwin).",
       "relatedIds": [
-        "arrow-win-invite",
-        "arrow-win-download",
         "freecash"
       ]
-    },
-    {
-      "id": "arrow-win-invite",
-      "app": "arrowwin",
-      "category": "rewards",
-      "slug": "codigo-de-convite-arrow-win",
-      "title": "Código de convite Arrow Win e onde inserir no jogo",
-      "description": "V15TT é o código de convite do Arrow Win. Veja onde inserir no jogo, o que aparece depois do envio e o que conferir se o código não for aceito.",
-      "intro": "V15TT é o código de convite do Arrow Win. Você pode inseri-lo no campo de indicação dentro do jogo no Android. O guia mostra o formulário, a tela de recompensa após o envio e o que conferir se o código não for aceito.",
-      "modifiedDate": "2026-11-26",
-      "topCallout": {
-        "title": "Código de indicação do Arrow Win",
-        "copyCode": arrowWinInvite.code,
-        "links": [
-          { "label": "Baixar app", "url": arrowWinStore }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Onde colocar o código de indicação do Arrow Win",
-          "paragraphs": ["O formulário fica na tela inicial do jogo. Os nomes abaixo são os que aparecem na interface em português."]
-        },
-        {
-          "heading": "Toque em “Indicador” na tela inicial",
-          "paragraphs": ["Procure o ícone de cartão com as letras ID no lado direito, um pouco acima de “Jogar”. Toque em “Indicador” para abrir o formulário.", "Não confunda com o atalho “Convidar”, que também aparece na tela inicial ao lado de “Tarefas” e “Minijogo”: o formulário deste guia é o que abre em “Indicador”, para registrar o código de quem convidou você."]
-        },
-        {
-          "heading": "Preencha o ID de indicação e toque em “Enviar”",
-          "paragraphs": ["Digite ou cole V15TT no campo “ID de indicação”. Se o teclado continuar aberto, toque em “OK” no teclado para confirmar o texto. Depois, toque em “Enviar” no jogo."],
-          "image": {
-            "key": "arrow-win-id-de-indicacao",
-            "alt": "Formulário de indicação do Arrow Win com V15TT preenchido acima do botão Enviar",
-            "caption": "Aos 00:37, o código V15TT está preenchido no formulário “ID de indicação”, acima de “Enviar”.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "O que apareceu depois do envio",
-          "paragraphs": [
-            "Depois do envio do código, a gravação mostra uma animação de recompensa dentro do jogo: o título “Legal!” sobre uma pilha de moedas com o valor R$ 1,500 e, na parte de baixo, o aviso “Clique para FECHAR (3s)”.",
-            "Esse valor é o saldo interno exibido pelo jogo na tela de recompensa. A gravação não mostra saque em dinheiro real, e a elegibilidade de recompensas depende do app e da conta: trate a animação como registro do que apareceu naquele aparelho, não como promessa de pagamento.",
-            "Se você buscou pelo código de Arowin e ainda vai instalar o jogo, veja [como baixar o Arrow Win](/pt/baixar-arrow-win/) e conferir a ficha na Google Play."
-          ],
-          "image": {
-            "key": "arrow-win-recompensa-na-tela",
-            "alt": "Tela de recompensa do Arrow Win após o envio do código, com o título Legal! e moedas marcadas R$ 1,500",
-            "caption": "Após o envio, a animação mostra “Legal!”, moedas com R$ 1,500 do jogo e “Clique para FECHAR (3s)”.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Se o código não for aceito",
-          "paragraphs": [
-            "Confira se o texto está exatamente como V15TT, em maiúsculas, no campo “ID de indicação” aberto pelo botão “Indicador”. A gravação mostra dois cuidados simples: confirmar o texto com “OK” no teclado antes de tocar em “Enviar” e não deixar o código pela metade.",
-            "Se o jogo responder com uma mensagem diferente, a causa pode estar na elegibilidade da conta: a gravação cobre um único aparelho, e o próprio app define quais contas podem resgatar recompensas de indicação. Nesse caso, confira a ficha oficial na Google Play e as regras exibidas dentro do jogo antes de tentar de novo."
-          ]
-        }
-      ],
-      "tables": [{
-        "heading": "Resumo do convite",
-        "columns": ["Item", "O que procurar"],
-        "rows": [["Código de convite", "V15TT"], ["Atalho na tela inicial", "“Indicador”"], ["Campo do código", "“ID de indicação”"], ["Botão de envio", "“Enviar”"], ["Tela após o envio", "Animação “Legal!” com moedas e R$ 1,500 do jogo"], ["Fechar a recompensa", "“Clique para FECHAR (3s)”"]],
-        "afterSectionIndex": 0
-      }],
-      "steps": ["Abra o Arrow Win e toque em “Indicador” na tela inicial.", "Digite ou cole V15TT em “ID de indicação”.", "Confirme com “OK” no teclado, se necessário, e toque em “Enviar”.", "Toque em “Clique para FECHAR (3s)” para voltar à tela inicial."],
-      "stepsSectionIndex": 0,
-      "pros": ["O código pode ser copiado ou digitado no jogo.", "As capturas ajudam a localizar o atalho e o campo.", "A tela de recompensa após o envio está documentada em captura."],
-      "cons": ["A gravação acompanha um único aparelho.", "O valor da animação é saldo do jogo, não saque em dinheiro confirmado."],
-      "faq": [
-        { "q": "Qual é o código de convite do Arrow Win?", "a": "V15TT é o código de convite, também chamado de código de indicação, usado neste guia." },
-        { "q": "Onde coloco o código V15TT no Arrow Win?", "a": "Na tela inicial, toque em “Indicador”, preencha “ID de indicação” com V15TT e toque em “Enviar”." },
-        { "q": "O que faço se o teclado continuar aberto?", "a": "Toque em “OK” no teclado para confirmar V15TT. Depois, toque em “Enviar” no Arrow Win." },
-        { "q": "O que aparece depois de enviar o código V15TT?", "a": "A gravação mostra a animação “Legal!” com uma pilha de moedas marcadas R$ 1,500 e o aviso “Clique para FECHAR (3s)”. É o saldo interno do jogo naquela tela; a gravação não confirma saque em dinheiro real." },
-        { "q": "O código V15TT funciona em qualquer conta?", "a": "A gravação mostra o envio em um único aparelho. A elegibilidade de recompensas de indicação depende do app e da conta; não há garantia de que toda conta receba a mesma recompensa." },
-        { "q": "É seguro inserir o código de indicação no Arrow Win?", "a": "O formulário mostrado na gravação pede apenas o código, sem dados pessoais. Baixe o jogo somente pela ficha oficial da COOLYA na Google Play e desconfie de APKs modificados que prometem moedas extras." }
-      ],
-      "verdict": "Copie V15TT, abra “Indicador” no Arrow Win e envie o código pelo formulário de indicação. A gravação mostra a animação de recompensa depois do envio; o valor exibido é saldo do jogo, e a elegibilidade depende da conta.",
-      "imageKey": "arrow-win-botao-indicador",
-      "imageSectionIndex": 1,
-      "imageWide": false,
-      "imageAlt": "Tela inicial do Arrow Win com o botão Indicador à direita do caminho de níveis",
-      "caption": "Aos 00:02, o botão “Indicador” aparece à direita, acima de “Jogar”.",
-      "relatedIds": ["arrow-win-earn", "arrow-win-download"]
-    },
-    {
-      "id": "arrow-win-download",
-      "app": "arrowwin",
-      "category": "rewards",
-      "slug": "baixar-arrow-win",
-      "title": "Baixar Arrow Win no Android e identificar o jogo",
-      "description": "Baixe o Arrow Win da COOLYA na Google Play. Confira o nome e o identificador do jogo na loja e veja as telas de abertura e início do app para Android.",
-      "intro": "Baixe o Arrow Win na Google Play para Android. Na ficha da loja, confira o nome Arrow Win e a desenvolvedora COOLYA.",
-      "modifiedDate": "2026-11-23",
-      "topCallout": {
-        "title": "Arrow Win para Android",
-        "links": [
-          { "label": "Baixar app", "url": arrowWinStore }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Como identificar o Arrow Win na Google Play",
-          "paragraphs": [
-            "Se você buscou por Arowin, procure o nome Arrow Win e a desenvolvedora COOLYA na loja. O endereço da ficha contém o identificador do pacote com.qrgame.arrowwin.",
-            "Abra a ficha no aparelho em que pretende jogar para conferir se a Google Play oferece a opção de instalar."
-          ]
-        },
-        {
-          "heading": "O que aparece na abertura",
-          "paragraphs": ["Ao abrir o jogo, aparece a marca Arrow Win, acompanhada de um camaleão verde e uma barra de carregamento."]
-        },
-        {
-          "heading": "Como reconhecer a tela inicial",
-          "paragraphs": ["A gravação mostra um caminho com níveis numerados e, logo abaixo, o botão laranja “Jogar”. Nas laterais, aparecem atalhos como “Tarefas”, “Minijogo” e “Convidar”."],
-          "image": {
-            "key": "arrow-win-tela-inicial",
-            "alt": "Tela inicial do Arrow Win com o caminho de níveis e o botão laranja Jogar",
-            "caption": "Na tela inicial, o camaleão aparece no caminho de níveis, acima do botão “Jogar”.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Onde inserir o código de convite",
-          "paragraphs": ["Depois de instalar o jogo, consulte o [guia do código de convite do Arrow Win](/pt/codigo-de-convite-arrow-win/) para ver onde inserir V15TT."]
-        }
-      ],
-      "tables": [{
-        "heading": "Resumo da ficha Android",
-        "columns": ["Dado", "O que conferir"],
-        "rows": [["Nome do jogo", "Arrow Win"], ["Desenvolvedora", "COOLYA"], ["Loja", "Google Play"], ["Pacote Android", "com.qrgame.arrowwin"]],
-        "afterSectionIndex": 0
-      }],
-      "steps": ["Abra a ficha do Arrow Win na Google Play pelo aparelho Android.", "Confira se a desenvolvedora é COOLYA e toque em Instalar se a opção aparecer.", "Ao terminar, abra o jogo e procure o camaleão verde na tela de carregamento."],
-      "stepsSectionIndex": 0,
-      "pros": ["A ficha pode ser conferida pelo nome, desenvolvedora e identificador do pacote.", "As capturas mostram a abertura e a tela inicial."],
-      "cons": ["A opção de instalar depende da conta e do aparelho.", "A ficha deste jogo na App Store segue sem confirmação."],
-      "faq": [
-        { "q": "Onde baixar Arrow Win para Android?", "a": "Na ficha do Arrow Win da COOLYA na Google Play. O identificador do pacote Android é com.qrgame.arrowwin." },
-        { "q": "Tem Arrow Win para iPhone?", "a": "A ficha do Arrow Win da COOLYA na App Store não foi confirmada. Este guia cobre a ficha verificada para Android." },
-        { "q": "O que aparece ao abrir o Arrow Win pela primeira vez?", "a": "A abertura mostra o logotipo e um camaleão verde. Na tela inicial aparecem o caminho de níveis e o botão laranja “Jogar”." }
-      ],
-      "verdict": "Abra a ficha do Arrow Win da COOLYA e confira a opção de instalar na Google Play do seu Android.",
-      "imageKey": "arrow-win-abertura",
-      "imageSectionIndex": 1,
-      "imageWide": false,
-      "imageAlt": "Tela de carregamento do Arrow Win com a marca do jogo e um camaleão verde",
-      "caption": "A abertura mostra a marca Arrow Win, um camaleão verde e a barra de carregamento.",
-      "relatedIds": ["arrow-win-earn", "arrow-win-invite"]
     },
     {
       "id": "lens",
@@ -23713,7 +23252,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "DramaBox é pago ou gratuito? Como funcionam os episódios bloqueados",
           "paragraphs": [
             "O DramaBox usa o modelo freemium (misto de acesso grátis e pago). Os primeiros capítulos de qualquer série vêm liberados sem custo para você testar a história; depois disso, os episódios seguintes ficam bloqueados.",
-            "Para continuar assistindo sem pagar em dinheiro, você pode seguir nosso guia de [como ganhar moedas grátis no DramaBox](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) via Earn Rewards (10 a 30 moedas por anúncio, check-in diário e tarefas). Quem quiser liberar tudo na hora precisa comprar pacotes de moedas (Top Up) ou assinar um plano — confira nosso comparativo de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-preco-moedas-recarga-vs-assinatura-vip/) e as regras de [quanto custa e como cancelar a assinatura](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
+            "Para continuar assistindo sem pagar em dinheiro, você pode seguir nosso guia de [como ganhar moedas grátis no DramaBox](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) via Earn Rewards (10 a 30 moedas por anúncio, check-in diário e tarefas). Quem quiser liberar tudo na hora precisa comprar pacotes de moedas (Top Up) ou assinar um plano — confira [quanto custa o DramaBox, moedas vs. assinatura VIP e como cancelar](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
           ]
         },
         {
@@ -23770,7 +23309,6 @@ export const articles:Record<Locale,Article[]>={
       },
       "relatedIds": [
         "dramabox-coins",
-        "dramabox-recharge",
         "dramabox-subscription",
         "pinedrama"
       ]
@@ -23795,7 +23333,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Quantos episódios dá para liberar e por que evitar APK mod",
           "paragraphs": [
-            "Juntando o check-in inicial, as tarefas únicas (+190 moedas somadas) e os anúncios diários de 10 a 30 moedas, você já consegue destravar vários capítulos sem pagar nada. Como muitas mininovelas passam de 60 episódios, quem assiste só no modo gratuito costuma liberar alguns capítulos por dia — ou avaliar se vale mais comprar um pacote avulso frente ao plano VIP em nosso guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-preco-moedas-recarga-vs-assinatura-vip/).",
+            "Juntando o check-in inicial, as tarefas únicas (+190 moedas somadas) e os anúncios diários de 10 a 30 moedas, você já consegue destravar vários capítulos sem pagar nada. Como muitas mininovelas passam de 60 episódios, quem assiste só no modo gratuito costuma liberar alguns capítulos por dia — ou avaliar se vale mais comprar um pacote avulso frente ao plano VIP em nosso guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/).",
             "Evite sites que prometem 'gerador de moedas grátis no DramaBox' ou 'DramaBox APK infinito'. O controle das moedas fica nos servidores da StoryMatrix e APKs modificados podem roubar dados do celular. Se quiser conhecer outra opção de dramas curtos gratuita, confira também nosso [review completo do PineDrama](/pt/pinedrama-e-confiavel-review-completo/)."
           ],
           "source": {
@@ -23846,7 +23384,6 @@ export const articles:Record<Locale,Article[]>={
       },
       "relatedIds": [
         "dramabox",
-        "dramabox-recharge",
         "dramabox-subscription",
         "pinedrama"
       ]
@@ -23856,123 +23393,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "dramabox",
       "category": "rewards",
       "slug": "dramabox-quanto-custa-como-cancelar-assinatura",
-      "title": "DramaBox: Quanto Custa a Assinatura e Como Cancelar (Android e iPhone)",
-      "description": "Preços oficiais do DramaBox no Brasil (plano semanal e anual), regras de renovação automática e passo a passo para cancelar a assinatura na Google Play e iPhone.",
-      "modifiedDate": "2026-11-19",
-      "intro": "A assinatura do DramaBox libera acesso ilimitado a mais de 16 mil séries em 1080p e downloads offline, mas funciona com cobrança recorrente e renovação automática ativada por padrão. Saber os valores exatos e onde cancelar evita ser cobrado novamente após a primeira semana.",
-      "sections": [
-        {
-          "heading": "Quanto custa a assinatura do DramaBox (semanal e anual)",
-          "paragraphs": [
-            "Na tela Join Membership verificada no Android no Brasil, o DramaBox exibe o Plano Semanal promocional por R$ 34,99/semana nas 3 primeiras semanas (passando para R$ 45,99/semana depois) e o Plano Anual por R$ 459,99/ano (equivalente a R$ 8,83/semana). Se você só quer finalizar uma história sem cobrança recorrente, compare antes a [recarga de moedas no DramaBox vs. assinatura VIP](/pt/dramabox-preco-moedas-recarga-vs-assinatura-vip/).",
-            "As regras da tela Subscription Deals deixam claro que a renovação automática é ativada por padrão no momento da compra e que a cobrança do próximo ciclo acontece automaticamente nas 24 horas anteriores ao fim do período atual."
-          ],
-          "source": {
-            "title": "DramaBox na Apple App Store (StoryMatrix)",
-            "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219"
-          }
-        },
-        {
-          "heading": "Como cancelar a assinatura do DramaBox no Android e no iPhone",
-          "paragraphs": [
-            "Apenas desinstalar o aplicativo do celular NÃO cancela a assinatura do DramaBox. Como a cobrança passa pela Google Play ou pela Apple, o cancelamento precisa ser feito diretamente na loja de aplicativos pelo menos 24 horas antes da renovação.",
-            "No Android (Google Play): abra a Google Play Store -> toque na sua foto de perfil -> Pagamentos e assinaturas -> Assinaturas -> DramaBox -> Cancelar assinatura. No iPhone: abra Ajustes -> toque no seu nome (ID Apple) -> Assinaturas -> DramaBox -> Cancelar assinatura."
-          ]
-        },
-        {
-          "heading": "Quando compensa assinar e como evitar cobranças surpresa",
-          "paragraphs": [
-            "Como o plano semanal promocional de R$ 34,99 sobe para R$ 45,99/semana após as 3 primeiras semanas, manter a renovação ativa por descuido pode custar mais do que serviços tradicionais de streaming mensal. Se o seu objetivo for assistir apenas a uma ou duas minisséries específicas, cancelar a assinatura imediatamente após a ativação garante o acesso VIP até o fim dos 7 dias pagos sem risco de nova cobrança.",
-            "Quem assiste em ritmo leve não precisa assinar: é possível combinar os episódios iniciais gratuitos com a coleta diária de moedas descrita no guia de [como assistir DramaBox grátis e ganhar moedas](/pt/como-assistir-dramabox-gratis-ganhar-moedas/), ou revisar se o app vale a pena na nossa [análise completa do DramaBox](/pt/dramabox-e-pago-ou-gratuito-confiavel-review/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Confirme se a assinatura foi feita pela Google Play (Android) ou App Store (iPhone).",
-        "No Android: abra Google Play Store -> Perfil -> Pagamentos e assinaturas -> Assinaturas -> DramaBox -> Cancelar assinatura.",
-        "No iPhone: acesse Ajustes -> seu nome -> Assinaturas -> DramaBox -> Cancelar assinatura.",
-        "Guarde a confirmação do cancelamento; você continua com acesso VIP até o fim do período já pago."
-      ],
-      "pros": [
-        "Libera todas as mais de 16 mil séries sem anúncios, com qualidade 1080p e opção de download.",
-        "O cancelamento é feito direto pela Google Play ou Apple, sem precisar falar com suporte."
-      ],
-      "cons": [
-        "O valor semanal (R$ 34,99 e depois R$ 45,99/semana no Brasil) é elevado frente a streamings mensais tradicionais.",
-        "A renovação automática vem ligada por padrão e cobra até 24 horas antes do vencimento."
-      ],
-      "faq": [
-        {
-          "q": "Como cancelar a assinatura do DramaBox?",
-          "a": "Não basta apagar o app. No Android, cancele em Google Play Store -> Perfil -> Pagamentos e assinaturas -> Assinaturas -> DramaBox. No iPhone, vá em Ajustes -> ID Apple -> Assinaturas -> DramaBox."
-        },
-        {
-          "q": "Quanto custa o DramaBox por mês ou semana no Brasil?",
-          "a": "Na tela oficial verificada no Android, o plano semanal custa R$ 34,99/semana nas 3 primeiras semanas e depois R$ 45,99/semana; o plano anual sai por R$ 459,99/ano."
-        },
-        {
-          "q": "Vale a pena assinar o DramaBox?",
-          "a": "Só compensa se você pretende maratonar várias séries em uma única semana e cancelar logo após assinar para não renovar. Para uso leve, prefira os episódios grátis e moedas por anúncios."
-        }
-      ],
-      "verdict": "Se assinar o plano semanal do DramaBox para maratonar uma série, cancele a renovação automática imediatamente na Google Play ou no iPhone para evitar uma nova cobrança de R$ 34,99 a R$ 45,99.",
-      "imageAlt": "Tela Join Membership do DramaBox mostrando preços do plano semanal e anual",
-      "caption": "A tela Join Membership mostra o plano semanal (R$ 34,99 nas 3 primeiras semanas, depois R$ 45,99) e o plano anual (R$ 459,99).",
-      "imageKey": "dramabox-membership",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramabox-subscription",
-        "alt": "Regras de Subscription Deals do DramaBox sobre renovação automática e cancelamento na Google Play",
-        "caption": "As regras de Subscription Deals confirmam que a renovação automática vem ativada e é cobrada em até 24h antes do vencimento.",
-        "wide": false
-      },
-      "relatedIds": [
-        "dramabox",
-        "dramabox-recharge",
-        "dramabox-coins",
-        "pinedrama"
-      ],
-      "tables": [
-        {
-          "heading": "Planos do DramaBox e cancelamento (Android vs. iPhone)",
-          "columns": [
-            "Item",
-            "Android (Google Play)",
-            "iPhone (App Store)"
-          ],
-          "rows": [
-            [
-              "Plano semanal (tela verificada no Brasil)",
-              "R$ 34,99/sem nas 3 primeiras semanas; depois R$ 45,99/sem",
-              "Exibido na tela oficial da conta Apple (renova automaticamente)"
-            ],
-            [
-              "Plano anual (tela verificada no Brasil)",
-              "R$ 459,99/ano (~R$ 8,83/semana)",
-              "Cobrança anual gerenciada pelo ID Apple"
-            ],
-            [
-              "Regra de renovação",
-              "Cobra até 24h antes do fim do ciclo atual",
-              "Cobra até 24h antes do fim do ciclo atual"
-            ],
-            [
-              "Onde cancelar",
-              "Google Play -> Perfil -> Pagamentos e assinaturas -> Assinaturas",
-              "Ajustes -> ID Apple -> Assinaturas -> DramaBox"
-            ]
-          ],
-          "afterSectionIndex": 1
-        }
-      ]
-    },
-    {
-      "id": "dramabox-recharge",
-      "app": "dramabox",
-      "category": "rewards",
-      "slug": "dramabox-preco-moedas-recarga-vs-assinatura-vip",
-      "title": "Preço das Moedas no DramaBox vs. Assinatura VIP: O Que Compensa em 2026?",
-      "description": "Vale mais a pena recarregar moedas no DramaBox (Top Up), assinar o plano VIP semanal/anual ou usar moedas grátis? Veja custos verificados e regras de renovação.",
+      "title": "DramaBox: Quanto Custa, Moedas vs. Assinatura VIP e Como Cancelar (2026)",
+      "description": "Preços do DramaBox: recarga de moedas (Top Up) vs. plano VIP semanal/anual, renovação automática e passo a passo para cancelar a assinatura no Android e iPhone.",
+      "modifiedDate": "2026-12-14",
       "intro": "Quando acabam os primeiros episódios gratuitos de um dorama no DramaBox, a aba Profile mostra três caminhos: comprar pacotes avulsos em Top Up (recarga de moedas), assinar o plano VIP semanal ou anual em Join Membership, ou juntar moedas grátis com anúncios e check-in. Entender essa conta — e saber qual opção ativa cobrança automática — evita gastar dinheiro à toa em séries de 60 a 100 episódios.",
       "topCallout": {
         "title": "Confira moedas grátis e regras de cancelamento do DramaBox antes de pagar",
@@ -23981,10 +23404,6 @@ export const articles:Record<Locale,Article[]>={
           {
             "label": "Como ganhar moedas grátis no DramaBox (+10 a +60)",
             "url": "/pt/como-assistir-dramabox-gratis-ganhar-moedas/"
-          },
-          {
-            "label": "Quanto custa o DramaBox e como cancelar a assinatura",
-            "url": "/pt/dramabox-quanto-custa-como-cancelar-assinatura/"
           }
         ]
       },
@@ -24016,7 +23435,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Variação por loja/país, janela de 24h e alerta contra sites de recarga barata",
           "paragraphs": [
-            "Os preços dentro do DramaBox variam entre países, moedas locais, taxas de cada loja (Google Play no Android vs. App Store no iPhone) e contadores promocionais por tempo limitado (como o banner de 24 horas no Join Membership). Confira sempre a tela oficial de confirmação do Google ou da Apple antes de aprovar qualquer compra. Caso assine o VIP, as regras de Subscription Deals informam que a renovação automática vem ativada por padrão e cobra em até 24 horas antes do fim do ciclo; desinstalar o app não cancela, então siga o passo a passo de [como cancelar a assinatura do DramaBox](/pt/dramabox-quanto-custa-como-cancelar-assinatura/) imediatamente.",
+            "Os preços dentro do DramaBox variam entre países, moedas locais, taxas de cada loja (Google Play no Android vs. App Store no iPhone) e contadores promocionais por tempo limitado (como o banner de 24 horas no Join Membership). Confira sempre a tela oficial de confirmação do Google ou da Apple antes de aprovar qualquer compra. Caso assine o VIP, as regras de Subscription Deals informam que a renovação automática vem ativada por padrão e cobra em até 24 horas antes do fim do ciclo; desinstalar o app não cancela, então siga o passo a passo de cancelamento da próxima seção imediatamente.",
             "Também nunca use sites externos, anúncios em redes sociais ou bots prometendo 'recarga barata no DramaBox', 'gerador de moedas grátis' ou arquivos 'DramaBox mod APK'. O saldo de Reward Coins e a assinatura VIP são validados nos servidores da StoryMatrix, portanto sites paralelos e APKs adulterados não liberam moedas reais e trazem risco de golpe ou roubo de conta."
           ],
           "image": {
@@ -24029,6 +23448,13 @@ export const articles:Record<Locale,Article[]>={
             "title": "DramaBox na Apple App Store (StoryMatrix)",
             "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219"
           }
+        },
+        {
+          "heading": "Como cancelar a assinatura do DramaBox no Android e no iPhone",
+          "paragraphs": [
+            "Apenas desinstalar o aplicativo do celular NÃO cancela a assinatura do DramaBox. Como a cobrança passa pela Google Play ou pela Apple, o cancelamento precisa ser feito diretamente na loja de aplicativos pelo menos 24 horas antes da renovação.",
+            "No Android (Google Play): abra a Google Play Store -> toque na sua foto de perfil -> Pagamentos e assinaturas -> Assinaturas -> DramaBox -> Cancelar assinatura. No iPhone: abra Ajustes -> toque no seu nome (ID Apple) -> Assinaturas -> DramaBox -> Cancelar assinatura."
+          ]
         },
         {
           "heading": "Conta das moedas grátis e alternativas para assistir mininovelas sem assinatura cara",
@@ -24106,6 +23532,10 @@ export const articles:Record<Locale,Article[]>={
       ],
       "faq": [
         {
+          "q": "Como cancelar a assinatura do DramaBox?",
+          "a": "Não basta apagar o app. No Android, cancele em Google Play Store -> Perfil -> Pagamentos e assinaturas -> Assinaturas -> DramaBox. No iPhone, vá em Ajustes -> ID Apple -> Assinaturas -> DramaBox."
+        },
+        {
           "q": "Quanto custa o DramaBox e quanto custam as moedas?",
           "a": "Baixar o app e ver os primeiros episódios é gratuito. Na tela oficial verificada no Android no Brasil, o VIP Semanal custava R$ 34,99/semana nas 3 primeiras semanas (depois R$ 45,99/semana) e o VIP Anual saía por R$ 459,99/ano (~R$ 8,83/semana). Já os pacotes avulsos de moedas em Profile -> Top Up mudam conforme país, moeda e loja."
         },
@@ -24134,7 +23564,6 @@ export const articles:Record<Locale,Article[]>={
       "relatedIds": [
         "dramabox",
         "dramabox-coins",
-        "dramabox-subscription",
         "pinedrama",
         "short-drama-apps-compared"
       ]
@@ -26345,7 +25774,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: centavos no PIX vs. streaming sem saque",
           "paragraphs": [
             "Ao contrário dos clones acima, o [PineDrama](/pt/pinedrama-e-confiavel-review-completo/) (com.ss.android.ttmd.video) é oficial do TikTok e mostra a matemática real na tela do Brasil: 30.000 pontos = R$ 1 (~$0,18 USD), com Central de resgate no PIX em R$ 0,10 (único), R$ 0,50, R$ 1,00 e R$ 2,00. O limite está no retorno por hora: assistir a todos os 30 anúncios diários de 30 segundos (15 minutos de propaganda) rende no máximo 12.000 pontos (~R$ 0,40), e fora de mercados promocionais a aba nem existe — veja também nosso passo a passo de [como baixar o PineDrama, fazer login e disponibilidade no PC](/pt/como-baixar-pinedrama-pc-login-novelas/).",
-            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular pontos gratuitos em [como assistir DramaBox grátis e ganhar moedas](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) e compare os custos no guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-preco-moedas-recarga-vs-assinatura-vip/).",
+            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular pontos gratuitos em [como assistir DramaBox grátis e ganhar moedas](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) e compare os custos no guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/).",
             "Outra opção de marca grande é o [Melolo](/pt/melolo-paga-mesmo/), app de minidramas da ByteDance. Na conta de teste, o histórico mostrou um saque de R$ 0,50 concluído, a tela de saque convertia 33.000 moedas em R$ 1 e os próximos níveis, de R$ 2,50 e R$ 25, exigiam 7 dias seguidos de login. Assim como o PineDrama, ele paga centavos."
           ],
           "image": {
