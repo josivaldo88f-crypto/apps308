@@ -26,18 +26,19 @@ if(article.app!=='compare'&&!article.id.includes('-vs-'))schema.push({'@context'
 const date=new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeZone:'UTC'}).format(new Date(`${modifiedDate}T12:00:00Z`));
 const readTime=Math.max(2,Math.ceil([article.intro,...article.sections.flatMap(s=>s.paragraphs),...article.steps,...article.faq.map(f=>f.a)].join(' ').split(/\s+/).length/180));
 const isCluster=['microsoft','freecash','swagbucks','pawns','primeopinion','pinedrama','cashdrama','dramabox','dramagood','attapoll','tiktoklite','arrowwin'].includes(article.app);
-const clusterSeries=articles[locale].filter(a=>a.app===article.app&&a.id!==article.id);
+const listable=articles[locale].filter(a=>!a.noindex||a.id===article.id);
+const clusterSeries=listable.filter(a=>a.app===article.app&&a.id!==article.id);
 const clusterHeading={arrowwin:{en:'More Arrow Win guides',es:'Más guías de Arrow Win',pt:'Mais guias do Arrow Win'},microsoft:{en:'Microsoft Rewards complete guide series',es:'Serie completa de guías sobre Microsoft Rewards',pt:'Série completa de guias sobre Microsoft Rewards'},freecash:{en:'Freecash complete guide series',es:'Serie completa de guías sobre Freecash',pt:'Série completa de guias sobre o Freecash'},dramabox:{en:'DramaBox complete guide series',es:'Serie completa de guías sobre DramaBox',pt:'Série completa de guias sobre o DramaBox'},dramagood:{en:'DramaGood complete guide series',es:'Serie completa de guías sobre DramaGood',pt:'Série completa de guias sobre o DramaGood'},cashdrama:{en:'CashDrama complete guide series',es:'Serie completa de guías sobre CashDrama',pt:'Série completa de guias sobre o CashDrama'},pinedrama:{en:'PineDrama complete guide series',es:'Serie completa de guías sobre PineDrama',pt:'Série completa de guias sobre o PineDrama'},primeopinion:{en:'Prime Opinion complete guide series',es:'Serie completa de guías sobre Prime Opinion',pt:'Série completa de guias sobre o Prime Opinion'},pawns:{en:'Pawns.app complete guide series',es:'Serie completa de guías sobre Pawns.app',pt:'Série completa de guias sobre o Pawns.app'},swagbucks:{en:'Swagbucks complete guide series',es:'Serie completa de guías sobre Swagbucks',pt:'Série completa de guias sobre o Swagbucks'},attapoll:{en:'AttaPoll complete guide series',es:'Serie completa de guías sobre AttaPoll',pt:'Série completa de guias sobre o AttaPoll'},tiktoklite:{en:'TikTok Lite complete guide series',es:'Serie completa de guías sobre TikTok Lite',pt:'Série completa de guias sobre o TikTok Lite'}}[article.app]?.[locale]||'';
-const clusterAll=articles[locale].filter(a=>a.app===article.app);
+const clusterAll=listable.filter(a=>a.app===article.app);
 const clusterPos=clusterAll.findIndex(a=>a.id===article.id);
 const rotatedCluster=clusterAll.length>1?[...clusterAll.slice(clusterPos+1),...clusterAll.slice(0,clusterPos)]:[];
-const explicitRelated=(article.relatedIds||[]).map(id=>articles[locale].find(a=>a.id===id)).filter((a):a is Article=>Boolean(a)&&a.id!==article.id);
-const otherCandidates=articles[locale].filter(a=>a.app!==article.app&&a.id!=='lens');
-const articleIndex=articles[locale].findIndex(a=>a.id===article.id);
+const explicitRelated=(article.relatedIds||[]).map(id=>listable.find(a=>a.id===id)).filter((a):a is Article=>Boolean(a)&&a.id!==article.id);
+const otherCandidates=listable.filter(a=>a.app!==article.app&&a.id!=='lens');
+const articleIndex=listable.findIndex(a=>a.id===article.id);
 const rotatedOther=otherCandidates.length?[otherCandidates[Math.max(0,articleIndex)%otherCandidates.length]]:[];
 const fallbackRelated=isCluster
   ?[...rotatedCluster.slice(0,2),...rotatedOther]
-  :[...articles[locale].filter(a=>['primeopinion','pawns','swagbucks'].includes(a.id)&&a.id!==article.id),...articles[locale].filter(a=>a.id!==article.id)];
+  :[...listable.filter(a=>['primeopinion','pawns','swagbucks'].includes(a.id)&&a.id!==article.id),...listable.filter(a=>a.id!==article.id)];
 const relatedArticles=[...explicitRelated,...fallbackRelated].filter((item,idx,arr)=>arr.findIndex(x=>x.id===item.id)===idx).slice(0,3);
 const hasInlineSteps=typeof article.stepsSectionIndex==='number';
 const sectionSources=(s:Article['sections'][number])=>{
@@ -64,7 +65,7 @@ const hasSponsoredLinks=Boolean(article.topCallout?.links.some(l=>l.sponsored)||
 const showAffiliateNotice=hasVerifiedBox||hasSponsoredLinks;
 const prioritizeTopCallout=article.app==='arrowwin';
 ---
-<Layout locale={locale} title={`${article.title} | apps308`} description={article.description} alternates={alternates} schema={schema}>
+<Layout locale={locale} title={`${article.title} | apps308`} description={article.description} alternates={alternates} schema={schema} noindex={Boolean(article.noindex)}>
 <div class="wrap"><div class="breadcrumb"><a href={href(locale)}>{t.back}</a><Icon name="chevron" size={10}/><span>{category(locale,article.category)}</span></div><header class="article-header"><span class="eyebrow">{category(locale,article.category)}</span><h1>{article.title}</h1><p class="article-description">{article.description}</p><div class="article-meta"><a href={href(locale,'about')}>{t.author}</a><span>{t.updated}: <time datetime={modifiedDate}>{date}</time></span><span><Icon name="clock" size={13}/>{readTime} {t.minutes}</span></div></header>
 <div class="article-layout"><article class="article-body">{!prioritizeTopCallout&&<div class="article-art"><AppCover app={article.app} variant={article.id} locale={locale} large/></div>}{!prioritizeTopCallout&&showAffiliateNotice&&<p class="affiliate-disclosure">{t.affiliateNotice} <a href={href(locale,'terms')}>{t.terms}</a>.</p>}<p class="intro">{parseParagraph(article.intro).map(tok=>tok.type==='link'?<a href={tok.url} rel={tok.url.startsWith('/')?undefined:'noopener'}>{tok.label}</a>:tok.value)}</p>
 {article.topCallout&&<aside class="article-callout" aria-label={article.topCallout.title}><p class="article-callout-title"><strong>{article.topCallout.title}</strong></p>{article.topCallout.text&&<p class="article-callout-text">{article.topCallout.text}</p>}{article.topCallout.copyCode&&<CopyCode code={article.topCallout.copyCode} locale={locale}/>}<div class="article-callout-links">{article.topCallout.links.map(link=><a href={link.url} rel={link.sponsored?'sponsored noopener':link.url.startsWith('/')?undefined:'noopener'}>{link.label}<Icon name="arrow" size={13}/></a>)}</div></aside>}

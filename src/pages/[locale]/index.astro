@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';import Icon from '../../components/Icon.astro';import AppArt from '../../components/AppArt.astro';import Card from '../../components/Card.astro';import {locales,text,href,type Locale} from '../../data/i18n';import {articles} from '../../data/articles';
 export function getStaticPaths(){return locales.map(locale=>({params:{locale}}));}
-const locale=Astro.params.locale as Locale;const t=text[locale];const list=articles[locale];
+const locale=Astro.params.locale as Locale;const t=text[locale];const list=articles[locale].filter(a=>!a.noindex);
 const homeTitle={
   en:'apps308 — Best Reward Apps, Paid Survey Reviews & Tech Guides (2026)',
   es:'apps308 — Análisis de Apps para Ganar Dinero, Encuestas y Herramientas (2026)',

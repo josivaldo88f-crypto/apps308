@@ -4,11 +4,12 @@ import {articles} from './src/data/articles.ts';
 import {articleDates} from './src/data/articleDates.ts';
 const site='https://www.apps308.com';
 const languages=['en','es','pt'];
+const noindexUrls=new Set(languages.flatMap(lang=>articles[lang].filter(a=>a.noindex).map(a=>`${site}/${lang}/${a.slug}/`)));
 export default defineConfig({
  site,output:'static',trailingSlash:'always',
  i18n:{defaultLocale:'en',locales:languages,routing:{prefixDefaultLocale:true,redirectToDefaultLocale:false}},
  integrations:[sitemap({
-  filter:page=>page!==`${site}/`&&!page.endsWith('/404/')&&!page.endsWith('/404.html')&&!page.endsWith('/privacy/')&&!page.endsWith('/terms/'),
+  filter:page=>page!==`${site}/`&&!noindexUrls.has(page)&&!page.endsWith('/404/')&&!page.endsWith('/404.html')&&!page.endsWith('/privacy/')&&!page.endsWith('/terms/'),
   serialize(item){
    const parts=new URL(item.url).pathname.split('/').filter(Boolean);
    if(parts.length===0){

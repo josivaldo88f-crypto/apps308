@@ -5,38 +5,20 @@ import {apps} from '../data/articles';
 const {app,locale,large=false,variant=app}=Astro.props as {app:string;locale:Locale;large?:boolean;variant?:string};
 const files=import.meta.glob<{default:ImageMetadata}>('../assets/screenshots/*.webp',{eager:true});
 const names=
-  variant==='primeopinion-games'?['primeopinion-games','primeopinion-home']:
-  variant==='primeopinion-surveys'?['primeopinion-surveys','primeopinion-home']:
   variant==='primeopinion-cashout'?['primeopinion-rewards','primeopinion-referral']:
-  variant==='primeopinion-vs-swagbucks'?['primeopinion-home','swagbucks-games']:
   app==='primeopinion'?['primeopinion-home','primeopinion-rewards']:
-  variant==='pawns-games'?['pawns-offers','pawns-games']:
-  variant==='pawns-surveys'?['pawns-surveys','pawns-rewards']:
-  variant==='pawns-cashout'?['pawns-referral','pawns-rewards']:
-  variant==='pawns-vs-freecash'?['pawns-referral','freecash-main']:
   app==='pawns'?['pawns-referral','pawns-surveys']:
-  variant==='swagbucks-games'?['swagbucks-games','swagbucks-goals']:
-  variant==='swagbucks-surveys'?['swagbucks-shop','swagbucks-offer']:
-  variant==='swagbucks-cashout'?['swagbucks-goals','swagbucks-shop']:
-  variant==='swagbucks-vs-freecash'?['swagbucks-games','freecash-main']:
   app==='swagbucks'?['swagbucks-shop','swagbucks-games']:
   variant==='short-drama-apps-compared'?['dramastack-payout','cashfortunedrama-withdraw']:
-  variant==='opinion-vs-primeopinion-attapoll'?['opinion','primeopinion-home','attapoll-carteira']:
   variant==='referral-code-guide'?['attapoll-convite','primeopinion-referral','pawns-referral']:
   app==='compare'?['opinion','microsoft','freecash']:
-  variant==='freecash-reviews'?['freecash-main','freecash']:
-  variant==='freecash-bonus-cashout'?['freecash','freecash-main']:
-  variant==='freecash-games-offers'?['freecash-main','freecash']:
   app==='freecash'?['freecash-main','freecash']:
-  variant==='nordvpn-vs-surfshark'?['nordvpn','surfshark']:
   variant==='pinedrama-rewards'?['pinedrama-cashout','pinedrama-tasks']:
   variant==='pinedrama-guide'?['pinedrama-discover','pinedrama-library']:
-  variant==='pinedrama-vs-dramastack'?['pinedrama-daily','dramastack-payout']:
   app==='pinedrama'?['pinedrama-checkin','pinedrama-discover']:
   variant==='cashdrama-withdraw'?['cashdrama-withdraw-1','cashdrama-withdraw-2']:
   variant==='cashdrama-proofs'?['cashdrama-proofs','cashdrama-player']:
   app==='cashdrama'?['cashdrama-tasks','cashdrama-discover']:
-  variant==='dramabox-coins'?['dramabox-coins','dramabox-catalog']:
   variant==='dramabox-subscription'?['dramabox-membership','dramabox-subscription']:
   variant==='dramabox-recharge'?['dramabox-profile','dramabox-membership']:
   app==='dramabox'?['dramabox-catalog','dramabox-profile']:
@@ -46,10 +28,8 @@ const names=
   variant==='attapoll-saque'?['attapoll-carteira','attapoll-metodos']:
   variant==='attapoll-jogos'?['attapoll-jogos','attapoll-jogo-metas']:
   variant==='attapoll-convite'?['attapoll-convite','attapoll-pesquisas']:
-  variant==='attapoll-pagamento'?['attapoll-paypal','attapoll-carteira-332']:
   app==='attapoll'?['attapoll-pesquisas','attapoll-carteira']:
   variant==='tiktoklite-convite'?['tiktoklite-convite','tiktoklite-tarefas']:
-  variant==='tiktoklite-baixar'?['tiktoklite-tarefas','tiktoklite-convite']:
   variant==='tiktoklite-cofrinho'?['tiktoklite-cofrinho','tiktoklite-tarefas']:
   variant==='tiktoklite-gire-ganhe'?['tiktoklite-gire-ganhe','tiktoklite-gire-ganhe-final']:
   variant==='tiktoklite-gol-premios'?['tiktoklite-gol-premios','tiktoklite-gol-premios-chute']:
@@ -66,13 +46,7 @@ const names=
 const photos=names.map(name=>({name,image:files[`../assets/screenshots/${locale}-${name}.webp`]?.default}));
 const label=
   variant==='cashdrama-proofs'?{en:'CashDrama vs. DramaStack',es:'CashDrama vs. DramaStack',pt:'CashDrama vs. DramaStack'}[locale]:
-  variant==='pinedrama-vs-dramastack'?{en:'PineDrama vs. DramaStack',es:'PineDrama vs. DramaStack',pt:'PineDrama vs. DramaStack'}[locale]:
-  variant==='primeopinion-vs-swagbucks'?{en:'Prime Opinion vs. Swagbucks',es:'Prime Opinion vs. Swagbucks',pt:'Prime Opinion vs. Swagbucks'}[locale]:
-  variant==='pawns-vs-freecash'?{en:'Pawns.app vs. Freecash',es:'Pawns.app vs. Freecash',pt:'Pawns.app vs. Freecash'}[locale]:
-  variant==='swagbucks-vs-freecash'?{en:'Swagbucks vs. Freecash',es:'Swagbucks vs. Freecash',pt:'Swagbucks vs. Freecash'}[locale]:
-  variant==='nordvpn-vs-surfshark'?{en:'NordVPN vs. Surfshark',es:'NordVPN vs. Surfshark',pt:'NordVPN vs. Surfshark'}[locale]:
   variant==='short-drama-apps-compared'?{en:'Short Drama Apps Compared',es:'Apps de Novelas Comparadas',pt:'Apps de Novelas Comparados'}[locale]:
-  variant==='opinion-vs-primeopinion-attapoll'?{en:'Opinion vs. Prime & AttaPoll',es:'Opinion vs. Prime y AttaPoll',pt:'Opinion vs. Prime e AttaPoll'}[locale]:
   variant==='referral-code-guide'?{en:'Referral codes, explained.',es:'Códigos de referido, explicados.',pt:'Códigos de convite, explicados.'}[locale]:
   app==='compare'?{en:'Rewards, compared.',es:'Compara recompensas.',pt:'Compare recompensas.'}[locale]:
   apps[app].name;
@@ -83,9 +57,6 @@ const tag:Record<Locale,Record<string,string>>={
     microsoft:'Points & rewards',
     'microsoft-catalog':'Catalog · Points value · Level 1 vs. 2 · Stamps',
     freecash:'Games, offers & rewards',
-    'freecash-reviews':'Reviews · Is it legit or scam?',
-    'freecash-bonus-cashout':'Bonus code 3C7GKG · PayPal & crypto',
-    'freecash-games-offers':'Mobile games · Milestones · Tracking',
     dramastack:'Short dramas & cashout claims',
     cashfortunedrama:'Short dramas · $500 cashout & iPhone bait',
     cashdrama:'Short dramas · Review & red flags',
@@ -94,9 +65,7 @@ const tag:Record<Locale,Record<string,string>>={
     pinedrama:'TikTok short dramas · Reviews & safety',
     'pinedrama-rewards':'Daily tasks · Ad rewards · PIX cashout',
     'pinedrama-guide':'Download · TikTok login · PC & catalog',
-    'pinedrama-vs-dramastack':'Short-drama apps · Cashout & ad rules',
     dramabox:'16,000+ short dramas · Free vs. paid',
-    'dramabox-coins':'Free coins · Daily check-in · Watch ads',
     'dramabox-subscription':'Weekly & annual plans · How to cancel',
     'dramabox-recharge':'Top Up coins vs. Weekly & Annual VIP',
     dramagood:'Short dramas · Does it pay?',
@@ -105,34 +74,19 @@ const tag:Record<Locale,Record<string,string>>={
     compare:'Cash · Points · Credit',
     'referral-code-guide':'Meaning · Optional · Examples',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternatives',
-    'opinion-vs-primeopinion-attapoll':'Play Credit vs. PayPal Cash · ALNTFL & cgfky',
     swagbucks:'Surveys · Games · Cashback',
-    'swagbucks-games':'Mobile games · Milestones · Tracking',
-    'swagbucks-surveys':'Paid surveys · Online cashback',
-    'swagbucks-cashout':'PayPal · Gift cards · Pending SB',
-    'swagbucks-vs-freecash':'GPT platforms · Payout rules',
     pawns:'Internet sharing · Surveys · Games',
-    'pawns-surveys':'Daily surveys · Prize wheel · Fast rewards',
-    'pawns-games':'Mobile offers · Game milestones · Clockmaker & Candy Crush',
-    'pawns-cashout':'PayPal & Bitcoin cashout · $3 referral bonus',
-    'pawns-vs-freecash':'Pawns.app vs. Freecash · Payout speed & earnings',
     primeopinion:'Paid surveys · Instant cashouts · Games',
-    'primeopinion-surveys':'2-minute surveys · +25% boosters · Best Match',
-    'primeopinion-games':'Rise of Kingdoms · Amazon Music · High payouts',
     'primeopinion-cashout':'PayPal & Venmo · From $5.25 USD · Code ALNTFL',
-    'primeopinion-vs-swagbucks':'Prime Opinion vs. Swagbucks · Payout speed comparison',
     nordvpn:'Encrypted VPN · Public Wi-Fi · Threat Protection',
-    'nordvpn-vs-surfshark':'Speed · Price · Unlimited devices',
     surfshark:'Unlimited devices · CleanWeb · Multi-platform VPN',
     kaspersky:'Antivirus · Phishing defense · Android & PC',
     attapoll:'Surveys · Games · Wallet',
     'attapoll-saque':'PayPal · Revolut · Gift cards',
     'attapoll-jogos':'Milestones · Deadlines · Rewards',
     'attapoll-convite':'Code cgfky · How to use',
-    'attapoll-pagamento':'PayPal payout · $3.32 proof',
     tiktoklite:'Rewards · Points · Cashout',
     'tiktoklite-convite':'Code DL70959891 · How to enter',
-    'tiktoklite-baixar':'Official download · Android & iOS',
     'tiktoklite-cofrinho':'Piggy Bank · R$107 event',
     'tiktoklite-gire-ganhe':'Spin & Win · R$180 wheel',
     'tiktoklite-gol-premios':'Prize Goal · R$123 kicks',
@@ -149,9 +103,6 @@ const tag:Record<Locale,Record<string,string>>={
     microsoft:'Puntos y recompensas',
     'microsoft-catalog':'Catálogo · Valor de puntos · Nivel 1 vs. 2 · Sellos',
     freecash:'Juegos, ofertas y recompensas',
-    'freecash-reviews':'Opiniones · ¿Es confiable o estafa?',
-    'freecash-bonus-cashout':'Código 3C7GKG · PayPal y cripto',
-    'freecash-games-offers':'Juegos móviles · Metas · Seguimiento',
     dramastack:'Dramas cortos y promesas de retiro',
     cashfortunedrama:'Dramas cortos · Retiro de $500 y estafa',
     cashdrama:'Dramas cortos · ¿Es confiable o estafa?',
@@ -160,9 +111,7 @@ const tag:Record<Locale,Record<string,string>>={
     pinedrama:'Mininovelas de TikTok · Opiniones y seguridad',
     'pinedrama-rewards':'Tareas diarias · Recompensas · Retiros',
     'pinedrama-guide':'Descargar · Login TikTok · PC y catálogo',
-    'pinedrama-vs-dramastack':'Apps de dramas · Reglas de retiro y anuncios',
     dramabox:'16.000+ mininovelas · ¿Gratis o de paga?',
-    'dramabox-coins':'Monedas gratis · Check-in y anuncios',
     'dramabox-subscription':'Precios · Cómo cancelar suscripción',
     'dramabox-recharge':'Recarga de monedas vs. VIP semanal y anual',
     dramagood:'Dramas cortos · ¿Paga de verdad?',
@@ -171,34 +120,19 @@ const tag:Record<Locale,Record<string,string>>={
     compare:'Dinero · Puntos · Crédito',
     'referral-code-guide':'Significado · Opcional · Ejemplos',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternativas',
-    'opinion-vs-primeopinion-attapoll':'Saldo Play vs. PayPal · ALNTFL y cgfky',
     swagbucks:'Encuestas · Juegos · Cashback',
-    'swagbucks-games':'Juegos móviles · Niveles · Seguimiento',
-    'swagbucks-surveys':'Encuestas pagadas · Cashback online',
-    'swagbucks-cashout':'PayPal · Tarjetas regalo · Pendientes',
-    'swagbucks-vs-freecash':'Plataformas GPT · Reglas de pago',
     pawns:'Internet compartido · Encuestas · Juegos',
-    'pawns-surveys':'Encuestas diarias · Ruleta de premios · Ganancias',
-    'pawns-games':'Ofertas móviles · Metas de juegos · Candy Crush y Clockmaker',
-    'pawns-cashout':'Retiros por PayPal y Bitcoin · Bono de $3',
-    'pawns-vs-freecash':'Pawns.app vs. Freecash · Velocidad y ganancias',
     primeopinion:'Encuestas pagadas · Retiros rápidos · Juegos móviles',
-    'primeopinion-surveys':'Encuestas de 2 min · Bonos del 25% · Coincidencias',
-    'primeopinion-games':'Rise of Kingdoms · Amazon Music · Ofertas altas',
     'primeopinion-cashout':'PayPal y Venmo · Retiro desde $5.25 · Código ALNTFL',
-    'primeopinion-vs-swagbucks':'Prime Opinion vs. Swagbucks · Comparativa de pagos',
     nordvpn:'VPN cifrada · Wi-Fi público · Protección contra amenazas',
-    'nordvpn-vs-surfshark':'Velocidad · Precio · Dispositivos ilimitados',
     surfshark:'Dispositivos ilimitados · CleanWeb · VPN multiplataforma',
     kaspersky:'Antivirus · Defensa anti-phishing · Android y PC',
     attapoll:'Encuestas · Juegos · Saldo',
     'attapoll-saque':'PayPal · Revolut · Tarjetas regalo',
     'attapoll-jogos':'Metas · Plazos · Recompensas',
     'attapoll-convite':'Código cgfky · Cómo usar',
-    'attapoll-pagamento':'Pago PayPal · prueba de $3,32',
     tiktoklite:'Recompensas · Puntos · Retiro',
     'tiktoklite-convite':'Código DL70959891 · Cómo usar',
-    'tiktoklite-baixar':'Descarga oficial · Android e iOS',
     'tiktoklite-cofrinho':'Cofrinho · Evento R$107',
     'tiktoklite-gire-ganhe':'Gira y Gana · Ruleta de R$180',
     'tiktoklite-gol-premios':'Gol de Premios · Tiros R$123',
@@ -215,9 +149,6 @@ const tag:Record<Locale,Record<string,string>>={
     microsoft:'Pontos e recompensas',
     'microsoft-catalog':'Catálogo · Valor dos pontos · Nível 1 vs. 2 · Selos',
     freecash:'Jogos, ofertas e recompensas',
-    'freecash-reviews':'Avaliações · É confiável ou golpe?',
-    'freecash-bonus-cashout':'Código 3C7GKG · PayPal e cripto',
-    'freecash-games-offers':'Jogos mobile · Metas · Rastreamento',
     dramastack:'Dramas curtos e promessa de saque',
     cashfortunedrama:'Dramas curtos · Saque de $500 e iscas',
     cashdrama:'Dramas curtos · É confiável ou golpe?',
@@ -226,9 +157,7 @@ const tag:Record<Locale,Record<string,string>>={
     pinedrama:'Dramas curtos do TikTok · Review completo',
     'pinedrama-rewards':'Tarefas diárias · Anúncios · Saque via PIX',
     'pinedrama-guide':'Baixar app · Login TikTok · PC e catálogo',
-    'pinedrama-vs-dramastack':'Apps de mininovelas · Regras de saque',
     dramabox:'16 mil+ doramas · Grátis ou pago?',
-    'dramabox-coins':'Moedas grátis · Tarefas e anúncios',
     'dramabox-subscription':'Preços · Como cancelar assinatura',
     'dramabox-recharge':'Recarga de moedas vs. VIP semanal e anual',
     dramagood:'Mininovelas · Paga mesmo?',
@@ -237,34 +166,19 @@ const tag:Record<Locale,Record<string,string>>={
     compare:'Dinheiro · Pontos · Crédito',
     'referral-code-guide':'Significado · Opcional · Exemplos',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternativas',
-    'opinion-vs-primeopinion-attapoll':'Saldo Play vs. PayPal · ALNTFL e cgfky',
     swagbucks:'Pesquisas · Jogos · Cashback',
-    'swagbucks-games':'Jogos mobile · Metas · Rastreamento',
-    'swagbucks-surveys':'Pesquisas pagas · Cashback online',
-    'swagbucks-cashout':'PayPal · Gift cards · SB pendentes',
-    'swagbucks-vs-freecash':'Sites de renda extra · Regras de saque',
     pawns:'Internet compartilhada · Pesquisas · Jogos',
-    'pawns-surveys':'Pesquisas diárias · Roda de prêmios · Recompensas',
-    'pawns-games':'Ofertas de jogos · Metas por nível · Candy Crush e Clockmaker',
-    'pawns-cashout':'Saques via PayPal e Bitcoin · Bônus de $3 por convite',
-    'pawns-vs-freecash':'Pawns.app vs. Freecash · Velocidade de saque e ganhos',
     primeopinion:'Pesquisas pagas · Saques rápidos · Jogos de celular',
-    'primeopinion-surveys':'Pesquisas de 2 min · Bônus de 25% · Alta pontuação',
-    'primeopinion-games':'Rise of Kingdoms · Amazon Music · Grandes recompensas',
     'primeopinion-cashout':'PayPal e Venmo · Saque a partir de $5,25 · Código ALNTFL',
-    'primeopinion-vs-swagbucks':'Prime Opinion vs. Swagbucks · Qual paga mais rápido',
     nordvpn:'VPN criptografada · Wi-Fi público · Proteção contra ameaças',
-    'nordvpn-vs-surfshark':'Velocidade · Preço · Dispositivos ilimitados',
     surfshark:'Dispositivos ilimitados · CleanWeb · VPN multiplataforma',
     kaspersky:'Antivírus · Defesa anti-phishing · Android e PC',
     attapoll:'Pesquisas · Jogos · Carteira',
     'attapoll-saque':'PayPal · Revolut · Cartões-presente',
     'attapoll-jogos':'Metas · Prazos · Recompensas',
     'attapoll-convite':'Código cgfky · Como usar',
-    'attapoll-pagamento':'Saque PayPal · comprovante de $3,32',
     tiktoklite:'Recompensas · Pontos · Saque',
     'tiktoklite-convite':'Código DL70959891 · Como colocar',
-    'tiktoklite-baixar':'Baixar oficial · Android e iOS',
     'tiktoklite-cofrinho':'Cofrinho · Evento R$ 107',
     'tiktoklite-gire-ganhe':'Gire e Ganhe · Roleta de R$ 180',
     'tiktoklite-gol-premios':'Gol de Prêmios · Chutes R$ 123',

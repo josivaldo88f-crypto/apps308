@@ -7,7 +7,7 @@ const runTeamInvite = affiliateData.programs.runteam;
 
 export interface ArticleCallout { title:string;text?:string;copyCode?:string;links:{label:string;url:string;sponsored?:boolean}[]; }
 export interface ArticleImage { key:string;alt:string;caption:string;wide?:boolean; }
-export interface Article { id:string;app:string;category:string;slug:string;title:string;description:string;intro:string;modifiedDate?:string;topCallout?:ArticleCallout;sections:{heading:string;callout?:ArticleCallout;paragraphs:string[];image?:ArticleImage;source?:{title:string;url:string};sources?:{title:string;url:string}[];cta?:{label:string;url:string;sponsored?:boolean}}[];steps:string[];stepsSectionIndex?:number;tables?:{heading:string;columns:string[];rows:string[][];afterSectionIndex:number}[];pros:string[];cons:string[];faq:{q:string;a:string}[];verdict:string;imageAlt:string;caption:string;imageKey?:string;imageSectionIndex?:number;imageWide?:boolean;secondImage?:ArticleImage;sources?:{title:string;url:string}[];relatedIds?:string[]; }
+export interface Article { id:string;app:string;category:string;slug:string;noindex?:boolean;title:string;description:string;intro:string;modifiedDate?:string;topCallout?:ArticleCallout;sections:{heading:string;callout?:ArticleCallout;paragraphs:string[];image?:ArticleImage;source?:{title:string;url:string};sources?:{title:string;url:string}[];cta?:{label:string;url:string;sponsored?:boolean}}[];steps:string[];stepsSectionIndex?:number;tables?:{heading:string;columns:string[];rows:string[][];afterSectionIndex:number}[];pros:string[];cons:string[];faq:{q:string;a:string}[];verdict:string;imageAlt:string;caption:string;imageKey?:string;imageSectionIndex?:number;imageWide?:boolean;secondImage?:ArticleImage;sources?:{title:string;url:string}[];relatedIds?:string[]; }
 export const articles:Record<Locale,Article[]>={
   "en": [
 {
@@ -212,11 +212,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "pinedrama-rewards",
-        "tiktoklite"
-      ],
+      "relatedIds": ["short-drama-apps-compared", "pinedrama-rewards", "tiktoklite"],
       "modifiedDate": "2026-12-11"
     },
 {
@@ -415,12 +411,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-gire-ganhe",
-        "tiktoklite-cofrinho",
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-gire-ganhe", "tiktoklite-cofrinho", "tiktoklite-convite", "tiktoklite"]
 },
 {
       "id": "tiktoklite-gire-ganhe",
@@ -612,11 +603,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-cofrinho",
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-cofrinho", "tiktoklite-convite", "tiktoklite"]
 },
 {
       "id": "tiktoklite-cofrinho",
@@ -788,11 +775,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite-baixar",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-convite", "tiktoklite"]
     },
 {
       "id": "blooppop",
@@ -952,11 +935,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
         }
       ],
-      "relatedIds": [
-        "referral-code-guide",
-        "attapoll-convite",
-        "freecash"
-      ],
+      "relatedIds": ["referral-code-guide", "attapoll-convite", "freecash"],
       "imageWide": false,
       "modifiedDate": "2026-12-04"
     },
@@ -965,6 +944,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "bancointer",
       "category": "rewards",
       "slug": "banco-inter-invite-code",
+      "noindex": true,
       "title": "Banco Inter Invite Code: 2DGB2AU2",
       "description": "Banco Inter invite code 2DGB2AU2: open your account and earn 200 Inter Loop points. See where to enter the code and the official campaign rules.",
       "intro": "The Banco Inter invite code is 2DGB2AU2: opening an account with it earns you 200 points in Inter Loop, under the official rules of the Indique e Ganhe referral campaign. The code is typed during account opening, in the field that appears right after you create your access password, and the prize is only for people who are not Inter clients yet. Banco Inter is a Brazilian digital bank, so the account and the app are in Portuguese and aimed at residents of Brazil. This guide shows where to enter the code, how many points each account type earns and the campaign rules; for the concept itself, see our [referral code guide](/en/what-is-a-referral-code-meaning-examples/).",
@@ -1113,11 +1093,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.inter.co/"
         }
       ],
-      "relatedIds": [
-        "referral-code-guide",
-        "blooppop",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["referral-code-guide", "blooppop", "attapoll-convite"],
       "imageWide": false,
       "modifiedDate": "2026-12-07"
     },
@@ -1187,8 +1163,8 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "We tested these programs on our own accounts and recorded the screens. The codes below are ours, which means we may receive a referral reward if you use them. The bonus and the conditions are set by each company, not by us, and they can change by country or campaign.",
             "AttaPoll's code cgfky gives $0.50 to the new user and $0.50 to the referrer in the United States, with different amounts in other countries. The code must be entered within seven days of registration, and the referrer also earns 10% of the friend's completed survey earnings for life. We walked through the exact screens in our [AttaPoll referral code guide](/en/attapoll-referral-code/).",
-            "Freecash uses 3C7GKG as a referral identifier. The link applies it automatically; manual entry works after sign-up but before the welcome case is opened. Rewards vary by country, and old affiliated users do not count as new referrals. Our [Freecash bonus code and cashout guide](/en/freecash-bonus-codes-withdrawal-methods-guide/) explains the difference between referral, bonus and cashout balances.",
-            "Pawns.app uses the numeric code 6823713. The advertised $3 bonus is not paid in one lump: it is split into $1 after each of the first three eligible cashouts, and eligibility rules apply. Our [Pawns.app referral bonus and payout guide](/en/pawns-app-payout-methods-referral-bonus/) has the full conditions. Prime Opinion's code ALNTFL adds 10% to survey earnings for 24 hours; our [Prime Opinion cashout and bonus code guide](/en/prime-opinion-payout-methods-paypal-bonus-code/) shows where to enter it.",
+            "Freecash uses 3C7GKG as a referral identifier. The link applies it automatically; manual entry works after sign-up but before the welcome case is opened. Rewards vary by country, and old affiliated users do not count as new referrals.",
+            "Pawns.app uses the numeric code 6823713. The advertised $3 bonus is not paid in one lump: it is split into $1 after each of the first three eligible cashouts, and eligibility rules apply. Our [Pawns.app review](/en/pawns-app-review-how-it-works/) has the full conditions. Prime Opinion's code ALNTFL adds 10% to survey earnings for 24 hours; our [Prime Opinion cashout and bonus code guide](/en/prime-opinion-payout-methods-paypal-bonus-code/) shows where to enter it.",
             "These four examples show why the headline number is not enough. A $0.50 code with a seven-day window and a clear Settings field can be easier to claim than a $10 offer that requires a first withdrawal, a specific country and a minimum activity. Read the condition column before the reward column."
           ]
         },
@@ -1226,7 +1202,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Do referral codes really pay? What our tests showed",
           "paragraphs": [
-            "Yes, but usually less than the headline suggests. In our own AttaPoll test, November 2026 showed $0.83 in referral credit and $0 from surveys and games; the $3.32 payout came from earlier activity plus that referral credit. The receipt is public in our [AttaPoll PayPal payout proof](/en/attapoll-payout-proof-paypal/). That is a useful reality check: a code can add a small amount, but it does not turn a reward app into a salary.",
+            "Yes, but usually less than the headline suggests. In our own AttaPoll test, November 2026 showed $0.83 in referral credit and $0 from surveys and games; the $3.32 payout came from earlier activity plus that referral credit. The receipt is public in our [AttaPoll PayPal payout proof](/en/attapoll-cash-out-paypal/). That is a useful reality check: a code can add a small amount, but it does not turn a reward app into a salary.",
             "The better question is whether you would use the app without the bonus. If the answer is yes, a code is a free head start. If the code is the only reason you are signing up, compare the time, the minimum cashout and the payment method first. Our [reward apps comparison](/en/reward-apps-cash-points-credit/) separates cash, points and store credit so the headline bonus does not hide the real payout."
           ]
         }
@@ -1390,13 +1366,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "The AttaPoll invite screen: the code cgfky and the share link appear together. A referral link usually carries the same code.",
       "imageKey": "attapoll-convite",
       "imageWide": false,
-      "relatedIds": [
-        "attapoll-convite",
-        "freecash-bonus-cashout",
-        "pawns-cashout",
-        "primeopinion-cashout",
-        "compare"
-      ],
+      "relatedIds": ["attapoll-convite", "freecash", "pawns", "primeopinion-cashout", "compare"],
       "sources": [
         {
           "title": "AttaPoll: Referral Program",
@@ -1421,249 +1391,11 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
-      "id": "attapoll-pagamento",
-      "app": "attapoll",
-      "category": "rewards",
-      "slug": "attapoll-payout-proof-paypal",
-      "title": "AttaPoll Payout Proof: $3.32 to Our PayPal",
-      "description": "AttaPoll sent US$3.32 to our PayPal on 30 Nov 2026. Real payout proof, the wallet receipt, and why the $64 game offers are not cash in your pocket.",
-      "intro": "AttaPoll paid US$3.32 to our test account's PayPal, and we have the receipt to prove it. If you are asking whether AttaPoll pays, the short answer from our test is yes: the email from ATTAPOLL LTD arrived on 30 November 2026. The longer answer matters more: our November surveys and games earned US$0, and the balance came from earlier activity plus US$0.83 in referrals. This AttaPoll payout proof walks through the receipt, the wallet, and the game offers that look bigger than they are. If you are new to the app, start with [how AttaPoll works](/en/attapoll-how-it-works/).",
-      "modifiedDate": "2026-11-30",
-      "topCallout": {
-        "title": "Tested with our own account",
-        "text": "We requested this US$3.32 withdrawal ourselves and watched it land in PayPal. Read the cash-out walkthrough before you try it, and the games guide so the advertised totals do not mislead you.",
-        "links": [
-          {
-            "label": "How to cash out AttaPoll to PayPal",
-            "url": "/en/attapoll-cash-out-paypal/"
-          },
-          {
-            "label": "AttaPoll games rewards explained",
-            "url": "/en/attapoll-games-rewards/"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "The receipt: US$3.32 from ATTAPOLL LTD in PayPal",
-          "paragraphs": [
-            "The PayPal notification arrived on 30 November 2026. The message header shows 07:01, while the phone's email view displays 7:05 — a difference we report as-is rather than guessing at. The notification comes from PayPal, and the body names ATTAPOLL LTD as the sender of the money: \"ATTAPOLL LTD enviou US$ 3,32 para você\", or ATTAPOLL LTD sent you US$3.32.",
-            "Our test account runs in Portuguese, which is why the receipt text is in Portuguese even though the amount is in US dollars. We redacted the personal data — email addresses and account identifiers — before publishing the screenshot. What remains visible is the sender and the amount; the date is recorded in the caption from the original notification. When you check your own receipt, match those same three fields against the wallet before celebrating."
-          ]
-        },
-        {
-          "heading": "The wallet screen: US$3.32 and the withdrawal button",
-          "paragraphs": [
-            "Inside the app, the wallet screen shows a balance of US$3.32 next to a green button labeled \"Retirada\", Portuguese for withdrawn. The button is the withdrawal action, not a receipt by itself: what confirms the payment is the PayPal email, and the amount matches the wallet balance cent for cent. The wallet capture shows 7:00, one minute before the 07:01 notification. One scroll below sits the November activity panel, which we audit in the next section.",
-            "The same screen lists the payment methods available to this account: PayPal, Revolut and gift cards. Note the mix of languages: the interface is Portuguese, but the balance is denominated in USD. If your account is set to another country, the labels and the currency you see may differ."
-          ]
-        },
-        {
-          "heading": "Where the US$3.32 actually came from",
-          "paragraphs": [
-            "Here is the part most payout screenshots skip. The wallet's November activity panel shows: Pesquisas (surveys) US$0, Jogos (games) US$0, Referências (referrals) +US$0.83, and Outro (other) US$0. In other words, not a single cent of the US$3.32 came from surveys or games played in November. That panel is the fastest way to audit any payout screenshot: if the month shows US$0 in surveys, the balance did not come from that month's work.",
-            "The balance is the sum of earlier activity plus the US$0.83 in referral credit tracked during November. We show the zero month on purpose: if you signed up to get paid for surveys, a US$0 month is a realistic outcome, not a fluke. The wallet labels it Referências (referrals). AttaPoll's help places code entry in Settings within seven days of registration; if the app asks for a code, enter cgfky. Full details in [our AttaPoll code guide](/en/attapoll-referral-code/)."
-          ]
-        },
-        {
-          "heading": "The games tab: US$64.66 for Candy Crush is not US$64 in your pocket",
-          "paragraphs": [
-            "The games tab advertises eye-catching totals: Candy Crush Saga at US$64.66, Coin Master at US$9.98, Solitaire Deluxe 2 at US$7.85 and the crossword game Wordscapes, listed as Jogo de Palavras Cruzadas, at US$5.92. Those numbers are milestone totals: the maximum advertised if you complete every step inside the deadline.",
-            "The conditions are printed right next to the amounts: Candy Crush Saga requires 22 steps finished within 45 days; Coin Master 20 steps in 30 days; Wordscapes and Solitaire Deluxe 2 each 7 steps in 30 days. Miss a milestone or the deadline and that portion is not paid. Read the steps as a checklist: each has its own reward and its own deadline, and the US$64.66 only exists if all 22 are completed within 45 days. Our own November games credit was US$0, which is exactly why we treat these totals as conditional offers, not income. We break down each offer in [our AttaPoll games rewards guide](/en/attapoll-games-rewards/)."
-          ],
-          "image": {
-            "key": "attapoll-jogos-332",
-            "alt": "AttaPoll games tab listing Candy Crush Saga US$64.66, Coin Master US$9.98, Solitaire Deluxe 2 US$7.85 and Wordscapes US$5.92.",
-            "caption": "Advertised milestone totals on the games tab — not money already earned. Our November games credit was US$0. Interface in Portuguese, amounts in USD.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "PayPal, Revolut or gift cards: what our account offered",
-          "paragraphs": [
-            "The payment-method screen shows two direct options, PayPal and Revolut, plus a shelf of gift cards. Because our test account is set to Brazil, the cards are Brazilian retailers: Carrefour, Assaí, Casas Bahia, Renner, C&A and Centauro, with more below the fold, including Decathlon and Petz.",
-            "We chose PayPal because it is the easiest to verify: the money arrives as a normal transfer from ATTAPOLL LTD, with an email receipt you can check against the wallet. Gift cards and Revolut availability depend on your country and account, so do not assume the Brazilian card list appears for you."
-          ],
-          "image": {
-            "key": "attapoll-metodos-332",
-            "alt": "AttaPoll payment-method screen showing PayPal, Revolut and Brazilian gift cards such as Carrefour, Assaí and Casas Bahia.",
-            "caption": "Payment options on our Brazil-based account: direct transfers via PayPal and Revolut, plus Brazilian gift cards. Options vary by country.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Is AttaPoll legit? What this payout proof shows — and how to request yours",
-          "paragraphs": [
-            "Our AttaPoll payout proof settles one question: among apps that pay real money, AttaPoll passes the basic test, because it sent US$3.32 from our account to PayPal. It does not prove you will earn quickly — our November surveys and games paid US$0 — and it does not guarantee the same methods or minimums in your country. AttaPoll's English Google Play listing mentions a US$3 minimum and the Spanish listing mentions €2.50; treat those as reference points, not universal rules. Our US$3.32 cash-out cleared, so the threshold was at or below that amount for this account; we cannot state the exact minimum for yours.",
-            "On timing, official AttaPoll help says sending a payment can take up to 72 hours. We did not stopwatch the request from the tap, so we will not invent a faster figure: what we can state is that the receipt landed at 07:01 on 30 November 2026. To request your own cash-out, follow the six steps below, and see [our PayPal cash-out walkthrough](/en/attapoll-cash-out-paypal/) for screenshots of each screen."
-          ],
-          "cta": {
-            "label": "Download AttaPoll",
-            "url": "https://attapoll.app/join/cgfky",
-            "sponsored": true
-          },
-          "sources": [
-            {
-              "title": "AttaPoll Help Center (official)",
-              "url": "https://attapoll.com/en-us/help/"
-            },
-            {
-              "title": "AttaPoll on Google Play (English listing)",
-              "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=en"
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Open the AttaPoll wallet and check your balance — ours showed US$3.32 before the withdrawal.",
-        "Tap the withdraw button (\"Retirada\" in our Portuguese interface) to start the cash-out.",
-        "Choose your payment method: PayPal, Revolut or a gift card, depending on what your account offers.",
-        "Confirm the PayPal email address attached to your account so the transfer goes to the right place.",
-        "Submit the request and wait: official AttaPoll help says a payment can take up to 72 hours to arrive.",
-        "Check your PayPal inbox for the notification from ATTAPOLL LTD and match the amount against the wallet's paid-out status."
-      ],
-      "stepsSectionIndex": 5,
-      "tables": [
-        {
-          "heading": "Payout at a glance",
-          "columns": [
-            "Field",
-            "What our test showed"
-          ],
-          "rows": [
-            [
-              "Amount",
-              "US$3.32"
-            ],
-            [
-              "Received",
-              "30 November 2026, 07:01 (email header)"
-            ],
-            [
-              "Method",
-              "PayPal, sent by ATTAPOLL LTD"
-            ],
-            [
-              "Wallet screen",
-              "US$3.32 balance and the green \"Retirada\" (withdrawal) button; the PayPal email confirms the payment"
-            ],
-            [
-              "Official timing",
-              "Up to 72 hours per AttaPoll help"
-            ],
-            [
-              "Minimum",
-              "Varies: $3 cited on the English Play listing, €2.50 on the Spanish one"
-            ]
-          ],
-          "afterSectionIndex": 0
-        },
-        {
-          "heading": "Advertised game totals vs. what we actually earned",
-          "columns": [
-            "Game",
-            "Advertised total",
-            "Steps / deadline",
-            "Credited in November"
-          ],
-          "rows": [
-            [
-              "Candy Crush Saga",
-              "US$64.66",
-              "22 steps in 45 days",
-              "US$0"
-            ],
-            [
-              "Coin Master",
-              "US$9.98",
-              "20 steps in 30 days",
-              "US$0"
-            ],
-            [
-              "Solitaire Deluxe 2",
-              "US$7.85",
-              "7 steps in 30 days",
-              "US$0"
-            ],
-            [
-              "Wordscapes (crossword)",
-              "US$5.92",
-              "7 steps in 30 days",
-              "US$0"
-            ]
-          ],
-          "afterSectionIndex": 4
-        }
-      ],
-      "pros": [
-        "Real PayPal transfer confirmed: US$3.32 from ATTAPOLL LTD, with an email receipt.",
-        "Small cash-outs work — our US$3.32 withdrawal went through.",
-        "Transparent wallet: November activity is broken down by surveys, games and referrals."
-      ],
-      "cons": [
-        "Earnings are irregular: our November surveys and games credited US$0.",
-        "Game totals like US$64.66 are conditional milestone offers, not guaranteed cash.",
-        "Minimums and payment methods vary by country, and payments can take up to 72 hours."
-      ],
-      "faq": [
-        {
-          "q": "Does AttaPoll really pay? Is this payout proof real?",
-          "a": "Yes, in our test. AttaPoll (ATTAPOLL LTD) sent US$3.32 to our PayPal, and the notification arrived on 30 November 2026 at 07:01. We publish the redacted receipt and the wallet screen showing the same amount marked as withdrawn."
-        },
-        {
-          "q": "How much was your AttaPoll PayPal withdrawal?",
-          "a": "US$3.32. The balance combined earlier activity with US$0.83 in referral credit earned during November. Surveys and games credited US$0 that month, and we show that breakdown rather than hiding it."
-        },
-        {
-          "q": "What is the AttaPoll payout time for PayPal?",
-          "a": "Official AttaPoll help says sending a payment can take up to 72 hours, so an AttaPoll PayPal pending status inside that window matches the official guidance. We did not time our request from the tap; we only report what we observed: the receipt arrived at 07:01 on 30 November 2026."
-        },
-        {
-          "q": "Why do the games show US$64.66 if you earned US$0?",
-          "a": "Those figures are advertised milestone totals. Candy Crush Saga's US$64.66 requires completing 22 steps within 45 days, and each portion pays only when its milestone is met. Our account completed none of those conditions in November, so the games credit was US$0."
-        },
-        {
-          "q": "What is the AttaPoll minimum payout, and can I use PayPal?",
-          "a": "Minimums vary by country and account. The English Google Play listing mentions $3 and the Spanish listing €2.50; our US$3.32 withdrawal worked. PayPal was available on our account alongside Revolut and gift cards, but the exact options depend on where you live."
-        }
-      ],
-      "verdict": "AttaPoll paid our test account US$3.32 via PayPal on 30 November 2026, so it is legit in the narrow sense that it sends real money. The caveat is earning speed: our November surveys and games paid US$0, and the big game totals are conditional offers. Treat it as slow pocket money, not income.",
-      "imageAlt": "PayPal email receipt showing ATTAPOLL LTD sent US$3.32, with personal data redacted.",
-      "caption": "The PayPal notification for our US$3.32 AttaPoll payout, received 30 November 2026 at 07:01. The email text is in Portuguese (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); personal data has been redacted.",
-      "imageKey": "attapoll-paypal",
-      "imageWide": false,
-      "secondImage": {
-        "key": "attapoll-carteira-332",
-        "alt": "AttaPoll wallet showing US$3.32 and the green Retirada (withdrawn) button, with the November activity panel.",
-        "caption": "The wallet screen from the test account: US$3.32 and the withdrawal button. The PayPal email is the payment confirmation. November activity shows US$0 surveys, US$0 games and +US$0.83 referrals. Interface in Portuguese; amounts in USD.",
-        "wide": false
-      },
-      "sources": [
-        {
-          "title": "AttaPoll Help Center (official)",
-          "url": "https://attapoll.com/en-us/help/"
-        },
-        {
-          "title": "AttaPoll Terms and Conditions",
-          "url": "https://attapoll.com/en-us/terms-and-conditions/"
-        },
-        {
-          "title": "AttaPoll on Google Play (English listing)",
-          "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=en"
-        }
-      ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-jogos",
-        "attapoll-convite"
-      ]
-    },
-    {
       "id": "runteam-invite",
       "app": "runteam",
       "category": "rewards",
       "slug": "run-team-invite-code",
+      "noindex": true,
       "title": "Run Team Invite Code 67080261: Where to Enter It",
       "description": "Enter Run Team invite code 67080261 in the Invitation ID field to get R$5 (~US$1) instantly. See the exact buttons, reward screens and referral rules.",
       "intro": "67080261 is the Run Team invite code we tested on Android: entering it in the Invitation ID form credited R$5 (about US$1) to the cash balance immediately. This guide shows the exact buttons, the reward screens after submission and the referral rules, whether you searched for the Run Team invite code, the RunTeam invitation ID or a Run Team referral code.",
@@ -2001,7 +1733,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Skip Arrow Win if you expect steady hourly extra income. At 10,000 coins per R$1 (~$0.18–$0.20), progress relies heavily on ads, and final payout approval remains subject to the developer's account rules.",
             "Never pay an upfront fee to unlock a withdrawal. Legitimate reward apps do not ask for deposits before releasing earnings.",
-            "If you want established platforms for surveys and mobile game milestones with documented PayPal payouts, compare [Freecash reviews and payout rules](/en/freecash-reviews-is-it-legit-or-scam/), [Prime Opinion review](/en/prime-opinion-review-how-it-works-is-it-legit/), [AttaPoll how it works](/en/attapoll-how-it-works/), [Pawns.app review](/en/pawns-app-review-how-it-works/), and [Pawns.app vs. Freecash](/en/pawns-app-vs-freecash-rewards-compared/)."
+            "If you want established platforms for surveys and mobile game milestones with documented PayPal payouts, compare [how Freecash works](/en/freecash-offers-referrals-guide/), [Prime Opinion review](/en/prime-opinion-review-how-it-works-is-it-legit/), [AttaPoll how it works](/en/attapoll-how-it-works/), and [Pawns.app review](/en/pawns-app-review-how-it-works/)."
           ]
         }
       ],
@@ -2147,9 +1879,7 @@ export const articles:Record<Locale,Article[]>={
       "imageWide": false,
       "imageAlt": "Arrow Win loading screen displaying the game logo, green chameleon, and 100% progress bar",
       "caption": "Arrow Win Android splash screen (package com.qrgame.arrowwin).",
-      "relatedIds": [
-        "freecash"
-      ]
+      "relatedIds": ["freecash"]
     },
     {
       "id": "lens",
@@ -2272,7 +2002,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "How to make the most of Play credit and when to choose alternatives",
           "paragraphs": [
             "Google notes that earned credits can take a few days to appear in your Play balance. Once available, you can apply them toward eligible paid apps, e-books, movies, or in-app subscriptions on the same Google account. If you rarely buy anything on Google Play, small credits can sit unused until they reach the one-year expiration mark.",
-            "If your goal is withdrawable PayPal cash or retail gift cards instead of store-locked credit, compare how different reward models work in our [reward apps comparison guide](/en/reward-apps-cash-points-credit/) or read our direct breakdown of [Google Opinion Rewards vs. Prime Opinion and AttaPoll](/en/google-opinion-rewards-vs-prime-opinion-cash-surveys/)."
+            "If your goal is withdrawable PayPal cash or retail gift cards instead of store-locked credit, compare how different reward models work in our [reward apps comparison guide](/en/reward-apps-cash-points-credit/)."
           ],
           "source": {
             "title": "Google: redeem rewards",
@@ -2321,11 +2051,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Consider it if you already use Google Play credit. If you need cash for everyday expenses, do not treat this Android reward as a substitute.",
       "imageAlt": "Google Opinion Rewards",
       "caption": "The task area brings together available surveys and options to complete your profile.",
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ],
+      "relatedIds": ["compare", "primeopinion", "attapoll"],
       "tables": [
         {
           "heading": "Google Opinion Rewards quick facts (Android vs. iOS)",
@@ -2460,12 +2186,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Review your own catalog first. The program makes more sense when useful rewards fit activities you already want to do.",
       "imageAlt": "Microsoft Rewards",
       "caption": "Microsoft Rewards brings together points and rewards linked to a Microsoft account.",
-      "relatedIds": [
-        "microsoft-catalog",
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ]
+      "relatedIds": ["microsoft-catalog", "compare", "primeopinion", "attapoll"]
     },
     {
       "id": "freecash",
@@ -2503,10 +2224,6 @@ export const articles:Record<Locale,Article[]>={
           "source": {
             "title": "Freecash: first-withdrawal requirements",
             "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          },
-          "cta": {
-            "label": "Read the guide to evaluating Freecash game offers",
-            "url": "/en/freecash-games-and-offers-how-to-earn-more/"
           }
         }
       ],
@@ -2631,13 +2348,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "We would not recommend DramaStack as an income app. Its cashout screen makes a strong claim, but the written rules describe in-app episode rewards and the policy says virtual coins are not convertible to cash. We could not verify a payment.",
       "imageAlt": "DramaStack Benefits tab in Portuguese, with daily tasks and app rewards",
       "caption": "The Benefits tab lists daily tasks and bonuses alongside a zero balance.",
-      "relatedIds": [
-        "dramagood",
-        "cashdrama",
-        "pinedrama-rewards",
-        "tiktoklite-convite",
-        "short-drama-apps-compared"
-      ]
+      "relatedIds": ["dramagood", "cashdrama", "pinedrama-rewards", "tiktoklite-convite", "short-drama-apps-compared"]
     },
     {
       "id": "compare",
@@ -2713,12 +2424,7 @@ export const articles:Record<Locale,Article[]>={
       "imageAlt": "Google Opinion Rewards",
       "caption": "The Google Opinion Rewards task area shows surveys and profile options.",
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "opinion",
-        "microsoft",
-        "freecash",
-        "swagbucks"
-      ],
+      "relatedIds": ["opinion", "microsoft", "freecash", "swagbucks"],
       "tables": [
         {
           "heading": "Three reward models compared side by side",
@@ -2838,388 +2544,6 @@ export const articles:Record<Locale,Article[]>={
       }
     },
     {
-      "id": "swagbucks-games",
-      "app": "swagbucks",
-      "category": "rewards",
-      "slug": "swagbucks-games-guide-milestones-tracking",
-      "title": "Swagbucks games that pay: how mobile milestones, QR installs and app tracking work",
-      "description": "See how Play Games and Earn works on Swagbucks, using real Android offers like Farm Craze (919 SB) and Puzzles & Chaos (2,373 SB) to explain tracking and 30-day goals.",
-      "intro": "Mobile game offers are among the highest-paying activities on Swagbucks because you do not face mid-task survey disqualifications. However, the headline number on a game card is a cumulative total split across tiered milestones—and earning a single point depends on uninterrupted app tracking from the moment you scan the install code.",
-      "sections": [
-        {
-          "heading": "Reading the Play Games catalog: headline totals vs. tiered goals",
-          "paragraphs": [
-            "On the Android catalog we captured, Swagbucks displayed titles across casual, puzzle and strategy genres: Puzzles & Chaos: Frozen Castle (up to 2,373 SB), Screw Out (up to 1,233 SB), Merge Restaurant (up to 1,100 SB), Farm Craze (up to 919 SB), Box Away (up to 618 SB), Viking Rise (up to 596 SB) and Wood Block Jam (up to 560 SB).",
-            "The phrase 'Earn up to' is crucial. You do not receive the full amount simply for installing the app. When we opened the Farm Craze offer details (up to 919 SB on Android), the Goal Progress bar broke the reward into sequential steps: installing the game, an optional 'Make any purchase' goal (+52 SB), reaching Level 30 (+1 SB), reaching Level 40 (+4 SB), and progressively higher tiers culminating at Level 2000 within 30 days."
-          ],
-          "source": {
-            "title": "Swagbucks: Play Games channel",
-            "url": "https://www.swagbucks.com/games"
-          }
-        },
-        {
-          "heading": "How to install games via QR code or link without breaking tracking",
-          "paragraphs": [
-            "When you open a mobile game offer on a computer, Swagbucks provides a QR code ('Scan to Install') alongside options to send the installation link via text message or email to your phone. Always initiate the download directly through that official Swagbucks link on the target Android or iOS device—and only if you have never installed that game on your device or app-store account before.",
-            "You can register or sign in through the official Swagbucks invitation link below to inspect current game milestones for your device. Before playing for hours, disable VPNs, ad blockers and private relay features, accept app-tracking permissions when prompted, and verify in your Swagbucks Activity Ledger ('Visited' tab) that your click registered."
-          ],
-          "cta": {
-            "label": "Open Swagbucks via invitation to explore mobile game offers",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "30-day deadlines, in-app purchases and 5-day pending windows",
-          "paragraphs": [
-            "In our Farm Craze capture, the 'Important Things to Know' panel stated three rules that apply to most mobile offers: reach the top level within 30 days of installation for maximum rewards, follow the app-tracking steps, and note that 'Award will pend for 5 days.' That means even after you reach a milestone, the SB points remain in a pending state for 5 days before joining your redeemable balance.",
-            "Check your Goal Progress after the very first milestone (such as Level 30). If the first level does not track as pending, stop grinding and review the support instructions—continuing to play an untracked installation rarely unlocks later tiers. Also calculate whether optional purchase milestones (like +52 SB, or $0.52, for making a purchase) cost more than the points they return."
-          ],
-          "source": {
-            "title": "Prodege: terms of use and offer eligibility",
-            "url": "https://www.prodege.com/terms-of-use/"
-          }
-        }
-      ],
-      "steps": [
-        "Filter the Play Games section by your phone's operating system (Android or iOS) to see compatible offers.",
-        "Open the game's detail panel and read every milestone under Goal Progress along with the day limit.",
-        "Scan the Swagbucks QR code or open the SMS/email link on a device that has never installed the game before.",
-        "Allow app tracking when launching the game for the first time and keep ad blockers and VPNs turned off.",
-        "Confirm that the initial install and first low-level milestone appear in your Goal Progress before committing hours to higher levels."
-      ],
-      "pros": [
-        "Clear milestone progress bars show the exact SB reward and day limit for each level.",
-        "Higher earning potential than short surveys when you enjoy puzzle or strategy games."
-      ],
-      "cons": [
-        "Top-tier goals (such as reaching Level 2000 in 30 days) require substantial daily screen time.",
-        "Tracking fails permanently if you previously installed the app or block device attribution."
-      ],
-      "faq": [
-        {
-          "q": "Why did my Swagbucks game milestone not go to pending?",
-          "a": "Tracking usually fails if you installed the game previously, used a VPN or ad blocker, denied tracking permissions, or switched devices after clicking the offer link."
-        },
-        {
-          "q": "Do I have to reach the final level to earn anything?",
-          "a": "No. Multi-goal offers like Farm Craze credit each completed tier individually (for example, Level 30 and Level 40), even if you stop before the final level."
-        },
-        {
-          "q": "What does 'Award will pend for 5 days' mean?",
-          "a": "Once Swagbucks records a completed game goal, the SB points sit in your Pending ledger for 5 days while the advertiser verifies the activity before you can redeem them."
-        }
-      ],
-      "verdict": "Swagbucks mobile games are worth playing when you focus on realistic mid-tier milestones and confirm that tracking works on the very first level. Skip offers where the top tier requires spending more on in-app purchases than the SB reward is worth.",
-      "imageAlt": "Swagbucks Play Games and Earn Android catalog showing Screw Out, Farm Craze and Puzzles & Chaos",
-      "caption": "The Android game catalog displays maximum SB totals across casual, puzzle and strategy titles.",
-      "imageKey": "swagbucks-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-offer",
-        "alt": "Swagbucks Farm Craze offer details showing 919 SB total, QR code install and 30-day Goal Progress milestones",
-        "caption": "Inside the Farm Craze offer: QR installation, a 30-day window to reach Level 2000, a 5-day pending notice and individual level payouts.",
-        "wide": true
-      }
-    },
-    {
-      "id": "swagbucks-surveys",
-      "app": "swagbucks",
-      "category": "rewards",
-      "slug": "swagbucks-surveys-and-cashback-shopping-guide",
-      "title": "Swagbucks surveys and cashback: disqualifications, tracking and pending SB",
-      "description": "Learn how Swagbucks surveys and shopping cashback work, compare SB per minute, check pending rewards and troubleshoot purchases that do not track.",
-      "intro": "Swagbucks surveys trade time for a possible reward; Shop & Earn rebates part of an eligible purchase. They need different checks: qualification and time spent for surveys, purchase terms and tracking for shopping. This guide explains those two workflows using our supplied dashboard capture and Swagbucks help pages. It does not report a completed purchase or an earnings test.",
-      "sections": [
-        {
-          "heading": "Survey disqualification, missing credit and disabled surveys are different",
-          "paragraphs": [
-            "A survey that says you do not qualify has ended without completion. Swagbucks explains that a study may need a different profile or already have enough participants. One screening rejection is different from having surveys disabled across the account.",
-            "Read the final message before deciding that a reward is missing. Changing demographic answers to get past the filter is not a solution: keep your profile truthful and answer the actual question. If the screen confirms completion instead, use the credit-check steps below."
-          ],
-          "source": {
-            "title": "Swagbucks: survey disqualification",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642084-Why-did-the-survey-disqualify-me-before-I-finished"
-          }
-        },
-        {
-          "heading": "Compare the time cost with the dashboard, not a daily earnings promise",
-          "paragraphs": [
-            "The capture used in this article shows survey examples of 5 SB for 5 minutes, 10 SB for 5 minutes and 25 SB for 20 minutes. These are examples from that screen, not offers verified as available now or in every country. The displayed estimate also is not a guarantee that you will qualify or finish in that time.",
-            "For those examples, divide SB by estimated minutes: 1, 2 and 1.25 SB per minute respectively. The largest headline reward is not the best ratio. Set your own time limit and include time spent on unsuccessful attempts when reviewing whether surveys are worthwhile; do not extrapolate the best card into an hourly income."
-          ],
-          "source": {
-            "title": "Swagbucks: survey profile and opportunities",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642024-How-can-I-earn-more-SB-by-taking-surveys"
-          }
-        },
-        {
-          "heading": "Shopping cashback applies to the eligible purchase, not every charge",
-          "paragraphs": [
-            "Open the retailer from Shop & Earn and read its Special Terms before paying. Swagbucks says eligible amounts can exclude taxes, shipping and other charges; returns or cancellations can reverse rewards. Store-specific exclusions matter more than the largest rate on the directory card.",
-            "Illustrative calculation: if a store offers 5 SB per eligible US dollar and only US$40 of a US$48 checkout qualifies, the expected reward is 200 SB, not 240 SB. This is a calculation example, not a current store offer. Compare the full checkout price with other shops before treating cashback as a saving."
-          ],
-          "source": {
-            "title": "Swagbucks: Shop & Earn rules",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205641124-How-does-Shop-Earn-work"
-          },
-          "cta": {
-            "label": "Check surveys and shopping offers in Swagbucks",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Check whether the shopping visit tracked before spending",
-          "paragraphs": [
-            "The official tracking guide recommends starting from Swagbucks, staying on the same device and avoiding competing shopping extensions. Those extensions or restrictive privacy settings can prevent the click from being attributed. An outside coupon is not automatically compatible: check the retailer terms instead of assuming that every discount can be combined.",
-            "After clicking through, check the Activity ledger for the visit and keep the offer terms and order confirmation. If you are unwilling to allow the tracking the offer needs, compare prices without counting on its SB. A screenshot or receipt is evidence for a review, not a guarantee that missing attribution can be repaired."
-          ],
-          "source": {
-            "title": "Swagbucks: how offer tracking works",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/36978174310548-How-does-offer-tracking-work"
-          }
-        },
-        {
-          "heading": "Visited, Pending and Posted: what the Activity ledger tells you",
-          "paragraphs": [
-            "Visited records a click; it is not proof that a purchase qualified. Pending means a tracked reward is awaiting posting, with details and an estimated credit date. Posted is the credited activity. This distinction avoids confusing an acknowledged shopping visit with spendable SB.",
-            "Use the date and activity filters to find the correct transaction. When an order has a pending date, wait for that date before treating it as overdue. If the offer is absent or overdue, use the help option connected to that activity and describe the discrepancy, rather than opening unrelated requests."
-          ],
-          "source": {
-            "title": "Swagbucks: Activity ledger",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/360050460651-How-do-I-check-my-SB-in-the-Activity-ledger"
-          }
-        },
-        {
-          "heading": "What to do when a finished survey or a purchase has no SB",
-          "paragraphs": [
-            "For a survey, save the Survey ID and completion message, check Answer in the Activity ledger, and respect any delayed-credit period stated before starting. If the stated time has passed with no credit, use Get Help for that survey. A disqualification message should not be presented as proof of completion.",
-            "For shopping, distinguish the wait for an order to appear from the later wait for pending SB to post. Consult the current help page and the store’s Special Terms for its own time window; there is no single promise covering every retailer, travel reservation or order. Keep the receipt and avoid buying more just to investigate an untracked purchase."
-          ],
-          "source": {
-            "title": "Swagbucks: completed survey missing SB",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642184-I-completed-a-survey-but-did-not-receive-SB-What-can-I-do"
-          }
-        }
-      ],
-      "steps": [
-        "Check which surveys and Shop & Earn stores your own account and country can access.",
-        "For surveys, compare SB with estimated minutes and answer honestly; record a completed survey’s ID.",
-        "For shopping, compare the full price first, then save the retailer’s rate, exclusions and waiting period.",
-        "Start the eligible purchase from Swagbucks on the same device and check the visit in Activity.",
-        "Review Pending and Posted separately; use help on the relevant activity only when its stated wait has passed."
-      ],
-      "pros": [
-        "Surveys can be considered without making a purchase.",
-        "The Activity ledger separates visits, pending rewards and credited SB."
-      ],
-      "cons": [
-        "A survey estimate does not guarantee qualification, completion or a reward.",
-        "Shopping requires spending and successful attribution; rates and waiting periods vary."
-      ],
-      "faq": [
-        {
-          "q": "Why do Swagbucks surveys keep disqualifying me?",
-          "a": "A study may need a different profile or its quota may already be full. Read the final message; a screen-out is different from completing the survey and not receiving its stated credit."
-        },
-        {
-          "q": "Does Pending SB mean I can redeem it?",
-          "a": "No. Pending records a reward awaiting posting. Check its expected date and verify that it has moved to credited activity before counting on it for redemption."
-        },
-        {
-          "q": "Can I combine a coupon with Swagbucks cashback?",
-          "a": "Only assume compatibility when the retailer’s Special Terms support it. Other shopping extensions and outside coupons can interfere with attribution or eligibility."
-        },
-        {
-          "q": "Are the rates in the screenshot still available?",
-          "a": "They are examples from the supplied capture, not current offers checked in your account. Consult your own survey dashboard and retailer terms before starting."
-        }
-      ],
-      "verdict": "Choose surveys by the time you can afford to lose on screening, and use shopping cashback only for a planned purchase at a competitive final price. Track the difference between a click, a pending reward and credited SB before assuming that anything is missing.",
-      "imageAlt": "Swagbucks Shop and Earn retail cashback cards and Answer Surveys list",
-      "caption": "Supplied dashboard capture: retailer rates and survey durations are historical screen examples, not current offers for every account.",
-      "imageKey": "swagbucks-shop",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-goals",
-        "alt": "Swagbucks offer rules and referral terms panel",
-        "caption": "The accompanying offer panel illustrates where conditions appear; use the current terms in your own account for deadlines and eligibility.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "swagbucks-cashout",
-      "app": "swagbucks",
-      "category": "guides",
-      "slug": "how-to-cash-out-swagbucks-paypal-gift-cards",
-      "title": "How to cash out on Swagbucks: PayPal requirements, pending SB days and gift cards",
-      "description": "Understand why Swagbucks rewards pend for days before release, how to convert SB into PayPal cash or gift cards, and which verification rules apply.",
-      "intro": "Earning SB points is only half of the process on Swagbucks; turning those points into PayPal money or a usable gift card requires passing two stages: waiting for pending activity to clear and meeting account verification rules in the Rewards Store. Knowing how both steps work prevents delays when you request your first payout.",
-      "sections": [
-        {
-          "heading": "Pending SB vs. redeemable balance: why points wait",
-          "paragraphs": [
-            "When you complete a mobile game milestone, a Discover sign-up or a cashback purchase, the points rarely become withdrawable immediately. In the Farm Craze offer we captured, the rules explicitly state: 'Award will pend for 5 days.' During that pending window, the points appear in your Activity Ledger with a countdown date while the advertiser confirms the transaction.",
-            "You can only redeem SB that have finished their pending period and moved into your available account balance. Short surveys often credit immediately upon completion, whereas game tiers, financial offers like Coinbase, and retail cashback have fixed pending periods ranging from 5 to 32+ days depending on the merchant."
-          ],
-          "source": {
-            "title": "Swagbucks: Rewards Store redemption options",
-            "url": "https://www.swagbucks.com/rewards-store"
-          }
-        },
-        {
-          "heading": "PayPal cash vs. digital gift cards: matching your account details",
-          "paragraphs": [
-            "In the Swagbucks Rewards Store, 100 SB generally equal $1.00 USD. Digital gift cards (such as Amazon, Walmart or Target in supported regions) often have lower starting thresholds—sometimes 300 to 500 SB ($3 to $5)—and occasionally feature a monthly discount on your first card of a specific denomination.",
-            "If you prefer cash via PayPal, your Swagbucks account email address must match the email on your verified PayPal account, and your legal name should match across both services. Register through the official Swagbucks link below using the exact email tied to your PayPal account so you do not run into a mismatch at cashout."
-          ],
-          "cta": {
-            "label": "Register on Swagbucks with your verified email address",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "First-withdrawal verification and delivery times",
-          "paragraphs": [
-            "When you submit a redemption order, Swagbucks requires confirmation—typically via an SMS verification code sent to a real mobile phone number (VoIP numbers are not accepted) or by answering your security question. First-time redemptions or high-value orders may also trigger a one-time government ID check.",
-            "After you verify the order, reward delivery is not instant. Digital gift cards and PayPal transfers typically take 2 to 5 business days (and occasionally up to 10 business days) to process. You can track the status of every order inside the My Rewards section of your account."
-          ],
-          "source": {
-            "title": "Prodege: terms of use and reward redemption policies",
-            "url": "https://www.prodege.com/terms-of-use/"
-          }
-        }
-      ],
-      "steps": [
-        "Open your Activity Ledger to check when any Pending SB will finish their holding period and join your total balance.",
-        "Confirm that your Swagbucks login email and first/last name match your verified PayPal account before requesting cash.",
-        "Open the Rewards Store and choose a digital gift card or PayPal denomination that matches your available SB.",
-        "Complete the SMS phone verification or security prompt to confirm the redemption order.",
-        "Monitor the order status in My Rewards and allow 2 to 5 business days for delivery."
-      ],
-      "pros": [
-        "Choice between direct PayPal cash and major retail gift cards in supported regions.",
-        "Activity Ledger clearly shows pending durations (such as 5 days on mobile game milestones)."
-      ],
-      "cons": [
-        "Points in Pending status cannot be withdrawn until the countdown finishes.",
-        "Redemptions require matching PayPal emails, a non-VoIP phone number and 2–5 business days of processing."
-      ],
-      "faq": [
-        {
-          "q": "Why can I not cash out my Pending SB right away?",
-          "a": "Pending SB are held for a set window—such as 5 days for the Farm Craze game offer—so the partner can verify valid completion before releasing the funds."
-        },
-        {
-          "q": "Does my PayPal email have to match my Swagbucks email?",
-          "a": "Yes. Swagbucks requires your account email and name to match a verified PayPal account in order to process PayPal cash redemptions."
-        },
-        {
-          "q": "How long does a Swagbucks PayPal payout take to arrive?",
-          "a": "Once verified, most PayPal redemptions and digital gift cards are delivered within 2 to 5 business days, though up to 10 business days can apply."
-        }
-      ],
-      "verdict": "Set up your account with your verified PayPal email from day one and keep a real mobile number ready for SMS confirmation so your first cashout goes smoothly once Pending SB clear.",
-      "imageAlt": "Swagbucks Farm Craze offer panel showing Award will pend for 5 days and Goal Progress",
-      "caption": "Offer terms state the exact pending duration—here, 'Award will pend for 5 days'—above the Goal Progress tracker.",
-      "imageKey": "swagbucks-goals",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-offer",
-        "alt": "Full Swagbucks game offer window with QR install and milestone rules",
-        "caption": "Checking the full offer window before you start tells you the pending window, device requirement and 30-day completion limit.",
-        "wide": true
-      }
-    },
-    {
-      "id": "swagbucks-vs-freecash",
-      "app": "swagbucks",
-      "category": "guides",
-      "slug": "swagbucks-vs-freecash-reward-sites-comparison",
-      "title": "Swagbucks vs. Freecash: which get-paid-to site is better for extra income?",
-      "description": "Compare Swagbucks and Freecash across mobile game payouts, paid surveys, online shopping cashback, pending periods and withdrawal rules.",
-      "intro": "Swagbucks and Freecash are two of the most searched get-paid-to (GPT) platforms for earning extra money online. Both pay users to test mobile games, complete partner offers and answer surveys, yet they differ significantly in how they handle online shopping cashback, first-withdrawal thresholds and regional offer catalogs.",
-      "sections": [
-        {
-          "heading": "Where Swagbucks stands out: cashback shopping plus games and surveys",
-          "paragraphs": [
-            "Freecash focuses heavily on mobile game milestones, partner offerwalls and surveys. Swagbucks covers those same categories—our Android capture showed game offers like Puzzles & Chaos (up to 2,373 SB) and Screw Out (up to 1,233 SB) plus Coinbase in Discover—while adding a major built-in Shop and Earn cashback portal with retailers like Walmart (up to 8%), eBay (up to 5%) and The Home Depot (up to 15%).",
-            "If you already shop online or want low-barrier starter tasks like 5-minute surveys (5 to 10 SB), Swagbucks provides more ways to accumulate points when your mobile game list is quiet."
-          ],
-          "source": {
-            "title": "Swagbucks: How It Works and earning channels",
-            "url": "https://www.swagbucks.com/g/how-it-works"
-          }
-        },
-        {
-          "heading": "Comparing game milestones, tracking and account invitations",
-          "paragraphs": [
-            "On both platforms, high-paying mobile games split their headline payout into sequential levels with a 30-day window and a pending period (such as the 5-day pending rule shown on Swagbucks's Farm Craze offer). Because you can only complete a new-user game install once per device and app-store account, many experienced users keep accounts on both sites and compare which platform pays more for a specific game title before installing it.",
-            "You can open your Swagbucks account through the official invitation link below and compare its live game catalog against Freecash before choosing your next offer."
-          ],
-          "cta": {
-            "label": "Open Swagbucks via official invitation to compare live offers",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Withdrawal thresholds, verification and payout methods",
-          "paragraphs": [
-            "As documented in our Freecash guide, Freecash help specifies a $25 first-withdrawal threshold (varying by region) along with email and identity verification, while offering crypto, bank transfer and gift card payouts. Swagbucks values 100 SB at $1.00 USD and lets users redeem digital gift cards and PayPal cash at lower starting denominations in many markets, provided your PayPal email matches your Swagbucks login and you confirm your order via SMS.",
-            "Neither platform replaces a regular job, and both enforce strict anti-VPN and single-account rules. Check the live catalog in your country on both services before investing hours in a long game grind."
-          ],
-          "source": {
-            "title": "Freecash: first-withdrawal requirements",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        }
-      ],
-      "steps": [
-        "Create accounts on Swagbucks and Freecash using your real location and primary email address.",
-        "Before installing a mobile game, search the title on both platforms to compare total payout, level milestones and pending days.",
-        "Use Swagbucks Shop and Earn when making planned purchases at supported online retailers.",
-        "Install each chosen game only through the platform you selected, keeping app tracking enabled.",
-        "Track pending dates and first-cashout minimums in each dashboard so you know when your balance can be withdrawn."
-      ],
-      "pros": [
-        "Swagbucks adds 1%–15% retail cashback and low-threshold gift cards alongside games and surveys.",
-        "Comparing both catalogs lets you pick the better milestone structure for each new mobile game."
-      ],
-      "cons": [
-        "You cannot claim the same new-user mobile game offer on both platforms with the same device.",
-        "Offer availability and payout options vary significantly by country on both sites."
-      ],
-      "faq": [
-        {
-          "q": "Can I use both Swagbucks and Freecash at the same time?",
-          "a": "Yes, you can hold an account on each site, but you can only complete a given new-user app or game offer on one platform per device and app-store account."
-        },
-        {
-          "q": "Which site is better for online shopping cashback?",
-          "a": "Swagbucks has a dedicated Shop and Earn portal partnering with major stores like Walmart, eBay, Best Buy and Expedia, whereas Freecash focuses on games and offerwalls."
-        },
-        {
-          "q": "How do their point values compare?",
-          "a": "Swagbucks uses SB where 100 SB = $1.00 USD. Freecash uses coins where 1,000 coins = $1.00 USD. Always compare the dollar equivalent and the level requirements."
-        }
-      ],
-      "verdict": "Choose Swagbucks if you want an all-in-one rewards site that combines retail cashback, surveys and PayPal/gift card redemptions. Keep both accounts handy if you play mobile games and want to compare milestone terms before installing a new title.",
-      "imageAlt": "Swagbucks Play Games and Discover offers on Android",
-      "caption": "Swagbucks lists Android game milestones alongside Discover offers like Coinbase.",
-      "imageKey": "swagbucks-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-shop",
-        "alt": "Swagbucks Shop and Earn cashback portal and Answer Surveys",
-        "caption": "Unlike pure offerwall sites, Swagbucks includes a retail cashback portal paying up to 15 SB per $1 at partner stores.",
-        "wide": true
-      }
-    },
-    {
       "id": "pawns",
       "app": "pawns",
       "category": "rewards",
@@ -3307,410 +2631,6 @@ export const articles:Record<Locale,Article[]>={
       "modifiedDate": "2026-11-15"
     },
     {
-      "id": "pawns-surveys",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-surveys-daily-earnings",
-      "title": "Pawns.app surveys: rewards, disqualifications and missing credit",
-      "description": "How Pawns.app paid surveys work: compare reward and time estimates, handle disqualifications and document missing credit without assuming daily earnings.",
-      "intro": "Pawns.app surveys are paid questionnaires with eligibility filters. A reward displayed before you start is an offer for a qualifying completion, not money already earned. This guide focuses on choosing a survey, understanding rejection and keeping the evidence needed if a completed questionnaire is not credited. It is a review of the supplied screens and official guidance, not a timed earnings test.",
-      "sections": [
-        {
-          "heading": "What the reward and duration actually tell you",
-          "paragraphs": [
-            "The supplied survey screen shows individual amounts and time estimates. Those examples describe that capture; they do not establish a normal rate for every user. Pawns.app says rewards depend on location and research demand.",
-            "Compare the offered amount with the estimated time before starting, but also record the time actually spent. If you try several questionnaires and qualify for only one, include the unsuccessful attempts when deciding whether the session was worthwhile."
-          ],
-          "source": {
-            "title": "Pawns.app: survey rewards by region",
-            "url": "https://help.pawns.app/en/articles/8646171-how-much-do-surveys-pay"
-          },
-          "cta": {
-            "label": "View Pawns.app with referral code 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Why a survey can disqualify you",
-          "paragraphs": [
-            "A screen-out can mean that your profile does not match the study. The official help page recommends an accurate, current profile; rejection alone does not prove an account problem. VPNs and proxies used to conceal location are prohibited.",
-            "Do not change age, occupation or country to fit an offer. If there are repeated rejections, stop the session and review the profile instead of treating another attempt as a guaranteed payment."
-          ],
-          "source": {
-            "title": "Pawns.app: survey disqualifications",
-            "url": "https://help.pawns.app/en/articles/8646182-why-am-i-getting-disqualified-from-surveys"
-          }
-        },
-        {
-          "heading": "Set a time limit before opening a questionnaire",
-          "paragraphs": [
-            "The provider says surveys can last from a few minutes to around half an hour. The listed duration is an estimate rather than a promise that you will finish in that time.",
-            "Choose a session you can complete carefully. A useful personal log has the survey identifier, offered amount, estimated duration, actual minutes, final screen and credited amount. This separates attractive listings from your own results."
-          ],
-          "source": {
-            "title": "Pawns.app: survey length and estimates",
-            "url": "https://help.pawns.app/en/articles/8646112-how-long-are-the-surveys"
-          }
-        },
-        {
-          "heading": "If the survey list is empty or credit is missing",
-          "paragraphs": [
-            "Inventory depends on region and client demand, so an empty list does not establish a technical failure or a fixed waiting period. Notifications can tell you when new opportunities are available.",
-            "For a completion without credit, keep the survey identifier, date, reward and final message, then use official support. Exclude private answers from screenshots. A completion screen, a rejection and a balance entry are different evidence; keep them separate rather than claiming a payment before it is recorded."
-          ],
-          "source": {
-            "title": "Pawns.app: survey availability",
-            "url": "https://help.pawns.app/en/articles/8646179-how-often-will-i-receive-surveys"
-          }
-        }
-      ],
-      "steps": [
-        "Read the offered reward, estimated duration and eligibility notes.",
-        "Use your real profile and location; do not conceal them with a VPN.",
-        "Record the survey identifier and start time.",
-        "Answer carefully and save the final message if a problem occurs.",
-        "Check the credited balance and compare your full session time with the amount received."
-      ],
-      "pros": [
-        "Reward and duration estimates help you compare individual surveys.",
-        "A simple activity log makes missing-credit requests more specific."
-      ],
-      "cons": [
-        "Screen-outs consume time without establishing a completed reward.",
-        "Availability and earnings vary; there is no dependable daily amount."
-      ],
-      "faq": [
-        {
-          "q": "How much can I earn per day with Pawns.app surveys?",
-          "a": "There is no verified daily amount in this review. Measure your credited rewards against all time spent, including rejected attempts."
-        },
-        {
-          "q": "Does a disqualification mean my account is blocked?",
-          "a": "Not by itself. Check the message: profile eligibility is different from an explicit account restriction."
-        },
-        {
-          "q": "Is a reward on the screen already withdrawable?",
-          "a": "No. An offer listing is not a credited balance, and the balance must meet the applicable payout rules."
-        }
-      ],
-      "verdict": "Use the survey screen as a list of conditional opportunities. Try a limited session, record the result and continue only if the actual return is worth your time. Prize-wheel promotions do not make survey income predictable.",
-      "imageAlt": "Pawns.app surveys tab displaying real questionnaires and dollar payouts",
-      "caption": "Supplied Pawns.app survey screen: the listed rewards and durations are examples from the capture, not a current earnings forecast.",
-      "imageKey": "pawns-surveys",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-rewards",
-        "alt": "Pawns.app rewards screen with wheel and prize promotions",
-        "caption": "Promotional rewards shown in the supplied capture are separate from a survey completion and can change.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "pawns-games",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-games-offers-guide",
-      "title": "Pawns.app games & offers: Candy Crush, Clockmaker and milestone tracking",
-      "description": "Pawns.app game offers: read milestones, purchase requirements and deadlines, check first-install tracking and report missing progress.",
-      "intro": "The supplied Offers screen includes Candy Crush Saga ($54.17), Clockmaker ($20.66) and Wood Block Jam ($8.36) as advertised totals. Those examples are historical, conditional offers, not current guaranteed earnings. This guide explains what to check before installing and how to handle missing progress.",
-      "sections": [
-        {
-          "heading": "How milestone payouts work in mobile games",
-          "paragraphs": [
-            "Unlike legacy apps that only paid pennies for casual playtime, modern offerwalls reward progress milestones. When you start an offer like Wood Block Jam or Clockmaker, the app breaks down the total reward into escalating achievements (for example, reaching level 30, level 40, and level 50).",
-            "Only eligible milestones listed in the offer can earn their assigned reward. A total shown at the top is not paid simply for installing, and reaching a level does not by itself establish that credit has been recorded."
-          ],
-          "cta": {
-            "label": "Browse gaming offers on Pawns.app using invite code 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Tracking permissions and completion deadlines",
-          "paragraphs": [
-            "Pawns.app says the game must be a first installation through its offer link. Check requested location/ad-tracking settings and keep VPN off; on iPhone, allow the game’s tracking request if you choose to participate.",
-            "Use the specific deadline in your offer, not a general 14–30-day assumption. The supplied Wood Block Jam screenshot shows 29 days remaining at capture time; that is not a rule for other titles."
-          ],
-          "source": {
-            "title": "Pawns.app: missing game progress and tracking requirements",
-            "url": "https://help.pawns.app/en/articles/15944782-why-isn-t-my-game-progress-being-tracked"
-          }
-        },
-        {
-          "heading": "Free-to-play strategy vs. in-app purchases",
-          "paragraphs": [
-            "The supplied Wood Block Jam screen includes a Beginner Bundle purchase milestone. A purchase can be required for that specific reward even when other level milestones do not mention spending. Read each task rather than treating all stages as free.",
-            "Work out the purchase cost, reward and deadline before deciding. We have not tested whether every advertised level can be completed without spending. Skip a stage that does not make economic sense for you."
-          ]
-        }
-      ],
-      "steps": [
-        "Open Offers and inspect the full milestone list.",
-        "Save eligibility, reward, deadline and any purchase requirement before starting.",
-        "If eligible, install once through the selected offer link and open the game.",
-        "Review the permissions required for that offer; do not use a VPN to change your location.",
-        "Check recorded progress and use the provider’s Report a Problem route if a qualifying milestone is missing."
-      ],
-      "pros": [
-        "Milestone lists let you inspect the conditions before playing.",
-        "Separate stages help you evaluate a smaller target instead of the headline total."
-      ],
-      "cons": [
-        "Higher milestones require consistent daily gameplay before the time limit expires.",
-        "Must be a first-time player of the specific game on that device."
-      ],
-      "faq": [
-        {
-          "q": "Do I have to spend money to earn on Pawns.app game offers?",
-          "a": "It depends on the milestone. A purchase task requires spending for that reward; a level task has its own conditions. We have not established that every level is practical to finish for free."
-        },
-        {
-          "q": "Why did a game level milestone not track?",
-          "a": "Check first-install eligibility and the offer’s terms. Pawns.app says tracking may take up to 48 hours; its offer page has an information icon and Report a Problem option for missing progress."
-        },
-        {
-          "q": "How long do I have to finish game milestones?",
-          "a": "Use the deadline written in your chosen offer. A remaining-time screenshot from one game does not establish a universal limit."
-        }
-      ],
-      "verdict": "Choose a modest milestone whose terms you can meet. Confirm progress, compare reward with costs and time, and avoid interpreting a high advertised total as money already earned.",
-      "imageAlt": "Pawns.app offers tab featuring Clockmaker and Candy Crush Saga mobile game rewards",
-      "caption": "Historical offer totals in the supplied screenshot; availability, reward and eligibility can differ in your account.",
-      "imageKey": "pawns-offers",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-games",
-        "alt": "Wood Block Jam level progression milestones and deadline terms in Pawns.app",
-        "caption": "Game detail screen displaying incremental payouts for reaching levels 30, 40, and 50 within a 29-day window.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "pawns-cashout",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-payout-methods-referral-bonus",
-      "title": "Pawns.app cashout: $5 minimum, fees and referral bonus rules",
-      "description": "How to withdraw from Pawns.app, check PayPal and Bitcoin fees, claim a payout email and understand the $3 referral bonus split across three payouts.",
-      "intro": "Pawns.app lists a $5 withdrawal minimum, but the amount requested is not always the amount received. Fees, regional payment options and the reward-claim email matter before you confirm. This guide corrects a common referral misunderstanding: the advertised $3 bonus is conditional and split across three payouts, rather than paid in full at the first withdrawal.",
-      "sections": [
-        {
-          "heading": "Where to request a withdrawal",
-          "paragraphs": [
-            "Tap your account balance, choose Request Payout, then select your country and an available method. Pawns.app states a $5 minimum; the options offered depend on your region.",
-            "Check the destination, the method and the final summary before confirming. A virtual gift card has different spending restrictions from money in a payment account. Do not choose one only because its headline fee looks lower."
-          ],
-          "source": {
-            "title": "Pawns.app: requesting a payout",
-            "url": "https://help.pawns.app/en/articles/8646170-how-do-i-get-paid"
-          },
-          "cta": {
-            "label": "See Pawns.app using referral code 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Fees: compare the amount you will actually receive",
-          "paragraphs": [
-            "The official fee page lists PayPal at 4%, with a $0.25 minimum fee: a $5 withdrawal leaves $4.75. It lists $2 for Bitcoin and no payout fee for virtual gift cards. Check the current summary before confirming.",
-            "Currency conversion or the receiving service may affect the final amount you can spend. Keep the request amount and the received amount in your records so a fee is not mistaken for a missing reward."
-          ],
-          "source": {
-            "title": "Pawns.app: payout fees",
-            "url": "https://help.pawns.app/en/articles/8658813-what-are-the-payout-fees"
-          }
-        },
-        {
-          "heading": "Pending payout: look for the claim email",
-          "paragraphs": [
-            "Pawns.app says processing usually takes up to 72 hours and can take longer on weekends. For PayPal, gift cards and Cash App, check inbox and spam for a Tremendous email with the reward-claim link.",
-            "If the documented period has passed, contact official support with the request date, amount and method. Do not publish receiving addresses, document photos or one-time codes when asking for help."
-          ],
-          "source": {
-            "title": "Pawns.app: payout not received",
-            "url": "https://help.pawns.app/en/articles/8658805-what-to-do-if-i-have-not-received-my-payout"
-          }
-        },
-        {
-          "heading": "The $3 referral bonus is released in three parts",
-          "paragraphs": [
-            "Current referral rules award $1 after each of the first three qualifying payouts. Each payout has a regional time window shown in the app. Code 6823713 is a referral code, not a way to bypass those conditions.",
-            "The supplied Community screenshot is evidence of an advertised promotion, not proof of receipt or an unconditional $3 balance. Read the rules visible in your own account before relying on the bonus."
-          ],
-          "source": {
-            "title": "Pawns.app: referral bonus conditions",
-            "url": "https://help.pawns.app/en/articles/8658858-how-does-your-referral-system-work"
-          }
-        },
-        {
-          "heading": "Verification and the final confirmation",
-          "paragraphs": [
-            "A payout partner may request an identity check; Pawns.app says instructions appear during the withdrawal when applicable. Follow the official flow rather than sending documents to someone who contacts you privately.",
-            "Save the confirmation and compare its status with the balance and your receiving account. This review documents the process and published conditions; it does not report an independently completed withdrawal."
-          ],
-          "source": {
-            "title": "Pawns.app: identity checks at payout",
-            "url": "https://help.pawns.app/en/articles/15943103-why-was-i-asked-for-an-id-check-when-requesting-a-payout"
-          }
-        }
-      ],
-      "steps": [
-        "Reach the minimum shown for withdrawal and open your balance.",
-        "Choose your country and a supported payout method.",
-        "Review the destination, fee and amount you will receive.",
-        "Complete any verification in the official payout flow and confirm.",
-        "Keep the confirmation; check email and spam for any claim step.",
-        "After the stated processing period, contact support if the reward is still missing."
-      ],
-      "pros": [
-        "A published minimum and fee schedule make comparison possible.",
-        "Multiple redemption types may be available depending on country."
-      ],
-      "cons": [
-        "Fees can be material on a small withdrawal.",
-        "Processing, verification and promotional deadlines need separate attention."
-      ],
-      "faq": [
-        {
-          "q": "Is Pawns.app cashout fee-free?",
-          "a": "Do not assume so. Read the fee section and the final confirmation for your selected method."
-        },
-        {
-          "q": "Does code 6823713 add $3 immediately?",
-          "a": "No. It is a referral promotion with qualifying payout stages and time limits, not immediately withdrawable cash."
-        },
-        {
-          "q": "What should I keep if a payout does not arrive?",
-          "a": "Keep the request date, amount, method, confirmation and status. Use official support and hide private receiving information."
-        }
-      ],
-      "verdict": "Before withdrawing, compare the net amount, complete the official verification and check for a claim email. Treat the referral reward as a conditional promotion. A successful result must be confirmed in the receiving account, not inferred from a promotional screen.",
-      "imageAlt": "Pawns.app community invitation screen highlighting the $3 bonus reward",
-      "caption": "Supplied Community screen advertising a referral bonus; the current conditions split it across qualifying payouts.",
-      "imageKey": "pawns-referral",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-rewards",
-        "alt": "Pawns.app rewards screen with promotional wheel and prizes",
-        "caption": "The promotional Rewards area is distinct from a confirmed withdrawal or proof of payment.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "pawns-vs-freecash",
-      "app": "pawns",
-      "category": "guides",
-      "slug": "pawns-app-vs-freecash-rewards-compared",
-      "title": "Pawns.app vs Freecash: tasks, withdrawal rules and which to choose",
-      "description": "Compare Pawns.app and Freecash by earning method, first-withdrawal requirements, fees and offer conditions. Choose based on your account, not headline prizes.",
-      "intro": "Choose between Pawns.app and Freecash by checking what you must do and what you can actually withdraw. Pawns.app adds optional internet sharing to surveys and games; Freecash focuses on rewarded tasks. Neither is an assured income source. This comparison uses official rules and the supplied Pawns.app captures, without a shared earnings or payout-speed test.",
-      "sections": [
-        {
-          "heading": "Internet sharing is a separate choice",
-          "paragraphs": [
-            "Pawns.app offers an internet-sharing mode as well as surveys and games. Consider whether you want a third party using your connection, and review permission, data-plan and network-use terms before enabling it.",
-            "Leaving software running does not establish a predictable return. If you prefer not to share a connection, compare the active tasks alone. A feature you will not use should not decide the winner."
-          ],
-          "source": {
-            "title": "Pawns.app: official product overview",
-            "url": "https://pawns.app/"
-          },
-          "cta": {
-            "label": "View Pawns.app with referral code 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "First withdrawal: compare access, not just a small denomination",
-          "paragraphs": [
-            "Pawns.app publishes a $5 minimum. Freecash’s current first-withdrawal guide states $25, subject to region, plus email and identity verification. Check your Cashout screen; later method minimums do not describe the first withdrawal.",
-            "Before starting, confirm you can use an available method in your country and meet its verification requirements. A promotional balance that is not yet eligible for cashout is different from money received."
-          ],
-          "source": {
-            "title": "Freecash: first withdrawal requirements",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        },
-        {
-          "heading": "Fees and waiting time: use your final summary",
-          "paragraphs": [
-            "Compare the net amount after the displayed fee, not only the requested amount. Freecash lists fees on several cash methods and fee-free gift cards; each method’s confirmation is the place to check the current total.",
-            "We have not timed matched withdrawals from both accounts, so we cannot name a faster payer. Payment review, an email claim step and the receiving service can change the experience."
-          ],
-          "source": {
-            "title": "Freecash: withdrawal limits and fees",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/withdrawal-limits"
-          }
-        },
-        {
-          "heading": "For games, compare the same milestone before installing",
-          "paragraphs": [
-            "Write down the task, eligible device, new-player condition, deadline, purchase requirement and reward for the same milestone on each platform. A larger total can include costly or impractical stages.",
-            "Do not assume the same installation can earn both offers. Read eligibility before choosing where to start, keep a copy of the terms and check whether the first tracked action appears before investing more time. This is a comparison method, not a claim that one catalog pays more."
-          ]
-        },
-        {
-          "heading": "Decision: which trade-off fits your situation?",
-          "paragraphs": [
-            "Consider Pawns.app if optional connection sharing is a feature you want and its payout options fit you. Consider Freecash if its available tasks and first-withdrawal requirements fit your plans better. Skip either if the useful reward is unlikely to justify the time or cost.",
-            "Use your real region. Freecash prohibits VPNs and proxies, including iCloud Private Relay. Availability differences are not a reason to conceal your location."
-          ],
-          "source": {
-            "title": "Freecash: VPN and proxy restrictions",
-            "url": "https://freecash.com/academy/en/support/account/restrictions/can-i-use-vpn-proxy"
-          }
-        }
-      ],
-      "steps": [
-        "Check methods and verification requirements available in your country.",
-        "Compare the first eligible withdrawal, fees and net amount.",
-        "Decide whether you want internet sharing at all.",
-        "Compare one actual task with identical milestones before installing.",
-        "Record your time and credited rewards, then choose based on the result."
-      ],
-      "pros": [
-        "The platforms offer different task mixes for different preferences.",
-        "Comparing individual conditions avoids choosing by the largest advertised prize."
-      ],
-      "cons": [
-        "No matched earnings or payout-speed test supports a universal winner.",
-        "Task availability, verification and fees vary by country or account."
-      ],
-      "faq": [
-        {
-          "q": "Which pays more: Pawns.app or Freecash?",
-          "a": "This review does not establish an earnings winner. Compare the same task and measure actual credit, cost and time in your own account."
-        },
-        {
-          "q": "Should I run both apps to maximize income?",
-          "a": "Using both does not guarantee a better return. It adds terms and tracking to manage; do not attempt the same new-user offer twice unless its rules explicitly allow it."
-        },
-        {
-          "q": "Which has the lowest first cashout?",
-          "a": "Compare the current first-withdrawal requirements in each account. Do not use a later low-denomination cashout as evidence of initial access."
-        }
-      ],
-      "verdict": "There is no demonstrated overall winner. Choose the task and payout conditions you can actually use, and judge net rewards against real time and costs. Internet sharing is optional, not an automatic recommendation.",
-      "imageAlt": "Pawns.app Community screen used as a supplied reference for the comparison",
-      "caption": "The Pawns.app capture illustrates that product only; it is not a side-by-side earnings benchmark.",
-      "imageKey": "pawns-referral",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-offers",
-        "alt": "Pawns.app mobile game offers in the supplied capture",
-        "caption": "Listed game totals must be read with milestones and conditions; they do not establish a better return than Freecash.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
       "id": "primeopinion",
       "app": "primeopinion",
       "category": "rewards",
@@ -3746,7 +2666,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Withdrawal options and the 24-hour bonus booster code",
           "paragraphs": [
             "Prime Opinion supports fast redemptions starting from $5.25 USD through PayPal, Venmo, direct bank transfers, and digital gift cards like Google Play. Payout requests are verified quickly, with digital codes and cash transfers arriving in your account promptly.",
-            "New members who register through the official invitation link or enter bonus code ALNTFL within 24 hours of creating their account receive a +10% earnings bonus on all completed surveys for their first 24 hours, giving them an immediate edge toward their first redemption. For a side-by-side look at PayPal cash vs. Google Play store credit, see our [Google Opinion Rewards vs. Prime Opinion and AttaPoll comparison](/en/google-opinion-rewards-vs-prime-opinion-cash-surveys/)."
+            "New members who register through the official invitation link or enter bonus code ALNTFL within 24 hours of creating their account receive a +10% earnings bonus on all completed surveys for their first 24 hours, giving them an immediate edge toward their first redemption. For a side-by-side look at PayPal cash vs. Google Play store credit, see our [reward apps comparison: cash, points or store credit](/en/reward-apps-cash-points-credit/)."
           ]
         }
       ],
@@ -3793,222 +2713,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Cashout screen displaying transfer methods starting from $5.25 USD via PayPal and Venmo.",
         "wide": true
       },
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion-cashout",
-        "primeopinion-surveys",
-        "attapoll"
-      ]
-    },
-    {
-      "id": "primeopinion-surveys",
-      "app": "primeopinion",
-      "category": "rewards",
-      "slug": "prime-opinion-surveys-best-match-highest-payout",
-      "title": "Prime Opinion surveys: Best Match filters, 2-minute surveys and bonus boosters",
-      "description": "Master survey qualification on Prime Opinion. Learn how Best Match filters, 2-minute surveys ($0.27 USD), and profile consistency prevent disqualifications.",
-      "intro": "Answering surveys online should be an efficient use of spare time, not a frustrating cycle of endless disqualifications. Prime Opinion solves this with three distinct survey filter tabs, community rating scores, and recurring bonus boosters that lift base payouts by 25% or more.",
-      "sections": [
-        {
-          "heading": "Filtering for efficiency: Best Match vs. Short Surveys",
-          "paragraphs": [
-            "The Surveys tab in [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) separates live inventory into three sorting views: Best Match, Short Surveys, and Highest Payout. Switching to Short Surveys highlights compact questionnaires that can take around 2 minutes and pay figures such as $0.27 USD on eligible cards.",
-            "Short questionnaires reduce opportunity cost during brief breaks. If a 2-minute screener fills its quota early, you lose seconds rather than fifteen minutes—making Short Surveys and Best Match the most consistent combination for everyday users."
-          ],
-          "cta": {
-            "label": "Start completing 2-minute surveys on Prime Opinion with code ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Understanding promotional boosters and star ratings",
-          "paragraphs": [
-            "Prime Opinion periodically attaches promotional booster tags (such as +25%) to selected questionnaires, lifting a $0.22 baseline card to $0.27 USD while the campaign is active. New accounts that activate referral code ALNTFL within 24 hours of sign-up also unlock an extra +10% survey bonus during that initial window.",
-            "Every survey card displays a community rating from 1 to 5 stars alongside the number of peer ratings. Prioritizing cards rated 4.5 stars or higher with dozens of evaluations helps you avoid poorly designed third-party routers that screen out participants midway through."
-          ],
-          "source": {
-            "title": "Prime Opinion: Survey Participation Guide",
-            "url": "https://primeopinion.com/help"
-          }
-        },
-        {
-          "heading": "Maintaining profile consistency and avoiding screen-outs",
-          "paragraphs": [
-            "Market research buyers embed automated quality checks such as attention-check prompts and speed timers. Reading each question at a natural pace and avoiding straight-lining (clicking the exact same column on every row) protects your account standing.",
-            "Keep core demographic details consistent across studies—age, household composition, employment sector, and postal code—and avoid running a VPN while answering questionnaires, as location mismatches trigger automatic disqualifications. Once your balance reaches the payout threshold, follow our [Prime Opinion cashout guide](/en/prime-opinion-payout-methods-paypal-bonus-code/) or see how it compares in [Prime Opinion vs. Swagbucks](/en/prime-opinion-vs-swagbucks-survey-sites-compared/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Navigate to the Surveys tab from the bottom navigation bar in Prime Opinion.",
-        "Switch between 'Short Surveys' and 'Best Match' to identify rapid completion targets.",
-        "Look for questionnaires marked with promotional booster badges (+25%) and 5-star ratings.",
-        "Answer screener questions honestly and at a steady, natural reading pace.",
-        "Confirm completion and see your updated dollar balance reflected in the top bar."
-      ],
-      "pros": [
-        "Dedicated 'Short Surveys' filter enables 2-minute completions.",
-        "Community star ratings reveal qualification difficulty upfront.",
-        "Promotional +25% bonus multipliers boost baseline payouts."
-      ],
-      "cons": [
-        "Quotas on high-paying studies can fill up rapidly during peak hours.",
-        "Inattentive answers can lead to study disqualification."
-      ],
-      "faq": [
-        {
-          "q": "Why do some Prime Opinion surveys display a +25% badge?",
-          "a": "Promotional booster badges are temporary multipliers applied to selected surveys to increase the base dollar reward while the promotion is active."
-        },
-        {
-          "q": "How many surveys can I take per day on Prime Opinion?",
-          "a": "There is no fixed daily cap. Live inventory refreshes throughout the day depending on research partner demand and your demographic profile."
-        },
-        {
-          "q": "Why did I get screened out after answering a few questions?",
-          "a": "Survey buyers seek narrow demographic quotas (for example, specific age brackets or recent buyers). Once a quota fills or an answer falls outside the target group, the study closes early."
-        },
-        {
-          "q": "Can I use a VPN while answering Prime Opinion surveys?",
-          "a": "No. Market research panels verify IP location against your registered country, so using a VPN can cause immediate disqualifications or account flags."
-        },
-        {
-          "q": "What should I do if a survey crashes right at the end?",
-          "a": "Note the approximate time, reward amount, and survey ID if visible, and report it through the in-app Prime Opinion help center so support can inspect the completion log."
-        }
-      ],
-      "verdict": "By sticking to 2-minute surveys with 5-star community ratings and active bonus boosters, Prime Opinion offers one of the smoothest survey workflows on the web.",
-      "imageAlt": "Prime Opinion Surveys interface showing Short Surveys and Best Match filters",
-      "caption": "The Surveys section displays categorized lists with completion times, star ratings, and +25% reward multipliers.",
-      "imageKey": "primeopinion-surveys",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-home",
-        "alt": "Prime Opinion home screen with featured surveys and updated balance",
-        "caption": "The home screen surfaces immediate short survey options and real-time balance update notifications.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "primeopinion-cashout",
-        "primeopinion-vs-swagbucks"
-      ],
-      "tables": [
-        {
-          "heading": "Prime Opinion survey filters at a glance",
-          "columns": [
-            "Filter tab",
-            "What it prioritizes",
-            "Typical trade-off",
-            "Best time to use"
-          ],
-          "rows": [
-            [
-              "Best Match",
-              "Surveys aligned with your historical profile and approval rate",
-              "Moderate length; payouts vary by study",
-              "Default starting tab for steady sessions"
-            ],
-            [
-              "Short Surveys",
-              "Quick 2-to-5-minute studies (such as $0.27 USD cards)",
-              "Smaller payout per survey, lower time risk on screen-out",
-              "Commutes, short breaks, or building streak momentum"
-            ],
-            [
-              "Highest Payout",
-              "Longer questionnaires with higher dollar totals",
-              "Stricter screener quotas and higher chance of late disqualification",
-              "When you have 15+ uninterrupted minutes and see 4.5+ stars"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
-    },
-    {
-      "id": "primeopinion-games",
-      "app": "primeopinion",
-      "category": "rewards",
-      "slug": "prime-opinion-games-offers-rise-of-kingdoms",
-      "title": "Prime Opinion games: Rise of Kingdoms ($575), Amazon Music and offer tracking",
-      "description": "Explore gaming offers on Prime Opinion. Learn how blockbuster titles like Rise of Kingdoms ($575.56) and Amazon trials credit high cash rewards.",
-      "intro": "While Prime Opinion built its reputation on fast surveys, its 'Games' and promotional offers tab opens the door to massive single-offer payouts. High-profile mobile titles like Rise of Kingdoms: Lost Crusade ($575.56 USD) and premium services like Amazon Music ($2.54 USD) allow users to turn mobile gaming into substantial earnings.",
-      "sections": [
-        {
-          "heading": "Massive milestone payouts in strategy and casual titles",
-          "paragraphs": [
-            "The Games section in Prime Opinion includes some of the highest-paying campaign tiers in the industry. For example, Rise of Kingdoms: Lost Crusade offers up to $575.56 USD in cumulative milestones as you expand your civilization and upgrade City Hall levels.",
-            "Unlike all-or-nothing offers, strategy game milestones pay out incrementally at intermediate benchmarks, meaning you get credited along the way even if you don't reach the final endgame level."
-          ],
-          "cta": {
-            "label": "Browse gaming offers on Prime Opinion with code ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Subscription and free trial reward opportunities",
-          "paragraphs": [
-            "Beyond mobile games, Prime Opinion lists trusted consumer services. Campaigns like Amazon Music 4-Month Free Trial ($2.54 USD) and Amazon Prime 30-Day Free Trial ($0.97 USD) award quick payouts for trying official entertainment platforms.",
-            "These trial offers provide immediate balance boosts that complement your gaming progression and survey routines."
-          ],
-          "source": {
-            "title": "Prime Opinion: Games & Offers Directory",
-            "url": "https://primeopinion.com/games"
-          }
-        },
-        {
-          "heading": "Tracking best practices for Android and iOS devices",
-          "paragraphs": [
-            "To guarantee offer completion is recorded without missing credits, always launch the download directly from the Prime Opinion app. When prompted on iOS or Android, allow app tracking and usage permissions.",
-            "Avoid using ad-blockers, private DNS, or VPN services while playing, and ensure you have never installed the target game previously on that app store account."
-          ]
-        }
-      ],
-      "steps": [
-        "Open Prime Opinion and tap the Games tab in the bottom menu.",
-        "Browse 'Best Games' to compare milestone rewards on titles like Rise of Kingdoms ($575.56).",
-        "Tap the offer card to be routed to the official Google Play Store or App Store.",
-        "Install the game and grant required tracking permissions upon opening.",
-        "Complete level requirements within the campaign window to receive automatic balance credits."
-      ],
-      "pros": [
-        "Enormous earning potential with games paying upwards of $500+ in milestones.",
-        "Includes non-game trial offers from reputable brands like Amazon.",
-        "Partial milestone payouts reward your progress at multiple stages."
-      ],
-      "cons": [
-        "High-tier strategy game milestones require significant daily dedication.",
-        "Must be an unprecedented first-time installation on your device."
-      ],
-      "faq": [
-        {
-          "q": "Can I earn on Prime Opinion games without spending money?",
-          "a": "Yes. The vast majority of milestone rewards in Rise of Kingdoms and other titles are achievable strictly through free gameplay and time investment."
-        },
-        {
-          "q": "Where do I track my active game offers in Prime Opinion?",
-          "a": "Tap the 'My Games' tab located at the top of the Games section to monitor your installed titles and ongoing progress."
-        },
-        {
-          "q": "How long does it take for a game milestone to credit?",
-          "a": "Game milestone rewards typically register within 15 minutes to a few hours after reaching the required level."
-        }
-      ],
-      "verdict": "Prime Opinion's game directory bridges the gap between quick survey cash and high-dollar gaming rewards, giving users the flexibility to earn however they prefer.",
-      "imageAlt": "Prime Opinion Games section featuring Rise of Kingdoms and Amazon Music offers",
-      "caption": "The Games screen lists high-reward campaigns including Rise of Kingdoms ($575.56 USD) and brand trials.",
-      "imageKey": "primeopinion-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-home",
-        "alt": "Prime Opinion home screen with gaming highlights",
-        "caption": "Featured game campaigns appear directly on the main dashboard for quick one-tap access.",
-        "wide": true
-      }
+      "relatedIds": ["compare", "primeopinion-cashout", "attapoll"]
     },
     {
       "id": "primeopinion-cashout",
@@ -4035,7 +2740,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Transaction processing speeds and account verification checks",
           "paragraphs": [
             "Digital gift card codes and PayPal claims generally clear quickly—often within minutes to 24 hours—once routine security checks are complete. First-time withdrawals can take slightly longer if the platform requests email, phone, or account consistency verification.",
-            "Before requesting your first cashout, confirm that your PayPal account is active and verified, avoid creating multiple accounts in the same household, and keep your survey answers consistent as outlined in our [Prime Opinion survey strategy guide](/en/prime-opinion-surveys-best-match-highest-payout/)."
+            "Before requesting your first cashout, confirm that your PayPal account is active and verified, avoid creating multiple accounts in the same household, and keep your survey answers consistent as outlined in our [Prime Opinion survey strategy guide](/en/prime-opinion-review-how-it-works-is-it-legit/)."
           ],
           "source": {
             "title": "Prime Opinion: Rewards & Redemption Policy",
@@ -4046,7 +2751,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "How referral bonus code ALNTFL unlocks a +10% boost",
           "paragraphs": [
             "New members who register through the official invite link or enter bonus code ALNTFL within 24 hours of creating an account unlock a +10% boost on survey earnings for their first 24 hours. Because the window starts at registration, it helps to activate the code right before you have time to finish several short surveys.",
-            "After your account is active, you can also share your own referral link from the Refer a Friend tab to earn a 10% referral commission on eligible friends’ survey earnings without reducing their balance. Want to compare payout speed against a larger legacy platform? Read [Prime Opinion vs. Swagbucks](/en/prime-opinion-vs-swagbucks-survey-sites-compared/)."
+            "After your account is active, you can also share your own referral link from the Refer a Friend tab to earn a 10% referral commission on eligible friends’ survey earnings without reducing their balance. Want to see how other reward apps pay out? Read our [reward apps comparison](/en/reward-apps-cash-points-credit/)."
           ]
         }
       ],
@@ -4100,11 +2805,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": true
       },
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "primeopinion-surveys",
-        "primeopinion-vs-swagbucks"
-      ],
+      "relatedIds": ["primeopinion", "compare"],
       "tables": [
         {
           "heading": "Prime Opinion cashout options and verified requirements",
@@ -4145,145 +2846,11 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
-      "id": "primeopinion-vs-swagbucks",
-      "app": "primeopinion",
-      "category": "guides",
-      "slug": "prime-opinion-vs-swagbucks-survey-sites-compared",
-      "title": "Prime Opinion vs. Swagbucks: which survey platform pays faster in 2026?",
-      "description": "Compare Prime Opinion and Swagbucks side by side: transparent dollar pricing, survey qualification rates, mobile game offers, and cashout speeds.",
-      "intro": "Swagbucks has long been a giant in the rewards space, but Prime Opinion has rapidly gained favor among survey takers who want a leaner, more transparent experience. If you are deciding where to spend your daily time, comparing their survey filtering, reward currencies, and payout speeds makes the choice simple.",
-      "sections": [
-        {
-          "heading": "Currency clarity: real US dollars vs. Swagbucks SB points",
-          "paragraphs": [
-            "The clearest day-to-day difference between [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) and [Swagbucks](/en/swagbucks-review-how-it-works-is-it-legit/) is how earnings are displayed. Prime Opinion shows every survey card and your live balance in real dollars ($0.27, $0.65, and so on), so you immediately see whether a 3-minute study is worth clicking.",
-            "Swagbucks uses its proprietary SB points system where 100 SB equals $1.00 USD. While straightforward once you get used to it, converting points on every offer adds friction compared with Prime Opinion’s direct dollar interface."
-          ],
-          "cta": {
-            "label": "Experience clean dollar payouts on Prime Opinion with code ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Survey qualification rates vs. ecosystem breadth",
-          "paragraphs": [
-            "Prime Opinion is built specifically around paid surveys. Its Best Match and Short Surveys tabs, paired with community 1-to-5-star ratings, help filter out frustrating questionnaires—details we break down further in our [Prime Opinion survey filter guide](/en/prime-opinion-surveys-best-match-highest-payout/).",
-            "Swagbucks wins on breadth rather than minimalism. Alongside surveys, it includes retail cashback portals, receipt scanning, and mobile game milestone offers—covered in our [Swagbucks surveys and cashback guide](/en/swagbucks-surveys-and-cashback-shopping-guide/). If you shop online regularly, cashback alone can add value that a survey-only app does not replace."
-          ],
-          "source": {
-            "title": "Prime Opinion: Platform Comparison & Features",
-            "url": "https://primeopinion.com/"
-          }
-        },
-        {
-          "heading": "Cashout thresholds and payout turnaround times",
-          "paragraphs": [
-            "Both platforms keep entry cashouts realistic near the $5 mark ($5.25 USD on Prime Opinion for PayPal/Venmo; around $5.00 USD / 500 SB on Swagbucks depending on reward type). The noticeable gap is processing speed.",
-            "Prime Opinion commonly delivers PayPal transfers and digital gift cards within minutes to 24 hours once verified (see our [Prime Opinion cashout guide](/en/prime-opinion-payout-methods-paypal-bonus-code/)). Swagbucks redemptions typically take 2 to 5 business days to clear, as explained in our [Swagbucks withdrawal guide](/en/how-to-cash-out-swagbucks-paypal-gift-cards/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Join Prime Opinion via primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d.",
-        "Redeem bonus code ALNTFL within 24 hours to secure your +10% survey boost.",
-        "Use the 'Short Surveys' tab to complete quick 2-minute studies whenever you have spare time.",
-        "If you want retail cashback on online purchases, keep Swagbucks active for shopping deals.",
-        "Cash out on Prime Opinion at $5.25 USD via PayPal or Venmo for rapid receipt of funds."
-      ],
-      "pros": [
-        "Prime Opinion provides direct dollar pricing without virtual point conversions.",
-        "Faster survey completion times and community star ratings.",
-        "Quicker withdrawal delivery times to PayPal compared to Swagbucks."
-      ],
-      "cons": [
-        "Swagbucks offers a broader retail cashback shopping portal.",
-        "Both platforms require initial demographic screening for surveys."
-      ],
-      "faq": [
-        {
-          "q": "Which platform is better strictly for paid surveys?",
-          "a": "Prime Opinion is generally smoother for pure survey takers thanks to direct dollar pricing, 2-minute survey filters, and community star ratings."
-        },
-        {
-          "q": "When does Swagbucks beat Prime Opinion?",
-          "a": "Swagbucks is stronger if you want cashback on online purchases you already planned to make, receipt rewards, and a larger catalog of game milestone offers."
-        },
-        {
-          "q": "Can I use both Prime Opinion and Swagbucks at the same time?",
-          "a": "Yes. Many people answer quick surveys on Prime Opinion for faster PayPal payouts while keeping Swagbucks specifically for retail cashback and select game promotions."
-        },
-        {
-          "q": "Do both platforms pay via PayPal?",
-          "a": "Yes. Both Prime Opinion and Swagbucks support verified PayPal cashouts starting around the $5 mark in eligible regions."
-        },
-        {
-          "q": "How does the ALNTFL bonus code work on Prime Opinion?",
-          "a": "Entering code ALNTFL within 24 hours of registering a new Prime Opinion account adds a +10% bonus on survey earnings during that first 24-hour window."
-        }
-      ],
-      "verdict": "If your primary goal is answering surveys and receiving fast cash via PayPal, Prime Opinion is the clear winner for speed and clarity. Use Swagbucks as a companion for shopping cashback.",
-      "imageAlt": "Prime Opinion home interface compared to standard rewards dashboards",
-      "caption": "Prime Opinion offers a streamlined interface focused on rapid survey turnaround and transparent dollar rewards.",
-      "imageKey": "primeopinion-home",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-rewards",
-        "alt": "Prime Opinion rewards menu showing instant PayPal and Venmo transfers",
-        "caption": "Fast cashout channels including PayPal and Venmo ensure you receive earned dollars without multi-day delays.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "swagbucks",
-        "primeopinion-cashout",
-        "swagbucks-cashout"
-      ],
-      "tables": [
-        {
-          "heading": "Prime Opinion vs. Swagbucks quick comparison (2026)",
-          "columns": [
-            "Criterion",
-            "Prime Opinion",
-            "Swagbucks"
-          ],
-          "rows": [
-            [
-              "Reward currency",
-              "Direct dollars (e.g., $0.27, $5.25)",
-              "Proprietary SB points (100 SB = $1.00 USD)"
-            ],
-            [
-              "Core strength",
-              "Streamlined paid surveys with star ratings and short-survey filter",
-              "Broad ecosystem: shopping cashback, Magic Receipts, games, and surveys"
-            ],
-            [
-              "Observed cashout minimum",
-              "From $5.25 USD (PayPal / Venmo)",
-              "Around $5.00 USD (500 SB) on eligible rewards"
-            ],
-            [
-              "Typical payout turnaround",
-              "Often minutes to 24 hours after review",
-              "Typically 2 to 5 business days for redemption processing"
-            ],
-            [
-              "Best for",
-              "Users focused on fast, uncluttered daily surveys",
-              "Users who combine online shopping cashback with occasional game offers"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
-    },
-    {
       "id": "nordvpn",
       "app": "nordvpn",
       "category": "tools",
       "slug": "nordvpn-how-it-works-public-wifi-guide",
+      "noindex": true,
       "title": "NordVPN (2026 Guide): How It Works, Public Wi-Fi Protection & Setup",
       "description": "Learn how NordVPN encrypts mobile and desktop traffic on public Wi-Fi, what Threat Protection blocks, and how to set it up across devices.",
       "intro": "Public Wi-Fi networks in airports, hotels, and cafes often expose unencrypted traffic to other users on the same network. NordVPN creates an encrypted tunnel between your device and a remote server so your browsing, logins, and app connections stay protected.",
@@ -4311,7 +2878,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "What a VPN does not replace (and how it compares)",
           "paragraphs": [
             "A VPN encrypts data in transit, but it does not stop phishing scams if you type your password into a fake website, nor does it scan downloaded Android APK files for malware. Pair a VPN with strong unique passwords, two-factor authentication, and dedicated endpoint security such as [Kaspersky mobile and PC protection](/en/kaspersky-antivirus-mobile-pc-protection-guide/).",
-            "If you need unlimited simultaneous connections across a large household, compare device limits and filtering tools in our [NordVPN vs. Surfshark 2026 comparison](/en/nordvpn-vs-surfshark-2026-comparison/) or read our standalone [Surfshark VPN guide](/en/surfshark-vpn-how-it-works-devices-guide/)."
+            "If you need unlimited simultaneous connections across a large household, compare device limits and filtering tools in our [Surfshark VPN guide](/en/surfshark-vpn-how-it-works-devices-guide/)."
           ]
         }
       ],
@@ -4357,11 +2924,7 @@ export const articles:Record<Locale,Article[]>={
       "imageKey": "nordvpn",
       "imageWide": true,
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "nordvpn-vs-surfshark",
-        "surfshark",
-        "kaspersky"
-      ],
+      "relatedIds": ["surfshark", "kaspersky"],
       "tables": [
         {
           "heading": "NordVPN core features at a glance",
@@ -4428,7 +2991,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Surfshark vs. NordVPN: choosing the right fit",
           "paragraphs": [
             "If your top priority is covering an entire household of phones, laptops, and smart TVs without counting device slots, Surfshark’s unlimited-device policy is hard to beat. Setting up a shared household routine is straightforward: install the official client on each device, pick WireGuard as the default protocol, and enable auto-connect for untrusted public Wi-Fi.",
-            "If you prefer NordVPN’s NordLynx ecosystem and Threat Protection suite, read our [NordVPN public Wi-Fi guide](/en/nordvpn-how-it-works-public-wifi-guide/) or check our side-by-side [NordVPN vs. Surfshark 2026 comparison](/en/nordvpn-vs-surfshark-2026-comparison/). Keep in mind that no VPN replaces safe browsing habits or device-level malware scanning; for dedicated file and APK scanning on Windows and Android, review our [Kaspersky protection guide](/en/kaspersky-antivirus-mobile-pc-protection-guide/)."
+            "If you prefer NordVPN’s NordLynx ecosystem and Threat Protection suite, read our [NordVPN public Wi-Fi guide](/en/nordvpn-how-it-works-public-wifi-guide/). Keep in mind that no VPN replaces safe browsing habits or device-level malware scanning; for dedicated file and APK scanning on Windows and Android, review our [Kaspersky protection guide](/en/kaspersky-antivirus-mobile-pc-protection-guide/)."
           ]
         }
       ],
@@ -4474,11 +3037,7 @@ export const articles:Record<Locale,Article[]>={
       "imageKey": "surfshark",
       "imageWide": true,
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "nordvpn-vs-surfshark",
-        "nordvpn",
-        "kaspersky"
-      ],
+      "relatedIds": ["nordvpn", "kaspersky"],
       "tables": [
         {
           "heading": "Surfshark VPN key features at a glance",
@@ -4518,6 +3077,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "kaspersky",
       "category": "tools",
       "slug": "kaspersky-antivirus-mobile-pc-protection-guide",
+      "noindex": true,
       "title": "Kaspersky (2026 Guide): How Mobile & PC Malware Protection Works",
       "description": "Understand how Kaspersky protects Android and Windows devices against malware, phishing links, and unsafe downloads, plus setup steps.",
       "intro": "Phishing links sent by SMS, fake APK installers, and malicious browser extensions are among the most common threats on everyday devices. Kaspersky combines real-time malware scanning with link and payment protection across PC and mobile.",
@@ -4591,11 +3151,7 @@ export const articles:Record<Locale,Article[]>={
       "imageKey": "kaspersky",
       "imageWide": true,
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "nordvpn",
-        "surfshark",
-        "nordvpn-vs-surfshark"
-      ],
+      "relatedIds": ["nordvpn", "surfshark"],
       "tables": [
         {
           "heading": "Kaspersky protection scope by operating system",
@@ -4711,11 +3267,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "The Discover feed highlights Popular and New vertical dramas with view counts in the millions.",
         "wide": false
       },
-      "relatedIds": [
-        "pinedrama-guide",
-        "pinedrama-rewards",
-        "pinedrama-vs-dramastack"
-      ]
+      "relatedIds": ["pinedrama-guide", "pinedrama-rewards", "short-drama-apps-compared"]
     },
     {
       "id": "pinedrama-rewards",
@@ -4797,15 +3349,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Daily missions include up to 30 ads (12,000 pts), timed rewards (up to 2,880 pts), and full-series milestones (1,800 pts).",
         "wide": false
       },
-      "relatedIds": [
-        "pinedrama-guide",
-        "short-drama-apps-compared",
-        "pinedrama",
-        "dramastack",
-        "cashdrama",
-        "primeopinion",
-        "tiktoklite"
-      ]
+      "relatedIds": ["pinedrama-guide", "short-drama-apps-compared", "pinedrama", "dramastack", "cashdrama", "primeopinion", "tiktoklite"]
     },
     {
       "id": "pinedrama-guide",
@@ -4853,7 +3397,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Can you watch PineDrama on a PC or laptop?",
           "paragraphs": [
             "On desktop browsers, visiting shortdrama.tiktok.com displays an official landing page with QR codes and store badges for Google Play and the App Store rather than a full browser-based episode player. TikTok Pte. Ltd. does not publish a native Windows (.exe) or macOS (.dmg) desktop client for PineDrama.",
-            "Because there is no official PC executable, avoid third-party download sites advertising 'PineDrama PC installer' bundles, which frequently wrap adware or unofficial emulators. Stick to the verified Android and iOS store apps, and compare how PineDrama stacks up against competing vertical drama apps in our [PineDrama vs. DramaStack comparison](/en/pinedrama-vs-dramastack-which-short-drama-app-is-better/) and our [2026 short drama apps comparison](/en/short-drama-apps-that-claim-to-pay-real-money-compared/)."
+            "Because there is no official PC executable, avoid third-party download sites advertising 'PineDrama PC installer' bundles, which frequently wrap adware or unofficial emulators. Stick to the verified Android and iOS store apps, and compare how PineDrama stacks up against competing vertical drama apps in our [2026 short drama apps comparison](/en/short-drama-apps-that-claim-to-pay-real-money-compared/)."
           ],
           "source": {
             "title": "PineDrama: official download portal",
@@ -4950,91 +3494,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": false
       },
       "modifiedDate": "2026-11-23",
-      "relatedIds": [
-        "pinedrama",
-        "pinedrama-rewards",
-        "pinedrama-vs-dramastack",
-        "short-drama-apps-compared"
-      ]
-    },
-    {
-      "id": "pinedrama-vs-dramastack",
-      "app": "pinedrama",
-      "category": "rewards",
-      "slug": "pinedrama-vs-dramastack-which-short-drama-app-is-better",
-      "title": "PineDrama vs. DramaStack (2026): Cashout Rules, Ads & Which App Is Better?",
-      "description": "Compare PineDrama (by TikTok) and DramaStack side by side: minimum cashout (R$0.10 PIX vs R$300), ad requirements, written policies, and catalog quality.",
-      "intro": "Both PineDrama and DramaStack promise vertical short dramas alongside a rewards tab, which leads many users to ask which app is actually worth installing. When you compare their publishers, withdrawal minimums, and written rules side by side, the differences are stark.",
-      "sections": [
-        {
-          "heading": "Developer backing and written policy transparency",
-          "paragraphs": [
-            "PineDrama is published by TikTok Pte. Ltd. (com.ss.android.ttmd.video) and backed by TikTok's official portal and privacy documentation. DramaStack is published by HK Reel Time Technology Limited (com.reeltime.dramastack).",
-            "In DramaStack, the written privacy policy states that unspent virtual coins cannot be converted into currency, while the Benefits tab advertises high withdrawal thresholds starting at R$ 300. In PineDrama's Brazilian build, the Redemption Center clearly states 30,000 points = R$ 1 and lists low PIX tiers (R$ 0.10 starter, R$ 0.50, R$ 1.00, and R$ 2.00)."
-          ],
-          "source": {
-            "title": "PineDrama - Short Dramas on Google Play",
-            "url": "https://play.google.com/store/apps/details?id=com.ss.android.ttmd.video&hl=en"
-          }
-        },
-        {
-          "heading": "Cashout thresholds vs. real-world effort",
-          "paragraphs": [
-            "DramaStack's R$ 300 cashout screen sets a massive bar that we could not verify as an achievable payout, especially given its non-convertible coin wording. PineDrama sets realistic micro-tiers—R$ 0.10 once, then R$ 0.50 to R$ 2.00—matching its 30,000-points-per-real rate.",
-            "Still, neither app is an income source. On PineDrama, watching 30 daily 30-second ads earns 6,000 to 12,000 points (R$ 0.20 to R$ 0.40), and watching 60 minutes of dramas adds 790 to 1,580 points (roughly R$ 0.03 to R$ 0.05). You earn pennies, not dollars."
-          ],
-          "source": {
-            "title": "DramaStack: privacy policy",
-            "url": "https://www.dramastack.video/privacypolicy.html"
-          }
-        },
-        {
-          "heading": "Catalog, interface, and which one you should pick",
-          "paragraphs": [
-            "If you want vertical micro-dramas synced with TikTok clips and a cleaner, well-supported player, PineDrama is the stronger choice. If your goal is actual extra cash from phone tasks or surveys, dedicated reward platforms like Prime Opinion or Pawns.app offer transparent dollar payouts rather than fractions of a cent per ad."
-          ]
-        }
-      ],
-      "steps": [
-        "Decide whether you want short-drama entertainment (choose PineDrama) or measurable cash rewards (use a dedicated survey/task app).",
-        "Check the exact publisher on Google Play: TikTok Pte. Ltd. for PineDrama vs. HK Reel Time Technology Limited for DramaStack.",
-        "Compare the withdrawal floor before grinding ads: R$ 0.10–R$ 2.00 PIX on PineDrama vs. R$ 300 shown on DramaStack.",
-        "Calculate your time cost: 30 ads on PineDrama take ~15 minutes for roughly R$ 0.40 in points.",
-        "Do not spend real money chasing withdrawal milestones in either short-drama app."
-      ],
-      "pros": [
-        "PineDrama offers verified TikTok Pte. Ltd. backing and low PIX redemption tiers (R$ 0.10–R$ 2.00) in Brazil.",
-        "Clear 30,000 points = R$ 1 conversion rate avoids misleading R$ 300+ cashout illusions."
-      ],
-      "cons": [
-        "Both apps rely heavily on ads if you chase reward tasks instead of casual viewing.",
-        "Neither app pays enough to treat as meaningful side income."
-      ],
-      "faq": [
-        {
-          "q": "Which is better: PineDrama or DramaStack?",
-          "a": "For watching short dramas, PineDrama wins thanks to TikTok backing, smoother library sync, and realistic micro-tiers instead of a R$ 300 cashout bar. Neither is suitable for real income."
-        },
-        {
-          "q": "Why is PineDrama's minimum cashout R$ 0.10 while DramaStack shows R$ 300?",
-          "a": "PineDrama prices its regional BRL rewards around small micro-redemptions (R$ 0.10 starter, R$ 0.50–R$ 2.00 at 30,000 points = R$ 1), whereas DramaStack displays a high R$ 300 screen alongside policies saying virtual coins are non-convertible."
-        },
-        {
-          "q": "Can I use both apps just to watch series?",
-          "a": "Yes, if you ignore the cash hype and treat the points as optional bonuses while watching vertical dramas."
-        }
-      ],
-      "verdict": "PineDrama beats DramaStack on publisher trust, TikTok integration, and transparent micro-reward math—though neither app should be used expecting real money.",
-      "imageAlt": "PineDrama daily tasks screen showing 30,000 points = R$ 1 rate",
-      "caption": "PineDrama clearly labels 30,000 points = R$ 1 alongside daily drama-watching and ad tasks.",
-      "imageKey": "pinedrama-daily",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramastack-payout",
-        "alt": "DramaStack cashout page displaying a R$300 minimum threshold",
-        "caption": "By comparison, DramaStack displays a R$300 withdrawal bar alongside non-convertible coin rules.",
-        "wide": false
-      }
+      "relatedIds": ["pinedrama", "pinedrama-rewards", "short-drama-apps-compared"]
     },
     {
       "id": "cashdrama",
@@ -5113,13 +3573,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Even with a $106.84 balance, Discover displays the 'Watch 12 more episodes to cash out' gate.",
         "wide": false
       },
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "cashdrama-withdraw",
-        "cashfortunedrama",
-        "dramastack",
-        "primeopinion"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "cashdrama-withdraw", "cashfortunedrama", "dramastack", "primeopinion"]
     },
     {
       "id": "cashdrama-withdraw",
@@ -5288,13 +3742,9 @@ export const articles:Record<Locale,Article[]>={
       "modifiedDate": "2026-11-18",
       "intro": "DramaBox (published by StoryMatrix Pte. Ltd. on Google Play and the Apple App Store) is one of the largest vertical short-drama streaming apps, advertising more than 16,000 series across romance, CEO, werewolf, fantasy, and anime categories. It is free to install and lets you watch the opening episodes of a series for free—before locking later episodes behind reward coins, video ads, or a recurring membership.",
       "topCallout": {
-        "title": "Quick DramaBox Shortcuts: Free Coins or Membership Billing",
-        "text": "Skip straight to our step-by-step guides on unlocking episodes without paying or stopping auto-renewal.",
+        "title": "Quick DramaBox Shortcut: Membership Billing",
+        "text": "Check plan prices and how to stop auto-renewal before you subscribe.",
         "links": [
-          {
-            "label": "How to get free DramaBox coins (+10 to +60 tasks)",
-            "url": "/en/how-to-get-free-dramabox-coins-unlock-episodes/"
-          },
           {
             "label": "DramaBox subscription cost & how to cancel",
             "url": "/en/dramabox-subscription-cost-how-to-cancel/"
@@ -5317,13 +3767,13 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Is DramaBox free or paid? How locked episodes work",
           "paragraphs": [
             "DramaBox uses a freemium coin-and-subscription model. You can start any series without paying, because the opening episodes are unlocked for free. Once you reach the paywall, remaining episodes require Reward Coins or an active Membership.",
-            "You do not have to buy a subscription right away: our guide on [how to get free DramaBox coins](/en/how-to-get-free-dramabox-coins-unlock-episodes/) shows how the Earn Rewards screen lets you collect coins by watching video ads (+10 to +30 coins per ad), claiming the 7-day check-in (+10 to +50 coins), and completing one-time account tasks (+190 coins total). However, unlocking a full 60-to-100 episode series purely with free coins takes patience and daily ad viewing, so check our [DramaBox subscription cost, coin prices and cancellation guide](/en/dramabox-subscription-cost-how-to-cancel/) before paying."
+            "You do not have to buy a subscription right away: the Earn Rewards screen lets you collect coins by watching video ads (+10 to +30 coins per ad), claiming the 7-day check-in (+10 to +50 coins), and completing one-time account tasks (+190 coins total). However, unlocking a full 60-to-100 episode series purely with free coins takes patience and daily ad viewing, so check our [DramaBox subscription cost, coin prices and cancellation guide](/en/dramabox-subscription-cost-how-to-cancel/) before paying."
           ]
         },
         {
           "heading": "Is DramaBox safe and legit?",
           "paragraphs": [
-            "Yes—DramaBox is a legitimate, widely distributed app on Google Play (package com.storymatrix.drama) and the Apple App Store, not a cash-out scam. The main catch is billing awareness: its Join Membership screen highlights auto-renewing weekly and annual plans that charge within 24 hours before renewal, so users who only want free dramas should stick to Guest mode or [free DramaBox coin tasks](/en/how-to-get-free-dramabox-coins-unlock-episodes/) and read our [how to cancel DramaBox subscription guide](/en/dramabox-subscription-cost-how-to-cancel/) before starting a plan.",
+            "Yes—DramaBox is a legitimate, widely distributed app on Google Play (package com.storymatrix.drama) and the Apple App Store, not a cash-out scam. The main catch is billing awareness: its Join Membership screen highlights auto-renewing weekly and annual plans that charge within 24 hours before renewal, so users who only want free dramas should stick to Guest mode or free DramaBox coin tasks and read our [how to cancel DramaBox subscription guide](/en/dramabox-subscription-cost-how-to-cancel/) before starting a plan.",
             "Avoid unofficial 'DramaBox mod APK' or 'free coins generator' downloads, as modified APKs bypass store security checks and carry malware or account-ban risks. If you want to compare another major vertical drama platform, see our [PineDrama app review](/en/pinedrama-reviews-tiktok-short-dramas-app/)."
           ],
           "source": {
@@ -5405,136 +3855,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Inside Profile, users can access My Wallet, Earn Rewards (+60), Top Up, and Join Membership.",
         "wide": false
       },
-      "relatedIds": [
-        "dramabox-coins",
-        "dramabox-subscription",
-        "pinedrama"
-      ]
-    },
-    {
-      "id": "dramabox-coins",
-      "app": "dramabox",
-      "category": "rewards",
-      "slug": "how-to-get-free-dramabox-coins-unlock-episodes",
-      "title": "How to Get Free DramaBox Coins (2026): Unlock Episodes Without Paying",
-      "description": "Step-by-step guide to earning free DramaBox Reward Coins: daily check-ins (+10 to +50), Watch Ad for 30 coins, account tasks, and safe ways to watch free episodes.",
-      "modifiedDate": "2026-11-23",
-      "intro": "Once the free opening episodes of a DramaBox series end, each new episode locks behind a coin paywall. Fortunately, you do not need to buy coins or pay for a weekly plan right away—DramaBox includes an Earn Rewards center that hands out free Reward Coins for daily check-ins, short video ads, and simple profile tasks.",
-      "sections": [
-        {
-          "heading": "Every official way to earn free DramaBox coins",
-          "paragraphs": [
-            "Open Profile and tap Earn Rewards (or the gift icon on the Home screen) to view your Reward Coins balance and active tasks. In our app inspection, the daily 7-day check-in streak awards +10 coins on Days 1 and 2, +20 on Days 3 and 4, +25 on Day 5, +30 on Day 6, and +50 coins on Day 7 (165 coins across a full 7-day streak).",
-            "Right below the check-in bar sits the fastest repeatable option: 'Watch Ad to earn 30 coins.' Further down under Earn Rewards, you can also run 'Earn rewards (0/30) — Watch a video to earn 10 coins' up to 30 times per cycle (up to 300 coins per daily reset), alongside one-time bonuses such as Login with any account (+60), Turn push notification (+60), Join Telegram Channel (+30), Follow on Facebook (+20), and Follow on YouTube (+20)."
-          ]
-        },
-        {
-          "heading": "How far free coins go—and avoiding fake generators",
-          "paragraphs": [
-            "Combining the Day 1 check-in (+10), one-time social/login tasks (+190 coins), the +30-coin ad button, and the 30 daily 10-coin videos (+300 coins) yields over 500 free Reward Coins on your first active day—enough to unlock a solid batch of locked chapters without entering payment details. Still, because a single mini-series often runs 60 to 100 episodes, free-only viewers usually pace their watching across several days—or compare one-time coin packs against a weekly pass in our [DramaBox recharge and VIP pricing breakdown](/en/dramabox-subscription-cost-how-to-cancel/).",
-            "Never trust websites or YouTube videos claiming 'unlimited DramaBox coins generator' or modified APKs. Reward Coins are tracked server-side on StoryMatrix accounts, and modded apps risk malware or account suspension. For genuinely alternate short dramas, check our [PineDrama app review](/en/pinedrama-reviews-tiktok-short-dramas-app/) and our [2026 short drama apps comparison](/en/short-drama-apps-that-claim-to-pay-real-money-compared/)."
-          ],
-          "source": {
-            "title": "DramaBox - Stream Drama Shorts on Google Play",
-            "url": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&hl=en"
-          }
-        },
-        {
-          "heading": "Daily free coin routine & auto-unlock settings inside the player",
-          "paragraphs": [
-            "If you do not want to buy a subscription, the most consistent strategy is to claim the 7-day check-in streak first without breaking a day—since Day 7 alone pays +50 coins—and then stack the +30-coin Watch Ad button with short batches from the 0/30 daily 10-coin video counter before opening your series.",
-            "Also check the episode player settings: DramaBox can automatically spend your available Reward Coins on the next locked episode as you swipe vertically, so turn off auto-unlock if you want to save your free coins for a specific finale. Keeping your account logged in protects your Reward Coins balance across reinstalls and unlocks the +60 login bonus; see our [DramaBox review (free vs. paid)](/en/dramabox-app-review-free-or-paid-safe/) and [DramaBox subscription cost & cancellation guide](/en/dramabox-subscription-cost-how-to-cancel/) before starting any paid plan."
-          ]
-        }
-      ],
-      "steps": [
-        "Open DramaBox and tap Profile in the bottom-right corner, then select Earn Rewards.",
-        "Claim your daily check-in (+10 to +50 coins depending on your streak day).",
-        "Tap 'Watch Ad to earn 30 coins' and use the repeatable 'Watch a video to earn 10 coins' (up to 30/day) counter.",
-        "Complete one-time bonuses like Login with any account (+60) and social follows (+20 to +30 each) to build an initial coin reserve.",
-        "Return to a locked episode and unlock it with your Reward Coins balance."
-      ],
-      "pros": [
-        "Multiple free coin sources (check-in streak, 30-coin ad button, and up to 30 daily 10-coin video ads).",
-        "Works even without adding a credit card or starting a paid trial."
-      ],
-      "cons": [
-        "Watching ads for 10–30 coins at a time is slower than a membership when binge-watching long series.",
-        "One-time tasks (+60 login, +30 Telegram, +20 social) can only be claimed once per account."
-      ],
-      "faq": [
-        {
-          "q": "How do you get free coins on DramaBox?",
-          "a": "Go to Profile -> Earn Rewards to claim the 7-day check-in (+10 to +50 coins), tap 'Watch Ad to earn 30 coins,' watch up to 30 daily 10-coin ad videos, and claim one-time tasks like account login (+60)."
-        },
-        {
-          "q": "Do DramaBox free gift codes or coin generators work?",
-          "a": "Unofficial coin generators do not work and can compromise your device. Only use official in-app Gift/Earn Rewards promotions or StoryMatrix social channels."
-        },
-        {
-          "q": "Can I watch DramaBox for free without subscribing?",
-          "a": "Yes. The opening episodes of each series are free, and you can unlock more episodes by collecting Reward Coins through ads and daily check-ins."
-        }
-      ],
-      "verdict": "DramaBox lets you watch for free if you combine the free opening episodes with daily check-ins and Earn Rewards ad tasks—just avoid fake coin generators and unofficial APKs.",
-      "imageAlt": "DramaBox Reward coins screen showing 7-day check-in, Watch Ad to earn 30 coins, and Earn Rewards tasks",
-      "caption": "DramaBox's Reward coins tab lists the 7-day check-in (+10 to +50), Watch Ad for 30 coins, and +20 to +60 bonus tasks.",
-      "imageKey": "dramabox-coins",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramabox-catalog",
-        "alt": "DramaBox Popular and New series catalog",
-        "caption": "Use earned Reward Coins to unlock later episodes across DramaBox's Popular, New, and Rankings feeds.",
-        "wide": false
-      },
-      "relatedIds": [
-        "dramabox",
-        "dramabox-subscription",
-        "pinedrama"
-      ],
-      "tables": [
-        {
-          "heading": "Verified free Reward Coin sources inside DramaBox",
-          "columns": [
-            "Task in Earn Rewards",
-            "Reward shown in app",
-            "Frequency"
-          ],
-          "rows": [
-            [
-              "7-day check-in streak",
-              "+10 (D1–2), +20 (D3–4), +25 (D5), +30 (D6), +50 (D7)",
-              "Daily (consecutive streak)"
-            ],
-            [
-              "Watch Ad to earn 30 coins",
-              "+30 coins",
-              "Repeatable in-app ad task"
-            ],
-            [
-              "Earn rewards (0/30) video ads",
-              "+10 coins per video (up to 30/cycle)",
-              "Daily cap (30 videos)"
-            ],
-            [
-              "Login with any account",
-              "+60 coins",
-              "One-time bonus"
-            ],
-            [
-              "Turn on push notifications",
-              "+60 coins",
-              "One-time bonus"
-            ],
-            [
-              "Join Telegram / Follow Facebook or YouTube",
-              "+30 (Telegram), +20 (Facebook), +20 (YouTube)",
-              "One-time per account"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
+      "relatedIds": ["dramabox-subscription", "pinedrama"]
     },
     {
       "id": "dramabox-subscription",
@@ -5550,8 +3871,8 @@ export const articles:Record<Locale,Article[]>={
         "text": "Need to finish episodes without a credit card, or already subscribed and want to stop weekly billing?",
         "links": [
           {
-            "label": "How to get free DramaBox coins (+10 to +60 tasks)",
-            "url": "/en/how-to-get-free-dramabox-coins-unlock-episodes/"
+            "label": "DramaBox review: free coins and Guest mode",
+            "url": "/en/dramabox-app-review-free-or-paid-safe/"
           }
         ]
       },
@@ -5571,7 +3892,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "DramaBox Recharge & Coin Pack Prices vs. Weekly VIP Subscription Cost",
           "paragraphs": [
             "In our verified Brazil Google Play inspection, DramaBox priced Weekly Membership at R$ 34.99/week for the first 3 weeks (a 24%–25% intro discount off the standard R$ 45.99/week tier) and Annual Membership at R$ 459.99/year (about R$ 8.83/week). While exact currency figures differ by country, the math pattern stays consistent worldwide: Weekly VIP looks like the steepest recurring bill if left running, Annual VIP drops the weekly rate sharply only if you watch year-round, and Top Up coin packs sit in between for targeted unlocks.",
-            "Matching the model to your watching pace avoids wasted money. If you only want to finish one 60-to-100 episode series over a few days, start by draining free [Earn Rewards coin tasks](/en/how-to-get-free-dramabox-coins-unlock-episodes/) and check whether a small Top Up covers the final chapters without auto-renewal. If you plan to binge several full series in a single week, Weekly VIP unlocks the entire catalog immediately—provided you cancel before the next cycle—whereas casual viewers do best sticking to daily free ad coins."
+            "Matching the model to your watching pace avoids wasted money. If you only want to finish one 60-to-100 episode series over a few days, start by draining free [Earn Rewards coin tasks](/en/dramabox-app-review-free-or-paid-safe/) and check whether a small Top Up covers the final chapters without auto-renewal. If you plan to binge several full series in a single week, Weekly VIP unlocks the entire catalog immediately—provided you cancel before the next cycle—whereas casual viewers do best sticking to daily free ad coins."
           ],
           "image": {
             "key": "dramabox-membership",
@@ -5709,394 +4030,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "DramaBox's Profile screen separates Top Up (one-time coin packs), Earn Rewards (free coins), and Join Membership (recurring VIP).",
       "imageKey": "dramabox-profile",
       "imageWide": false,
-      "relatedIds": [
-        "dramabox",
-        "dramabox-coins",
-        "pinedrama",
-        "short-drama-apps-compared"
-      ]
-    },
-    {
-      "id": "nordvpn-vs-surfshark",
-      "app": "nordvpn",
-      "category": "tools",
-      "slug": "nordvpn-vs-surfshark-2026-comparison",
-      "title": "NordVPN vs. Surfshark (2026): Speed, Price, Devices & Which VPN Wins?",
-      "description": "Compare NordVPN vs. Surfshark in 2026 across 2-year pricing, simultaneous device limits (10 vs. unlimited), NordLynx vs. WireGuard speed, and security tools.",
-      "modifiedDate": "2026-11-18",
-      "intro": "When deciding between Surfshark or NordVPN (Surfshark vs NordVPN), it helps to know both providers operate under the same parent group, Nord Security, yet target different budgets and households. NordVPN focuses on raw long-distance speed, a massive server fleet, and advanced networking tools, while Surfshark leads on multi-year pricing and unlimited simultaneous device connections.",
-      "sections": [
-        {
-          "heading": "Price and simultaneous device limits: 10 devices vs. unlimited",
-          "paragraphs": [
-            "The clearest everyday difference is how many screens one subscription covers. NordVPN caps a single account at 10 simultaneous devices, which is plenty for an individual with a phone, laptop, tablet, and TV. Surfshark allows unlimited simultaneous connections on one account, making it easier to cover an entire family or shared household without juggling logins.",
-            "On multi-year billing, Surfshark's 2-year starter tiers typically come in lower (around $2.39–$2.49/month on promotional plans), whereas NordVPN's 2-year plans generally start slightly higher (around $2.99–$3.49/month). Always verify renewal pricing on the checkout page before committing."
-          ],
-          "cta": {
-            "label": "Compare Surfshark unlimited-device plans",
-            "url": "https://www.dpbolvw.net/click-101927870-15438560-1759355883000",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Speed, server network, and security extras",
-          "paragraphs": [
-            "Both providers use 10 Gbps servers, RAM-only infrastructure, audited no-logs policies, and WireGuard-based tunneling. NordVPN runs its custom NordLynx protocol across a larger network of over 8,400 servers in 111+ countries, which often delivers slightly lower latency on distant connections. Surfshark runs standard WireGuard across roughly 4,500+ servers in 100 countries, which is still fast enough for 4K streaming and video calls.",
-            "For extras, NordVPN includes Threat Protection Pro (ad, tracker, and malicious-domain filtering), Double VPN, and Meshnet for private device-to-device links. Surfshark counters with CleanWeb ad blocking, Bypasser split tunneling, and higher-tier Surfshark One bundles that add antivirus and Alternative ID tools."
-          ],
-          "cta": {
-            "label": "Check NordVPN official plans and Threat Protection",
-            "url": "https://www.kqzyfj.com/click-101927870-14471514-1764883017000",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Surfshark vs NordVPN: Should you choose Surfshark or NordVPN?",
-          "paragraphs": [
-            "Pick NordVPN if you travel internationally, rely on distant servers for work or streaming, or want Meshnet and Double VPN built in. Pick Surfshark if you want the lowest 2-year cost or need one subscription for more than 10 phones, laptops, and smart TVs at home."
-          ],
-          "source": {
-            "title": "NordVPN: What Is NordLynx?",
-            "url": "https://nordvpn.com/features/nordlynx/"
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "NordVPN vs. Surfshark (2026): Side-by-Side Comparison",
-          "columns": [
-            "Feature",
-            "NordVPN",
-            "Surfshark"
-          ],
-          "rows": [
-            [
-              "Simultaneous devices",
-              "10 devices",
-              "Unlimited devices"
-            ],
-            [
-              "WireGuard-based protocol",
-              "NordLynx",
-              "WireGuard"
-            ],
-            [
-              "Ad, tracker & malware blocker",
-              "Threat Protection Pro",
-              "CleanWeb"
-            ],
-            [
-              "Server network",
-              "8,400+ servers in 111+ countries",
-              "4,500+ servers in 100 countries"
-            ],
-            [
-              "Extra networking tools",
-              "Double VPN & Meshnet",
-              "Bypasser split tunneling & Surfshark One option"
-            ],
-            [
-              "2-year starter promo range",
-              "~$2.99–$3.49/month",
-              "~$2.39–$2.49/month"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ],
-      "steps": [
-        "Count how many phones, laptops, tablets, and TVs will stay connected at the same time (up to 10 for NordVPN, unlimited for Surfshark).",
-        "Compare the 2-year promotional rate and the standard renewal price on both official sites before subscribing.",
-        "Install the official app on your primary device and enable Kill Switch plus Threat Protection or CleanWeb.",
-        "Connect to the nearest server location using NordLynx (NordVPN) or WireGuard (Surfshark) for the lowest latency."
-      ],
-      "pros": [
-        "NordVPN offers a larger server network (8,400+ servers), NordLynx speed consistency, and Meshnet.",
-        "Surfshark supports unlimited simultaneous devices and lower entry-level 2-year pricing."
-      ],
-      "cons": [
-        "Both charge higher rates on month-to-month billing or after the initial promotional term renews.",
-        "NordVPN limits accounts to 10 simultaneous connections, while Surfshark has a smaller total server count."
-      ],
-      "faq": [
-        {
-          "q": "Are NordVPN and Surfshark owned by the same company?",
-          "a": "Yes, both operate under Nord Security, though they run separate server infrastructures, apps, and pricing tiers."
-        },
-        {
-          "q": "Which one is faster in 2026: NordVPN or Surfshark?",
-          "a": "Both deliver fast WireGuard-based speeds for 4K streaming, with NordVPN's NordLynx often maintaining slightly better consistency on long-distance servers."
-        },
-        {
-          "q": "Which VPN is better for families or many devices?",
-          "a": "Surfshark is better if you need more than 10 devices connected at once because it includes unlimited simultaneous connections."
-        }
-      ],
-      "verdict": "Choose Surfshark for value and unlimited household devices; choose NordVPN for maximum server coverage, long-distance speed, and advanced tools like Meshnet.",
-      "imageAlt": "NordVPN vs. Surfshark 2026 comparison of speed, price, and device limits",
-      "caption": "NordVPN vs. Surfshark compared across 2-year pricing, WireGuard/NordLynx speed, and simultaneous device limits.",
-      "imageKey": "nordvpn",
-      "imageWide": true,
-      "relatedIds": [
-        "nordvpn",
-        "surfshark"
-      ]
-    },
-    {
-      "id": "freecash-reviews",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-reviews-is-it-legit-or-scam",
-      "title": "Is Freecash Legit? Review of Payments, Pending Rewards & Account Rules",
-      "description": "A documentation-based Freecash review: who operates it, what pending rewards mean, account restrictions and what this review does not prove about payouts.",
-      "intro": "Freecash has an identifiable operator and published reward and redemption rules. That establishes a real service, but it does not guarantee that a particular offer will track or that every withdrawal will be accepted. This review separates those questions instead of promising easy earnings.",
-      "sections": [
-        {
-          "heading": "What this review verifies—and what it does not",
-          "paragraphs": [
-            "We reviewed the official help center and terms on November 15, 2026, alongside previously saved interface images. Our Android capture says no offers are available; it does not establish the catalog available to other accounts. We did not complete an earning cycle or independently test a withdrawal for this review.",
-            "The terms identify Almedia GmbH as the provider for the main rewards service and make redemption subject to eligibility and verification. Evaluate the written conditions and your actual account history; neither a promotional payout total nor an isolated rating establishes your likely result."
-          ],
-          "source": {
-            "title": "Freecash: terms and operator",
-            "url": "https://freecash.com/en/policies/terms"
-          }
-        },
-        {
-          "heading": "Untracked, unclaimed and pending are different problems",
-          "paragraphs": [
-            "Untracked means the required action has not been registered as complete. Unclaimed means a completed reward is waiting for the Claim action where that feature applies. Pending means a reward is undergoing checks before joining the available balance. A withdrawal pending after you request payment is a different stage again.",
-            "Identify the stage before contacting support. Save the offer name, completion evidence and status, rather than repeating the activity or paying for another milestone in the hope that the first one will appear."
-          ],
-          "source": {
-            "title": "Freecash: claiming offer rewards",
-            "url": "https://freecash.com/academy/en/support/offer/miscellaneous/how-to-claim-offer-rewards"
-          },
-          "cta": {
-            "label": "See the Freecash withdrawal requirements and status guide",
-            "url": "/en/freecash-bonus-codes-withdrawal-methods-guide/"
-          }
-        },
-        {
-          "heading": "Account rules and the privacy trade-off",
-          "paragraphs": [
-            "The official rules limit participation to one account per household and prohibit VPN use, including iCloud Private Relay. Use accurate registration details and contact support about an existing account instead of creating a replacement.",
-            "Reward tracking requires activity data and some permissions. Read the relevant prompts before agreeing. If you are uncomfortable with the data requested for an offer or identity verification, skip the activity; a reward is not a reason to accept a permission you do not want."
-          ],
-          "source": {
-            "title": "Freecash: account restrictions",
-            "url": "https://freecash.com/academy/en/support/account/restrictions/how-can-i-ensure-that-my-freecash-account-will-not-be-banned"
-          }
-        },
-        {
-          "heading": "When to continue and when to stop",
-          "paragraphs": [
-            "Continue only when the conditions are understandable, an early action registers and the possible reward justifies your time. Stop adding time or purchases when tracking fails, a deadline is impractical or a withdrawal requirement is unacceptable to you.",
-            "Missing credit by itself does not identify the cause. Ask support to investigate the specific record and keep the response. Do not treat a support request as a promise that the reward will be approved."
-          ]
-        }
-      ],
-      "steps": [
-        "Check the operator and current account rules.",
-        "Identify whether the problem is tracking, claiming, reward review or a withdrawal.",
-        "Save the offer terms and evidence of the exact milestone.",
-        "Use the appropriate support route without opening another account.",
-        "Reassess the time and data involved before continuing."
-      ],
-      "pros": [
-        "Identifiable operator and public help for account and reward issues.",
-        "Different reward states can be checked instead of treating every delay as the same problem."
-      ],
-      "cons": [
-        "This review does not independently verify a withdrawal.",
-        "Tracking, verification and offer conditions can prevent a reward from becoming available."
-      ],
-      "faq": [
-        {
-          "q": "Does a real Freecash account guarantee payment?",
-          "a": "No. The activity must meet its terms, be credited and pass the applicable redemption and verification checks."
-        },
-        {
-          "q": "Does pending mean my money was lost?",
-          "a": "Not necessarily. First distinguish a reward under review from a withdrawal being processed; each has its own status and support route."
-        },
-        {
-          "q": "Can two people in the same household create accounts?",
-          "a": "The published account rules limit Freecash to one account per household. Check with support before another person registers."
-        }
-      ],
-      "verdict": "Freecash is an identifiable rewards service, but the useful decision is whether a specific offer is worth its conditions. We do not label earnings as guaranteed or present our screenshots as independently verified payout evidence.",
-      "imageAlt": "Freecash referral-link panel with identifier 3C7GKG",
-      "caption": "This saved screen shows a referral link, not a withdrawal receipt.",
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "freecash-bonus-cashout",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-bonus-codes-withdrawal-methods-guide",
-      "title": "Freecash Bonus Codes & Cashout (2026): Minimums, PayPal Fees & Status",
-      "description": "Understand referral versus bonus codes, the regional first-cashout minimum, PayPal’s percentage and small-payment fee, and how to follow a withdrawal.",
-      "intro": "A referral identifier, a promotional bonus and an available cashout balance are different things. This guide explains what to check at each step and corrects a common oversimplification: PayPal cashouts can cost more than the headline 5% fee.",
-      "sections": [
-        {
-          "heading": "Referral code, bonus code or lottery code?",
-          "paragraphs": [
-            "3C7GKG is the identifier used by our affiliate invitation. It does not promise a fixed bonus. Freecash separately documents bonus codes and lottery codes: the latter award draw entries rather than a guaranteed cash amount.",
-            "Use only the code route and promotion shown in your account. A code can be expired, exhausted or restricted to selected users. Never pay a third party to unlock a code or share your login with a supposed code generator."
-          ],
-          "source": {
-            "title": "Freecash: code types and availability",
-            "url": "https://freecash.com/academy/en/support/account/rewards/where-freecash-codes"
-          }
-        },
-        {
-          "heading": "Check the first-cashout requirement in your region",
-          "paragraphs": [
-            "The current help lists US$25 as the first-withdrawal threshold, with regional differences, plus email and ID verification. Your Cashout screen is the reference for the exact amount. Later withdrawals follow the chosen method’s minimum.",
-            "Check this before earning toward a payout. Submit verification only through the official process, and do not assume a screenshot from another country establishes your eligibility."
-          ],
-          "source": {
-            "title": "Freecash: first-withdrawal requirements",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        },
-        {
-          "heading": "PayPal: 5% plus a fixed fee on small amounts",
-          "paragraphs": [
-            "The PayPal guide lists a 5% fee, plus US$1 on the US$5, US$10 and US$20 options. Larger options do not have that additional US$1 fee. Confirm the exact charge on your own screen before submitting.",
-            "For example, if those rules apply to a US$10 option, the fees total US$1.50 and the amount after those Freecash fees is US$8.50, before any separate currency conversion. This is an arithmetic example, not a payment we received. Compare the final usable value, not only the gross amount."
-          ],
-          "source": {
-            "title": "Freecash: current PayPal withdrawal fees",
-            "url": "https://freecash.com/academy/en/support/withdrawal/cash/how-withdraw-to-paypal"
-          }
-        },
-        {
-          "heading": "Follow the request and the redemption email",
-          "paragraphs": [
-            "After requesting a withdrawal, check My Withdrawals. The current help explains that PayPal payments usually use Tremendous; follow the redemption email when your request is sent. Check the inbox you entered and its spam folder.",
-            "A security review and delivery to a bank are different waits. Use the processing guidance for the selected method and contact support if the status is Rejected or the stated window is exceeded. Do not submit a second request merely because a claim email has not appeared."
-          ],
-          "source": {
-            "title": "Freecash: pending withdrawal and delivery checks",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/why-withdrawal-pending"
-          }
-        }
-      ],
-      "steps": [
-        "Read the code’s actual conditions; do not count an uncredited bonus as available balance.",
-        "Check the regional threshold and verification request in Cashout.",
-        "Compare the amount, fee, payout currency and method before confirming.",
-        "Use the correct payout email and keep the transaction reference.",
-        "Follow My Withdrawals and any required redemption email."
-      ],
-      "pros": [
-        "Published instructions explain verification and the payment claim process.",
-        "The confirmation screen lets you compare the final fee before submitting."
-      ],
-      "cons": [
-        "Small PayPal withdrawals can have a fixed fee in addition to 5%.",
-        "Minimums, availability, verification and processing depend on the region and method."
-      ],
-      "faq": [
-        {
-          "q": "Is the first minimum always US$25?",
-          "a": "The help lists US$25 but explicitly allows regional differences. Check your Cashout screen."
-        },
-        {
-          "q": "Is the PayPal fee only 5%?",
-          "a": "The current guide adds US$1 to the US$5, US$10 and US$20 options. Confirm your exact fee before withdrawing."
-        },
-        {
-          "q": "Is an email confirmation already the payment?",
-          "a": "Not always. Some messages confirm the request; a Tremendous redemption email may require a further claim action. Check the request status and the instructions in your account."
-        }
-      ],
-      "verdict": "Check the regional minimum and the net amount before requesting payment. Do not choose a less suitable reward solely to avoid a fee, or assume a referral code guarantees a bonus.",
-      "imageAlt": "Freecash referral-link panel with identifier 3C7GKG",
-      "caption": "This saved screen shows a referral link, not a withdrawal receipt.",
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "freecash-games-offers",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-games-and-offers-how-to-earn-more",
-      "title": "Freecash Game Offers (2026): How to Choose, Compare Goals & Track Progress",
-      "description": "Choose Freecash game offers by reachable milestones, deadlines and spending. Learn how to check tracking and document missing credit without chasing a headline total.",
-      "intro": "The largest advertised reward does not identify the best Freecash game for you. Catalogs vary and the total can combine several difficult or paid milestones. This is a method for evaluating the offers you actually see, not a ranking of games we have played and tested.",
-      "sections": [
-        {
-          "heading": "Compare reachable milestones, not the maximum",
-          "paragraphs": [
-            "Write down each goal separately: what action counts, its deadline, reward, new-player rule and any purchase requirement. Check whether the deadline refers to starting the offer, installing the game or completing a previous milestone; use the wording on that offer.",
-            "Separate stages you expect to finish without spending from those that require a purchase or uncertain late-game progress. If the free stages alone do not interest you, a large headline total is not a good reason to install."
-          ]
-        },
-        {
-          "heading": "A simple example for comparing two offers",
-          "paragraphs": [
-            "Hypothetical example: offer A advertises US$100, but only US$2 of its goals fit your available time. Offer B advertises US$8, with US$4 of goals you expect to attempt in the same time. Compare the US$2 and US$4 reachable portions, not the US$100 and US$8 headlines. These are invented amounts for the calculation, not live offers.",
-            "Deduct any required purchase and allow for uncertainty. A goal that depends on spending is a cost you could lose if the activity does not qualify. Decide your spending and time limits before playing, rather than increasing them to recover time already spent."
-          ]
-        },
-        {
-          "heading": "Check tracking before investing more time",
-          "paragraphs": [
-            "Freecash’s checklist says to use the offer’s installation route, keep the same device, avoid previously installed games and check the required tracking settings. VPNs, ad blockers and custom DNS can disrupt reporting.",
-            "Read the permissions first. If you choose not to permit tracking, skip that offer. Do not remove protections without understanding the change, and do not assume that changing a setting after completion will recreate missing events."
-          ],
-          "source": {
-            "title": "Freecash: tracking checklist",
-            "url": "https://freecash.com/academy/en/support/offer/tracking/avoid-these-mistakes-while-tracking"
-          }
-        },
-        {
-          "heading": "What to keep when an installation or goal is missing",
-          "paragraphs": [
-            "Save the original conditions, offer name, start time, deadline, player identifier and screenshots showing the completed goal. Check My Offers and the troubleshooting tool before spending more or reinstalling the game.",
-            "For a first installation that has not appeared, the official guide asks users to wait 48 hours before opening a manual ticket with the evidence. Use any waiting period or support instructions shown for your particular task. An investigation does not guarantee credit."
-          ],
-          "source": {
-            "title": "Freecash: first-install troubleshooting",
-            "url": "https://freecash.com/academy/en/support/offer/tracking/troubleshoot-first-install-tracking"
-          }
-        }
-      ],
-      "steps": [
-        "List the goal, deadline and reward for each milestone.",
-        "Compare only the stages you expect to attempt within your limits.",
-        "Check new-player eligibility and the permissions before installing.",
-        "Start through the offer and confirm an early action registers.",
-        "Keep completion evidence and use the stated support process if credit is missing."
-      ],
-      "pros": [
-        "Comparing individual milestones makes the real commitment clearer.",
-        "Evidence saved before starting helps explain a missing-credit problem."
-      ],
-      "cons": [
-        "The catalog changes, so another user’s offer may not be available to you.",
-        "Late goals, purchases and failed tracking can make the headline total impractical."
-      ],
-      "faq": [
-        {
-          "q": "Which Freecash game pays the most?",
-          "a": "There is no universal answer from the headline total. Compare the eligible milestones, deadline, costs and time on the offers shown to you."
-        },
-        {
-          "q": "Should I buy something in a game to unlock a reward?",
-          "a": "Only consider a purchase after reading its exact conditions and accepting the possibility of no reward. A promised milestone is not a refund guarantee."
-        },
-        {
-          "q": "Does reinstalling a game make me a new user?",
-          "a": "No. The official tracking guide warns that previously installed games are not eligible for a new-install reward. Reinstalling does not reset that history."
-        }
-      ],
-      "verdict": "Choose by reachable goals and your own limits. Check the first tracking event early and keep the original offer evidence before committing more time or money.",
-      "imageAlt": "Freecash referral-link panel with identifier 3C7GKG",
-      "caption": "This saved screen shows a referral link, not a withdrawal receipt.",
-      "modifiedDate": "2026-11-15"
+      "relatedIds": ["dramabox", "pinedrama", "short-drama-apps-compared"]
     },
     {
       "id": "attapoll",
@@ -6190,7 +4124,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "When a completed survey has no reward",
           "paragraphs": [
             "A finished survey is not automatically a paid survey. The reward depends on validation: the study's provider checks that your completion met the rules, and that check decides the credit. When one specific survey finishes without a reward, the route is Settings > Help > Surveys, with the survey's name and details ready.",
-            "For the next step, [the cash-out guide](/en/attapoll-cash-out-paypal/) explains minimums and payment statuses, [the games guide](/en/attapoll-games-rewards/) covers milestones, and [the referral guide](/en/attapoll-referral-code/) explains how to use cgfky. If you are weighing Play credit against PayPal surveys, check our [Google Opinion Rewards vs. Prime Opinion and AttaPoll comparison](/en/google-opinion-rewards-vs-prime-opinion-cash-surveys/). If you decide to install AttaPoll, you can use the invitation link below. Check the developer and current terms on the official app-store page before downloading."
+            "For the next step, [the cash-out guide](/en/attapoll-cash-out-paypal/) explains minimums and payment statuses, [the games guide](/en/attapoll-games-rewards/) covers milestones, and [the referral guide](/en/attapoll-referral-code/) explains how to use cgfky. If you are weighing Play credit against PayPal surveys, check our [reward apps comparison: cash, points or store credit](/en/reward-apps-cash-points-credit/). If you decide to install AttaPoll, you can use the invitation link below. Check the developer and current terms on the official app-store page before downloading."
           ],
           "sources": [
             {
@@ -6267,12 +4201,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/en-us/get-paid-to-test-and-play-games-with-attapoll/"
         }
       ],
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "attapoll-saque",
-        "attapoll-convite",
-        "attapoll-jogos"
-      ],
+      "relatedIds": ["compare", "attapoll-saque", "attapoll-convite", "attapoll-jogos"],
       "tables": [
         {
           "heading": "AttaPoll 2026 Quick Verdict: Surveys, Stars & Cash-Out Facts",
@@ -6346,6 +4275,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "attapoll",
       "category": "rewards",
       "slug": "attapoll-cash-out-paypal",
+      "modifiedDate": "2026-12-16",
       "title": "AttaPoll Cash Out: PayPal, Minimums and Timing",
       "description": "Learn how to cash out from AttaPoll, check your PayPal minimum and understand pending payments. See which methods appear in one example account.",
       "intro": "To cash out from AttaPoll, check your confirmed balance, the minimum for your chosen method and the receiving account details before submitting a request. The official help says sending a payment can sometimes take up to 72 hours. Your next step depends on whether the request is pending, failed or marked complete.",
@@ -6444,6 +4374,18 @@ export const articles:Record<Locale,Article[]>={
             "url": "https://attapoll.app/join/cgfky",
             "sponsored": true
           }
+        },
+        {
+          "heading": "Our payout proof: US$3.32 from ATTAPOLL LTD in PayPal",
+          "paragraphs": [
+            "The PayPal notification arrived on 30 November 2026. The message header shows 07:01, while the phone's email view displays 7:05 — a difference we report as-is rather than guessing at. The notification comes from PayPal, and the body names ATTAPOLL LTD as the sender of the money: \"ATTAPOLL LTD enviou US$ 3,32 para você\", or ATTAPOLL LTD sent you US$3.32.",
+            "Our test account runs in Portuguese, which is why the receipt text is in Portuguese even though the amount is in US dollars. We redacted the personal data — email addresses and account identifiers — before publishing the screenshot. What remains visible is the sender and the amount; the date is recorded in the caption from the original notification. When you check your own receipt, match those same three fields against the wallet before celebrating."
+          ],
+          "image": {
+            "key": "attapoll-paypal",
+            "alt": "PayPal email receipt showing ATTAPOLL LTD sent US$3.32, with personal data redacted.",
+            "caption": "The PayPal notification for our US$3.32 AttaPoll payout, received 30 November 2026 at 07:01. The email text is in Portuguese (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); personal data has been redacted."
+          }
         }
       ],
       "steps": [
@@ -6514,11 +4456,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=es"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-jogos",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["attapoll", "attapoll-jogos", "attapoll-convite"],
       "tables": [
         {
           "heading": "Methods shown in the Portuguese-language example",
@@ -6731,11 +4669,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/en-us/help/"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["attapoll", "attapoll-saque", "attapoll-convite"],
       "tables": [
         {
           "heading": "Two game offers in the supplied screenshot",
@@ -6814,16 +4748,12 @@ export const articles:Record<Locale,Article[]>={
             "sponsored": true
           },
           {
-            "label": "AttaPoll cash-out minimums",
+            "label": "AttaPoll cash-out minimums + our $3.32 PayPal proof",
             "url": "/en/attapoll-cash-out-paypal/"
           },
           {
             "label": "AttaPoll games rewards explained",
             "url": "/en/attapoll-games-rewards/"
-          },
-          {
-            "label": "Our $3.32 PayPal payout proof",
-            "url": "/en/attapoll-payout-proof-paypal/"
           }
         ]
       },
@@ -6927,7 +4857,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Cashing out the bonus: the $3 PayPal minimum and gift cards",
           "paragraphs": [
             "The Google Play and App Store listings advertise a $3 withdrawal minimum, and our Balance screen showed exactly US$3 for PayPal, with the banner in the screenshot below. The terms say thresholds vary by country and payment method, so check your own Balance screen before planning the cash-out.",
-            "PayPal, gift cards and charity donation are the official options, and our Brazilian test account also displayed Revolut. Most payments arrive within minutes, occasionally up to 72 hours per the help page. We documented a real US$3.32 withdrawal in [our payout proof](/en/attapoll-payout-proof-paypal/), and the method-by-method minimums are in [the cash-out guide](/en/attapoll-cash-out-paypal/)."
+            "PayPal, gift cards and charity donation are the official options, and our Brazilian test account also displayed Revolut. Most payments arrive within minutes, occasionally up to 72 hours per the help page. Our [cash-out guide](/en/attapoll-cash-out-paypal/) documents a real US$3.32 withdrawal and lists the method-by-method minimums."
           ],
           "image": {
             "key": "attapoll-metodos-083",
@@ -7074,12 +5004,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/en-us/ambassadors/"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-jogos",
-        "attapoll-pagamento"
-      ],
+      "relatedIds": ["attapoll", "attapoll-saque", "attapoll-jogos"],
       "tables": [
         {
           "heading": "AttaPoll referral code quick facts (2026)",
@@ -7351,160 +5276,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-baixar",
-        "tiktoklite"
-      ]
-    },
-    {
-      "id": "tiktoklite-baixar",
-      "app": "tiktoklite",
-      "category": "guides",
-      "slug": "download-tiktok-lite",
-      "title": "Download TikTok Lite 2026: Official Android Link, iOS Info & Code DL70959891",
-      "description": "How to download TikTok Lite safely on Android (com.zhiliaoapp.musically.go), check iOS regional availability, and start with invite link and code DL70959891.",
-      "intro": "TikTok Lite is the official lightweight edition of TikTok built for phones with tighter storage, slower mobile networks, or limited data plans. Downloading it through an official store listing — or via an official invite link if you plan to join the rewards event — keeps your device safe from modified third-party APKs.",
-      "sections": [
-        {
-          "heading": "Official TikTok Lite download options for Android and iPhone",
-          "paragraphs": [
-            "On Android, the official app published by TikTok Pte. Ltd. appears on Google Play under package com.zhiliaoapp.musically.go (and in some markets under com.ss.android.ugc.tiktok.lite). Always verify the developer name TikTok Pte. Ltd. before tapping Install, and avoid unofficial APK mirror sites.",
-            "If you also want to participate in a referral campaign as a new user, you can start directly from the official TikTok Lite invitation link below, which carries invite code DL70959891 (#DL70959891) and redirects to the app setup flow."
-          ],
-          "cta": {
-            "label": "Download TikTok Lite via official invite link",
-            "url": "https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/",
-            "sponsored": true
-          },
-          "sources": [
-            {
-              "title": "TikTok Lite on Google Play (com.zhiliaoapp.musically.go)",
-              "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=en"
-            }
-          ]
-        },
-        {
-          "heading": "Is TikTok Lite available on iPhone (iOS)?",
-          "paragraphs": [
-            "Unlike Android, TikTok Lite on the Apple App Store is only distributed in select regions and is not listed in every country's storefront (for example, several App Store country pages return unavailable/404). If TikTok Lite does not appear when you search your local App Store, only the standard TikTok app is supported for your Apple ID region.",
-            "Do not install third-party enterprise profiles or sideloaded iOS files claiming to unlock TikTok Lite rewards, as those violate platform security rules and can compromise your account."
-          ],
-          "sources": [
-            {
-              "title": "TikTok Terms of Service",
-              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
-            },
-            {
-              "title": "TikTok Privacy Policy",
-              "url": "https://www.tiktok.com/legal/page/row/privacy-policy/en"
-            }
-          ]
-        },
-        {
-          "heading": "TikTok Lite vs. standard TikTok: what changes after installing",
-          "paragraphs": [
-            "TikTok Lite focuses on fast video playback, short dramas, and lower storage and mobile data usage. In eligible regions like Brazil, it also displays a dedicated Rewards tab with daily check-ins, ad-watching tasks, and friend referrals where new eligible users can apply code DL70959891.",
-            "Creator tools, advanced video effects, and certain live-streaming features remain more complete in the main TikTok app, so choose Lite if you prioritize lighter storage or regional rewards."
-          ],
-          "sources": [
-            {
-              "title": "TikTok Support: Referral Program",
-              "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
-            }
-          ]
-        }
-      ],
-      "tables": [
-        {
-          "heading": "TikTok Lite vs. Standard TikTok overview",
-          "columns": [
-            "Feature",
-            "TikTok Lite",
-            "Standard TikTok"
-          ],
-          "rows": [
-            [
-              "Primary focus",
-              "Lightweight video viewing and lower data use",
-              "Full viewing, editing, effects, and live tools"
-            ],
-            [
-              "Android package",
-              "com.zhiliaoapp.musically.go (TikTok Pte. Ltd.)",
-              "com.zhiliaoapp.musically"
-            ],
-            [
-              "iOS availability",
-              "Limited to selected App Store regions",
-              "Widely available on App Store"
-            ],
-            [
-              "Invite code DL70959891",
-              "Supported in eligible reward regions for new users",
-              "Different campaign rules apply by region"
-            ]
-          ],
-          "afterSectionIndex": 2
-        }
-      ],
-      "steps": [
-        "Open the invitation link on your phone or go directly to Google Play and search for TikTok Lite by TikTok Pte. Ltd.",
-        "Confirm the official package com.zhiliaoapp.musically.go and tap Install.",
-        "Open the app and create a new account if you have never registered on that device.",
-        "Tap the Rewards icon within 24 hours and check whether invite code DL70959891 was linked automatically or needs manual entry."
-      ],
-      "stepsSectionIndex": 0,
-      "pros": [
-        "Smaller footprint and faster loading on entry-level Android phones",
-        "Available directly through Google Play and official TikTok invite links"
-      ],
-      "cons": [
-        "Not listed on the Apple App Store in all countries",
-        "Fewer video editing effects than the full TikTok app"
-      ],
-      "faq": [
-        {
-          "q": "Is TikTok Lite free and safe to download?",
-          "a": "Yes, when downloaded from Google Play (published by TikTok Pte. Ltd.) or via an official TikTok referral link. Avoid unknown third-party APK sites."
-        },
-        {
-          "q": "What is the invite link and code to use after downloading?",
-          "a": "You can download via https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/ and, if prompted for a manual code on a new eligible account, enter DL70959891."
-        },
-        {
-          "q": "Why can I not find TikTok Lite on my iPhone App Store?",
-          "a": "TikTok Lite on iOS is only published in selected App Store regions. If it is absent in your country, use the standard TikTok app."
-        }
-      ],
-      "verdict": "Download TikTok Lite exclusively from Google Play or the official TikTok invite link to avoid modified APKs. If you are a brand-new Android user in a supported rewards country, starting through the invite link with code DL70959891 keeps setup simple.",
-      "imageKey": "tiktoklite-tarefas",
-      "imageAlt": "TikTok Lite Rewards and daily tasks screen on Android",
-      "caption": "TikTok Lite interface on Android (com.zhiliaoapp.musically.go) showing daily tasks and rewards.",
-      "imageWide": false,
-      "secondImage": {
-        "key": "tiktoklite-convite",
-        "alt": "TikTok Lite Invite Friends and video watching progress screen",
-        "caption": "Invite New Friends and watch-time tracker inside TikTok Lite.",
-        "wide": false
-      },
-      "sources": [
-        {
-          "title": "TikTok Lite on Google Play (com.zhiliaoapp.musically.go)",
-          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=en"
-        },
-        {
-          "title": "TikTok Support: Referral Program",
-          "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/tiktok-referral-program"
-        },
-        {
-          "title": "TikTok Terms of Service",
-          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
-        }
-      ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite"]
     },
     {
       "id": "tiktoklite",
@@ -7652,10 +5424,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite-baixar"
-      ]
+      "relatedIds": ["tiktoklite-convite"]
     },
     {
       "id": "dramagood",
@@ -7785,15 +5554,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "dramagood-saque",
-        "dramagood-tarefas",
-        "cashdrama",
-        "dramastack",
-        "pinedrama",
-        "dramabox"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "dramagood-saque", "dramagood-tarefas", "cashdrama", "dramastack", "pinedrama", "dramabox"]
     },
     {
       "id": "dramagood-saque",
@@ -7915,13 +5676,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "dramagood",
-        "dramagood-tarefas",
-        "cashdrama-withdraw",
-        "cashdrama-proofs",
-        "freecash-bonus-cashout"
-      ]
+      "relatedIds": ["dramagood", "dramagood-tarefas", "cashdrama-withdraw", "cashdrama-proofs", "freecash"]
     },
     {
       "id": "dramagood-tarefas",
@@ -8052,14 +5807,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "dramagood",
-        "dramagood-saque",
-        "cashdrama",
-        "pinedrama",
-        "attapoll",
-        "tiktoklite"
-      ]
+      "relatedIds": ["dramagood", "dramagood-saque", "cashdrama", "pinedrama", "attapoll", "tiktoklite"]
     },
     {
       "id": "cashfortunedrama",
@@ -8260,15 +6008,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.reward.drama.earn.watch.tool&hl=en"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "cashdrama",
-        "dramastack",
-        "dramagood",
-        "primeopinion",
-        "pawns",
-        "freecash"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "cashdrama", "dramastack", "dramagood", "primeopinion", "pawns", "freecash"]
     },
     {
       "id": "short-drama-apps-compared",
@@ -8352,7 +6092,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: symbolic regional cents vs. pure streaming",
           "paragraphs": [
             "Unlike those clones, [PineDrama](/en/pinedrama-reviews-tiktok-short-dramas-app/) (com.ss.android.ttmd.video) is an official TikTok product and publishes its math openly where the promotional tab exists: in Brazil, 30,000 points equal R$ 1 (~$0.18 USD), with PIX cashout tiers of R$ 0.10 (one-time), R$ 0.50, R$ 1.00, and R$ 2.00. However, watching 30 daily 30-second ads (15 minutes of commercials) yields at most 12,000 points (~R$ 0.40), and the Rewards tab is absent in most US, European, and Spanish-speaking markets—see our [PineDrama download, TikTok login & PC availability guide](/en/pinedrama-app-download-login-pc-shows-guide/) to verify official mobile store packages.",
-            "DramaBox (com.storymatrix.drama), meanwhile, never pretends to pay cash. Its Reward Coins (+10 to +30 per ad) exist solely to unlock locked episodes inside a freemium catalog of 16,000+ dramas, which you can collect without paying via our [how to get free DramaBox coins guide](/en/how-to-get-free-dramabox-coins-unlock-episodes/) or compare against paid plans in our [DramaBox recharge vs. VIP pricing guide](/en/dramabox-subscription-cost-how-to-cancel/).",
+            "DramaBox (com.storymatrix.drama), meanwhile, never pretends to pay cash. Its Reward Coins (+10 to +30 per ad) exist solely to unlock locked episodes inside a freemium catalog of 16,000+ dramas, which you can collect without paying (see our [DramaBox review](/en/dramabox-app-review-free-or-paid-safe/)) or compare against paid plans in our [DramaBox recharge vs. VIP pricing guide](/en/dramabox-subscription-cost-how-to-cancel/).",
             "Another big-brand option is [Melolo](/en/does-melolo-pay-real-money/), ByteDance's short drama app. On a Brazilian test account, its reward history showed a completed R$ 0.50 (~$0.09) cashout, the cashout screen converted 33,000 coins into R$ 1 (~$0.18), and the next levels of R$ 2.50 and R$ 25 required 7 consecutive days of login. Like PineDrama, it pays cents, and its rewards vary by country."
           ],
           "image": {
@@ -8384,7 +6124,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Side-by-side: verified apps that pay via PayPal, PIX & gift cards",
           "paragraphs": [
             "When your goal is withdrawable cash rather than entertainment, dedicated survey and task platforms replace fake $500 counters with realistic thresholds. [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) shows exact USD values before each survey (such as $0.27 for 2 minutes), supports PayPal, Venmo, bank transfer, and gift cards from $5.25 USD, and adds a +10% 24-hour bonus with code ALNTFL. [AttaPoll](/en/attapoll-how-it-works/) pairs short mobile surveys with star completion ratings and low regional PayPal minimums ($3 on English Google Play / €2.50 on Spanish Google Play).",
-            "For mixed earning channels, [Pawns.app](/en/pawns-app-review-how-it-works/) combines optional internet sharing with surveys and mobile game milestones from a $5.00 USD PayPal or Bitcoin minimum (plus code 6823713 for a $3 bonus split into $1 across your first three eligible cashouts). [Freecash](/en/freecash-offers-referrals-guide/) focuses on higher-value mobile game milestones and offers operated by Almedia GmbH, though users should check regional first-cashout minimums (such as $25 in help docs) and PayPal fees (5% plus $1 on $5–$20 tiers) in our [Freecash legitimacy and rules review](/en/freecash-reviews-is-it-legit-or-scam/)."
+            "For mixed earning channels, [Pawns.app](/en/pawns-app-review-how-it-works/) combines optional internet sharing with surveys and mobile game milestones from a $5.00 USD PayPal or Bitcoin minimum (plus code 6823713 for a $3 bonus split into $1 across your first three eligible cashouts). [Freecash](/en/freecash-offers-referrals-guide/) focuses on higher-value mobile game milestones and offers operated by Almedia GmbH, though users should check regional first-cashout minimums (such as $25 in help docs) and PayPal fees (5% plus $1 on $5–$20 tiers) before cashing out."
           ],
           "image": {
             "key": "primeopinion-rewards",
@@ -8523,210 +6263,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "DramaStack displays a R$ 300 (~$55–$60 USD) cashout floor and R$ 1,510+ tiers, while its privacy policy states virtual coins cannot convert to currency.",
       "imageKey": "dramastack-payout",
       "imageWide": false,
-      "relatedIds": [
-        "dramastack",
-        "cashdrama",
-        "cashfortunedrama",
-        "dramagood",
-        "pinedrama-rewards",
-        "melolo",
-        "primeopinion",
-        "pawns",
-        "tiktoklite"
-      ]
-    },
-    {
-      "id": "opinion-vs-primeopinion-attapoll",
-      "app": "compare",
-      "category": "rewards",
-      "slug": "google-opinion-rewards-vs-prime-opinion-cash-surveys",
-      "title": "Google Opinion Rewards vs Prime Opinion (2026): Play Credit vs PayPal Cash",
-      "description": "Compare Google Opinion Rewards vs. Prime Opinion and AttaPoll: Android Google Play credit (1-year expiry) vs. real PayPal cash, survey availability, and bonuses.",
-      "modifiedDate": "2026-11-18",
-      "intro": "Google Opinion Rewards is one of the best-known survey apps on Android, yet many users discover only after answering questionnaires that Android rewards arrive as Google Play Store credit—not withdrawable PayPal or bank money. Comparing [Google Opinion Rewards](/en/google-opinion-rewards-how-it-works/) side by side against [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) and [AttaPoll](/en/attapoll-how-it-works/) shows when Play credit makes sense and when cash-focused survey platforms fit better.",
-      "topCallout": {
-        "title": "Read the full individual reviews before choosing",
-        "text": "Explore payout screenshots, survey rules, and official terms in our dedicated guides:",
-        "links": [
-          {
-            "label": "Google Opinion Rewards guide (Play credit & expiry)",
-            "url": "/en/google-opinion-rewards-how-it-works/"
-          },
-          {
-            "label": "Prime Opinion review (+10% code ALNTFL)",
-            "url": "/en/prime-opinion-review-how-it-works-is-it-legit/"
-          },
-          {
-            "label": "AttaPoll guide (star ratings & code cgfky)",
-            "url": "/en/attapoll-how-it-works/"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Reward type and expiration: Google Play credit vs. PayPal cash",
-          "paragraphs": [
-            "The biggest divide among these three apps is what your balance can actually buy. According to Google's official documentation, [Google Opinion Rewards on Android](/en/google-opinion-rewards-how-it-works/) pays in Google Play credit rather than bank transfers or PayPal cash, and each Android credit expires one year after it is issued. On iOS, availability and payment rules differ by market, so platform documentation matters before you start.",
-            "By contrast, [Prime Opinion](/en/prime-opinion-payout-methods-paypal-bonus-code/) displays balances directly in US dollars and supports PayPal, Venmo (where eligible), bank transfers, and digital gift cards (including Google Play) starting from $5.25 USD. [AttaPoll](/en/attapoll-cash-out-paypal/) also pays out to cash wallets such as PayPal and Revolut alongside regional gift cards—without locking your rewards inside a single app store."
-          ]
-        },
-        {
-          "heading": "Survey availability and user control: Prime Opinion (ALNTFL) vs. passive alerts",
-          "paragraphs": [
-            "In Google Opinion Rewards, surveys arrive passively based on your profile and service eligibility; there is no browsable wall of questionnaires, and some invitations expire within 24 hours while credits can take a few days to appear. That makes it impossible to plan a steady survey session.",
-            "Prime Opinion puts an active list on your home dashboard with three sorting filters—Best Match, Short Surveys (under 5 minutes), and Highest Payout—plus community star ratings (such as 5 stars across 110 reviews) and upfront USD amounts (for example, $0.27 USD for a 2-minute survey) alongside mobile game offers. New members who sign up with the official invite link or enter code ALNTFL within 24 hours receive a +10% bonus on all completed surveys for their first 24 hours."
-          ],
-          "image": {
-            "key": "primeopinion-home",
-            "alt": "Prime Opinion home dashboard displaying live USD balance, short surveys, and +25% promotional boosters",
-            "caption": "Prime Opinion lets users filter Best Match and Short Surveys with upfront dollar rewards and +10% 24h boost via code ALNTFL.",
-            "wide": false
-          },
-          "cta": {
-            "label": "Join Prime Opinion & activate +10% bonus (code ALNTFL)",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "AttaPoll survey cards, star ratings, and 7-day code cgfky",
-          "paragraphs": [
-            "[AttaPoll](/en/attapoll-how-it-works/) also gives you an active feed of surveys, mobile games, and tasks instead of waiting solely on random push alerts. Each survey card lists the advertised reward, estimated duration, and a star rating—which AttaPoll's help center defines as the relative likelihood of finishing that survey (for instance, our captured account showed $0.12 for 12 minutes with 2 stars and $0.39 for 8 minutes with 3 stars, plus a $0.02 11-question unlock card).",
-            "Like Prime Opinion, AttaPoll remains subject to demographic screening, filled quotas, and provider validation, so starting a survey never guarantees credit. New users who want to apply [AttaPoll referral code cgfky](/en/attapoll-referral-code/) can enter it in Settings within seven days of registration, provided no referral has already been linked."
-          ],
-          "image": {
-            "key": "attapoll-pesquisas",
-            "alt": "AttaPoll survey list showing dollar rewards, estimated minutes, and star completion ratings",
-            "caption": "AttaPoll survey feed: each card displays reward, estimated duration, and star rating indicating relative completion likelihood.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Minimum cashouts, processing times, and regional rules",
-          "paragraphs": [
-            "Withdrawal rules depend heavily on your country and account. Google Opinion Rewards has no cashout threshold on Android because Play credit goes straight to your Google account (spendable only on eligible Play Store items within one year). [Prime Opinion's cashout menu](/en/prime-opinion-payout-methods-paypal-bonus-code/) starts at $5.25 USD across PayPal, Venmo, and digital gift cards; gift card codes often issue almost immediately, while PayPal transfers typically arrive within minutes to 24 hours (note that some methods can carry small third-party fees and only one verified account is allowed).",
-            "For [AttaPoll withdrawals](/en/attapoll-cash-out-paypal/), there is no single global minimum: your Balance screen sets the exact floor by country and method. As reference points, the English Google Play listing mentions $3 and the Spanish listing mentions €2.50, while our captured Portuguese-interface account displayed a $2.52 USD balance alongside PayPal, Revolut, and local retail gift cards. Official AttaPoll help states that sending a payment can take up to 72 hours."
-          ],
-          "image": {
-            "key": "primeopinion-rewards",
-            "alt": "Prime Opinion cashout menu showing PayPal, Venmo, and gift cards starting at $5.25 USD",
-            "caption": "Prime Opinion redemption menu: PayPal, Venmo, and digital gift cards starting from $5.25 USD.",
-            "wide": false
-          },
-          "cta": {
-            "label": "Download AttaPoll with invite code cgfky",
-            "url": "https://attapoll.app/join/cgfky",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Can you use all three survey apps together?",
-          "paragraphs": [
-            "Yes—because Google Opinion Rewards runs passively while Prime Opinion and AttaPoll offer active survey lists, using them together fits different goals without conflict. Keep Google Opinion Rewards installed solely to offset apps, games, or subscriptions inside the Google Play Store before its 1-year expiration window runs out.",
-            "When you want real cash you can spend anywhere via PayPal or regional transfers, prioritize Prime Opinion (especially during the 24-hour +10% window from code ALNTFL) and keep AttaPoll open as a secondary mobile feed with [code cgfky](/en/attapoll-referral-code/) and a low regional cashout floor."
-          ],
-          "image": {
-            "key": "attapoll-carteira",
-            "alt": "AttaPoll wallet screen showing accumulated USD 2.52 balance and withdrawal button",
-            "caption": "AttaPoll Balance screen ($2.52 USD example): actual withdrawal minimums and supported methods depend on your country and account.",
-            "wide": false
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "Google Opinion Rewards vs. Prime Opinion vs. AttaPoll (2026 Comparison)",
-          "columns": [
-            "Feature",
-            "Google Opinion Rewards",
-            "Prime Opinion",
-            "AttaPoll"
-          ],
-          "rows": [
-            [
-              "Reward type",
-              "Google Play credit on Android (iOS rules vary)",
-              "USD cash (PayPal, Venmo, bank transfer) & gift cards",
-              "Cash wallets (PayPal, Revolut) & regional gift cards"
-            ],
-            [
-              "Expiry / Cashout floor",
-              "Android Play credit expires in 1 year; no bank/PayPal withdrawal",
-              "From $5.25 USD (minutes to 24h for PayPal; instant cards)",
-              "Varies by country/method ($3 EN / €2.50 ES Play Store notes; up to 72h send)"
-            ],
-            [
-              "Survey control",
-              "Passive notifications; unpredictable frequency; 24h survey expiry",
-              "Active list with Best Match, Short (<5 min) & Highest Payout filters + games",
-              "Active list with reward, duration, star completion odds + games/tasks"
-            ],
-            [
-              "Invite / Bonus code",
-              "Generic share link only (no rewarded referral bonus)",
-              "Code ALNTFL (+10% survey bonus for 24h after registration)",
-              "Code cgfky (enter in Settings within 7 days of sign-up)"
-            ],
-            [
-              "Best practical use",
-              "Offsetting occasional Play Store apps, books, or subscriptions",
-              "Fastest structured cashouts via PayPal & transparent USD pricing",
-              "Quick mobile surveys with low regional minimums alongside Prime Opinion"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ],
-      "steps": [
-        "Decide your goal first: Google Play Store credit (Google Opinion Rewards) or withdrawable cash (Prime Opinion and AttaPoll).",
-        "Keep Google Opinion Rewards on Android only for Play Store spending, and track its 1-year credit expiration.",
-        "Register on Prime Opinion via the official link and activate code ALNTFL within 24 hours to claim the +10% survey boost.",
-        "Install AttaPoll, apply code cgfky in Settings within 7 days, and prioritize 3-star or higher-likelihood surveys.",
-        "Always check your own account's regional withdrawal methods and minimums before requesting a PayPal or gift-card payout."
-      ],
-      "pros": [
-        "Explains the core difference between locked Android Google Play credit and withdrawable PayPal/wallet cash.",
-        "Verified bonus windows and real in-app screenshots for all three platforms with zero inflated earnings promises."
-      ],
-      "cons": [
-        "None of the three apps provide guaranteed daily survey volume or full-time income.",
-        "Available payout methods, currencies, and cashout minimums vary by country and account verification."
-      ],
-      "faq": [
-        {
-          "q": "Can I withdraw Google Opinion Rewards money to PayPal or a bank account?",
-          "a": "On Android, no. Google documents Android rewards strictly as Google Play credit for eligible Play Store purchases, with a 1-year expiration date and no bank or PayPal withdrawal. iOS availability and payment rules differ by country."
-        },
-        {
-          "q": "Which pays faster in real cash: Prime Opinion or AttaPoll?",
-          "a": "Prime Opinion starts at $5.25 USD for PayPal, Venmo, and gift cards and typically clears PayPal payouts within minutes to 24 hours. AttaPoll features lower regional minimums in many markets (such as $3 or €2.50 noted in Google Play descriptions, depending on country and method) with official payment sending up to 72 hours."
-        },
-        {
-          "q": "Is it worth using Google Opinion Rewards, Prime Opinion, and AttaPoll together?",
-          "a": "Yes. Because Google Opinion Rewards sends occasional passive alerts for Play Store credit while Prime Opinion and AttaPoll provide active survey dashboards for PayPal cash, running them side by side covers both Play purchases and withdrawable rewards."
-        },
-        {
-          "q": "How do I activate bonus codes ALNTFL and cgfky?",
-          "a": "For Prime Opinion, sign up through the referral link or enter code ALNTFL in Refer a Friend within 24 hours of registration for a +10% survey boost for 24 hours. For AttaPoll, enter code cgfky in Settings within 7 days of creating your account (if no referral is already applied)."
-        },
-        {
-          "q": "Do rewards expire on Prime Opinion or AttaPoll like on Google Opinion Rewards?",
-          "a": "Google explicitly states Android Google Opinion Rewards credits expire 1 year after being issued. Prime Opinion and AttaPoll do not apply that 1-year Play Store credit rule, though accounts remain subject to each platform's terms of service and regional rules."
-        }
-      ],
-      "verdict": "Choose Google Opinion Rewards only if you want Google Play credit for apps and subscriptions. When your goal is real cash via PayPal, bank transfer, or flexible gift cards, Prime Opinion (with +10% code ALNTFL) and AttaPoll (with low regional thresholds and code cgfky) are far more versatile—and combining all three lets you capture Play perks without giving up cash payouts.",
-      "imageAlt": "Google Opinion Rewards task screen showing available survey prompt and profile options",
-      "caption": "Google Opinion Rewards Android interface: short surveys pay Play Store credit (1-year expiry), not withdrawable cash.",
-      "imageKey": "opinion",
-      "imageWide": false,
-      "relatedIds": [
-        "opinion",
-        "primeopinion",
-        "primeopinion-cashout",
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-convite"
-      ]
+      "relatedIds": ["dramastack", "cashdrama", "cashfortunedrama", "dramagood", "pinedrama-rewards", "melolo", "primeopinion", "pawns", "tiktoklite"]
     },
     {
       "id": "microsoft-catalog",
@@ -8745,8 +6282,8 @@ export const articles:Record<Locale,Article[]>={
             "url": "/en/microsoft-rewards-points-guide/"
           },
           {
-            "label": "Google Opinion Rewards vs. Prime Opinion & AttaPoll (PayPal cash)",
-            "url": "/en/google-opinion-rewards-vs-prime-opinion-cash-surveys/"
+            "label": "Reward apps compared: cash, points or store credit",
+            "url": "/en/reward-apps-cash-points-credit/"
           }
         ]
       },
@@ -8788,7 +6325,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "When to use Microsoft Rewards vs. cash-paying survey apps",
           "paragraphs": [
             "Microsoft Rewards works best when you already use Bing, Edge, or Xbox and want to offset games, subscriptions, or retail gift cards—not if you need cash for bills. Because Microsoft points never convert into PayPal or bank deposits, expectations stay realistic when you treat it strictly as a store-credit perk.",
-            "If your main goal is withdrawable PayPal money or bank payouts alongside gift cards, pair Microsoft Rewards with active survey platforms such as [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) (cashouts starting from $5.25 USD and +10% 24h boost with code ALNTFL) or [AttaPoll](/en/attapoll-how-it-works/) (low regional thresholds and invite code cgfky). You can compare how cash survey apps differ from store-locked credit in our [survey rewards comparison guide](/en/google-opinion-rewards-vs-prime-opinion-cash-surveys/)."
+            "If your main goal is withdrawable PayPal money or bank payouts alongside gift cards, pair Microsoft Rewards with active survey platforms such as [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) (cashouts starting from $5.25 USD and +10% 24h boost with code ALNTFL) or [AttaPoll](/en/attapoll-how-it-works/) (low regional thresholds and invite code cgfky). You can compare how cash survey apps differ from store-locked credit in our [survey rewards comparison guide](/en/reward-apps-cash-points-credit/)."
           ],
           "image": {
             "key": "primeopinion-rewards",
@@ -8884,12 +6421,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "Official Microsoft Rewards portal: check your own Earn and Redeem tabs before planning around regional catalog rates or stamps.",
       "imageKey": "microsoft",
       "imageWide": false,
-      "relatedIds": [
-        "microsoft",
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ]
+      "relatedIds": ["microsoft", "compare", "primeopinion", "attapoll"]
     }
   ],
   "es": [
@@ -9095,11 +6627,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "pinedrama-rewards",
-        "tiktoklite"
-      ],
+      "relatedIds": ["short-drama-apps-compared", "pinedrama-rewards", "tiktoklite"],
       "modifiedDate": "2026-12-11"
     },
 {
@@ -9298,12 +6826,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-gire-ganhe",
-        "tiktoklite-cofrinho",
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-gire-ganhe", "tiktoklite-cofrinho", "tiktoklite-convite", "tiktoklite"]
 },
 {
       "id": "tiktoklite-gire-ganhe",
@@ -9495,11 +7018,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-cofrinho",
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-cofrinho", "tiktoklite-convite", "tiktoklite"]
 },
 {
       "id": "tiktoklite-cofrinho",
@@ -9671,11 +7190,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/es"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite-baixar",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-convite", "tiktoklite"]
     },
 {
       "id": "blooppop",
@@ -9835,11 +7350,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
         }
       ],
-      "relatedIds": [
-        "referral-code-guide",
-        "attapoll-convite",
-        "freecash"
-      ],
+      "relatedIds": ["referral-code-guide", "attapoll-convite", "freecash"],
       "imageWide": false,
       "modifiedDate": "2026-12-04"
     },
@@ -9848,6 +7359,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "bancointer",
       "category": "rewards",
       "slug": "codigo-invitacion-banco-inter",
+      "noindex": true,
       "title": "Código de Invitación Banco Inter: 2DGB2AU2",
       "description": "Código de invitación de Banco Inter 2DGB2AU2: abre tu cuenta y gana 200 puntos en Inter Loop. Mira dónde escribir el código y las reglas oficiales.",
       "intro": "El código de invitación de Banco Inter es 2DGB2AU2: quien abre la cuenta con ese código gana 200 puntos en Inter Loop, según el reglamento oficial de la campaña Indique e Ganhe. El código se escribe durante la apertura de la cuenta, en el campo que aparece justo después de crear la contraseña de acceso, y el premio es solo para quienes aún no son clientes de Inter. Banco Inter es un banco digital brasileño, por lo que la cuenta y la app están en portugués y pensadas para residentes en Brasil. En esta guía mostramos dónde escribir el código, cuántos puntos recibe cada tipo de cuenta y las reglas de la campaña; para el concepto en sí, consulta nuestra [guía sobre códigos de referido](/es/que-es-un-codigo-de-referido-significado-y-ejemplos/).",
@@ -9996,11 +7508,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.inter.co/"
         }
       ],
-      "relatedIds": [
-        "referral-code-guide",
-        "blooppop",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["referral-code-guide", "blooppop", "attapoll-convite"],
       "imageWide": false,
       "modifiedDate": "2026-12-07"
     },
@@ -10070,8 +7578,8 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Probamos estos programas en nuestras propias cuentas y registramos las pantallas. Los códigos siguientes son nuestros, así que podemos recibir una recompensa por referido si los usas. El bono y las condiciones los fija cada empresa, no nosotros, y pueden cambiar según el país o la campaña.",
             "El código cgfky de AttaPoll da $0.50 al nuevo usuario y $0.50 a quien invita en Estados Unidos, con importes distintos en otros países. Debe introducirse dentro de los siete días posteriores al registro, y quien invita también gana el 10% de las ganancias por encuestas completadas del amigo de por vida. Recorrimos las pantallas exactas en nuestra [guía del código de invitación de AttaPoll](/es/codigo-invitacion-attapoll/).",
-            "Freecash usa 3C7GKG como identificador de referido. El enlace lo aplica automáticamente; la introducción manual funciona después del registro, pero antes de abrir la caja de bienvenida. Las recompensas varían según el país y los usuarios afiliados antiguos no cuentan como referidos nuevos. Nuestra [guía del código de bono y retiro de Freecash](/es/freecash-codigo-de-bono-como-retirar-dinero/) explica la diferencia entre saldo de referido, bono y retiro.",
-            "Pawns.app usa el código numérico 6823713. El bono anunciado de $3 no se paga de una vez: se divide en $1 después de cada uno de los tres primeros retiros elegibles, y se aplican reglas de elegibilidad. Nuestra [guía del bono de referido y pagos de Pawns.app](/es/pawns-app-metodos-de-pago-bono-invitacion/) tiene las condiciones completas. El código ALNTFL de Prime Opinion añade un 10% a las ganancias por encuestas durante 24 horas; nuestra [guía de retiro y código de bono de Prime Opinion](/es/como-cobrar-en-prime-opinion-paypal-codigo-bono/) muestra dónde introducirlo.",
+            "Freecash usa 3C7GKG como identificador de referido. El enlace lo aplica automáticamente; la introducción manual funciona después del registro, pero antes de abrir la caja de bienvenida. Las recompensas varían según el país y los usuarios afiliados antiguos no cuentan como referidos nuevos.",
+            "Pawns.app usa el código numérico 6823713. El bono anunciado de $3 no se paga de una vez: se divide en $1 después de cada uno de los tres primeros retiros elegibles, y se aplican reglas de elegibilidad. Nuestra [guía de Pawns.app](/es/pawns-app-como-funciona-guia-completo/) tiene las condiciones completas. El código ALNTFL de Prime Opinion añade un 10% a las ganancias por encuestas durante 24 horas; nuestra [guía de retiro y código de bono de Prime Opinion](/es/como-cobrar-en-prime-opinion-paypal-codigo-bono/) muestra dónde introducirlo.",
             "Estos cuatro ejemplos muestran por qué la cifra del titular no basta. Un código de $0.50 con una ventana de siete días y un campo claro en Ajustes puede ser más fácil de reclamar que una oferta de $10 que exige un primer retiro, un país concreto y una actividad mínima. Lee la columna de condiciones antes que la de recompensa."
           ]
         },
@@ -10109,7 +7617,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "¿Los códigos de referido pagan de verdad? Lo que mostraron nuestras pruebas",
           "paragraphs": [
-            "Sí, pero normalmente menos de lo que sugiere el titular. En nuestra propia prueba de AttaPoll, noviembre de 2026 mostró $0.83 en crédito por referidos y $0 en encuestas y juegos; el pago de $3.32 vino de actividad anterior más ese crédito. El recibo es público en nuestra [prueba de pago de AttaPoll por PayPal](/es/attapoll-pago-paypal-comprobante/). Es un buen contraste con la realidad: un código puede añadir un poco, pero no convierte una app de recompensas en un salario.",
+            "Sí, pero normalmente menos de lo que sugiere el titular. En nuestra propia prueba de AttaPoll, noviembre de 2026 mostró $0.83 en crédito por referidos y $0 en encuestas y juegos; el pago de $3.32 vino de actividad anterior más ese crédito. El recibo es público en nuestra [prueba de pago de AttaPoll por PayPal](/es/como-retirar-dinero-attapoll/). Es un buen contraste con la realidad: un código puede añadir un poco, pero no convierte una app de recompensas en un salario.",
             "La mejor pregunta es si usarías la app sin el bono. Si la respuesta es sí, el código es un empujón gratis. Si el código es la única razón por la que te registras, compara antes el tiempo, el mínimo de retiro y el método de pago. Nuestra [comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/) separa dinero, puntos y crédito de tienda para que el bono del titular no oculte el pago real."
           ]
         }
@@ -10273,13 +7781,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "La pantalla de invitación de AttaPoll: el código cgfky y el enlace para compartir aparecen juntos. Un enlace de referido suele llevar el mismo código.",
       "imageKey": "attapoll-convite",
       "imageWide": false,
-      "relatedIds": [
-        "attapoll-convite",
-        "freecash-bonus-cashout",
-        "pawns-cashout",
-        "primeopinion-cashout",
-        "compare"
-      ],
+      "relatedIds": ["attapoll-convite", "freecash", "pawns", "primeopinion-cashout", "compare"],
       "sources": [
         {
           "title": "AttaPoll: programa de referidos",
@@ -10304,249 +7806,11 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
-      "id": "attapoll-pagamento",
-      "app": "attapoll",
-      "category": "rewards",
-      "slug": "attapoll-pago-paypal-comprobante",
-      "title": "Cobramos $3,32 en AttaPoll: el comprobante",
-      "description": "AttaPoll pagó US$3,32 a nuestro PayPal el 30 nov 2026. Comprobante de pago real, la cartera tras el retiro y por qué los juegos de $64 no son efectivo.",
-      "intro": "AttaPoll pagó US$3,32 a la cuenta de PayPal de nuestro perfil de prueba, y tenemos el comprobante. Si te preguntas si AttaPoll paga de verdad, nuestra respuesta es sí: el correo de ATTAPOLL LTD llegó el 30 de noviembre de 2026. Pero el matiz importa: en noviembre nuestras encuestas y juegos sumaron US$0, y el saldo venía de actividad anterior más US$0,83 de referidos. Este comprobante de pago de AttaPoll recorre el recibo, la cartera y las ofertas de juegos que parecen más grandes de lo que son. Si aún no conoces la app, empieza por [cómo funciona AttaPoll](/es/attapoll-como-funciona-encuestas/).",
-      "modifiedDate": "2026-11-30",
-      "topCallout": {
-        "title": "Probado con nuestra propia cuenta",
-        "text": "Pedimos este retiro de US$3,32 nosotros mismos y vimos el dinero llegar a PayPal. Lee la guía de cobro antes de intentarlo y la de juegos para que los totales anunciados no te confundan.",
-        "links": [
-          {
-            "label": "Cómo retirar dinero de AttaPoll a PayPal",
-            "url": "/es/como-retirar-dinero-attapoll/"
-          },
-          {
-            "label": "Juegos y recompensas de AttaPoll",
-            "url": "/es/attapoll-juegos-recompensas/"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "El recibo: US$3,32 de ATTAPOLL LTD en PayPal",
-          "paragraphs": [
-            "La notificación de PayPal llegó el 30 de noviembre de 2026. El encabezado del mensaje marca las 07:01 y la vista del correo en el teléfono muestra las 7:05; reportamos ambas horas tal cual, sin inventar explicaciones. La notificación viene de PayPal y el cuerpo identifica a ATTAPOLL LTD como quien envía el dinero: \"ATTAPOLL LTD enviou US$ 3,32 para você\", es decir, ATTAPOLL LTD te envió US$3,32.",
-            "El texto está en portugués porque nuestra cuenta de prueba está configurada en Brasil, aunque el importe está en dólares estadounidenses. Antes de publicar la captura, ocultamos los datos personales: correos e identificadores de cuenta. Queda visible quién envía y cuánto; la fecha está en el pie de la imagen, tomada de la notificación original. Cuando revises tu propio recibo, compara esos mismos tres campos contra la cartera antes de celebrar."
-          ]
-        },
-        {
-          "heading": "La cartera: US$3,32 y el botón de retiro",
-          "paragraphs": [
-            "Dentro de la app, la cartera muestra US$3,32 junto a un botón verde que dice \"Retirada\". El botón es la acción de retiro, no un comprobante por sí solo: lo que confirma el pago es el correo de PayPal, y el importe coincide al centavo con el saldo. La captura de la cartera marca las 7:00, un minuto antes de la notificación de las 07:01. Justo debajo está el panel de actividad de noviembre, que auditamos en la siguiente sección.",
-            "En esa misma pantalla aparecen los métodos de pago de la cuenta: PayPal, Revolut y tarjetas de regalo. Ojo con la mezcla de idiomas: la interfaz está en portugués, pero el saldo se muestra en USD. Si tu cuenta está en otro país, verás otras etiquetas y quizá otra moneda."
-          ]
-        },
-        {
-          "heading": "De dónde salieron realmente esos US$3,32",
-          "paragraphs": [
-            "Esta es la parte que casi ninguna captura de pago muestra. El panel de actividad de noviembre en la cartera marca: Pesquisas (encuestas) US$0, Jogos (juegos) US$0, Referências (referidos) +US$0,83 y Outro (otros) US$0. Ni un centavo de los US$3,32 salió de encuestas o juegos hechos en noviembre. Ese panel es la forma más rápida de auditar cualquier captura de pago: si el mes marca US$0 en encuestas, el saldo no salió de ese mes.",
-            "El saldo suma actividad de meses anteriores más los US$0,83 de referidos registrados en noviembre. Mostramos el mes en cero a propósito: así de irregulares pueden ser las ganancias en este tipo de aplicaciones para ganar dinero. La cartera lo etiqueta como Referências (referidos). La ayuda de AttaPoll ubica el ingreso de códigos en Ajustes dentro de los siete días posteriores al registro; si la app pide un código, introduce cgfky. Lo explicamos en [nuestra guía del código de AttaPoll](/es/codigo-invitacion-attapoll/)."
-          ]
-        },
-        {
-          "heading": "La pestaña de juegos: US$64,66 en Candy Crush no son US$64 en tu bolsillo",
-          "paragraphs": [
-            "La pestaña de juegos anuncia totales llamativos: Candy Crush Saga por US$64,66, Coin Master por US$9,98, Solitaire Deluxe 2 por US$7,85 y el juego de palabras cruzadas Wordscapes por US$5,92. Esos importes son totales por hitos: el máximo anunciado si completas todos los pasos dentro del plazo.",
-            "Las condiciones aparecen junto a cada cifra: Candy Crush Saga exige 22 pasos terminados en 45 días; Coin Master, 20 pasos en 30 días; Wordscapes y Solitaire Deluxe 2, 7 pasos en 30 días cada uno. Si no cumples un hito o se vence el plazo, esa parte no se paga. Lee los pasos como una lista de verificación: cada uno tiene su recompensa y su plazo, y los US$64,66 solo existen si los 22 se completan en 45 días. En nuestra cuenta, el crédito de juegos de noviembre fue US$0, y por eso tratamos esos totales como ofertas condicionadas, no como ingresos. Desglosamos cada oferta en [la guía de juegos y recompensas de AttaPoll](/es/attapoll-juegos-recompensas/)."
-          ],
-          "image": {
-            "key": "attapoll-jogos-332",
-            "alt": "Pestaña de juegos de AttaPoll con Candy Crush Saga US$64,66, Coin Master US$9,98, Solitaire Deluxe 2 US$7,85 y Wordscapes US$5,92.",
-            "caption": "Totales por hitos anunciados en la pestaña de juegos: no es dinero ya ganado. Nuestro crédito de juegos en noviembre fue US$0. Interfaz en portugués, importes en USD.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "PayPal, Revolut o tarjetas de regalo: qué ofrecía nuestra cuenta",
-          "paragraphs": [
-            "La pantalla de métodos de pago muestra dos opciones directas, PayPal y Revolut, además de una lista de tarjetas de regalo. Como nuestra cuenta está configurada en Brasil, las tarjetas son de comercios brasileños: Carrefour, Assaí, Casas Bahia, Renner, C&A y Centauro, y más abajo siguen otras, como Decathlon y Petz.",
-            "Elegimos PayPal porque es lo más fácil de verificar: el dinero llega como una transferencia normal de ATTAPOLL LTD, con un correo que puedes cotejar contra la cartera. La disponibilidad de Revolut y de las tarjetas depende de tu país y tu cuenta, así que no des por hecho que verás la misma lista que nosotros."
-          ],
-          "image": {
-            "key": "attapoll-metodos-332",
-            "alt": "Pantalla de métodos de pago de AttaPoll con PayPal, Revolut y tarjetas de regalo brasileñas como Carrefour, Assaí y Casas Bahia.",
-            "caption": "Opciones de pago de nuestra cuenta configurada en Brasil: transferencias por PayPal y Revolut, más tarjetas de regalo brasileñas. Las opciones varían según el país.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "¿AttaPoll paga de verdad? Lo que prueba este cobro y cómo pedir el tuyo",
-          "paragraphs": [
-            "Si llegaste buscando AttaPoll opiniones, aquí va un hecho en lugar de una impresión: la app sí envía dinero real a PayPal, al menos en el nivel de US$3,32 que probamos. Eso no demuestra que vayas a ganar rápido —nuestras encuestas y juegos de noviembre pagaron US$0— ni garantiza los mismos métodos o mínimos en tu país. La ficha de Google Play en inglés menciona un mínimo de US$3 y la ficha en español habla de €2,50; tómalos como referencia, no como regla universal. Nuestro retiro de US$3,32 se procesó, así que el umbral era igual o menor para esta cuenta; no podemos afirmar el mínimo exacto de la tuya.",
-            "Sobre los tiempos, la ayuda oficial de AttaPoll indica que enviar un pago puede tardar hasta 72 horas. No cronometramos la solicitud desde el toque, así que no inventaremos una cifra más rápida: lo que sí podemos afirmar es que el recibo llegó a las 07:01 del 30 de noviembre de 2026. Para pedir tu propio cobro, sigue los seis pasos de abajo y consulta [nuestra guía para retirar dinero a PayPal](/es/como-retirar-dinero-attapoll/) con las capturas de cada pantalla."
-          ],
-          "cta": {
-            "label": "Descargar AttaPoll",
-            "url": "https://attapoll.app/join/cgfky",
-            "sponsored": true
-          },
-          "sources": [
-            {
-              "title": "Centro de ayuda de AttaPoll (oficial)",
-              "url": "https://attapoll.com/en-us/help/"
-            },
-            {
-              "title": "AttaPoll en Google Play (ficha en español)",
-              "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=es"
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Abre la cartera de AttaPoll y revisa tu saldo: la nuestra mostraba US$3,32 antes del retiro.",
-        "Toca el botón de retiro (\"Retirada\" en nuestra interfaz en portugués) para iniciar el cobro.",
-        "Elige el método de pago: PayPal, Revolut o una tarjeta de regalo, según lo que ofrezca tu cuenta.",
-        "Confirma el correo de PayPal asociado a tu cuenta para que la transferencia llegue al lugar correcto.",
-        "Envía la solicitud y espera: la ayuda oficial de AttaPoll dice que un pago puede tardar hasta 72 horas.",
-        "Revisa tu correo de PayPal: debe llegar la notificación de ATTAPOLL LTD; compara el importe con el estado pagado de la cartera."
-      ],
-      "stepsSectionIndex": 5,
-      "tables": [
-        {
-          "heading": "El pago en resumen",
-          "columns": [
-            "Dato",
-            "Lo que mostró nuestra prueba"
-          ],
-          "rows": [
-            [
-              "Importe",
-              "US$3,32"
-            ],
-            [
-              "Recepción",
-              "30 de noviembre de 2026, 07:01 (encabezado del correo)"
-            ],
-            [
-              "Método",
-              "PayPal, enviado por ATTAPOLL LTD"
-            ],
-            [
-              "Pantalla de la cartera",
-              "Saldo de US$3,32 y botón verde \"Retirada\"; el correo de PayPal confirma el pago"
-            ],
-            [
-              "Plazo oficial",
-              "Hasta 72 horas según la ayuda de AttaPoll"
-            ],
-            [
-              "Mínimo",
-              "Varía: US$3 en la ficha en inglés de Play, €2,50 en la ficha en español"
-            ]
-          ],
-          "afterSectionIndex": 0
-        },
-        {
-          "heading": "Totales anunciados en juegos vs. lo que acreditamos",
-          "columns": [
-            "Juego",
-            "Total anunciado",
-            "Pasos / plazo",
-            "Acreditado en noviembre"
-          ],
-          "rows": [
-            [
-              "Candy Crush Saga",
-              "US$64,66",
-              "22 pasos en 45 días",
-              "US$0"
-            ],
-            [
-              "Coin Master",
-              "US$9,98",
-              "20 pasos en 30 días",
-              "US$0"
-            ],
-            [
-              "Solitaire Deluxe 2",
-              "US$7,85",
-              "7 pasos en 30 días",
-              "US$0"
-            ],
-            [
-              "Wordscapes (palabras cruzadas)",
-              "US$5,92",
-              "7 pasos en 30 días",
-              "US$0"
-            ]
-          ],
-          "afterSectionIndex": 4
-        }
-      ],
-      "pros": [
-        "Transferencia real a PayPal: US$3,32 de ATTAPOLL LTD, con correo de confirmación.",
-        "Los retiros pequeños funcionan: nuestro cobro de US$3,32 se procesó.",
-        "Cartera transparente: la actividad de noviembre se desglosa en encuestas, juegos y referidos."
-      ],
-      "cons": [
-        "Ganancias irregulares: en noviembre, encuestas y juegos acreditaron US$0.",
-        "Totales como US$64,66 en juegos son ofertas por hitos, no dinero garantizado.",
-        "Los mínimos y métodos varían por país, y el pago puede tardar hasta 72 horas."
-      ],
-      "faq": [
-        {
-          "q": "¿AttaPoll paga de verdad? ¿Este comprobante es real?",
-          "a": "Sí, en nuestra prueba. AttaPoll (ATTAPOLL LTD) envió US$3,32 a nuestro PayPal y la notificación llegó el 30 de noviembre de 2026 a las 07:01. Publicamos el recibo con datos personales ocultos y la cartera con el mismo importe marcado como retirado."
-        },
-        {
-          "q": "¿Cuánto retiraron?",
-          "a": "US$3,32. El saldo combinaba actividad anterior con US$0,83 de referidos de noviembre. Ese mes, encuestas y juegos acreditaron US$0, y lo mostramos tal cual: ganar dinero con encuestas en AttaPoll puede tener meses en cero, incluso entre las aplicaciones para ganar dinero real."
-        },
-        {
-          "q": "¿Cuánto tarda un pago de AttaPoll por PayPal?",
-          "a": "La ayuda oficial de AttaPoll dice que enviar un pago puede tardar hasta 72 horas. No cronometramos nuestra solicitud desde el toque, así que solo reportamos lo observado: el recibo llegó a las 07:01 del 30 de noviembre de 2026."
-        },
-        {
-          "q": "¿Por qué los juegos muestran US$64,66 si ganaron US$0?",
-          "a": "Porque son totales anunciados por hitos. Los US$64,66 de Candy Crush Saga exigen completar 22 pasos en 45 días, y cada parte se paga solo al cumplir su hito. Nuestra cuenta no completó esas condiciones en noviembre, así que el crédito de juegos fue US$0."
-        },
-        {
-          "q": "¿Cuál es el mínimo de retiro y puedo usar PayPal?",
-          "a": "Entre las aplicaciones para ganar dinero con el móvil, el mínimo de retiro varía según el país y la cuenta. La ficha de Google Play en inglés menciona US$3 y la de español, €2,50; nuestro retiro de US$3,32 funcionó. En nuestra cuenta, PayPal estaba disponible junto a Revolut y tarjetas de regalo, pero las opciones exactas dependen de dónde vivas."
-        }
-      ],
-      "verdict": "AttaPoll pagó US$3,32 a nuestra cuenta de PayPal el 30 de noviembre de 2026, así que sí envía dinero real. La advertencia es la velocidad de ganancia: nuestras encuestas y juegos de noviembre pagaron US$0, y los grandes totales de juegos son ofertas condicionadas. Tómalo como un ingreso extra lento, no como un sueldo.",
-      "imageAlt": "Recibo de correo de PayPal donde ATTAPOLL LTD envía US$3,32, con datos personales ocultos.",
-      "caption": "La notificación de PayPal de nuestro cobro de US$3,32 en AttaPoll, recibida el 30 de noviembre de 2026 a las 07:01. El texto del correo está en portugués (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); los datos personales fueron ocultados.",
-      "imageKey": "attapoll-paypal",
-      "imageWide": false,
-      "secondImage": {
-        "key": "attapoll-carteira-332",
-        "alt": "Cartera de AttaPoll con US$3,32 y el botón verde Retirada, junto al panel de actividad de noviembre.",
-        "caption": "La cartera de la cuenta de prueba: US$3,32 y el botón de retiro. El correo de PayPal es la confirmación del pago. La actividad de noviembre muestra US$0 en encuestas, US$0 en juegos y +US$0,83 en referidos. Interfaz en portugués; importes en USD.",
-        "wide": false
-      },
-      "sources": [
-        {
-          "title": "Centro de ayuda de AttaPoll (oficial)",
-          "url": "https://attapoll.com/en-us/help/"
-        },
-        {
-          "title": "Términos y condiciones de AttaPoll",
-          "url": "https://attapoll.com/en-us/terms-and-conditions/"
-        },
-        {
-          "title": "AttaPoll en Google Play (ficha en español)",
-          "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=es"
-        }
-      ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-jogos",
-        "attapoll-convite"
-      ]
-    },
-    {
       "id": "runteam-invite",
       "app": "runteam",
       "category": "rewards",
       "slug": "codigo-de-invitacion-run-team",
+      "noindex": true,
       "title": "Código Run Team 67080261: dónde ingresarlo (+R$5)",
       "description": "Código de invitación Run Team 67080261: ingresa el ID y recibe R$5 (~US$1) al instante. Mira el campo exacto, las pantallas de recompensa y las reglas.",
       "intro": "67080261 es el código de invitación de Run Team que probamos en Android: al ingresarlo en el formulario Invitation ID se acreditaron R$5 (cerca de US$1) en el saldo de efectivo al instante. Esta guía muestra los botones exactos, las pantallas de recompensa posteriores al envío y las reglas de referidos, ya sea que busques el código de invitación de Run Team, el ID de invitación RunTeam o un código de referido de Run Team.",
@@ -10884,7 +8148,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "No instales Arrow Win esperando ingresos extra fijos por hora. Con una tasa de 10.000 monedas por R$1 (~$0,18–$0,20 USD), el avance es lento, depende de ver muchos anuncios y la aprobación final del pago depende de las reglas del desarrollador.",
             "Regla clave de seguridad: ninguna app legítima para ganar dinero cobra comisiones previas para liberar un retiro. Si te piden depositar dinero antes de cobrar, desinstala de inmediato.",
-            "Si buscas plataformas consolidadas de encuestas y metas en juegos con pagos documentados por PayPal, compara [opiniones de Freecash](/es/freecash-opiniones-es-confiable-si-paga/), [análisis de Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/), [cómo funciona AttaPoll](/es/attapoll-como-funciona-encuestas/), [guía de Pawns.app](/es/pawns-app-como-funciona-guia-completo/) y [Pawns.app vs. Freecash](/es/pawns-app-vs-freecash-comparativa-recompensas/)."
+            "Si buscas plataformas consolidadas de encuestas y metas en juegos con pagos documentados por PayPal, compara [cómo funciona Freecash](/es/freecash-ofertas-invitaciones/), [análisis de Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/), [cómo funciona AttaPoll](/es/attapoll-como-funciona-encuestas/) y [guía de Pawns.app](/es/pawns-app-como-funciona-guia-completo/)."
           ]
         }
       ],
@@ -11030,9 +8294,7 @@ export const articles:Record<Locale,Article[]>={
       "imageWide": false,
       "imageAlt": "Pantalla de carga de Arrow Win con el logotipo del juego, el camaleón verde y la barra al 100%",
       "caption": "Pantalla de inicio de Arrow Win en Android (paquete com.qrgame.arrowwin).",
-      "relatedIds": [
-        "freecash"
-      ]
+      "relatedIds": ["freecash"]
     },
     {
       "id": "lens",
@@ -11155,7 +8417,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Cómo aprovechar el saldo y cuándo elegir alternativas en efectivo",
           "paragraphs": [
             "Google señala que el crédito puede tardar unos días en reflejarse en tu cuenta. En Android puedes gastarlo en apps, libros, películas o suscripciones elegibles de Google Play; sin embargo, si casi nunca compras en la tienda, el saldo puede expirar al cumplir un año.",
-            "Si prefieres dinero retirable por PayPal o tarjetas de regalo en lugar de crédito cerrado de tienda, compara los distintos modelos en nuestra [guía comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/) o revisa [Google Opinion Rewards vs. Prime Opinion y AttaPoll](/es/google-opinion-rewards-vs-prime-opinion-cual-paga-mejor/)."
+            "Si prefieres dinero retirable por PayPal o tarjetas de regalo en lugar de crédito cerrado de tienda, compara los distintos modelos en nuestra [guía comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/)."
           ],
           "source": {
             "title": "Google: canjear recompensas",
@@ -11204,11 +8466,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Puede tener sentido si ya utilizas crédito de Google Play. No lo consideres un sustituto de dinero para gastos cotidianos.",
       "imageAlt": "Google Opinion Rewards",
       "caption": "El área de tareas reúne encuestas disponibles y opciones para completar el perfil.",
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ],
+      "relatedIds": ["compare", "primeopinion", "attapoll"],
       "tables": [
         {
           "heading": "Datos rápidos de Google Opinion Rewards (Android vs. iOS)",
@@ -11315,12 +8573,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Consulta primero tu catálogo. El programa tiene más sentido si ofrece algo útil por actividades que ya quieres hacer.",
       "imageAlt": "Microsoft Rewards",
       "caption": "Microsoft Rewards reúne puntos y recompensas vinculados a la cuenta Microsoft.",
-      "relatedIds": [
-        "microsoft-catalog",
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ]
+      "relatedIds": ["microsoft-catalog", "compare", "primeopinion", "attapoll"]
     },
     {
       "id": "freecash",
@@ -11358,10 +8611,6 @@ export const articles:Record<Locale,Article[]>={
           "source": {
             "title": "Freecash: requisitos del primer retiro",
             "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          },
-          "cta": {
-            "label": "Ver cómo evaluar juegos y ofertas de Freecash",
-            "url": "/es/freecash-juegos-y-ofertas-como-ganar-mas/"
           }
         }
       ],
@@ -11458,7 +8707,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Encontramos una página de retiro en DramaStack (Drama Stack) con un mínimo de R$300 (~$55–$60 USD, ~50 € o ~$1.050 MXN), pero no probamos un pago. La política escrita dice que las monedas virtuales no pueden convertirse en dinero y las reglas de la app vinculan los bonos al desbloqueo de episodios. Con lo que pudimos verificar, no cuentes el saldo ni las tareas como ingresos.",
             "Si instalas la app para ver sus dramas cortos, considera las recompensas como funciones sujetas a condiciones, al igual que ocurre en [DramaGood](/es/dramagood-paga-de-verdad/) y [CashDrama](/es/cashdrama-es-confiable-si-paga-opiniones/), o en nuestro análisis sobre [si PineDrama paga dinero real por ver videos](/es/pinedrama-paga-dinero-real-como-retirar/) y la [comparativa de apps de novelas cortas 2026](/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/). No gastes dinero ni muchas horas basándote solo en la pantalla de retiro; si quieres recompensas transparentes en móvil o PayPal, prioriza opciones como el [código de invitación TikTok Lite](/es/codigo-invitacion-tiktok-lite/), AttaPoll, Pawns.app o consulta [cómo funciona Prime Opinion y opiniones reales](/es/prime-opinion-opiniones-como-funciona-paga/).",
-            "También puedes comparar alternativas establecidas de encuestas y reembolsos revisando [encuestas y cashback en Swagbucks](/es/encuestas-pagadas-y-cashback-en-swagbucks/) y sus reglas de [retiro por PayPal y tarjetas regalo en Swagbucks](/es/como-retirar-dinero-swagbucks-paypal-tarjetas/)."
+            "También puedes comparar alternativas establecidas de encuestas y reembolsos revisando el [análisis de Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/)."
           ],
           "cta": {
             "label": "Ver alternativa verificada desde $5 USD por PayPal: guía de Pawns.app",
@@ -11550,16 +8799,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "No recomendamos DramaStack como app para generar ingresos. La pantalla de retiro hace una promesa llamativa de R$ 300 (~$55–$60 USD / ~50 € / ~$1.050 MXN), pero las reglas escritas describen recompensas dentro de la app y la política dice que las monedas virtuales no se convierten en efectivo. No pudimos verificar un pago.",
       "imageAlt": "Pestaña Beneficios de DramaStack en portugués con tareas y recompensas",
       "caption": "La pestaña Beneficios muestra tareas diarias y bonos junto a un saldo cero.",
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "primeopinion",
-        "attapoll",
-        "pawns",
-        "dramagood",
-        "cashdrama",
-        "pinedrama-rewards",
-        "tiktoklite-convite"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "primeopinion", "attapoll", "pawns", "dramagood", "cashdrama", "pinedrama-rewards", "tiktoklite-convite"]
     },
     {
       "id": "compare",
@@ -11635,12 +8875,7 @@ export const articles:Record<Locale,Article[]>={
       "imageAlt": "Google Opinion Rewards",
       "caption": "En Google Opinion Rewards, el área de tareas muestra encuestas y opciones del perfil.",
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "opinion",
-        "microsoft",
-        "freecash",
-        "swagbucks"
-      ],
+      "relatedIds": ["opinion", "microsoft", "freecash", "swagbucks"],
       "tables": [
         {
           "heading": "Comparativa rápida de los tres modelos de recompensas",
@@ -11711,7 +8946,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Cada canal tiene un ritmo distinto. Las encuestas cortas de nuestra captura pagaban entre 5 SB (5 minutos) y 25 SB (20 minutos): no requieren gastar dinero, aunque las preguntas filtro iniciales pueden descartarte si tu perfil no coincide con el público buscado.",
             "Los juegos móviles anuncian recompensas totales más altas —como hasta 919 SB en Farm Craze o hasta 2.373 SB en Puzzles & Chaos: Frozen Castle—, pero exigen superar niveles progresivos dentro de un plazo de 30 días y permitir el seguimiento de la app. Toma Swagbucks como un complemento para sumar saldo extra o tarjetas regalo en ratos libres, no como un ingreso mensual fijo.",
-            "Para evitar descartes inesperados y revisar el seguimiento en compras, consulta nuestra guía de [encuestas pagadas y cashback en Swagbucks](/es/encuestas-pagadas-y-cashback-en-swagbucks/). Y cuando acumules saldo disponible, sigue las reglas de PayPal y verificación en [cómo retirar dinero en Swagbucks](/es/como-retirar-dinero-swagbucks-paypal-tarjetas/)."
+            "Para comparar Swagbucks con otras plataformas de recompensas, consulta nuestra [guía comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/)."
           ],
           "source": {
             "title": "Swagbucks: tienda de recompensas (Rewards Store)",
@@ -11759,472 +8994,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "La sección Play Games and Earn muestra títulos para Android con metas que van desde 26 SB hasta 2.373 SB.",
         "wide": true
       },
-      "relatedIds": [
-        "swagbucks-cashout",
-        "swagbucks-surveys",
-        "swagbucks-games"
-      ]
-    },
-    {
-      "id": "swagbucks-games",
-      "app": "swagbucks",
-      "category": "rewards",
-      "slug": "juegos-swagbucks-como-ganar-seguimiento",
-      "title": "Juegos de Swagbucks para ganar puntos: metas por nivel, instalación QR y seguimiento",
-      "description": "Analizamos cómo funcionan los juegos en Swagbucks para Android con ejemplos reales como Farm Craze (919 SB), plazos de 30 días y requisitos de seguimiento.",
-      "intro": "Las ofertas de juegos móviles suelen ser la vía con mayor potencial de puntos en Swagbucks porque no sufren las descalificaciones a mitad de camino típicas de las encuestas. Sin embargo, la cifra destacada en cada tarjeta es un total acumulado por etapas, y recibir los puntos depende de que el seguimiento del dispositivo funcione desde el primer minuto.",
-      "sections": [
-        {
-          "heading": "Cómo interpretar el catálogo de juegos: cifra total frente a metas por niveles",
-          "paragraphs": [
-            "En la pantalla de Android que capturamos, Swagbucks mostraba juegos de puzles, gestión y estrategia con distintos topes: Puzzles & Chaos: Frozen Castle (hasta 2.373 SB), Screw Out (hasta 1.233 SB), Merge Restaurant (hasta 1.100 SB), Farm Craze (hasta 919 SB), Box Away (hasta 618 SB), Viking Rise (hasta 596 SB) y Wood Block Jam (hasta 560 SB).",
-            "La expresión 'Earn up to' (gana hasta) es clave: no recibes el total solo por descargar el juego. Al abrir la ficha de Farm Craze (hasta 919 SB en Android), la barra Goal Progress divide la recompensa en objetivos escalonados: instalar la app, una meta opcional por realizar cualquier compra (+52 SB), llegar al Nivel 30 (+1 SB), llegar al Nivel 40 (+4 SB) y niveles superiores hasta alcanzar el Nivel 2000 dentro de 30 días."
-          ],
-          "source": {
-            "title": "Swagbucks: sección oficial de juegos",
-            "url": "https://www.swagbucks.com/games"
-          }
-        },
-        {
-          "heading": "Instalación por código QR o enlace y reglas de seguimiento",
-          "paragraphs": [
-            "Cuando abres la oferta de un juego desde el ordenador, Swagbucks muestra un código QR ('Scan to Install') y la opción de enviarte el enlace por SMS o correo electrónico al móvil. Descarga el juego únicamente a través de ese enlace oficial en tu teléfono Android o iOS, y asegúrate de que sea la primera vez que instalas ese título en tu dispositivo y cuenta de la tienda.",
-            "Puedes registrarte o entrar desde el enlace oficial de invitación de abajo para revisar los juegos disponibles en tu país. Antes de jugar, desactiva cualquier VPN, bloqueador de anuncios o retransmisión privada, acepta los permisos de seguimiento cuando el juego se abra por primera vez y comprueba en tu registro de actividad (Activity Ledger > Visited) que el clic inicial quedó anotado."
-          ],
-          "cta": {
-            "label": "Acceder a Swagbucks con invitación para ver ofertas de juegos",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Plazo de 30 días, compras opcionales y espera de 5 días en pendiente",
-          "paragraphs": [
-            "En nuestra captura de Farm Craze, el recuadro 'Important Things to Know' detallaba tres condiciones habituales: llegar al nivel máximo dentro de los 30 días posteriores a la instalación, seguir los pasos de rastreo de la aplicación y tener en cuenta que la recompensa quedará pendiente durante 5 días ('Award will pend for 5 days'). Es decir, al superar un nivel, los puntos SB tardan 5 días en pasar de pendientes a saldo disponible.",
-            "Revisa tu barra Goal Progress nada más completar el primer nivel sencillo (como el Nivel 30). Si esa primera meta no se marca como pendiente, detente antes de invertir decenas de horas en niveles altos. Además, calcula si las metas de compra dentro de la app (como +52 SB, equivalentes a 0,52 USD) cuestan más dinero del que devuelven. Si prefieres sumar puntos sin instalar juegos, consulta nuestra guía de [encuestas pagadas y cashback en Swagbucks](/es/encuestas-pagadas-y-cashback-en-swagbucks/) y el análisis general de [cómo funciona Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/)."
-          ],
-          "source": {
-            "title": "Prodege: condiciones de uso y elegibilidad de ofertas",
-            "url": "https://www.prodege.com/terms-of-use/"
-          }
-        }
-      ],
-      "steps": [
-        "Filtra la sección Play Games según el sistema de tu teléfono (Android o iOS) para ver títulos compatibles.",
-        "Abre la ficha del juego y revisa todas las metas de Goal Progress junto con el límite de días.",
-        "Escanea el código QR de Swagbucks o abre el enlace enviado por correo/SMS en un móvil donde nunca hayas instalado ese juego.",
-        "Acepta los permisos de seguimiento al abrir el juego y mantén apagados los bloqueadores de anuncios y las VPN.",
-        "Comprueba que la instalación y la primera meta de nivel bajo se registren en Goal Progress antes de dedicar tiempo a niveles avanzados."
-      ],
-      "pros": [
-        "La barra Goal Progress detalla cuántos SB paga cada nivel y el plazo exacto en días.",
-        "Mayor potencial de acumulación de puntos que las encuestas cortas si te gustan los juegos móviles."
-      ],
-      "cons": [
-        "Los últimos niveles (como el Nivel 2000 en 30 días) suelen exigir muchas horas de juego constante.",
-        "El seguimiento falla si ya habías instalado el juego antes o si bloqueas el rastreo del dispositivo."
-      ],
-      "faq": [
-        {
-          "q": "¿Por qué no aparece como pendiente el nivel que completé en un juego?",
-          "a": "El rastreo suele fallar si ya habías descargado el juego anteriormente, usaste VPN o bloqueador de anuncios, rechazaste el permiso de seguimiento o cambiaste de dispositivo."
-        },
-        {
-          "q": "¿Tengo que llegar al último nivel para cobrar algo?",
-          "a": "No. En ofertas por etapas como Farm Craze, cada meta superada (por ejemplo, Nivel 30 o Nivel 40) acredita sus propios SB aunque decidas no seguir hasta el nivel final."
-        },
-        {
-          "q": "¿Qué significa 'Award will pend for 5 days'?",
-          "a": "Significa que, una vez validada la meta del juego, los puntos SB permanecen 5 días en estado pendiente mientras el anunciante confirma la actividad antes de liberarlos para retiro."
-        }
-      ],
-      "verdict": "Los juegos de Swagbucks compensan cuando eliges títulos cuyas metas intermedias sean alcanzables sin pagar y verificas que el seguimiento funcione en el primer nivel.",
-      "imageAlt": "Catálogo de juegos Android en Swagbucks con Screw Out, Farm Craze y Puzzles & Chaos",
-      "caption": "El catálogo de juegos para Android muestra el máximo de SB acumulables en títulos casuales, de puzles y de estrategia.",
-      "imageKey": "swagbucks-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-offer",
-        "alt": "Ficha del juego Farm Craze en Swagbucks con código QR, reglas de 30 días y progreso de metas",
-        "caption": "Ficha de Farm Craze: instalación mediante código QR, límite de 30 días, aviso de 5 días pendientes y desglose por niveles.",
-        "wide": true
-      }
-    },
-    {
-      "id": "swagbucks-surveys",
-      "app": "swagbucks",
-      "category": "rewards",
-      "slug": "encuestas-pagadas-y-cashback-en-swagbucks",
-      "title": "Encuestas y cashback en Swagbucks: descartes, seguimiento y SB pendientes",
-      "description": "Aprende a comparar SB por minuto, distinguir encuestas descartadas de créditos faltantes y revisar el seguimiento y los puntos pendientes de tus compras.",
-      "intro": "Las encuestas de Swagbucks (Answer) permiten acumular puntos SB (100 SB = $1.00 USD) respondiendo estudios de mercado, mientras que Shop & Earn devuelve un porcentaje en compras online elegibles. Aunque comparten el mismo saldo y registro en Activity, funcionan con reglas opuestas: en las encuestas importa filtrar la proporción de SB por minuto y superar las preguntas de control; en el cashback, activar el rastreo sin extensiones competidoras y respetar el plazo de espera en Pending.",
-      "sections": [
-        {
-          "heading": "Descarte de perfil, crédito faltante y encuestas desactivadas no son lo mismo",
-          "paragraphs": [
-            "Cuando una encuesta en la sección Answer indica que no reúnes los requisitos, significa que el estudio buscaba otro perfil demográfico o ya cerró su cupo para tu rango de edad, ciudad o hábitos de consumo. En mercados de España y América Latina es frecuente pasar por varios filtros antes de encontrar un cuestionario completo, y un descarte individual es distinto de tener el panel de encuestas restringido por respuestas contradictorias.",
-            "Mantén siempre los mismos datos reales en tu perfil de encuestas y lee con calma las preguntas de control de calidad ('attention checks'). Si el sistema detecta respuestas al azar o cambios de edad y profesión entre un día y otro, puede desactivar nuevos estudios; si quieres comparar un panel dedicado exclusivamente a cuestionarios con calificación por estrellas, revisa nuestra [comparativa Prime Opinion vs. Swagbucks](/es/prime-opinion-vs-swagbucks-comparativa-encuestas/)."
-          ],
-          "source": {
-            "title": "Swagbucks: motivos de descarte",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642084-Why-did-the-survey-disqualify-me-before-I-finished"
-          }
-        },
-        {
-          "heading": "Cómo calcular el retorno en SB por minuto antes de empezar",
-          "paragraphs": [
-            "En el listado de Answer verás tarjetas con distintas combinaciones de puntos y duración estimada, como 5 SB por 5 minutos (1 SB/min), 10 SB por 5 minutos (2 SB/min) o 25 SB por 20 minutos (1,25 SB/min). Como 100 SB equivalen a 1,00 USD, la tarjeta con el número total más alto no siempre ofrece el mejor rendimiento por tu tiempo.",
-            "Prioriza cuestionarios cortos de 5 a 10 minutos con al menos 1,5 a 2 SB por minuto estimado: si el filtro demográfico te descarta en los primeros minutos, habrás perdido mucho menos tiempo que en un estudio de 25 minutos. Cuando el listado de encuestas esté flojo en tu país, puedes alternar con las [ofertas de juegos de Swagbucks por niveles](/es/juegos-swagbucks-como-ganar-seguimiento/)."
-          ],
-          "source": {
-            "title": "Swagbucks: perfil y oportunidades de encuestas",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642024-How-can-I-earn-more-SB-by-taking-surveys"
-          }
-        },
-        {
-          "heading": "El cashback de Shop & Earn se calcula sobre el subtotal neto elegible",
-          "paragraphs": [
-            "Al abrir un comercio desde Shop & Earn, despliega siempre la ventana de Special Terms antes de pagar. Swagbucks calcula los puntos sobre el importe neto elegible de la compra, excluyendo impuestos (IVA/sales tax), gastos de envío, tarjetas regalo y categorías excluidas por el comercio; además, cualquier devolución o cancelación anula los SB pendientes.",
-            "Por ejemplo, si una tienda ofrece 5 SB por dólar elegible y de un pago total de 48 USD solo 40 USD corresponden al subtotal neto de productos incluidos en la promoción, el sistema registrará 200 SB ($2.00 USD equivalentes), no 240 SB. Comprueba siempre que el comercio de Shop & Earn opere en tu país y moneda antes de contar con el reembolso."
-          ],
-          "source": {
-            "title": "Swagbucks: condiciones de Shop & Earn",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205641124-How-does-Shop-Earn-work"
-          }
-        },
-        {
-          "heading": "Comprueba el seguimiento de la visita antes de gastar",
-          "paragraphs": [
-            "La guía oficial recomienda empezar desde Swagbucks, seguir en el mismo dispositivo y evitar extensiones de compras competidoras. Esas extensiones o ajustes estrictos de privacidad pueden impedir que se atribuya el clic. Un cupón externo no es compatible automáticamente: consulta las condiciones de la tienda.",
-            "Después de abrir el enlace, comprueba la visita en Activity y conserva las condiciones y la confirmación del pedido. Si no quieres permitir el seguimiento necesario, compara precios sin dar por hecho que recibirás SB. Una captura o un recibo sirven como prueba para revisar el caso, pero no garantizan reparar la atribución."
-          ],
-          "source": {
-            "title": "Swagbucks: seguimiento de ofertas",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/36978174310548-How-does-offer-tracking-work"
-          }
-        },
-        {
-          "heading": "Visited, Pending y Posted: cómo leer el historial Activity",
-          "paragraphs": [
-            "Visited registra un clic; no demuestra que la compra cumpla las condiciones. Pending muestra una recompensa rastreada que aún espera acreditación, con detalles y fecha estimada. Posted corresponde a la actividad ya acreditada. Una visita reconocida no equivale a puntos disponibles.",
-            "Utiliza los filtros de fecha y actividad para localizar la operación correcta. Si aparece una fecha pendiente, espera ese plazo antes de considerarla atrasada. Si falta o está vencida, usa la ayuda de esa actividad y explica la diferencia, en lugar de abrir solicitudes sin relación con ella."
-          ],
-          "source": {
-            "title": "Swagbucks: historial Activity",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/360050460651-How-do-I-check-my-SB-in-the-Activity-ledger"
-          }
-        },
-        {
-          "heading": "Qué hacer si terminaste una encuesta o compra y no aparecen SB",
-          "paragraphs": [
-            "Para una encuesta, guarda el Survey ID y la confirmación final, revisa Answer en Activity y respeta cualquier plazo de crédito diferido anunciado al inicio. Si ese plazo terminó y falta el crédito, usa Get Help para esa encuesta. Un mensaje de descarte no demuestra que la completaste.",
-            "En compras, separa la espera hasta que aparezca el pedido de la espera posterior hasta acreditar los SB pendientes. Consulta la ayuda actual y las Special Terms de la tienda: no hay una promesa única para todos los comercios, reservas y pedidos. Conserva el recibo y no compres más para investigar una compra sin seguimiento.",
-            "Cuando tus puntos pasen de Pending a saldo disponible, revisa nuestra guía de [cómo retirar dinero en Swagbucks por PayPal o tarjetas regalo](/es/como-retirar-dinero-swagbucks-paypal-tarjetas/) y el análisis general de [cómo funciona Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/)."
-          ],
-          "source": {
-            "title": "Swagbucks: encuesta terminada sin SB",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642184-I-completed-a-survey-but-did-not-receive-SB-What-can-I-do"
-          }
-        }
-      ],
-      "steps": [
-        "Comprueba qué encuestas y tiendas de Shop & Earn puedes usar con tu cuenta y país.",
-        "En encuestas, compara SB y minutos estimados, responde con datos reales y anota el ID al terminar.",
-        "En compras, compara primero el precio final y guarda la tasa, exclusiones y plazo de la tienda.",
-        "Empieza la compra válida desde Swagbucks en el mismo dispositivo y revisa la visita en Activity.",
-        "Distingue Pending de Posted y solicita ayuda en la actividad correspondiente cuando venza su plazo."
-      ],
-      "pros": [
-        "Puedes valorar encuestas sin hacer una compra.",
-        "Activity separa visitas, recompensas pendientes y SB acreditados."
-      ],
-      "cons": [
-        "La estimación de una encuesta no garantiza clasificación, finalización ni recompensa.",
-        "El cashback exige gasto y atribución correcta; tasas y plazos varían."
-      ],
-      "faq": [
-        {
-          "q": "¿Por qué me descartan de las encuestas de Swagbucks?",
-          "a": "Un estudio puede buscar otro perfil o tener el cupo completo. Lee el mensaje final: quedar descartado no es lo mismo que terminar y no recibir el crédito anunciado."
-        },
-        {
-          "q": "¿Puedo canjear los SB que aparecen en Pending?",
-          "a": "No. Pending registra una recompensa que aún espera acreditación. Revisa su fecha y comprueba que ya se acreditó antes de contar con ella para un canje."
-        },
-        {
-          "q": "¿Puedo combinar un cupón y el cashback de Swagbucks?",
-          "a": "Solo da por hecho que son compatibles si las Special Terms de la tienda lo permiten. Las extensiones de compras y los cupones externos pueden afectar la atribución o la validez."
-        },
-        {
-          "q": "¿Siguen disponibles las tasas de la captura?",
-          "a": "Son ejemplos de la captura facilitada, no ofertas actuales comprobadas en tu cuenta. Revisa tu panel y las condiciones del comercio antes de empezar."
-        }
-      ],
-      "verdict": "Elige encuestas según el tiempo que puedes perder en filtros y usa cashback solo en una compra prevista con buen precio final. Distingue clic, recompensa pendiente y SB acreditados antes de concluir que falta un pago.",
-      "imageAlt": "Tiendas con cashback en Shop and Earn y encuestas disponibles en Swagbucks",
-      "caption": "Captura facilitada del panel: las tasas y duraciones son ejemplos de esa pantalla, no ofertas actuales para todas las cuentas.",
-      "imageKey": "swagbucks-shop",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-goals",
-        "alt": "Panel de condiciones de oferta e invitaciones en Swagbucks",
-        "caption": "El panel de ofertas ilustra dónde aparecen las condiciones; consulta las vigentes en tu cuenta para comprobar plazos y requisitos.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-23",
-      "tables": [
-        {
-          "heading": "Estados en el historial Activity de Swagbucks: cómo interpretarlos",
-          "columns": [
-            "Estado en Activity",
-            "Qué significa",
-            "Cuándo reclamar en soporte"
-          ],
-          "rows": [
-            [
-              "Visited",
-              "Registra únicamente el clic inicial hacia la tienda u oferta",
-              "No equivale a compra validada; revisa el plazo de reporte de la tienda"
-            ],
-            [
-              "Pending",
-              "Actividad rastreada esperando fecha de acreditación del anunciante",
-              "Espera a que venza la fecha estimada indicada en el detalle"
-            ],
-            [
-              "Posted",
-              "Puntos SB ya acreditados en tu saldo disponible para canjear",
-              "Ya puedes usarlos en la Rewards Store"
-            ],
-            [
-              "Descarte en encuesta",
-              "El estudio cerró cupo o buscaba otro perfil demográfico",
-              "No corresponde reclamo de crédito completo salvo finalización confirmada"
-            ]
-          ],
-          "afterSectionIndex": 4
-        }
-      ],
-      "relatedIds": [
-        "swagbucks",
-        "swagbucks-cashout",
-        "swagbucks-games"
-      ]
-    },
-    {
-      "id": "swagbucks-cashout",
-      "app": "swagbucks",
-      "category": "guides",
-      "slug": "como-retirar-dinero-swagbucks-paypal-tarjetas",
-      "title": "Cómo retirar dinero en Swagbucks: PayPal, tarjetas regalo y puntos SB pendientes",
-      "description": "Entiende por qué los puntos SB quedan pendientes varios días, cómo canjear tu saldo por PayPal o tarjetas regalo y qué requisitos de verificación existen.",
-      "intro": "Acumular puntos SB es solo la primera mitad del proceso en Swagbucks; transformarlos en dinero dentro de PayPal o en una tarjeta regalo exige superar dos etapas: esperar a que los puntos pendientes se liberen y cumplir los requisitos de verificación en la Rewards Store. Conocer estas reglas de antemano evita retrasos en tu primer retiro.",
-      "sections": [
-        {
-          "heading": "Puntos SB pendientes frente a saldo disponible: por qué hay espera",
-          "paragraphs": [
-            "Cuando alcanzas una meta en un juego móvil, completas un registro en Discover o realizas una compra con cashback, los puntos rara vez se pueden retirar en el acto. En la oferta de Farm Craze que capturamos, las condiciones indican claramente: 'Award will pend for 5 days' (la recompensa quedará pendiente durante 5 días). Durante ese plazo, los SB aparecen en tu Activity Ledger con una fecha de liberación mientras el anunciante valida la actividad.",
-            "Solo puedes canjear los SB que ya cumplieron su periodo pendiente y pasaron a tu saldo disponible. Las encuestas cortas suelen acreditarse al instante, mientras que los niveles de juegos, ofertas financieras como Coinbase y compras en tiendas tienen esperas de entre 5 y más de 30 días según el comercio.",
-            "Si necesitas revisar cómo distinguir los estados Visited, Pending y Posted en encuestas o compras antes de solicitar tu retiro, consulta nuestra guía de [encuestas pagadas y cashback en Swagbucks](/es/encuestas-pagadas-y-cashback-en-swagbucks/) y el resumen general de [cómo funciona Swagbucks y cuánto vale 1 SB](/es/como-funciona-swagbucks-opiniones-paga/)."
-          ],
-          "source": {
-            "title": "Swagbucks: catálogo de la Rewards Store",
-            "url": "https://www.swagbucks.com/rewards-store"
-          }
-        },
-        {
-          "heading": "Efectivo en PayPal o tarjetas regalo: haz coincidir tus datos",
-          "paragraphs": [
-            "En la tienda de recompensas de Swagbucks, la referencia habitual es 100 SB = 1,00 USD. Las tarjetas regalo digitales (como Amazon, Walmart o Target según el país) suelen ofrecer mínimos de entrada bajos —a menudo desde 300 o 500 SB— y en ocasiones aplican un pequeño descuento mensual en el primer canje de ciertas denominaciones.",
-            "Si prefieres retirar dinero a PayPal, el correo electrónico de tu cuenta de Swagbucks debe coincidir exactamente con el correo de tu cuenta verificada de PayPal, al igual que tu nombre y apellido. Regístrate desde el enlace oficial de abajo usando directamente el mismo correo de tu PayPal para evitar bloqueos al momento de cobrar."
-          ],
-          "cta": {
-            "label": "Registrarse en Swagbucks con el correo de tu cuenta PayPal",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Verificación del primer retiro y plazos de entrega",
-          "paragraphs": [
-            "Al confirmar un pedido en la Rewards Store, Swagbucks solicita verificar la operación, normalmente mediante un código SMS enviado a un número de teléfono móvil real (no se admiten números virtuales VoIP) o mediante tu pregunta de seguridad. En el primer retiro o en importes altos también pueden solicitar una verificación puntual de identidad.",
-            "Una vez confirmado el canje, el envío no es instantáneo: tanto las transferencias a PayPal como las tarjetas regalo electrónicas suelen tardar de 2 a 5 días laborables (y hasta 10 días laborables en revisiones puntuales). Puedes consultar el avance de cada solicitud en el apartado My Rewards de tu cuenta."
-          ],
-          "source": {
-            "title": "Prodege: condiciones de uso y políticas de canje",
-            "url": "https://www.prodege.com/terms-of-use/"
-          }
-        }
-      ],
-      "steps": [
-        "Consulta tu Activity Ledger para ver qué día terminan su espera tus puntos SB pendientes.",
-        "Asegúrate de que tu correo y nombre en Swagbucks coincidan con los de tu cuenta verificada de PayPal.",
-        "Entra en la Rewards Store y selecciona la tarjeta regalo digital o el importe de PayPal acorde a tu saldo disponible.",
-        "Completa la confirmación por SMS en tu móvil o la verificación solicitada por el sistema.",
-        "Sigue el estado del pedido en My Rewards y calcula de 2 a 5 días laborables para recibir el pago."
-      ],
-      "pros": [
-        "Permite elegir entre dinero en PayPal y tarjetas regalo de grandes comercios según tu región.",
-        "El Activity Ledger informa con claridad cuántos días quedan pendientes los puntos de cada oferta."
-      ],
-      "cons": [
-        "El saldo en estado Pending no se puede retirar hasta que finaliza la cuenta atrás.",
-        "Exige coincidencia exacta de correo con PayPal, teléfono no VoIP y de 2 a 5 días hábiles de procesamiento."
-      ],
-      "faq": [
-        {
-          "q": "¿Por qué no puedo retirar mis puntos SB pendientes de inmediato?",
-          "a": "Los SB pendientes se retienen durante un plazo fijo —como los 5 días indicados en el juego Farm Craze— para que el anunciante confirme que la meta se completó correctamente."
-        },
-        {
-          "q": "¿El correo de PayPal tiene que ser el mismo que uso en Swagbucks?",
-          "a": "Sí. Para procesar pagos por PayPal, Swagbucks exige que el correo electrónico de ambas cuentas coincida y que la cuenta de PayPal esté verificada."
-        },
-        {
-          "q": "¿Cuánto tarda Swagbucks en enviar un pago a PayPal?",
-          "a": "Tras confirmar el pedido, la mayoría de los pagos a PayPal y tarjetas regalo digitales tardan entre 2 y 5 días laborables en entregarse."
-        }
-      ],
-      "verdict": "Configura tu cuenta de Swagbucks desde el primer día con el mismo correo de tu PayPal verificado y ten a mano un número móvil real para confirmar por SMS cuando tus puntos pendientes pasen a saldo disponible.",
-      "imageAlt": "Panel de oferta en Swagbucks indicando 5 días pendientes y barra Goal Progress",
-      "caption": "Las reglas de la oferta especifican los días de espera ('Award will pend for 5 days') encima del seguimiento de metas.",
-      "imageKey": "swagbucks-goals",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-offer",
-        "alt": "Ventana completa de la oferta Farm Craze en Swagbucks con instalación QR y niveles",
-        "caption": "Revisar la ficha completa antes de jugar te permite conocer el plazo pendiente, el sistema requerido y el límite de 30 días.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-19",
-      "tables": [
-        {
-          "heading": "Resumen de retiros en Swagbucks: métodos, espera y verificación",
-          "columns": [
-            "Aspecto",
-            "Tarjetas regalo digitales",
-            "Efectivo en PayPal"
-          ],
-          "rows": [
-            [
-              "Equivalencia estándar",
-              "100 SB = 1,00 USD",
-              "100 SB = 1,00 USD"
-            ],
-            [
-              "Mínimo orientativo",
-              "A menudo desde 300 a 500 SB según tienda y país",
-              "Depende del catálogo de tu región"
-            ],
-            [
-              "Requisito de cuenta",
-              "Cuenta verificada y saldo ya en estado Posted",
-              "Mismo correo y nombre exactos que tu PayPal verificado"
-            ],
-            [
-              "Validación de seguridad",
-              "Código SMS a móvil real (no VoIP) o pregunta de seguridad",
-              "SMS a móvil real y posible verificación de identidad en el primer retiro"
-            ],
-            [
-              "Plazo habitual de entrega",
-              "2 a 5 días laborables (hasta 10 en revisiones)",
-              "2 a 5 días laborables (hasta 10 en revisiones)"
-            ]
-          ],
-          "afterSectionIndex": 1
-        }
-      ],
-      "relatedIds": [
-        "swagbucks",
-        "swagbucks-surveys",
-        "swagbucks-vs-freecash"
-      ]
-    },
-    {
-      "id": "swagbucks-vs-freecash",
-      "app": "swagbucks",
-      "category": "guides",
-      "slug": "swagbucks-vs-freecash-comparativa-sitios-recompensas",
-      "title": "Swagbucks vs. Freecash: ¿qué sitio de recompensas e ingresos extra te conviene más?",
-      "description": "Comparamos Swagbucks y Freecash en ofertas de juegos móviles, encuestas pagadas, cashback de compras, tiempos de espera y requisitos de retiro.",
-      "intro": "Swagbucks y Freecash son dos de las plataformas Get-Paid-To (GPT) más buscadas por quienes quieren ganar un ingreso extra por internet. Ambas pagan por probar juegos móviles, completar ofertas y responder encuestas, pero se diferencian claramente en el reembolso por compras online, los requisitos del primer retiro y el catálogo disponible en cada país.",
-      "sections": [
-        {
-          "heading": "Dónde destaca Swagbucks: portal de cashback además de juegos y encuestas",
-          "paragraphs": [
-            "Freecash se centra sobre todo en metas de juegos móviles, muros de ofertas y encuestas. Swagbucks cubre esas mismas áreas —nuestra captura en Android mostró juegos como Puzzles & Chaos (hasta 2.373 SB) y Screw Out (hasta 1.233 SB) junto a Coinbase en Discover—, pero añade un portal propio de cashback (Shop and Earn) con tiendas como Walmart (hasta 8%), eBay (hasta 5%) y The Home Depot (hasta 15%).",
-            "Si ya realizas compras por internet o prefieres empezar con tareas sencillas como encuestas de 5 minutos (de 5 a 10 SB), Swagbucks ofrece más alternativas cuando no hay juegos nuevos que te interesen."
-          ],
-          "source": {
-            "title": "Swagbucks: funcionamiento y canales de puntos",
-            "url": "https://www.swagbucks.com/g/how-it-works"
-          }
-        },
-        {
-          "heading": "Comparativa de juegos móviles, seguimiento e invitaciones",
-          "paragraphs": [
-            "En ambas plataformas, las ofertas de juegos reparten el premio total en niveles progresivos con un límite de 30 días y un periodo de validación (como los 5 días pendientes que muestra Farm Craze en Swagbucks). Como las ofertas de juegos solo valen para nuevos usuarios que instalan la app por primera vez en su dispositivo, muchos usuarios mantienen cuenta en los dos sitios y comparan cuál paga mejor por un título concreto antes de descargarlo.",
-            "Puedes abrir tu cuenta de Swagbucks mediante el enlace oficial de invitación de abajo y comparar su catálogo de juegos activos con el de Freecash antes de elegir tu próxima meta."
-          ],
-          "cta": {
-            "label": "Abrir Swagbucks con invitación oficial para comparar ofertas",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Mínimos de retiro, verificación y métodos de cobro",
-          "paragraphs": [
-            "Como vimos en nuestra guía de Freecash, su centro de ayuda indica un mínimo inicial de retiro de 25 USD (variable según la región) junto con verificación de correo e identidad, ofreciendo pagos en criptomonedas, transferencia bancaria y tarjetas regalo. Swagbucks valora 100 SB en 1,00 USD y permite canjear tarjetas regalo digitales y efectivo en PayPal desde importes iniciales más bajos en muchos mercados, siempre que tu correo coincida con tu cuenta PayPal verificada y confirmes el pedido por SMS.",
-            "Ninguna de las dos plataformas sustituye un empleo, y ambas prohíben terminantemente el uso de VPN o cuentas múltiples. Revisa el catálogo real de tu país en ambos paneles antes de dedicar horas a una oferta larga."
-          ],
-          "source": {
-            "title": "Freecash: requisitos del primer retiro",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        }
-      ],
-      "steps": [
-        "Crea tus cuentas en Swagbucks y Freecash usando tu ubicación real y tu correo principal.",
-        "Antes de instalar un juego móvil, busca el título en ambas plataformas para comparar los puntos totales, los niveles exigidos y los días pendientes.",
-        "Usa la sección Shop and Earn de Swagbucks cuando vayas a realizar compras online previstas en tiendas asociadas.",
-        "Descarga cada juego elegido únicamente desde el enlace de la plataforma seleccionada y acepta el seguimiento de la app.",
-        "Controla los días pendientes y el mínimo de retiro en cada panel para planificar cuándo podrás cobrar tu saldo."
-      ],
-      "pros": [
-        "Swagbucks suma entre 1% y 15% de cashback en tiendas y tarjetas regalo de bajo mínimo junto a los juegos.",
-        "Comparar ambos catálogos te permite elegir la mejor tabla de niveles antes de instalar un juego nuevo."
-      ],
-      "cons": [
-        "No puedes cobrar la misma oferta de nuevo usuario de un juego móvil en ambas plataformas con el mismo teléfono.",
-        "La cantidad de encuestas, juegos y métodos de retiro varía mucho según el país en ambos servicios."
-      ],
-      "faq": [
-        {
-          "q": "¿Puedo usar Swagbucks y Freecash al mismo tiempo?",
-          "a": "Sí, puedes tener cuenta en cada plataforma, pero cada oferta de instalación de un juego móvil para nuevos usuarios solo se puede completar en una de las dos por dispositivo."
-        },
-        {
-          "q": "¿Cuál es mejor para recibir cashback por compras online?",
-          "a": "Swagbucks cuenta con el portal integrado Shop and Earn con tiendas como Walmart, eBay, Best Buy y Expedia, mientras que Freecash se enfoca en juegos y muros de ofertas."
-        },
-        {
-          "q": "¿Cómo se comparan los puntos de cada sitio?",
-          "a": "En Swagbucks, 100 SB equivalen a 1,00 USD. En Freecash, 1.000 monedas equivalen a 1,00 USD. Compara siempre el valor en dólares y la dificultad de los niveles."
-        }
-      ],
-      "verdict": "Elige Swagbucks si buscas un panel completo que combine cashback de compras, encuestas y retiros por PayPal o tarjetas regalo. Mantén ambas cuentas si juegas en el móvil y quieres comparar qué plataforma ofrece mejores metas para cada título.",
-      "imageAlt": "Ofertas de juegos móviles y sección Discover en Swagbucks para Android",
-      "caption": "Swagbucks reúne metas en juegos para Android junto a ofertas de Discover como Coinbase.",
-      "imageKey": "swagbucks-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-shop",
-        "alt": "Portal de cashback Shop and Earn y encuestas en Swagbucks",
-        "caption": "A diferencia de los sitios centrados solo en muros de ofertas, Swagbucks integra un portal de reembolsos que paga hasta 15 SB por dólar.",
-        "wide": true
-      }
+      "relatedIds": []
     },
     {
       "id": "pawns",
@@ -12314,410 +9084,6 @@ export const articles:Record<Locale,Article[]>={
       "modifiedDate": "2026-11-15"
     },
     {
-      "id": "pawns-surveys",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-encuestas-pagadas-ganancias",
-      "title": "Encuestas de Pawns.app: pagos, descalificaciones y saldo",
-      "description": "Cómo elegir encuestas en Pawns.app, entender las descalificaciones y documentar una recompensa no acreditada, sin promesas de ganancias diarias.",
-      "intro": "Las encuestas de Pawns.app son cuestionarios remunerados con filtros de participación. El importe que aparece antes de empezar es una oferta condicionada a una finalización válida, no dinero ya ganado. Esta guía explica cómo elegir, interpretar un rechazo y guardar evidencia si falta el abono. Revisamos las capturas aportadas y la documentación oficial; no realizamos una prueba de ganancias por hora.",
-      "sections": [
-        {
-          "heading": "Qué significan el importe y la duración",
-          "paragraphs": [
-            "La captura muestra importes y tiempos por encuesta. Son ejemplos de esa pantalla, no una tarifa habitual para todos. Pawns.app explica que la recompensa depende de la región y de la demanda de investigación.",
-            "Compara el importe anunciado con la duración estimada, pero registra también los minutos reales. Si intentas varias encuestas y solo completas una, incluye los intentos rechazados al valorar el resultado de la sesión."
-          ],
-          "source": {
-            "title": "Pawns.app: survey rewards by region",
-            "url": "https://help.pawns.app/en/articles/8646171-how-much-do-surveys-pay"
-          },
-          "cta": {
-            "label": "Ver Pawns.app con el código de referido 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Por qué una encuesta puede descalificarte",
-          "paragraphs": [
-            "Tu perfil puede no coincidir con el público buscado. La ayuda oficial recomienda mantenerlo actualizado y responder con precisión; un rechazo aislado no demuestra un problema en la cuenta. Se prohíbe ocultar la ubicación mediante VPN o proxy.",
-            "No cambies edad, profesión o país para encajar en una oferta. Si recibes varios rechazos seguidos, termina la sesión y revisa el perfil en lugar de considerar el siguiente intento un pago seguro."
-          ],
-          "source": {
-            "title": "Pawns.app: survey disqualifications",
-            "url": "https://help.pawns.app/en/articles/8646182-why-am-i-getting-disqualified-from-surveys"
-          }
-        },
-        {
-          "heading": "Define cuánto tiempo vas a dedicar",
-          "paragraphs": [
-            "El proveedor indica que los cuestionarios pueden durar desde unos minutos hasta aproximadamente media hora. El tiempo anunciado es una estimación, no una garantía de finalización.",
-            "Elige una sesión que puedas contestar con atención. Anota identificador, recompensa ofrecida, duración estimada, minutos reales, mensaje final e importe acreditado. Así distingues los anuncios atractivos de tus propios resultados."
-          ],
-          "source": {
-            "title": "Pawns.app: survey length and estimates",
-            "url": "https://help.pawns.app/en/articles/8646112-how-long-are-the-surveys"
-          }
-        },
-        {
-          "heading": "Lista vacía o recompensa no acreditada",
-          "paragraphs": [
-            "Las oportunidades dependen de la región y la demanda de los clientes. Una lista vacía no demuestra un fallo técnico ni permite fijar una espera exacta. Las notificaciones pueden avisarte de nuevas encuestas.",
-            "Si completaste un cuestionario sin recibir el abono, guarda identificador, fecha, importe y mensaje final y contacta con el soporte oficial. Oculta las respuestas privadas. Una finalización, un rechazo y un movimiento en el saldo son evidencias diferentes: no los presentes como si todos probaran un pago."
-          ],
-          "source": {
-            "title": "Pawns.app: survey availability",
-            "url": "https://help.pawns.app/en/articles/8646179-how-often-will-i-receive-surveys"
-          }
-        }
-      ],
-      "steps": [
-        "Lee recompensa, tiempo estimado y condiciones de participación.",
-        "Usa tu perfil y ubicación reales, sin ocultarlos con una VPN.",
-        "Anota el identificador y la hora de inicio.",
-        "Responde con atención y guarda el mensaje final si surge un problema.",
-        "Comprueba el saldo acreditado y calcula el tiempo total de la sesión."
-      ],
-      "pros": [
-        "Los importes y tiempos estimados ayudan a comparar encuestas.",
-        "Un registro facilita explicar un caso de abono pendiente."
-      ],
-      "cons": [
-        "Las descalificaciones consumen tiempo sin confirmar una recompensa.",
-        "La disponibilidad y los ingresos cambian; no existe una cantidad diaria fiable."
-      ],
-      "faq": [
-        {
-          "q": "¿Cuánto se gana al día con las encuestas de Pawns.app?",
-          "a": "Esta revisión no establece una cifra diaria verificada. Compara el dinero acreditado con todo el tiempo invertido, incluidos los rechazos."
-        },
-        {
-          "q": "¿Una descalificación significa que mi cuenta está bloqueada?",
-          "a": "Por sí sola, no. Lee el mensaje: no cumplir el perfil de un estudio es diferente de una restricción explícita de cuenta."
-        },
-        {
-          "q": "¿Puedo retirar el importe que aparece en una encuesta?",
-          "a": "La oferta no es saldo acreditado. Primero debe completarse y registrarse la recompensa, y luego cumplirse las condiciones de retiro."
-        }
-      ],
-      "verdict": "Trata cada encuesta como una oportunidad condicionada. Prueba una sesión limitada, registra el resultado y continúa solo si te compensa. Las promociones de la ruleta no convierten las encuestas en ingresos previsibles.",
-      "imageAlt": "Pestaña de encuestas de Pawns.app con pagos reales en dólares",
-      "caption": "Captura aportada de las encuestas de Pawns.app: importes y tiempos ilustran esa pantalla, no una previsión actual de ingresos.",
-      "imageKey": "pawns-surveys",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-rewards",
-        "alt": "Pantalla de recompensas de Pawns.app con ruleta y promociones",
-        "caption": "Los premios promocionales de la captura son distintos del pago por completar una encuesta y pueden cambiar.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "pawns-games",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-juegos-ofertas-niveles",
-      "title": "Juegos y ofertas en Pawns.app: Candy Crush, Clockmaker y seguimiento de metas",
-      "description": "Ofertas de juegos de Pawns.app: metas, compras exigidas, plazos, primera instalación y cómo informar de progreso no registrado.",
-      "intro": "La captura aportada de Ofertas incluye Candy Crush Saga ($54.17), Clockmaker ($20.66) y Wood Block Jam ($8.36) como totales anunciados. Son ofertas históricas y condicionadas, no ganancias actuales garantizadas. Esta guía explica qué revisar antes de instalar y qué hacer si falta el progreso.",
-      "sections": [
-        {
-          "heading": "Cómo funcionan los pagos por metas en juegos móviles",
-          "paragraphs": [
-            "A diferencia de aplicaciones antiguas que pagaban centavos por horas de juego, Pawns.app utiliza un sistema de metas por niveles. Juegos como Wood Block Jam dividen la recompensa total en pagos progresivos al alcanzar los niveles 30, 40 o 50.",
-            "Solo las metas válidas indicadas pueden generar su recompensa asignada. El total de la cabecera no se paga por instalar y superar un nivel no demuestra por sí solo que el abono se haya registrado."
-          ],
-          "cta": {
-            "label": "Explora juegos y ofertas en Pawns.app con el código 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Permisos de seguimiento y plazos de finalización",
-          "paragraphs": [
-            "Pawns.app indica que debe ser la primera instalación desde su oferta. Revisa ubicación y seguimiento publicitario solicitados y mantén la VPN desactivada; en iPhone, acepta el seguimiento del juego si decides participar.",
-            "Usa el plazo de tu oferta, no un supuesto general de 14 a 30 días. La captura de Wood Block Jam muestra 29 días restantes en ese momento; no es una regla de otros juegos."
-          ],
-          "source": {
-            "title": "Pawns.app: missing game progress and tracking requirements",
-            "url": "https://help.pawns.app/en/articles/15944782-why-isn-t-my-game-progress-being-tracked"
-          }
-        },
-        {
-          "heading": "Juego gratuito frente a compras dentro de la app",
-          "paragraphs": [
-            "La captura de Wood Block Jam incluye una meta de compra de Beginner Bundle. Puede ser necesario comprar para esa recompensa aunque otras metas de nivel no mencionen gastos. Lee cada tarea en vez de tratar todas como gratuitas.",
-            "Calcula coste, recompensa y plazo antes de decidir. No hemos probado que todos los niveles anunciados puedan completarse sin gastar. Omite una etapa que no te compense."
-          ]
-        }
-      ],
-      "steps": [
-        "Abre Ofertas y revisa todas las metas.",
-        "Guarda requisitos, recompensa, plazo y compras antes de empezar.",
-        "Si cumples las condiciones, instala una vez desde el enlace elegido y abre el juego.",
-        "Revisa permisos de esa oferta; no uses VPN para cambiar tu ubicación.",
-        "Comprueba el progreso registrado y usa Report a Problem del proveedor si falta una meta válida."
-      ],
-      "pros": [
-        "Las listas de metas permiten revisar condiciones antes de jugar.",
-        "Las etapas separadas ayudan a evaluar un objetivo pequeño frente al total anunciado."
-      ],
-      "cons": [
-        "Los niveles avanzados requieren juego diario y dedicación constante.",
-        "Solo aplica a instalaciones nuevas del juego en ese dispositivo."
-      ],
-      "faq": [
-        {
-          "q": "¿Es necesario pagar dentro del juego para ganar en Pawns.app?",
-          "a": "Depende de la meta. Una tarea de compra exige gastar para esa recompensa; una de nivel tiene sus condiciones. No hemos establecido que todos los niveles sean viables gratis."
-        },
-        {
-          "q": "¿Por qué no se registró un nivel que completé?",
-          "a": "Revisa la primera instalación y las condiciones. Pawns.app indica que puede tardar hasta 48 horas; la oferta incluye un icono de información y Report a Problem para informar de progreso ausente."
-        },
-        {
-          "q": "¿Cuánto tiempo hay para completar las metas?",
-          "a": "Usa el plazo escrito en la oferta que elegiste. Una captura de tiempo restante de un juego no fija un límite universal."
-        }
-      ],
-      "verdict": "Elige una meta moderada cuyas condiciones puedas cumplir. Comprueba el progreso y compara recompensa con coste y tiempo, sin interpretar el total anunciado como dinero ya ganado.",
-      "imageAlt": "Pantalla de ofertas de Pawns.app con Clockmaker y Candy Crush Saga",
-      "caption": "Totales históricos de la captura aportada; disponibilidad, recompensa y requisitos pueden diferir en tu cuenta.",
-      "imageKey": "pawns-offers",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-games",
-        "alt": "Metas por niveles en Wood Block Jam dentro de Pawns.app",
-        "caption": "Detalle de recompensas escalonadas al alcanzar los niveles 30, 40 y 50 en un plazo de 29 días.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "pawns-cashout",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-metodos-de-pago-bono-invitacion",
-      "title": "Cómo retirar de Pawns.app: mínimo, comisiones y bono de $3",
-      "description": "Guía de retiro en Pawns.app: mínimo de $5, comisiones de PayPal y Bitcoin, correo para reclamar el pago y condiciones del bono por invitación.",
-      "intro": "Pawns.app publica un mínimo de retiro de $5, pero lo solicitado no siempre coincide con lo recibido. Conviene revisar comisiones, opciones regionales y el correo para reclamar la recompensa. Esta guía corrige una confusión sobre el referido: el bono anunciado de $3 está sujeto a condiciones y se divide en tres retiros, en vez de abonarse completo con el primero.",
-      "sections": [
-        {
-          "heading": "Dónde solicitar el retiro",
-          "paragraphs": [
-            "Pulsa el saldo, elige Request Payout y selecciona país y método disponible. Pawns.app fija un mínimo de $5; las opciones ofrecidas dependen de tu región.",
-            "Revisa destino, método y resumen final antes de confirmar. Una tarjeta de regalo tiene restricciones de uso diferentes del dinero en una cuenta de pago. No la elijas solo porque la comisión anunciada sea menor."
-          ],
-          "source": {
-            "title": "Pawns.app: requesting a payout",
-            "url": "https://help.pawns.app/en/articles/8646170-how-do-i-get-paid"
-          },
-          "cta": {
-            "label": "Ver Pawns.app con el código de referido 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Comisiones: calcula cuánto vas a recibir",
-          "paragraphs": [
-            "La ayuda oficial indica 4% en PayPal, con un mínimo de $0,25: retirar $5 deja $4,75. Publica $2 para Bitcoin y comisión de retiro cero en tarjetas virtuales. Confirma los valores vigentes en el resumen.",
-            "La conversión de divisas o el servicio receptor pueden afectar al importe utilizable. Guarda la cantidad solicitada y la recibida para no confundir una comisión con una recompensa ausente."
-          ],
-          "source": {
-            "title": "Pawns.app: payout fees",
-            "url": "https://help.pawns.app/en/articles/8658813-what-are-the-payout-fees"
-          }
-        },
-        {
-          "heading": "Retiro pendiente: busca el correo para reclamarlo",
-          "paragraphs": [
-            "Pawns.app indica normalmente hasta 72 horas de procesamiento, con posibles demoras en fines de semana. Para PayPal, tarjetas y Cash App, revisa entrada y spam por un correo de Tremendous con el enlace para reclamar.",
-            "Si ya pasó el plazo documentado, contacta con el soporte oficial indicando fecha, importe y método. No publiques direcciones de cobro, fotos de documentos ni códigos de un solo uso al pedir ayuda."
-          ],
-          "source": {
-            "title": "Pawns.app: payout not received",
-            "url": "https://help.pawns.app/en/articles/8658805-what-to-do-if-i-have-not-received-my-payout"
-          }
-        },
-        {
-          "heading": "El bono de $3 se entrega en tres partes",
-          "paragraphs": [
-            "Las reglas actuales entregan $1 después de cada uno de los tres primeros retiros válidos. Cada retiro tiene un plazo regional indicado en la aplicación. El código 6823713 no elimina esas condiciones.",
-            "La captura de Comunidad demuestra que se anunció una promoción, no que se recibió un pago ni que exista un saldo incondicional de $3. Lee las reglas de tu cuenta antes de contar con ese bono."
-          ],
-          "source": {
-            "title": "Pawns.app: referral bonus conditions",
-            "url": "https://help.pawns.app/en/articles/8658858-how-does-your-referral-system-work"
-          }
-        },
-        {
-          "heading": "Verificación y confirmación final",
-          "paragraphs": [
-            "Un socio de pagos puede solicitar verificar la identidad; Pawns.app indica que las instrucciones aparecen durante el retiro cuando corresponde. Sigue el proceso oficial, sin enviar documentos a alguien que te contacte por privado.",
-            "Guarda la confirmación y compara el estado con tu saldo y cuenta receptora. Esta revisión documenta el proceso y las reglas publicadas; no informa de un retiro independiente completado por nosotros."
-          ],
-          "source": {
-            "title": "Pawns.app: identity checks at payout",
-            "url": "https://help.pawns.app/en/articles/15943103-why-was-i-asked-for-an-id-check-when-requesting-a-payout"
-          }
-        }
-      ],
-      "steps": [
-        "Alcanza el mínimo indicado y abre el saldo.",
-        "Elige país y método disponible.",
-        "Revisa destino, comisión e importe neto.",
-        "Completa la verificación solicitada en el proceso oficial y confirma.",
-        "Guarda la confirmación y revisa entrada y spam por un paso para reclamar.",
-        "Si pasa el plazo indicado y no llega la recompensa, contacta con soporte."
-      ],
-      "pros": [
-        "El mínimo y las comisiones publicados permiten comparar opciones.",
-        "Puede haber distintas formas de canje según el país."
-      ],
-      "cons": [
-        "Una comisión pesa más en un retiro pequeño.",
-        "Procesamiento, verificación y plazos promocionales son requisitos distintos."
-      ],
-      "faq": [
-        {
-          "q": "¿Retirar de Pawns.app es gratis?",
-          "a": "No lo des por hecho. Consulta las comisiones y el resumen final del método que hayas elegido."
-        },
-        {
-          "q": "¿El código 6823713 añade $3 al instante?",
-          "a": "No. Es una promoción de referido con etapas de retiro válidas y plazos, no dinero disponible de inmediato."
-        },
-        {
-          "q": "¿Qué guardo si no llega el pago?",
-          "a": "Fecha, importe, método, confirmación y estado. Usa el soporte oficial y oculta los datos privados de recepción."
-        }
-      ],
-      "verdict": "Compara el importe neto, completa la verificación oficial y revisa si hay un correo para reclamar el premio. Trata el bono como una promoción condicionada. El pago se confirma en la cuenta receptora, no a partir de una pantalla promocional.",
-      "imageAlt": "Pantalla de invitación de Pawns.app con el bono de $3",
-      "caption": "Captura aportada de Comunidad con una promoción de referido; las condiciones actuales la dividen entre retiros válidos.",
-      "imageKey": "pawns-referral",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-rewards",
-        "alt": "Pantalla de recompensas de Pawns.app con ruleta y premios",
-        "caption": "La zona de promociones es distinta de un retiro confirmado o una prueba de pago.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "pawns-vs-freecash",
-      "app": "pawns",
-      "category": "guides",
-      "slug": "pawns-app-vs-freecash-comparativa-recompensas",
-      "title": "Pawns.app vs Freecash: tareas, retiros y cuál elegir",
-      "description": "Compara Pawns.app y Freecash por tareas, primer retiro, comisiones y condiciones de ofertas. Decide según tu cuenta y no por el premio anunciado.",
-      "intro": "Para elegir entre Pawns.app y Freecash, revisa qué debes hacer y qué puedes retirar realmente. Pawns.app añade el uso compartido opcional de internet a encuestas y juegos; Freecash se centra en tareas remuneradas. Ninguno asegura ingresos. Comparamos reglas oficiales y las capturas aportadas de Pawns.app, sin una prueba conjunta de ganancias o velocidad de pago.",
-      "sections": [
-        {
-          "heading": "Compartir internet es una decisión aparte",
-          "paragraphs": [
-            "Pawns.app ofrece compartir internet además de encuestas y juegos. Antes de activarlo, valora si quieres que un tercero utilice tu conexión y revisa permisos, plan de datos y condiciones de uso de la red.",
-            "Dejar un programa funcionando no demuestra un retorno previsible. Si prefieres no compartir conexión, compara solo las tareas activas. Una función que no vas a usar no debería decidir el ganador."
-          ],
-          "source": {
-            "title": "Pawns.app: official product overview",
-            "url": "https://pawns.app/"
-          },
-          "cta": {
-            "label": "Ver Pawns.app con el código de referido 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Primer retiro: compara el acceso y no solo una denominación baja",
-          "paragraphs": [
-            "Pawns.app publica un mínimo de $5. La guía actual de primer retiro de Freecash indica $25, sujeto a región, y verificación de correo e identidad. Revisa Cashout: los mínimos posteriores de cada método no describen el primer retiro.",
-            "Antes de empezar, confirma que hay un método utilizable en tu país y que puedes cumplir la verificación. Un saldo promocional todavía no disponible para retirar es diferente del dinero recibido."
-          ],
-          "source": {
-            "title": "Freecash: first withdrawal requirements",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        },
-        {
-          "heading": "Comisiones y espera: consulta el resumen final",
-          "paragraphs": [
-            "Compara el importe neto tras la comisión, no solo lo solicitado. Freecash publica comisiones para varios métodos de dinero y tarjetas sin comisión; consulta la confirmación de cada método para ver el total vigente.",
-            "No hemos cronometrado retiros equivalentes en ambas cuentas, por lo que no podemos decir cuál paga antes. La revisión, un correo de canje y el servicio receptor pueden cambiar el proceso."
-          ],
-          "source": {
-            "title": "Freecash: withdrawal limits and fees",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/withdrawal-limits"
-          }
-        },
-        {
-          "heading": "Juegos: compara la misma meta antes de instalar",
-          "paragraphs": [
-            "Anota tarea, dispositivo válido, requisito de jugador nuevo, plazo, compras exigidas y recompensa de una misma meta en cada plataforma. Un total mayor puede sumar etapas costosas o poco viables.",
-            "No supongas que una instalación sirve para cobrar ambas ofertas. Lee los requisitos antes de elegir dónde empezar, guarda las condiciones y comprueba que aparece la primera acción registrada antes de dedicar más tiempo. Este es un método de comparación, no una afirmación de que un catálogo paga más."
-          ]
-        },
-        {
-          "heading": "Qué opción encaja con tu situación",
-          "paragraphs": [
-            "Considera Pawns.app si quieres la función opcional de compartir conexión y sus métodos de pago te sirven. Considera Freecash si sus tareas y requisitos iniciales encajan mejor. Descarta una opción si la recompensa útil difícilmente compensará el tiempo o coste.",
-            "Usa tu región real. Freecash prohíbe VPN y proxies, incluido iCloud Private Relay. Una diferencia de disponibilidad no justifica ocultar la ubicación."
-          ],
-          "source": {
-            "title": "Freecash: VPN and proxy restrictions",
-            "url": "https://freecash.com/academy/en/support/account/restrictions/can-i-use-vpn-proxy"
-          }
-        }
-      ],
-      "steps": [
-        "Comprueba métodos y verificación disponibles en tu país.",
-        "Compara primer retiro válido, comisiones e importe neto.",
-        "Decide si quieres compartir internet.",
-        "Compara una tarea real con metas equivalentes antes de instalar.",
-        "Registra tiempo y recompensas acreditadas para decidir con tus resultados."
-      ],
-      "pros": [
-        "Las plataformas tienen combinaciones de tareas para preferencias distintas.",
-        "Comparar condiciones evita elegir por el mayor premio anunciado."
-      ],
-      "cons": [
-        "No hay una prueba conjunta de ganancias o rapidez que establezca un ganador universal.",
-        "Disponibilidad, verificación y comisiones varían por país o cuenta."
-      ],
-      "faq": [
-        {
-          "q": "¿Cuál paga más, Pawns.app o Freecash?",
-          "a": "Esta revisión no establece un ganador en ingresos. Compara la misma tarea y mide crédito real, coste y tiempo en tu cuenta."
-        },
-        {
-          "q": "¿Usar ambas maximiza los ingresos?",
-          "a": "No está garantizado. Añade condiciones y registros que gestionar; no intentes cobrar dos veces una oferta para nuevos usuarios salvo permiso explícito de sus reglas."
-        },
-        {
-          "q": "¿Cuál permite el primer retiro más bajo?",
-          "a": "Compara los requisitos iniciales vigentes de ambas cuentas. Un canje posterior de baja denominación no demuestra acceso inicial."
-        }
-      ],
-      "verdict": "No hay un ganador general demostrado. Elige tareas y condiciones de cobro que puedas utilizar y compara el beneficio neto con el tiempo y coste reales. Compartir internet es opcional, no una recomendación automática.",
-      "imageAlt": "Pantalla de Comunidad de Pawns.app aportada como referencia para la comparación",
-      "caption": "La captura ilustra solo Pawns.app; no es una prueba comparativa de ingresos.",
-      "imageKey": "pawns-referral",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-offers",
-        "alt": "Ofertas de juegos de Pawns.app en la captura aportada",
-        "caption": "Los totales requieren revisar metas y condiciones; no demuestran mejor retorno que Freecash.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
       "id": "primeopinion",
       "app": "primeopinion",
       "category": "rewards",
@@ -12753,7 +9119,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Opciones de cobro y código de bono para las primeras 24 horas",
           "paragraphs": [
             "Prime Opinion permite retirar fondos a partir de solo $5.25 USD a través de PayPal, Venmo, transferencias bancarias y tarjetas de regalo digitales como Google Play. Las solicitudes se procesan con gran agilidad.",
-            "Los nuevos usuarios que se registran desde el enlace oficial o ingresan el código de bono ALNTFL en las primeras 24 horas tras el registro disfrutan de un bono adicional del +10% en todas las encuestas durante un día completo. Si quieres comparar pagos en efectivo frente al crédito de Google Play, consulta nuestra [comparativa entre Google Opinion Rewards, Prime Opinion y AttaPoll](/es/google-opinion-rewards-vs-prime-opinion-cual-paga-mejor/)."
+            "Los nuevos usuarios que se registran desde el enlace oficial o ingresan el código de bono ALNTFL en las primeras 24 horas tras el registro disfrutan de un bono adicional del +10% en todas las encuestas durante un día completo. Si quieres comparar pagos en efectivo frente al crédito de Google Play, consulta nuestra [comparativa de apps de recompensas: dinero, puntos o crédito](/es/apps-recompensas-dinero-puntos-credito/)."
           ]
         }
       ],
@@ -12800,223 +9166,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Pantalla de retiros con métodos de cobro a partir de $5.25 USD por PayPal y Venmo.",
         "wide": true
       },
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion-cashout",
-        "primeopinion-surveys",
-        "attapoll"
-      ]
-    },
-    {
-      "id": "primeopinion-surveys",
-      "app": "primeopinion",
-      "category": "rewards",
-      "slug": "encuestas-en-prime-opinion-trucos-calificar",
-      "title": "Encuestas en Prime Opinion: filtros de mejor coincidencia y bonos del 25%",
-      "description": "Aprende a calificar en encuestas de Prime Opinion. Consejos sobre filtros, encuestas de 2 minutos ($0.27 USD) y cómo evitar descalificaciones.",
-      "intro": "Responder encuestas por internet debe ser una forma eficiente de aprovechar el tiempo libre. Prime Opinion facilita la experiencia gracias a filtros específicos, puntuaciones de dificultad asignadas por los propios usuarios y bonos temporales que aumentan los pagos un 25% o más.",
-      "sections": [
-        {
-          "heading": "Cómo filtrar con inteligencia: Best Match vs. Encuestas cortas",
-          "paragraphs": [
-            "La sección de encuestas de [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) organiza las oportunidades en tres vistas prácticas: Best Match, Short Surveys y Highest Payout. Al elegir Short Surveys aparecen cuestionarios breves de alrededor de 2 minutos que pagan montos como $0,27 USD en tarjetas elegibles.",
-            "Priorizar estudios cortos reduce drásticamente el tiempo perdido. Si una cuota se llena durante el filtro inicial, pierdes apenas unos segundos en lugar de quince minutos, lo que vuelve mucho más eficiente el uso diario de la app."
-          ],
-          "cta": {
-            "label": "Empieza a responder encuestas cortas en Prime Opinion con el código ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Multiplicadores promocionales y calificaciones con estrellas",
-          "paragraphs": [
-            "Prime Opinion añade periódicamente etiquetas promocionales como +25% sobre encuestas seleccionadas, elevando una tarjeta base de $0,22 hasta $0,27 USD mientras dura la campaña. Además, al activar el código ALNTFL dentro de las primeras 24 horas tras el registro, recibes un +10% adicional en tus encuestas durante ese primer día.",
-            "Cada tarjeta muestra una puntuación comunitaria de 1 a 5 estrellas junto al total de valoraciones. Elegir encuestas con 4,5 o 5 estrellas respaldadas por decenas de usuarios ayuda a evitar routers externos que descalifican al final."
-          ],
-          "source": {
-            "title": "Prime Opinion: Guía de participación en encuestas",
-            "url": "https://primeopinion.com/help"
-          }
-        },
-        {
-          "heading": "Coherencia de perfil y prevención de bloqueos",
-          "paragraphs": [
-            "Los estudios de mercado incluyen preguntas trampa para confirmar que lees con atención y controles de velocidad que detectan respuestas apresuradas. Leer cada enunciado a un ritmo natural y evitar patrones repetitivos protege tu tasa de aprobación.",
-            "Mantén siempre consistentes tus datos demográficos (edad, código postal, ocupación y hogar) y evita usar VPN al responder encuestas, ya que una ubicación inconsistente provoca descalificaciones automáticas. Cuando alcances el mínimo, revisa nuestra [guía para cobrar en Prime Opinion](/es/como-cobrar-en-prime-opinion-paypal-codigo-bono/) o compáralo en [Prime Opinion vs. Swagbucks](/es/prime-opinion-vs-swagbucks-comparativa-encuestas/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Accede a la pestaña Encuestas en el menú inferior de Prime Opinion.",
-        "Usa los filtros superiores para explorar 'Encuestas Cortas' y 'Mejor Coincidencia'.",
-        "Prioriza cuestionarios con etiqueta de bono (+25%) y calificación de 5 estrellas.",
-        "Responde a un ritmo de lectura pausado y natural.",
-        "Verifica la actualización inmediata de tu saldo en dólares tras cada encuesta aprobada."
-      ],
-      "pros": [
-        "Filtro específico para encuestas rápidas de 2 minutos.",
-        "Puntuación por estrellas que indica la facilidad de aprobación.",
-        "Multiplicadores promocionales del +25% que aumentan la remuneración."
-      ],
-      "cons": [
-        "Los cupos de las encuestas más cotizadas se llenan rápido.",
-        "Respuestas apresuradas pueden provocar descalificaciones."
-      ],
-      "faq": [
-        {
-          "q": "¿Por qué algunas encuestas muestran una etiqueta de +25%?",
-          "a": "Son bonos promocionales temporales que aumentan el pago base en encuestas seleccionadas mientras la campaña está activa."
-        },
-        {
-          "q": "¿Cuántas encuestas puedo completar al día en Prime Opinion?",
-          "a": "No existe un límite diario fijo. El inventario se actualiza a lo largo del día según la demanda de los socios y tu perfil demográfico."
-        },
-        {
-          "q": "¿Por qué me descalifican después de algunas preguntas iniciales?",
-          "a": "Los anunciantes buscan cuotas específicas (por ejemplo, cierto rango de edad o hábitos de consumo). Si tu respuesta no coincide o la cuota ya se llenó, la encuesta se cierra."
-        },
-        {
-          "q": "¿Puedo usar una VPN mientras respondo encuestas?",
-          "a": "No. Los paneles verifican que tu dirección IP coincida con tu país registrado, por lo que usar VPN puede provocar descalificaciones o restricciones de cuenta."
-        },
-        {
-          "q": "¿Qué hago si una encuesta falla justo al terminar?",
-          "a": "Anota la hora aproximada, el valor y el ID de la encuesta si aparece, y repórtalo desde el centro de ayuda interno de Prime Opinion para que revisen el registro."
-        }
-      ],
-      "verdict": "Centrarse en encuestas cortas de 2 minutos con buena valoración y multiplicadores activos es la forma más rápida de sumar saldo en Prime Opinion.",
-      "imageAlt": "Interfaz de encuestas en Prime Opinion con filtros y etiquetas de bono",
-      "caption": "La sección de Encuestas muestra tiempos de realización, estrellas de la comunidad y multiplicadores del +25%.",
-      "imageKey": "primeopinion-surveys",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-home",
-        "alt": "Pantalla principal de Prime Opinion con saldo actualizado",
-        "caption": "El panel principal muestra encuestas rápidas destacadas y alertas de saldo actualizado.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "primeopinion-cashout",
-        "primeopinion-vs-swagbucks"
-      ],
-      "tables": [
-        {
-          "heading": "Filtros de encuestas en Prime Opinion de un vistazo",
-          "columns": [
-            "Pestaña de filtro",
-            "Qué prioriza",
-            "Ventaja o riesgo principal",
-            "Cuándo conviene usarla"
-          ],
-          "rows": [
-            [
-              "Best Match (Mejor coincidencia)",
-              "Encuestas alineadas con tu perfil e historial",
-              "Duración media con tasa de aprobación más estable",
-              "Como filtro base en sesiones diarias"
-            ],
-            [
-              "Short Surveys (Encuestas cortas)",
-              "Estudios rápidos de 2 a 5 minutos (ej. $0,27 USD)",
-              "Pago menor por tarjeta, pero bajo riesgo de perder tiempo",
-              "En pausas breves o trayectos cortos"
-            ],
-            [
-              "Highest Payout (Mayor pago)",
-              "Cuestionarios más largos con recompensas más altas",
-              "Cuotas más estrictas y mayor riesgo de descalificación tardía",
-              "Cuando tienes 15+ minutos libres y ves 4,5+ estrellas"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
-    },
-    {
-      "id": "primeopinion-games",
-      "app": "primeopinion",
-      "category": "rewards",
-      "slug": "juegos-en-prime-opinion-ofertas-altas-ganancias",
-      "title": "Juegos en Prime Opinion: Rise of Kingdoms ($575), Amazon Music y seguimiento",
-      "description": "Descubre las ofertas de juegos en Prime Opinion. Cómo títulos como Rise of Kingdoms ($575.56) y pruebas de Amazon pagan recompensas elevadas.",
-      "intro": "Aunque Prime Opinion es muy conocida por sus encuestas, su sección de Juegos y ofertas ofrece la posibilidad de generar ingresos mucho mayores. Títulos móviles reconocidos como Rise of Kingdoms ($575.56 USD) y servicios como Amazon Music ($2.54 USD) permiten convertir el entretenimiento en recompensas en dólares.",
-      "sections": [
-        {
-          "heading": "Pagos escalonados por metas en juegos de estrategia",
-          "paragraphs": [
-            "Además de lo detallado sobre [cómo funciona Prime Opinion y opiniones reales](/es/prime-opinion-opiniones-como-funciona-paga/), el catálogo de juegos incluye algunas de las campañas mejor pagadas del sector. En Rise of Kingdoms: Lost Crusade puedes alcanzar hasta $575.56 USD en recompensas acumuladas conforme subes el nivel de tu ayuntamiento.",
-            "Cada meta superada abona saldo de forma progresiva en tu cuenta, lo que te permite cobrar etapas intermedias sin necesidad de finalizar todo el juego."
-          ],
-          "cta": {
-            "label": "Descubre ofertas de juegos en Prime Opinion con el código ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Pruebas gratuitas de servicios y suscripciones",
-          "paragraphs": [
-            "Además de juegos, Prime Opinion ofrece campañas con marcas confiables. Ofertas como la prueba de 4 meses de Amazon Music ($2.54 USD) o 30 días de Amazon Prime ($0.97 USD) recompensan por probar servicios digitales.",
-            "Estas campañas se completan en pocos minutos y ofrecen un impulso rápido a tu saldo de cobro."
-          ],
-          "source": {
-            "title": "Prime Opinion: Directorio de juegos y ofertas",
-            "url": "https://primeopinion.com/games"
-          }
-        },
-        {
-          "heading": "Pautas de seguimiento para que registren tus niveles",
-          "paragraphs": [
-            "Para asegurar que tus logros queden registrados, descarga siempre el juego desde el botón de Prime Opinion y autoriza los permisos de seguimiento de uso en tu teléfono.",
-            "Evita usar VPN o bloqueadores de anuncios, y asegúrate de no haber instalado ese juego anteriormente en ese móvil."
-          ]
-        }
-      ],
-      "steps": [
-        "Abre Prime Opinion y selecciona la pestaña Juegos en el menú inferior.",
-        "Explora 'Best Games' y revisa los pagos por meta en títulos como Rise of Kingdoms.",
-        "Toca la oferta para acceder a Google Play Store o Apple App Store.",
-        "Instala el juego y acepta los permisos de seguimiento al iniciarlo.",
-        "Supera los niveles requeridos dentro del plazo para recibir los abonos automáticos."
-      ],
-      "pros": [
-        "Recompensas elevadas que superan los $500 USD en juegos seleccionados.",
-        "Incluye ofertas de marcas reconocidas como Amazon Music y Audible.",
-        "Pagos parciales a medida que alcanzas cada meta de nivel."
-      ],
-      "cons": [
-        "Los niveles avanzados de juegos de estrategia requieren constancia diaria.",
-        "Solo es válido para instalaciones inéditas del juego en tu dispositivo."
-      ],
-      "faq": [
-        {
-          "q": "¿Se puede ganar en los juegos de Prime Opinion sin pagar?",
-          "a": "Sí. Las metas principales de Rise of Kingdoms y otros títulos se consiguen de forma gratuita jugando con regularidad."
-        },
-        {
-          "q": "¿Dónde consulto los juegos que tengo activos?",
-          "a": "En la pestaña 'My Games' dentro de la sección de Juegos puedes ver el progreso de tus títulos instalados."
-        },
-        {
-          "q": "¿Cuánto tarda en registrarse una meta alcanzada?",
-          "a": "Los logros en juegos suelen verse reflejados entre 15 minutos y pocas horas tras completar el nivel."
-        }
-      ],
-      "verdict": "La sección de juegos de Prime Opinion complementa a la perfección las encuestas rápidas, permitiendo sumar sumas importantes mientras juegas.",
-      "imageAlt": "Sección de Juegos de Prime Opinion con Rise of Kingdoms y Amazon Music",
-      "caption": "El panel de Juegos reúne títulos con recompensas acumuladas de hasta $575.56 USD y pruebas de suscripciones.",
-      "imageKey": "primeopinion-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-home",
-        "alt": "Panel de Prime Opinion con accesos directos a juegos",
-        "caption": "Las ofertas destacadas de juegos se pueden iniciar directamente desde el menú principal.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-18"
+      "relatedIds": ["compare", "primeopinion-cashout", "attapoll"]
     },
     {
       "id": "primeopinion-cashout",
@@ -13043,7 +9193,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Velocidad de procesamiento y verificaciones de seguridad",
           "paragraphs": [
             "Prime Opinion destaca por procesar tarjetas digitales y pagos a PayPal con rapidez —con frecuencia en cuestión de minutos hasta 24 horas— una vez superados los controles habituales. El primer retiro puede demorar un poco más si se solicita verificación de correo o teléfono.",
-            "Para evitar retenciones innecesarias, asegúrate de que tu cuenta de PayPal esté verificada, mantén una sola cuenta por hogar y responde con consistencia siguiendo nuestra [guía para calificar en encuestas de Prime Opinion](/es/encuestas-en-prime-opinion-trucos-calificar/)."
+            "Para evitar retenciones innecesarias, asegúrate de que tu cuenta de PayPal esté verificada, mantén una sola cuenta por hogar y responde con consistencia siguiendo nuestra [guía para calificar en encuestas de Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/)."
           ],
           "source": {
             "title": "Prime Opinion: Reglas de canje y recompensas",
@@ -13054,7 +9204,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Cómo funciona el código ALNTFL y el programa de referidos",
           "paragraphs": [
             "Los usuarios nuevos que se registran mediante el enlace oficial de invitación o introducen el código ALNTFL dentro de las primeras 24 horas reciben un bono del +10% en todas las encuestas completadas durante ese primer día completo. Conviene activarlo justo cuando tengas tiempo libre para aprovechar varias encuestas cortas.",
-            "Una vez dentro, también puedes compartir tu enlace personal desde la sección Refer a Friend para ganar una comisión del 10% sobre las encuestas de tus invitados sin restar nada a sus pagos. Si dudas entre paneles, consulta nuestra comparativa [Prime Opinion vs. Swagbucks](/es/prime-opinion-vs-swagbucks-comparativa-encuestas/)."
+            "Una vez dentro, también puedes compartir tu enlace personal desde la sección Refer a Friend para ganar una comisión del 10% sobre las encuestas de tus invitados sin restar nada a sus pagos. Si dudas entre paneles, consulta nuestra [comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/)."
           ]
         }
       ],
@@ -13108,11 +9258,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": true
       },
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "primeopinion-surveys",
-        "primeopinion-vs-swagbucks"
-      ],
+      "relatedIds": ["primeopinion", "compare"],
       "tables": [
         {
           "heading": "Opciones de retiro en Prime Opinion y datos clave",
@@ -13153,145 +9299,11 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
-      "id": "primeopinion-vs-swagbucks",
-      "app": "primeopinion",
-      "category": "guides",
-      "slug": "prime-opinion-vs-swagbucks-comparativa-encuestas",
-      "title": "Prime Opinion vs. Swagbucks: ¿qué panel de encuestas paga más rápido?",
-      "description": "Compara Prime Opinion y Swagbucks frente a frente: claridad de precios en dólares, filtros de encuestas, ofertas de juegos y velocidad de cobro.",
-      "intro": "Swagbucks es un veterano de las recompensas en línea, pero Prime Opinion ha ganado enorme popularidad entre quienes buscan una experiencia más directa, moderna y transparente. Si estás decidiendo dónde dedicar tus ratos libres, comparar sus sistemas de puntos, filtros de encuestas y tiempos de pago te ayudará a elegir la mejor opción.",
-      "sections": [
-        {
-          "heading": "Claridad de saldo: dólares reales frente a puntos SB",
-          "paragraphs": [
-            "La diferencia más evidente entre [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) y [Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/) es cómo muestran tus ganancias. Prime Opinion indica directamente en dólares cuánto paga cada encuesta ($0,27, $0,65, etc.) y actualiza tu saldo real al instante, evitando cálculos mentales.",
-            "Swagbucks utiliza su moneda interna SB, donde 100 SB equivalen a $1,00 USD. Aunque es fácil de entender con la práctica, resulta menos inmediato que ver dólares reales desde el primer minuto."
-          ],
-          "cta": {
-            "label": "Prueba la claridad en dólares de Prime Opinion con el código ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Calificación en encuestas frente a amplitud de funciones",
-          "paragraphs": [
-            "Prime Opinion está diseñado específicamente para encuestas remuneradas. Sus filtros Best Match y Short Surveys, combinados con las estrellas otorgadas por otros usuarios, ayudan a detectar estudios de 2 a 5 minutos con mejor tasa de éxito —como detallamos en nuestra [guía de filtros de Prime Opinion](/es/encuestas-en-prime-opinion-trucos-calificar/).",
-            "Swagbucks destaca por la variedad de vías para sumar puntos: reembolsos por compras en tiendas online, escaneo de recibos y metas en juegos móviles, tal como explicamos en la [guía de encuestas y cashback en Swagbucks](/es/encuestas-pagadas-y-cashback-en-swagbucks/). Si compras por internet con frecuencia, ese cashback aporta un extra que un sitio centrado solo en encuestas no cubre."
-          ],
-          "source": {
-            "title": "Prime Opinion: Comparativa y características",
-            "url": "https://primeopinion.com/"
-          }
-        },
-        {
-          "heading": "Mínimos de retiro y rapidez de pago",
-          "paragraphs": [
-            "Ambas plataformas mantienen umbrales accesibles cerca de los $5 USD ($5,25 USD en Prime Opinion para PayPal o Venmo; alrededor de $5,00 USD / 500 SB en Swagbucks según el canje). La mayor diferencia práctica aparece al solicitar el retiro.",
-            "Prime Opinion suele liberar pagos a PayPal y tarjetas en minutos o dentro de las 24 horas posteriores a la confirmación (consulta nuestra [guía de retiros en Prime Opinion](/es/como-cobrar-en-prime-opinion-paypal-codigo-bono/)). En Swagbucks los canjes suelen tardar entre 2 y 5 días hábiles, como detallamos en [cómo retirar dinero de Swagbucks](/es/como-retirar-dinero-swagbucks-paypal-tarjetas/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Únete a Prime Opinion desde primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d.",
-        "Aplica el código ALNTFL en las primeras 24 horas para disfrutar de un +10% en encuestas.",
-        "Aprovecha el filtro 'Encuestas Cortas' para completar cuestionarios de 2 minutos.",
-        "Si realizas compras online frecuentes, mantén Swagbucks para aprovechar su portal de cashback.",
-        "Retira tu dinero en Prime Opinion a partir de $5.25 USD por PayPal o Venmo con rapidez."
-      ],
-      "pros": [
-        "Prime Opinion muestra dólares reales sin necesidad de convertir puntos.",
-        "Encuestas ágiles de 2 minutos con opiniones visibles de la comunidad.",
-        "Pagos por PayPal considerablemente más rápidos que en Swagbucks."
-      ],
-      "cons": [
-        "Swagbucks ofrece un portal de cashback comercial más extenso.",
-        "Ambas opciones requieren responder filtros demográficos iniciales."
-      ],
-      "faq": [
-        {
-          "q": "¿Cuál es mejor si solo quiero responder encuestas pagadas?",
-          "a": "Prime Opinion suele resultar más ágil y claro gracias a los precios directos en dólares, las encuestas de 2 minutos y las valoraciones con estrellas."
-        },
-        {
-          "q": "¿En qué supera Swagbucks a Prime Opinion?",
-          "a": "Swagbucks ofrece un catálogo más amplio de cashback en compras online, recibos y metas de juegos móviles además de encuestas."
-        },
-        {
-          "q": "¿Puedo usar Prime Opinion y Swagbucks al mismo tiempo?",
-          "a": "Sí. Muchos usuarios usan Prime Opinion para encuestas rápidas con retiro veloz a PayPal y reservan Swagbucks para cashback en compras y ofertas concretas."
-        },
-        {
-          "q": "¿Ambos pagan mediante PayPal?",
-          "a": "Sí. Tanto Prime Opinion como Swagbucks admiten retiros a cuentas verificadas de PayPal desde cerca de $5 USD en países elegibles."
-        },
-        {
-          "q": "¿Qué ventaja aporta el código ALNTFL en Prime Opinion?",
-          "a": "Al activarlo dentro de las primeras 24 horas tras registrarte, suma un +10% adicional en tus ganancias de encuestas durante ese primer día."
-        }
-      ],
-      "verdict": "Para ganar dinero respondiendo encuestas y cobrar rápidamente por PayPal, Prime Opinion es la opción ganadora por agilidad y transparencia.",
-      "imageAlt": "Panel de Prime Opinion comparado con plataformas de puntos",
-      "caption": "Prime Opinion ofrece un diseño centrado en encuestas rápidas con pagos transparentes en dólares.",
-      "imageKey": "primeopinion-home",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-rewards",
-        "alt": "Menú de retiro de Prime Opinion con transferencias por PayPal y Venmo",
-        "caption": "Sus vías de retiro directo por PayPal y Venmo permiten recibir el dinero ganado sin demoras innecesarias.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "swagbucks",
-        "primeopinion-cashout",
-        "swagbucks-cashout"
-      ],
-      "tables": [
-        {
-          "heading": "Comparativa rápida: Prime Opinion vs. Swagbucks (2026)",
-          "columns": [
-            "Criterio",
-            "Prime Opinion",
-            "Swagbucks"
-          ],
-          "rows": [
-            [
-              "Moneda visible",
-              "Dólares directos (ej. $0,27 o $5,25)",
-              "Puntos SB propios (100 SB = $1,00 USD)"
-            ],
-            [
-              "Punto fuerte",
-              "Encuestas rápidas con filtros y estrellas comunitarias",
-              "Ecosistema amplio: cashback en compras, juegos y encuestas"
-            ],
-            [
-              "Mínimo de retiro observado",
-              "Desde $5,25 USD (PayPal / Venmo)",
-              "Alrededor de $5,00 USD (500 SB) según recompensa"
-            ],
-            [
-              "Tiempo habitual de pago",
-              "De minutos a 24 horas tras verificación",
-              "Habitualmente de 2 a 5 días hábiles"
-            ],
-            [
-              "Mejor opción para",
-              "Quienes buscan agilidad y claridad en encuestas diarias",
-              "Quienes combinan reembolsos de compras online con juegos"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
-    },
-    {
       "id": "nordvpn",
       "app": "nordvpn",
       "category": "tools",
       "slug": "nordvpn-como-funciona-guia-wifi-publico",
+      "noindex": true,
       "title": "NordVPN en 2026: ¿Qué Es, Cómo Funciona y Vale la Pena? (Opiniones)",
       "description": "¿Para qué sirve NordVPN y es seguro en 2026? Analizamos su velocidad con NordLynx, hasta 10 dispositivos, Protección contra amenazas y uso en móvil y PC.",
       "intro": "Las redes Wi-Fi públicas de aeropuertos, hoteles y cafeterías pueden exponer el tráfico sin cifrar a otros dispositivos conectados a la misma red. NordVPN crea un túnel cifrado entre tu equipo y un servidor remoto para proteger tu navegación y tus inicios de sesión.",
@@ -13320,7 +9332,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Qué no sustituye una VPN y cómo se compara con Surfshark",
           "paragraphs": [
             "Una VPN protege el tráfico en tránsito, pero no sustituye contraseñas seguras, verificación en dos pasos ni un escáner de archivos contra malware. Para analizar descargas, enlaces sospechosos y APKs en Android o Windows, conviene complementarla con una suite como [Kaspersky antivirus para móvil y PC](/es/kaspersky-antivirus-proteccion-movil-pc-guia/).",
-            "Si necesitas conectar dispositivos simultáneos ilimitados para toda la familia, revisa nuestra [comparativa NordVPN vs. Surfshark 2026](/es/nordvpn-vs-surfshark-comparativa-2026/) o la [guía completa de Surfshark VPN](/es/surfshark-vpn-como-funciona-dispositivos-guia/)."
+            "Si necesitas conectar dispositivos simultáneos ilimitados para toda la familia, revisa la [guía completa de Surfshark VPN](/es/surfshark-vpn-como-funciona-dispositivos-guia/)."
           ]
         }
       ],
@@ -13398,11 +9410,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "NordVPN protege el tráfico móvil y de escritorio mediante un túnel cifrado en redes compartidas.",
       "imageKey": "nordvpn",
       "imageWide": true,
-      "relatedIds": [
-        "nordvpn-vs-surfshark",
-        "surfshark",
-        "kaspersky"
-      ]
+      "relatedIds": ["surfshark", "kaspersky"]
     },
     {
       "id": "surfshark",
@@ -13437,7 +9445,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Surfshark frente a NordVPN: cómo elegir",
           "paragraphs": [
             "Si buscas cubrir todos los teléfonos, portátiles y Smart TVs de casa sin preocuparte por el límite de equipos, Surfshark es una alternativa muy práctica. La configuración inicial resulta sencilla: instala la app oficial en cada dispositivo, selecciona WireGuard como protocolo principal y activa la conexión automática solo en redes Wi-Fi abiertas o desconocidas.",
-            "Para comparar rendimiento, protocolos y filtrado frente a su competidor directo, revisa nuestra [comparativa NordVPN vs. Surfshark 2026](/es/nordvpn-vs-surfshark-comparativa-2026/) o la [guía de NordVPN](/es/nordvpn-como-funciona-guia-wifi-publico/). Recuerda además que una VPN protege el tráfico de red pero no escanea archivos maliciosos guardados en el dispositivo; si necesitas análisis de APKs y descargas, consulta nuestra [guía de protección Kaspersky](/es/kaspersky-antivirus-proteccion-movil-pc-guia/)."
+            "Para comparar rendimiento, protocolos y filtrado frente a su competidor directo, revisa nuestra [guía de NordVPN](/es/nordvpn-como-funciona-guia-wifi-publico/). Recuerda además que una VPN protege el tráfico de red pero no escanea archivos maliciosos guardados en el dispositivo; si necesitas análisis de APKs y descargas, consulta nuestra [guía de protección Kaspersky](/es/kaspersky-antivirus-proteccion-movil-pc-guia/)."
           ]
         }
       ],
@@ -13515,17 +9523,14 @@ export const articles:Record<Locale,Article[]>={
       "caption": "Surfshark cubre dispositivos ilimitados con filtrado CleanWeb integrado.",
       "imageKey": "surfshark",
       "imageWide": true,
-      "relatedIds": [
-        "nordvpn-vs-surfshark",
-        "nordvpn",
-        "kaspersky"
-      ]
+      "relatedIds": ["nordvpn", "kaspersky"]
     },
     {
       "id": "kaspersky",
       "app": "kaspersky",
       "category": "tools",
       "slug": "kaspersky-antivirus-proteccion-movil-pc-guia",
+      "noindex": true,
       "title": "Kaspersky (Guía 2026): Cómo funciona la protección antivirus en móvil y PC",
       "description": "Conoce cómo Kaspersky protege Android y Windows frente a malware, enlaces phishing y descargas peligrosas, y cómo configurarlo.",
       "intro": "Los enlaces falsos por SMS, instaladores APK modificados y extensiones maliciosas son amenazas frecuentes en el día a día. Kaspersky combina análisis de malware en tiempo real con protección web y anti-phishing para PC y teléfonos.",
@@ -13599,11 +9604,7 @@ export const articles:Record<Locale,Article[]>={
       "imageKey": "kaspersky",
       "imageWide": true,
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "nordvpn",
-        "surfshark",
-        "nordvpn-vs-surfshark"
-      ],
+      "relatedIds": ["nordvpn", "surfshark"],
       "tables": [
         {
           "heading": "Alcance de protección de Kaspersky según dispositivo",
@@ -13856,14 +9857,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Tareas diarias de hasta 30 anuncios (12.000 pts), recompensas cronometradas (2.880 pts) y serie completa (1.800 pts).",
         "wide": false
       },
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "primeopinion",
-        "attapoll",
-        "pawns",
-        "pinedrama",
-        "pinedrama-vs-dramastack"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "primeopinion", "attapoll", "pawns", "pinedrama"]
     },
     {
       "id": "pinedrama-guide",
@@ -13911,7 +9905,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "¿Se puede descargar o ver PineDrama en PC?",
           "paragraphs": [
             "Al abrir shortdrama.tiktok.com desde el navegador de un ordenador, el sitio oficial muestra una página de presentación con códigos QR y enlaces a Google Play y App Store, pero no incluye un reproductor web de episodios ni un instalador nativo para Windows (.exe) o macOS (.dmg).",
-            "Dado que TikTok Pte. Ltd. no distribuye una versión de escritorio, evita páginas de terceros que prometen 'descargar PineDrama para PC gratis', ya que suelen empaquetar software publicitario o archivos no autorizados. Utiliza las tiendas móviles oficiales y compara cómo se posiciona frente a otras apps en nuestra [comparativa PineDrama vs. DramaStack](/es/pinedrama-vs-dramastack-cual-es-mejor-y-paga/) y en el [análisis de apps de novelas cortas 2026](/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/)."
+            "Dado que TikTok Pte. Ltd. no distribuye una versión de escritorio, evita páginas de terceros que prometen 'descargar PineDrama para PC gratis', ya que suelen empaquetar software publicitario o archivos no autorizados. Utiliza las tiendas móviles oficiales y compara cómo se posiciona frente a otras apps en el [análisis de apps de novelas cortas 2026](/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/)."
           ],
           "source": {
             "title": "PineDrama: portal oficial de descarga",
@@ -14008,92 +10002,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": false
       },
       "modifiedDate": "2026-11-23",
-      "relatedIds": [
-        "pinedrama",
-        "pinedrama-rewards",
-        "pinedrama-vs-dramastack",
-        "short-drama-apps-compared"
-      ]
-    },
-    {
-      "id": "pinedrama-vs-dramastack",
-      "app": "pinedrama",
-      "category": "rewards",
-      "slug": "pinedrama-vs-dramastack-cual-es-mejor-y-paga",
-      "title": "PineDrama vs. DramaStack (2026): ¿Cuál Es Mejor, Tiene Menos Anuncios y Paga?",
-      "description": "Comparamos PineDrama (de TikTok) y DramaStack frente a frente: mínimo de retiro, reglas escritas, cantidad de anuncios y catálogo de mininovelas.",
-      "intro": "Tanto PineDrama como DramaStack combinan series verticales cortas con una sección de recompensas, por lo que muchos usuarios dudan sobre cuál instalar. Al comparar sus desarrolladores, mínimos de retiro y políticas escritas, las diferencias son muy claras.",
-      "sections": [
-        {
-          "heading": "Respaldo oficial y transparencia de las reglas",
-          "paragraphs": [
-            "PineDrama está desarrollada por TikTok Pte. Ltd. (com.ss.android.ttmd.video) bajo la infraestructura oficial de TikTok. DramaStack está publicada por HK Reel Time Technology Limited (com.reeltime.dramastack).",
-            "Mientras la política de privacidad de DramaStack indica que las monedas virtuales no gastadas no se convierten en dinero (pese a mostrar una pantalla promocional con mínimo de R$ 300), la versión brasileña de PineDrama muestra abiertamente la tasa de 30.000 puntos = R$ 1 y retiros menores vía PIX desde R$ 0,10 hasta R$ 2,00."
-          ],
-          "source": {
-            "title": "PineDrama - Short Dramas on Google Play",
-            "url": "https://play.google.com/store/apps/details?id=com.ss.android.ttmd.video&hl=en"
-          }
-        },
-        {
-          "heading": "Mínimo de retiro frente al esfuerzo real",
-          "paragraphs": [
-            "En DramaStack, alcanzar un umbral de R$ 300 sin condiciones claras ni verificación de pago resulta poco realista. En PineDrama los niveles son pequeños y coherentes con su tasa de puntos, pero el rendimiento sigue siendo de centavos: 30 anuncios diarios de 30 segundos generan entre R$ 0,20 y R$ 0,40 en puntos, y 60 minutos de series aportan entre R$ 0,03 y R$ 0,05.",
-            "Por eso, ninguna de las dos apps debe usarse esperando ingresos reales."
-          ],
-          "source": {
-            "title": "DramaStack: política de privacidad",
-            "url": "https://www.dramastack.video/privacypolicy.html"
-          }
-        },
-        {
-          "heading": "Catálogo y cuál conviene elegir en 2026",
-          "paragraphs": [
-            "Si buscas ver mininovelas verticales con mejor integración y soporte oficial, PineDrama es superior a DramaStack. Si tu prioridad es ganar recompensas reales en tu tiempo libre, conviene revisar [cómo funciona Prime Opinion y opiniones reales](/es/prime-opinion-opiniones-como-funciona-paga/) o probar Pawns.app, en lugar de apps de entretenimiento con anuncios."
-          ]
-        }
-      ],
-      "steps": [
-        "Define tu objetivo: entretenimiento con dramas cortos (PineDrama) o recompensas reales por encuestas (plataformas GPT).",
-        "Comprueba el desarrollador oficial en Google Play antes de descargar cualquier app de miniseries.",
-        "Revisa el mínimo de retiro real frente al valor de cada anuncio visto.",
-        "No inviertas dinero propio intentando desbloquear metas de retiro en ninguna app de dramas.",
-        "Usa las funciones de recompensas solo como extra ocasional mientras ves series."
-      ],
-      "pros": [
-        "PineDrama cuenta con respaldo de TikTok Pte. Ltd. y tasas de puntos explícitas en pantalla.",
-        "Umbrales iniciales bajos (R$ 0,10 a R$ 2,00 en Brasil) frente a la barra de R$ 300 de DramaStack."
-      ],
-      "cons": [
-        "Ambas muestran mucha publicidad si el usuario persigue misiones de puntos.",
-        "Ninguna genera ingresos relevantes por hora invertida."
-      ],
-      "faq": [
-        {
-          "q": "¿Cuál es mejor: PineDrama o DramaStack?",
-          "a": "PineDrama es mejor opción por el respaldo oficial de TikTok, mejor catálogo y reglas de puntos más transparentes en las regiones donde ofrece recompensas."
-        },
-        {
-          "q": "¿DramaStack paga R$ 300 más rápido que PineDrama?",
-          "a": "No pudimos verificar ningún pago de DramaStack y su propia política escrita dice que las monedas virtuales no son convertibles en dinero, mientras PineDrama muestra montos realistas de centavos vía PIX en Brasil."
-        },
-        {
-          "q": "¿Puedo usar PineDrama solo para ver series gratis?",
-          "a": "Sí, es la mejor forma de aprovechar la app sin frustrarse por las recompensas."
-        }
-      ],
-      "verdict": "PineDrama supera ampliamente a DramaStack en respaldo oficial, catálogo y transparencia, aunque ninguna de las dos sirve para ganar dinero en serio.",
-      "imageAlt": "Pantalla de tareas diarias de PineDrama con tasa de 30.000 puntos = R$ 1",
-      "caption": "PineDrama muestra de forma directa la equivalencia de 30.000 puntos = R$ 1 en sus tareas diarias.",
-      "imageKey": "pinedrama-daily",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramastack-payout",
-        "alt": "Pantalla de retiro de DramaStack con mínimo de R$300",
-        "caption": "En contraste, DramaStack exhibe un mínimo de R$300 junto a reglas que impiden convertir monedas.",
-        "wide": false
-      },
-      "modifiedDate": "2026-11-18"
+      "relatedIds": ["pinedrama", "pinedrama-rewards", "short-drama-apps-compared"]
     },
     {
       "id": "cashdrama",
@@ -14172,13 +10081,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": false
       },
       "modifiedDate": "2026-11-18",
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "cashdrama-withdraw",
-        "cashfortunedrama",
-        "dramastack",
-        "primeopinion"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "cashdrama-withdraw", "cashfortunedrama", "dramastack", "primeopinion"]
     },
     {
       "id": "cashdrama-withdraw",
@@ -14348,13 +10251,9 @@ export const articles:Record<Locale,Article[]>={
       "modifiedDate": "2026-11-23",
       "intro": "DramaBox (publicada por StoryMatrix Pte. Ltd. en Google Play y App Store) es una de las aplicaciones más populares de dramas cortos en formato vertical, con un catálogo que supera las 16.000 series de romance, fantasía, suspenso y anime. La descarga es gratuita y permite ver los primeros episodios sin pagar, pero después bloquea la continuación detrás de monedas de recompensa, anuncios o una suscripción.",
       "topCallout": {
-        "title": "Accesos rápidos de DramaBox: Monedas Gratis o Cancelar Suscripción",
-        "text": "Ve directo a nuestras guías paso a paso para desbloquear episodios sin pagar o detener la renovación automática.",
+        "title": "Acceso rápido de DramaBox: Suscripción",
+        "text": "Revisa los precios de los planes y cómo detener la renovación automática antes de suscribirte.",
         "links": [
-          {
-            "label": "Cómo ver DramaBox gratis y conseguir monedas (+10 a +60)",
-            "url": "/es/como-ver-dramabox-gratis-conseguir-monedas/"
-          },
           {
             "label": "Cuánto cuesta DramaBox y cómo cancelar la suscripción",
             "url": "/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/"
@@ -14377,7 +10276,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "¿DramaBox es gratis o de paga? Así funcionan los episodios bloqueados",
           "paragraphs": [
             "DramaBox funciona bajo un modelo freemium. Puedes empezar cualquier serie gratis porque los primeros episodios vienen desbloqueados. Al llegar al límite gratuito, los capítulos siguientes requieren Reward Coins (monedas) o una membresía activa.",
-            "No es obligatorio pagar de inmediato: en nuestra guía para [conseguir monedas gratis en DramaBox](/es/como-ver-dramabox-gratis-conseguir-monedas/) mostramos cómo reunir Reward Coins viendo anuncios de video (10 a 30 monedas por anuncio), haciendo check-in diario y completando tareas. Eso sí, desbloquear una serie de 60 a 100 episodios solo con anuncios exige constancia, por lo que conviene revisar primero [cuánto cuesta DramaBox, el precio de las monedas vs. VIP y cómo cancelar](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/)."
+            "No es obligatorio pagar de inmediato: en la pantalla Earn Rewards puedes reunir Reward Coins viendo anuncios de video (10 a 30 monedas por anuncio), haciendo check-in diario y completando tareas. Eso sí, desbloquear una serie de 60 a 100 episodios solo con anuncios exige constancia, por lo que conviene revisar primero [cuánto cuesta DramaBox, el precio de las monedas vs. VIP y cómo cancelar](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/)."
           ]
         },
         {
@@ -14432,136 +10331,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Desde Profile accedes a My Wallet, Earn Rewards (+60), Top Up y al banner de membresía.",
         "wide": false
       },
-      "relatedIds": [
-        "dramabox-coins",
-        "dramabox-subscription",
-        "pinedrama"
-      ]
-    },
-    {
-      "id": "dramabox-coins",
-      "app": "dramabox",
-      "category": "rewards",
-      "slug": "como-ver-dramabox-gratis-conseguir-monedas",
-      "title": "Cómo Ver DramaBox Gratis (2026): Conseguir Monedas, Anuncios y Tareas",
-      "description": "Guía paso a paso para conseguir monedas gratis en DramaBox: check-in de 7 días (+10 a +50), anuncios de 30 y 10 monedas, y tareas diarias sin pagar.",
-      "modifiedDate": "2026-11-23",
-      "intro": "Cuando terminan los primeros capítulos gratuitos de una serie en DramaBox, los siguientes episodios quedan bloqueados. Aun así, puedes seguir viendo dramas sin gastar dinero aprovechando la sección Earn Rewards, donde la app entrega monedas por iniciar sesión a diario, ver anuncios cortos y completar tareas simples.",
-      "sections": [
-        {
-          "heading": "Todas las formas oficiales de ganar monedas gratis en DramaBox",
-          "paragraphs": [
-            "Abre Profile y toca Earn Rewards (o el ícono de regalo en el inicio) para ver tu saldo de Reward Coins y las misiones disponibles. En nuestra revisión de la app, el check-in de 7 días entrega +10 monedas los días 1 y 2, +20 los días 3 y 4, +25 el día 5, +30 el día 6 y +50 el día 7 (165 monedas en una semana completa).",
-            "Justo debajo aparece el botón 'Watch Ad to earn 30 coins'. Más abajo en Earn Rewards dispones de 'Earn rewards (0/30) — Watch a video to earn 10 coins' hasta 30 veces por ciclo (hasta 300 monedas por reinicio diario), además de bonos únicos: Login with any account (+60), activar notificaciones push (+60), unirse al canal de Telegram (+30), seguir en Facebook (+20) y seguir en YouTube (+20)."
-          ]
-        },
-        {
-          "heading": "Cuántos capítulos desbloquean y por qué evitar APKs modificados",
-          "paragraphs": [
-            "Sumando el check-in del primer día (+10), las tareas únicas (+190 monedas en total), el anuncio de +30 monedas y los 30 videos diarios de 10 monedas (+300) puedes reunir más de 500 Reward Coins gratis en tu primer día activo para desbloquear varios capítulos sin tarjeta bancaria. Como muchas series tienen entre 60 y 100 episodios cortos, quienes ven gratis suelen avanzar algunos capítulos al día—o comparar si conviene una recarga puntual frente a la membresía en nuestra guía sobre [precio de monedas vs. suscripción VIP en DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/).",
-            "Desconfía de supuestos generadores de monedas o APKs modificados de DramaBox: el saldo de monedas se valida en los servidores de StoryMatrix y los archivos fuera de Google Play exponen tu teléfono a virus o robo de datos. Si buscas alternativas de dramas cortos, también puedes revisar nuestra guía de [PineDrama y opiniones reales](/es/pinedrama-opiniones-es-confiable-que-es/) y la [comparativa de apps de novelas cortas 2026](/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/)."
-          ],
-          "source": {
-            "title": "DramaBox en Google Play (StoryMatrix)",
-            "url": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&hl=es"
-          }
-        },
-        {
-          "heading": "Rutina diaria de monedas gratis y control de desbloqueo automático",
-          "paragraphs": [
-            "Para avanzar en una serie sin pagar, conviene reclamar primero el check-in diario sin perder la racha —el día 7 entrega +50 monedas por sí solo— y después combinar el botón de anuncio de +30 monedas con bloques cortos del contador diario de 0/30 videos de +10 monedas antes de abrir el reproductor.",
-            "Revisa además el ajuste de desbloqueo automático en el reproductor vertical: DramaBox puede descontar tus Reward Coins automáticamente al deslizar al siguiente capítulo bloqueado, por lo que conviene desactivarlo si prefieres reservar tus monedas para el final de una serie. Mantener tu cuenta vinculada protege tu saldo si cambias de teléfono y suma el bono único de +60 monedas; consulta también nuestra [reseña completa de DramaBox](/es/dramabox-es-confiable-gratis-o-de-paga/) y la guía de [precio y cancelación de la suscripción de DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Abre DramaBox, entra en Profile (abajo a la derecha) y toca Earn Rewards.",
-        "Reclama tu check-in diario (+10 a +50 monedas según el día de racha).",
-        "Pulsa 'Watch Ad to earn 30 coins' y aprovecha la tarea repetible de 10 monedas por video (hasta 30 diarios).",
-        "Completa las tareas únicas como iniciar sesión (+60), notificaciones (+60) y redes sociales (+20 a +30).",
-        "Vuelve al episodio bloqueado y desbloquéalo usando tus Reward Coins."
-      ],
-      "pros": [
-        "Varias fuentes gratuitas de monedas (check-in de 7 días, anuncios de 30 monedas y hasta 30 videos de 10 monedas).",
-        "No requiere tarjeta bancaria ni iniciar una prueba de suscripción."
-      ],
-      "cons": [
-        "Ver anuncios de 10 a 30 monedas lleva tiempo si quieres maratonear una serie larga en un solo día.",
-        "Las tareas de redes sociales e inicio de sesión solo otorgan monedas una vez por cuenta."
-      ],
-      "faq": [
-        {
-          "q": "¿Cómo conseguir monedas gratis en DramaBox?",
-          "a": "Entra en Profile -> Earn Rewards para hacer el check-in diario (+10 a +50 monedas), mirar anuncios de 30 y 10 monedas y completar tareas como vincular tu cuenta (+60)."
-        },
-        {
-          "q": "¿Funcionan los APK mod de DramaBox con monedas infinitas?",
-          "a": "No son seguros ni recomendables. El control de monedas y suscripciones se gestiona en servidores oficiales y los APKs alterados suelen contener malware."
-        },
-        {
-          "q": "¿Se puede ver DramaBox completo sin pagar?",
-          "a": "Sí, aunque de forma más lenta: los primeros capítulos son libres y los siguientes se desbloquean reuniendo monedas diarias con anuncios."
-        }
-      ],
-      "verdict": "Puedes ver DramaBox gratis combinando los episodios iniciales con el check-in de 7 días y los anuncios de Earn Rewards; evita siempre los APKs modificados.",
-      "imageAlt": "Pantalla Reward coins de DramaBox con check-in de 7 días, Watch Ad to earn 30 coins y tareas Earn Rewards",
-      "caption": "La pestaña Reward coins muestra el check-in de 7 días (+10 a +50), el botón de anuncio de 30 monedas y tareas de +20 a +60.",
-      "imageKey": "dramabox-coins",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramabox-catalog",
-        "alt": "Catálogo de series en DramaBox",
-        "caption": "Las monedas acumuladas sirven para desbloquear episodios en cualquier serie del catálogo.",
-        "wide": false
-      },
-      "relatedIds": [
-        "dramabox",
-        "dramabox-subscription",
-        "pinedrama"
-      ],
-      "tables": [
-        {
-          "heading": "Fuentes oficiales de monedas gratis verificadas en DramaBox",
-          "columns": [
-            "Tarea en Earn Rewards",
-            "Recompensa mostrada en la app",
-            "Frecuencia"
-          ],
-          "rows": [
-            [
-              "Check-in de 7 días",
-              "+10 (D1–2), +20 (D3–4), +25 (D5), +30 (D6), +50 (D7)",
-              "Diaria (racha consecutiva)"
-            ],
-            [
-              "Watch Ad to earn 30 coins",
-              "+30 monedas",
-              "Repetible dentro de la app"
-            ],
-            [
-              "Earn rewards (0/30) por video",
-              "+10 monedas por anuncio (hasta 30/ciclo)",
-              "Límite diario (30 videos)"
-            ],
-            [
-              "Iniciar sesión con cuenta",
-              "+60 monedas",
-              "Bono único"
-            ],
-            [
-              "Activar notificaciones push",
-              "+60 monedas",
-              "Bono único"
-            ],
-            [
-              "Telegram, Facebook y YouTube",
-              "+30 (Telegram), +20 (Facebook), +20 (YouTube)",
-              "Una vez por cuenta"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
+      "relatedIds": ["dramabox-subscription", "pinedrama"]
     },
     {
       "id": "dramabox-subscription",
@@ -14577,8 +10347,8 @@ export const articles:Record<Locale,Article[]>={
         "text": "¿Quieres avanzar capítulos sin gastar dinero o ya activaste un plan y necesitas frenar el cobro semanal?",
         "links": [
           {
-            "label": "Cómo conseguir monedas gratis en DramaBox (+10 a +60)",
-            "url": "/es/como-ver-dramabox-gratis-conseguir-monedas/"
+            "label": "Análisis de DramaBox: monedas gratis y uso sin pagar",
+            "url": "/es/dramabox-es-confiable-gratis-o-de-paga/"
           }
         ]
       },
@@ -14598,7 +10368,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Recarga de monedas vs. suscripción VIP semanal y anual: cuándo conviene cada una",
           "paragraphs": [
             "En nuestra inspección verificada de Google Play Brasil, DramaBox mostró la Membresía Semanal en promoción por R$ 34,99/semana durante las 3 primeras semanas (24%–25% de descuento frente al precio regular de R$ 45,99/semana) y la Membresía Anual en R$ 459,99/año (equivalente a R$ 8,83/semana). Aunque los importes cambian según tu país, la lógica económica se repite: el VIP semanal es el cargo más alto por semana si se deja renovando, el plan anual solo amortiza si ves mininovelas todo el año y la recarga Top Up sirve para completar episodios puntuales sin compromiso.",
-            "Elegir según tu ritmo evita gastos innecesarios. Si solo quieres terminar una serie de 60 a 100 episodios, agota primero las misiones gratis de [monedas en Earn Rewards](/es/como-ver-dramabox-gratis-conseguir-monedas/) y evalúa si un paquete puntual de Top Up te alcanza sin riesgo de renovación automática. Si vas a maratonear varias series completas en 7 días, el VIP semanal libera todo el catálogo al instante (cancelando antes de la renovación), mientras que quien mira de forma casual ahorra más avanzando con anuncios diarios."
+            "Elegir según tu ritmo evita gastos innecesarios. Si solo quieres terminar una serie de 60 a 100 episodios, agota primero las misiones gratis de [monedas en Earn Rewards](/es/dramabox-es-confiable-gratis-o-de-paga/) y evalúa si un paquete puntual de Top Up te alcanza sin riesgo de renovación automática. Si vas a maratonear varias series completas en 7 días, el VIP semanal libera todo el catálogo al instante (cancelando antes de la renovación), mientras que quien mira de forma casual ahorra más avanzando con anuncios diarios."
           ],
           "image": {
             "key": "dramabox-membership",
@@ -14736,346 +10506,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "La pestaña Profile muestra las tres vías de DramaBox: Top Up (recarga puntual), Earn Rewards (monedas gratis) y Join Membership (VIP).",
       "imageKey": "dramabox-profile",
       "imageWide": false,
-      "relatedIds": [
-        "dramabox",
-        "dramabox-coins",
-        "pinedrama",
-        "short-drama-apps-compared"
-      ]
-    },
-    {
-      "id": "nordvpn-vs-surfshark",
-      "app": "nordvpn",
-      "category": "tools",
-      "slug": "nordvpn-vs-surfshark-comparativa-2026",
-      "title": "NordVPN vs. Surfshark (2026): Velocidad, Precio, Dispositivos y Cuál Conviene",
-      "description": "Compara NordVPN vs. Surfshark en 2026: precios de planes de 2 años, límite de dispositivos (10 vs. ilimitados), velocidad NordLynx vs. WireGuard y seguridad.",
-      "intro": "NordVPN y Surfshark pertenecen al mismo grupo matriz, Nord Security, pero apuntan a necesidades distintas. NordVPN prioriza velocidad consistente a larga distancia, una red más amplia de servidores y funciones avanzadas de red, mientras que Surfshark destaca por su menor precio a largo plazo y dispositivos simultáneos ilimitados.",
-      "sections": [
-        {
-          "heading": "Precio y límite de dispositivos: 10 conexiones vs. ilimitadas",
-          "paragraphs": [
-            "La diferencia más práctica está en cuántas pantallas protege una sola cuenta. NordVPN permite hasta 10 dispositivos simultáneos, suficiente para uso personal entre celular, laptop, tablet y TV. Surfshark ofrece conexiones simultáneas ilimitadas en una misma suscripción, ideal para familias o casas compartidas.",
-            "En planes de 2 años, Surfshark suele resultar más económico (alrededor de $2.39–$2.49/mes en oferta inicial), mientras que NordVPN suele empezar un poco más arriba (cerca de $2.99–$3.49/mes). Revisa siempre el precio de renovación antes de pagar."
-          ],
-          "cta": {
-            "label": "Ver planes de Surfshark con dispositivos ilimitados",
-            "url": "https://www.dpbolvw.net/click-101927870-15438560-1759355883000",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Velocidad, servidores y herramientas extra de seguridad",
-          "paragraphs": [
-            "Ambos usan servidores de 10 Gbps, infraestructura solo RAM, políticas auditadas de cero registros y protocolos basados en WireGuard. NordVPN emplea NordLynx sobre más de 8,400 servidores en 111+ países, logrando una latencia ligeramente menor en rutas internacionales. Surfshark usa WireGuard estándar en unos 4,500+ servidores en 100 países, con velocidad de sobra para streaming en 4K.",
-            "En extras, NordVPN incluye Protección contra amenazas Pro (bloqueo de rastreadores y sitios maliciosos), Double VPN y Meshnet para enlazar tus propios equipos de forma privada. Surfshark responde con CleanWeb, túnel dividido Bypasser y paquetes Surfshark One con antivirus e ID alternativo."
-          ],
-          "cta": {
-            "label": "Ver planes oficiales de NordVPN y NordLynx",
-            "url": "https://www.kqzyfj.com/click-101927870-14471514-1764883017000",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "¿Qué VPN elegir según tu uso diario?",
-          "paragraphs": [
-            "Elige NordVPN si viajas con frecuencia, dependes de servidores lejanos para trabajar o ver contenido y valoras Meshnet o Double VPN. Elige Surfshark si buscas ahorrar en un plan de 2 años o conectar más de 10 dispositivos a la vez en casa."
-          ],
-          "source": {
-            "title": "NordVPN: ¿Qué es NordLynx?",
-            "url": "https://nordvpn.com/features/nordlynx/"
-          }
-        }
-      ],
-      "steps": [
-        "Cuenta cuántos celulares, laptops, tablets y televisores usarán la VPN al mismo tiempo (hasta 10 en NordVPN; ilimitados en Surfshark).",
-        "Compara la tarifa promocional de 2 años y el costo de renovación estándar en ambos sitios oficiales.",
-        "Instala la app oficial en tu equipo principal y activa el Kill Switch junto con Threat Protection o CleanWeb.",
-        "Conéctate al servidor más cercano con NordLynx (NordVPN) o WireGuard (Surfshark) para reducir la latencia."
-      ],
-      "pros": [
-        "NordVPN ofrece mayor red de servidores (8,400+), velocidad constante con NordLynx y Meshnet.",
-        "Surfshark incluye conexiones simultáneas ilimitadas y mejor precio inicial en planes largos."
-      ],
-      "cons": [
-        "Ambas suben de precio en planes mensuales o al renovar tras el primer período promocional.",
-        "NordVPN limita la cuenta a 10 equipos simultáneos y Surfshark tiene menos servidores totales."
-      ],
-      "faq": [
-        {
-          "q": "¿NordVPN y Surfshark son de la misma empresa?",
-          "a": "Sí, ambas forman parte de Nord Security, pero mantienen redes de servidores, aplicaciones y precios independientes."
-        },
-        {
-          "q": "¿Cuál es más rápida en 2026: NordVPN o Surfshark?",
-          "a": "Las dos ofrecen velocidades altas con WireGuard para streaming 4K, con una ligera ventaja de NordVPN (NordLynx) en servidores lejanos."
-        },
-        {
-          "q": "¿Cuál conviene más para compartir en familia?",
-          "a": "Surfshark conviene más si necesitas proteger más de 10 dispositivos al mismo tiempo gracias a sus conexiones ilimitadas."
-        }
-      ],
-      "verdict": "Elige Surfshark por precio y dispositivos ilimitados en casa; elige NordVPN por cobertura global de servidores, velocidad internacional y Meshnet.",
-      "imageAlt": "Comparativa NordVPN vs. Surfshark 2026 en velocidad, precio y dispositivos",
-      "caption": "Comparativa entre NordVPN y Surfshark en planes de 2 años, protocolo WireGuard/NordLynx y límite de dispositivos.",
-      "imageKey": "nordvpn",
-      "imageWide": true
-    },
-    {
-      "id": "freecash-reviews",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-opiniones-es-confiable-si-paga",
-      "title": "¿Freecash es Confiable? Opiniones, Recompensas Pendientes y Reglas",
-      "description": "Análisis documental de Freecash: quién lo opera, qué significan los estados del saldo, restricciones y límites de lo que verificamos sobre pagos.",
-      "intro": "Freecash tiene un operador identificable y reglas públicas de recompensas y canje. Eso acredita la existencia del servicio, pero no garantiza que una oferta concreta se registre o que cada retiro sea aprobado. Esta revisión separa esas preguntas sin prometer ingresos fáciles.",
-      "sections": [
-        {
-          "heading": "Qué verificamos y qué no comprobamos",
-          "paragraphs": [
-            "Revisamos la ayuda y los términos oficiales el 15 de noviembre de 2026, además de imágenes guardadas previamente. Nuestra captura de Android dice que no hay ofertas; no demuestra el catálogo disponible para otras cuentas. No completamos un ciclo de ganancias ni probamos independientemente un retiro para esta revisión.",
-            "Los términos identifican a Almedia GmbH como proveedor del servicio principal y condicionan el canje a elegibilidad y verificación. Compara las reglas con el historial de tu cuenta: un total promocional o una valoración aislada no establece tu resultado probable."
-          ],
-          "source": {
-            "title": "Freecash: términos y operador",
-            "url": "https://freecash.com/en/policies/terms"
-          }
-        },
-        {
-          "heading": "Sin registrar, sin reclamar y pendiente no son lo mismo",
-          "paragraphs": [
-            "Una acción sin registrar todavía no figura como completada. Una recompensa sin reclamar espera el botón Claim cuando esa función se aplica. Pending indica una revisión previa al saldo disponible. Un retiro pendiente después de solicitar un pago pertenece a otra etapa.",
-            "Identifica la etapa antes de contactar con soporte. Guarda nombre de la oferta, prueba de la meta y estado, en vez de repetir la actividad o comprar otra meta para intentar que aparezca la anterior."
-          ],
-          "source": {
-            "title": "Freecash: reclamar recompensas de ofertas",
-            "url": "https://freecash.com/academy/en/support/offer/miscellaneous/how-to-claim-offer-rewards"
-          },
-          "cta": {
-            "label": "Consultar requisitos y estado de retiros de Freecash",
-            "url": "/es/freecash-codigo-de-bono-como-retirar-dinero/"
-          }
-        },
-        {
-          "heading": "Reglas de cuenta y decisión sobre privacidad",
-          "paragraphs": [
-            "Las reglas oficiales limitan el servicio a una cuenta por hogar y prohíben las VPN, incluido iCloud Private Relay. Usa datos reales y consulta con soporte sobre una cuenta existente en vez de abrir otra.",
-            "El seguimiento utiliza datos de actividad y ciertos permisos. Lee cada solicitud antes de aceptarla. Si los datos exigidos para una oferta o verificación de identidad no te parecen adecuados, omite la actividad; la recompensa no obliga a aceptar un permiso."
-          ],
-          "source": {
-            "title": "Freecash: restricciones de cuenta",
-            "url": "https://freecash.com/academy/en/support/account/restrictions/how-can-i-ensure-that-my-freecash-account-will-not-be-banned"
-          }
-        },
-        {
-          "heading": "Cuándo continuar y cuándo detenerte",
-          "paragraphs": [
-            "Continúa solo si entiendes las condiciones, se registra una acción inicial y la posible recompensa justifica tu tiempo. Detén los gastos y el esfuerzo adicional si falla el seguimiento, el plazo es inviable o no aceptas los requisitos de retiro.",
-            "La falta de crédito no identifica por sí sola la causa. Pide que investiguen el registro concreto y conserva la respuesta. Abrir una consulta no garantiza que aprueben la recompensa."
-          ]
-        }
-      ],
-      "steps": [
-        "Comprueba el operador y las reglas actuales.",
-        "Identifica si el problema es seguimiento, reclamación, revisión de recompensa o retiro.",
-        "Guarda condiciones y pruebas de la meta exacta.",
-        "Usa el soporte adecuado sin crear otra cuenta.",
-        "Reevalúa el tiempo y los datos necesarios antes de continuar."
-      ],
-      "pros": [
-        "Operador identificable y ayuda pública para problemas de cuenta y recompensas.",
-        "Los estados permiten investigar cada retraso por separado."
-      ],
-      "cons": [
-        "Esta revisión no verifica independientemente un retiro.",
-        "El seguimiento, la verificación y las condiciones pueden impedir que el saldo quede disponible."
-      ],
-      "faq": [
-        {
-          "q": "¿Tener cuenta real garantiza un pago?",
-          "a": "No. La actividad debe cumplir sus condiciones, acreditarse y superar los controles de canje y verificación aplicables."
-        },
-        {
-          "q": "¿Pendiente significa que perdí el dinero?",
-          "a": "No necesariamente. Distingue la recompensa en revisión del retiro en proceso: tienen estados y rutas de ayuda diferentes."
-        },
-        {
-          "q": "¿Pueden registrarse dos personas del mismo hogar?",
-          "a": "Las reglas publicadas limitan Freecash a una cuenta por hogar. Consulta con soporte antes de que otra persona se registre."
-        }
-      ],
-      "verdict": "Freecash es un servicio de recompensas identificable; la decisión útil es si una oferta concreta compensa sus condiciones. No presentamos ganancias garantizadas ni capturas como pruebas independientes de pago.",
-      "imageAlt": "Panel del enlace de referido de Freecash con identificador 3C7GKG",
-      "caption": "Esta captura guardada muestra un enlace de referido, no un comprobante de retiro.",
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "freecash-bonus-cashout",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-codigo-de-bono-como-retirar-dinero",
-      "title": "Código de Freecash y Retiros (2026): Mínimo, Comisiones de PayPal y Estado",
-      "description": "Diferencia entre referidos y bonos, mínimo regional del primer retiro, porcentaje y comisión fija de PayPal, y seguimiento de la solicitud.",
-      "intro": "Un identificador de referido, un bono promocional y el saldo disponible para retirar son cosas distintas. Esta guía explica cada paso y corrige una simplificación común: retirar por PayPal puede costar más que el 5% anunciado.",
-      "sections": [
-        {
-          "heading": "¿Código de referido, bono o sorteo?",
-          "paragraphs": [
-            "3C7GKG es el identificador de nuestra invitación de afiliado. No promete un bono fijo. Freecash documenta por separado los códigos de bono y de lotería: estos últimos entregan participaciones en un sorteo, no una cantidad de dinero garantizada.",
-            "Utiliza la ruta y promoción que aparezcan en tu cuenta. Un código puede caducar, agotarse o limitarse a ciertos usuarios. No pagues a terceros para desbloquearlo ni compartas tu acceso con un supuesto generador."
-          ],
-          "source": {
-            "title": "Freecash: tipos y disponibilidad de códigos",
-            "url": "https://freecash.com/academy/en/support/account/rewards/where-freecash-codes"
-          }
-        },
-        {
-          "heading": "Consulta el requisito inicial de tu región",
-          "paragraphs": [
-            "La ayuda actual indica US$25 para el primer retiro, con variaciones regionales, además de verificar correo e identidad. Cashout muestra el importe exacto de tu cuenta. Después se aplica el mínimo del método elegido.",
-            "Compruébalo antes de acumular saldo. Envía la verificación solo mediante el proceso oficial y no uses una captura de otro país como prueba de tu elegibilidad."
-          ],
-          "source": {
-            "title": "Freecash: requisitos del primer retiro",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        },
-        {
-          "heading": "PayPal: 5% y comisión fija en importes pequeños",
-          "paragraphs": [
-            "La guía de PayPal indica un 5%, más US$1 para las opciones de US$5, US$10 y US$20. Las opciones superiores no añaden ese dólar. Revisa el cargo exacto que muestre tu pantalla antes de confirmar.",
-            "Ejemplo: si esas reglas se aplican a una opción de US$10, la comisión total es US$1,50 y quedan US$8,50 después de esos cargos de Freecash, antes de cualquier conversión adicional. Es un ejemplo de cálculo, no un pago que recibimos. Compara el valor utilizable final."
-          ],
-          "source": {
-            "title": "Freecash: comisiones actuales de PayPal",
-            "url": "https://freecash.com/academy/en/support/withdrawal/cash/how-withdraw-to-paypal"
-          }
-        },
-        {
-          "heading": "Sigue la solicitud y el correo de canje",
-          "paragraphs": [
-            "Tras solicitar el retiro, consulta My Withdrawals. La ayuda explica que PayPal normalmente utiliza Tremendous; sigue su correo de canje cuando se envíe la solicitud. Revisa la dirección que introdujiste y la carpeta de correo no deseado.",
-            "Una revisión de seguridad y una transferencia bancaria son esperas distintas. Consulta el plazo del método elegido y acude a soporte si figura Rejected o supera la ventana indicada. No repitas la solicitud solo porque aún no llegó el correo."
-          ],
-          "source": {
-            "title": "Freecash: revisión y entrega de retiros",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/why-withdrawal-pending"
-          }
-        }
-      ],
-      "steps": [
-        "Lee las condiciones del código y no cuentes un bono sin acreditar como saldo disponible.",
-        "Comprueba mínimo regional y verificación en Cashout.",
-        "Compara importe, comisión, moneda y método antes de confirmar.",
-        "Utiliza el correo correcto y guarda la referencia de la transacción.",
-        "Sigue My Withdrawals y el correo de canje que corresponda."
-      ],
-      "pros": [
-        "La ayuda explica la verificación y cómo reclamar el pago.",
-        "Puedes revisar la comisión final antes de enviar la solicitud."
-      ],
-      "cons": [
-        "Los retiros pequeños de PayPal pueden añadir una comisión fija al 5%.",
-        "Mínimos, disponibilidad y procesamiento dependen de región y método."
-      ],
-      "faq": [
-        {
-          "q": "¿El mínimo inicial siempre es US$25?",
-          "a": "La ayuda indica US$25 pero admite diferencias regionales. Consulta Cashout en tu cuenta."
-        },
-        {
-          "q": "¿PayPal cobra solo el 5%?",
-          "a": "La guía actual añade US$1 en las opciones de US$5, US$10 y US$20. Confirma la tarifa que se te aplique."
-        },
-        {
-          "q": "¿Un correo de confirmación ya es el pago?",
-          "a": "No siempre. Algunos correos confirman la solicitud; el de canje de Tremendous puede requerir otra acción. Comprueba el estado y las instrucciones de tu cuenta."
-        }
-      ],
-      "verdict": "Revisa el mínimo regional y el importe neto antes de solicitar el pago. No elijas una recompensa menos útil solo por evitar una comisión ni asumas que la invitación garantiza un bono.",
-      "imageAlt": "Panel del enlace de referido de Freecash con identificador 3C7GKG",
-      "caption": "Esta captura guardada muestra un enlace de referido, no un comprobante de retiro.",
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "freecash-games-offers",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-juegos-y-ofertas-como-ganar-mas",
-      "title": "Juegos y Ofertas de Freecash (2026): Cómo Elegir y Seguir las Metas",
-      "description": "Compara juegos de Freecash por metas alcanzables, plazos y gastos. Comprueba el seguimiento y documenta créditos faltantes sin perseguir el total anunciado.",
-      "intro": "La recompensa anunciada más alta no identifica el mejor juego para ti. El catálogo cambia y el total puede juntar metas difíciles o de pago. Esta guía enseña a evaluar tus ofertas; no es un ranking de juegos que hayamos probado.",
-      "sections": [
-        {
-          "heading": "Compara metas alcanzables y no el máximo",
-          "paragraphs": [
-            "Anota cada meta por separado: acción, plazo, recompensa, condición de usuario nuevo y compra exigida. Comprueba si el plazo empieza al abrir la oferta, instalar el juego o completar otra etapa; sigue el texto de esa oferta.",
-            "Separa lo que esperas conseguir sin gastar de lo que exige una compra o progreso final incierto. Si las etapas gratuitas no te interesan, un total alto no es una buena razón para instalar."
-          ]
-        },
-        {
-          "heading": "Un ejemplo sencillo para comparar dos ofertas",
-          "paragraphs": [
-            "Ejemplo hipotético: la oferta A anuncia US$100, pero solo US$2 de sus metas caben en tu tiempo disponible. La oferta B anuncia US$8, con US$4 de metas que esperas intentar en ese mismo tiempo. Compara los US$2 y US$4 alcanzables, no los US$100 y US$8 del anuncio. Son cifras inventadas para explicar la cuenta, no ofertas vigentes.",
-            "Resta las compras necesarias e incluye la incertidumbre. Un objetivo que depende de gastar es un coste que podrías perder si no se valida. Fija tus límites antes de jugar, en lugar de aumentarlos para recuperar el tiempo ya invertido."
-          ]
-        },
-        {
-          "heading": "Comprueba el seguimiento antes de dedicar más tiempo",
-          "paragraphs": [
-            "La lista oficial pide usar la instalación desde la oferta, mantener el mismo dispositivo, evitar juegos instalados anteriormente y revisar los permisos de seguimiento. VPN, bloqueadores y DNS personalizado pueden interrumpir el registro.",
-            "Lee los permisos antes de aceptarlos. Si no quieres habilitar el seguimiento, omite la oferta. No retires protecciones sin comprender el cambio ni supongas que cambiar una opción después reconstruirá eventos perdidos."
-          ],
-          "source": {
-            "title": "Freecash: comprobaciones de seguimiento",
-            "url": "https://freecash.com/academy/en/support/offer/tracking/avoid-these-mistakes-while-tracking"
-          }
-        },
-        {
-          "heading": "Qué guardar cuando falta una instalación o meta",
-          "paragraphs": [
-            "Guarda condiciones originales, nombre de oferta, hora de inicio, plazo, identificador de jugador y capturas de la meta completada. Consulta My Offers y el solucionador antes de gastar más o reinstalar.",
-            "Para una primera instalación que no aparece, la guía pide esperar 48 horas antes de abrir un caso manual con pruebas. Respeta el plazo o proceso de tu tarea concreta. Una investigación no garantiza el crédito."
-          ],
-          "source": {
-            "title": "Freecash: problemas de la primera instalación",
-            "url": "https://freecash.com/academy/en/support/offer/tracking/troubleshoot-first-install-tracking"
-          }
-        }
-      ],
-      "steps": [
-        "Anota acción, plazo y recompensa de cada meta.",
-        "Compara solo las etapas que intentarías dentro de tus límites.",
-        "Revisa elegibilidad de usuario nuevo y permisos antes de instalar.",
-        "Empieza desde la oferta y comprueba una primera acción.",
-        "Guarda pruebas y utiliza el soporte indicado si falta el crédito."
-      ],
-      "pros": [
-        "Comparar metas individuales aclara el compromiso real.",
-        "Guardar pruebas desde el principio facilita explicar un crédito faltante."
-      ],
-      "cons": [
-        "El catálogo cambia y una oferta ajena puede no estar disponible.",
-        "Metas finales, compras y seguimiento fallido pueden volver inviable el total anunciado."
-      ],
-      "faq": [
-        {
-          "q": "¿Qué juego de Freecash paga más?",
-          "a": "El total anunciado no permite dar una respuesta universal. Compara metas elegibles, plazo, gastos y tiempo de tus ofertas."
-        },
-        {
-          "q": "¿Conviene comprar dentro del juego para obtener una recompensa?",
-          "a": "Solo considera una compra si entiendes sus condiciones y aceptas que podría no haber recompensa. Una meta anunciada no garantiza un reembolso."
-        },
-        {
-          "q": "¿Reinstalar me convierte en usuario nuevo?",
-          "a": "No. La guía advierte que un juego instalado anteriormente no cumple la condición de nueva instalación. Reinstalar no borra ese historial."
-        }
-      ],
-      "verdict": "Elige por metas alcanzables y tus propios límites. Comprueba pronto el primer registro y conserva las condiciones antes de dedicar más tiempo o dinero.",
-      "imageAlt": "Panel del enlace de referido de Freecash con identificador 3C7GKG",
-      "caption": "Esta captura guardada muestra un enlace de referido, no un comprobante de retiro.",
-      "modifiedDate": "2026-11-15"
+      "relatedIds": ["dramabox", "pinedrama", "short-drama-apps-compared"]
     },
     {
       "id": "attapoll",
@@ -15160,7 +10591,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Qué hacer si una encuesta terminada no se acredita",
           "paragraphs": [
             "Terminar una encuesta no equivale a cobrarla. La recompensa depende de la validación: el proveedor del estudio comprueba que tu participación cumplió las reglas, y esa comprobación decide el abono. Cuando una encuesta concreta termina sin recompensa, la ruta es Ajustes > Ayuda > Encuestas, con el nombre de la encuesta y los detalles a mano.",
-            "La guía de retiro explica los mínimos y los estados del pago; la de juegos, las metas; y la de invitación, cómo usar cgfky. Si estás comparando saldo de Play Store frente a dinero por PayPal, revisa nuestra [comparativa entre Google Opinion Rewards, Prime Opinion y AttaPoll](/es/google-opinion-rewards-vs-prime-opinion-cual-paga-mejor/). Si decides instalar AttaPoll, puedes usar el enlace de invitación de abajo. Comprueba el desarrollador y las condiciones vigentes en la tienda oficial antes de descargar."
+            "La guía de retiro explica los mínimos y los estados del pago; la de juegos, las metas; y la de invitación, cómo usar cgfky. Si estás comparando saldo de Play Store frente a dinero por PayPal, revisa nuestra [comparativa de apps de recompensas: dinero, puntos o crédito](/es/apps-recompensas-dinero-puntos-credito/). Si decides instalar AttaPoll, puedes usar el enlace de invitación de abajo. Comprueba el desarrollador y las condiciones vigentes en la tienda oficial antes de descargar."
           ],
           "sources": [
             {
@@ -15242,12 +10673,7 @@ export const articles:Record<Locale,Article[]>={
         }
       ],
       "modifiedDate": "2026-11-18",
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "attapoll-saque",
-        "attapoll-jogos",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["compare", "attapoll-saque", "attapoll-jogos", "attapoll-convite"],
       "tables": [
         {
           "heading": "Encuestas de la cuenta de ejemplo",
@@ -15282,7 +10708,7 @@ export const articles:Record<Locale,Article[]>={
       "slug": "como-retirar-dinero-attapoll",
       "title": "Cómo retirar dinero de AttaPoll: PayPal y mínimos",
       "description": "Retira AttaPoll por PayPal: el mínimo varía por país (Play Store cita $3 o €2,50) y el envío tarda hasta 72 h. Pasos y qué hacer si queda pendiente.",
-      "modifiedDate": "2026-11-26",
+      "modifiedDate": "2026-12-16",
       "intro": "Para retirar dinero de AttaPoll, comprueba el saldo confirmado, el mínimo del método elegido y los datos de la cuenta de destino antes de enviar la solicitud. La ayuda oficial indica que el envío del pago puede tardar hasta 72 horas. El siguiente paso depende de si la solicitud está pendiente, ha fallado o figura como completada.",
       "sections": [
         {
@@ -15375,6 +10801,18 @@ export const articles:Record<Locale,Article[]>={
             "url": "https://attapoll.app/join/cgfky",
             "sponsored": true
           }
+        },
+        {
+          "heading": "Nuestra prueba de pago: US$3,32 de ATTAPOLL LTD en PayPal",
+          "paragraphs": [
+            "La notificación de PayPal llegó el 30 de noviembre de 2026. El encabezado del mensaje marca las 07:01 y la vista del correo en el teléfono muestra las 7:05; reportamos ambas horas tal cual, sin inventar explicaciones. La notificación viene de PayPal y el cuerpo identifica a ATTAPOLL LTD como quien envía el dinero: \"ATTAPOLL LTD enviou US$ 3,32 para você\", es decir, ATTAPOLL LTD te envió US$3,32.",
+            "El texto está en portugués porque nuestra cuenta de prueba está configurada en Brasil, aunque el importe está en dólares estadounidenses. Antes de publicar la captura, ocultamos los datos personales: correos e identificadores de cuenta. Queda visible quién envía y cuánto; la fecha está en el pie de la imagen, tomada de la notificación original. Cuando revises tu propio recibo, compara esos mismos tres campos contra la cartera antes de celebrar."
+          ],
+          "image": {
+            "key": "attapoll-paypal",
+            "alt": "Recibo de correo de PayPal donde ATTAPOLL LTD envía US$3,32, con datos personales ocultos.",
+            "caption": "La notificación de PayPal de nuestro cobro de US$3,32 en AttaPoll, recibida el 30 de noviembre de 2026 a las 07:01. El texto del correo está en portugués (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); los datos personales fueron ocultados."
+          }
         }
       ],
       "steps": [
@@ -15445,11 +10883,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=en"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-jogos",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["attapoll", "attapoll-jogos", "attapoll-convite"],
       "tables": [
         {
           "heading": "Métodos visibles en la cuenta de ejemplo",
@@ -15662,11 +11096,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/es-es/ayuda/"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["attapoll", "attapoll-saque", "attapoll-convite"],
       "tables": [
         {
           "heading": "Dos ofertas de juegos en la captura",
@@ -15893,11 +11323,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/en-us/terms-and-conditions/"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-jogos"
-      ],
+      "relatedIds": ["attapoll", "attapoll-saque", "attapoll-jogos"],
       "tables": [
         {
           "heading": "Ejemplos de bonos publicados por país",
@@ -15945,8 +11371,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Cómo usar el código de invitación DL70959891 en TikTok Lite",
           "paragraphs": [
             "Al abrir el enlace https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/ desde el móvil, TikTok redirige a la página de campaña con el parámetro invite_code=DL70959891 para descargar e instalar la app. Entrar primero por el enlace es la forma más directa para que la invitación quede vinculada al registrarte.",
-            "Si la aplicación te muestra el cuadro manual después del registro, toca el icono de la moneda dorada o ve a Perfil > Recompensas, busca la opción para ingresar código de invitación, escribe DL70959891 sin el numeral (#) y pulsa Confirmar.",
-            "Para verificar el paquete oficial de Google Play y las diferencias frente a la app normal antes de instalar, consulta el paso a paso para [descargar TikTok Lite oficial en Android y iPhone](/es/descargar-tiktok-lite/)."
+            "Si la aplicación te muestra el cuadro manual después del registro, toca el icono de la moneda dorada o ve a Perfil > Recompensas, busca la opción para ingresar código de invitación, escribe DL70959891 sin el numeral (#) y pulsa Confirmar."
           ],
           "cta": {
             "label": "Descargar TikTok Lite con el código DL70959891",
@@ -16083,166 +11508,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/es"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-baixar",
-        "tiktoklite"
-      ]
-    },
-    {
-      "id": "tiktoklite-baixar",
-      "app": "tiktoklite",
-      "category": "guides",
-      "slug": "descargar-tiktok-lite",
-      "title": "Descargar TikTok Lite 2026: enlace oficial, Android, iPhone y código DL70959891",
-      "description": "Aprende cómo descargar TikTok Lite gratis y seguro en Android (com.zhiliaoapp.musically.go), su disponibilidad en iPhone y cómo empezar con el código DL70959891.",
-      "intro": "TikTok Lite es la versión oficial y ligera de TikTok pensada para teléfonos con poco almacenamiento, redes móviles lentas o planes de datos reducidos. Descargarlo desde la tienda oficial o mediante el enlace de invitación evita archivos APK alterados y te permite aprovechar las campañas locales si eres usuario nuevo.",
-      "sections": [
-        {
-          "heading": "Cómo descargar TikTok Lite oficial en Android de forma segura",
-          "paragraphs": [
-            "En Android, la aplicación oficial publicada por TikTok Pte. Ltd. figura en Google Play con el paquete com.zhiliaoapp.musically.go (y en ciertas regiones como com.ss.android.ugc.tiktok.lite). Comprueba siempre que el desarrollador sea TikTok Pte. Ltd. y evita páginas desconocidas de APK modificados.",
-            "Si quieres registrarte dentro del programa de invitación como nuevo usuario, puedes iniciar la descarga desde el enlace oficial de abajo, que incluye el código DL70959891 (#DL70959891).",
-            "Antes de crear tu cuenta, conviene comprobar si cumples las reglas de dispositivo nuevo para aplicar el [código de invitación TikTok Lite DL70959891](/es/codigo-invitacion-tiktok-lite/) y revisar cuánto rinden las tareas diarias y retiros en la guía de [recompensas y retiro en TikTok Lite](/es/tiktok-lite-recompensas-retiro/)."
-          ],
-          "cta": {
-            "label": "Descargar TikTok Lite por el enlace oficial",
-            "url": "https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/",
-            "sponsored": true
-          },
-          "sources": [
-            {
-              "title": "TikTok Lite en Google Play (com.zhiliaoapp.musically.go)",
-              "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=es"
-            }
-          ]
-        },
-        {
-          "heading": "Disponibilidad de TikTok Lite en iPhone (iOS)",
-          "paragraphs": [
-            "A diferencia de Android, TikTok Lite en la App Store de Apple solo está disponible en países seleccionados y no aparece en todas las tiendas regionales (en varias regiones el enlace directo devuelve error 404). Si no figura al buscarlo en tu App Store, deberás usar la aplicación estándar de TikTok.",
-            "No instales perfiles externos ni archivos fuera de la App Store que prometan desbloquear TikTok Lite con dinero extra, ya que ponen en riesgo tu cuenta y tu teléfono."
-          ],
-          "sources": [
-            {
-              "title": "Términos de servicio de TikTok",
-              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/es"
-            }
-          ]
-        },
-        {
-          "heading": "Diferencias entre TikTok Lite y TikTok normal",
-          "paragraphs": [
-            "TikTok Lite prioriza la reproducción fluida de videos cortos y miniseries con menor consumo de memoria y datos. En mercados elegibles también integra la pestaña de Recompensas con check-in diario, anuncios y el campo para código de invitación como DL70959891.",
-            "La versión estándar conserva herramientas avanzadas de edición, efectos y transmisiones en vivo más completas. Si buscas ligereza o promociones regionales en Android, Lite es la opción indicada."
-          ],
-          "sources": [
-            {
-              "title": "Soporte de TikTok: Programa de referidos",
-              "url": "https://support.tiktok.com/es/using-tiktok/growing-your-audience/tiktok-referral-program"
-            }
-          ]
-        },
-        {
-          "heading": "Checklist de verificación tras instalar TikTok Lite en tu móvil",
-          "paragraphs": [
-            "Una vez completada la instalación desde Google Play, abre la aplicación con tu conexión habitual sin VPN y verifica en el menú de Perfil si aparece el icono de moneda de Recompensas. En países donde el programa promocional está activo, la ventana para vincular un código manual suele durar 24 horas para cuentas recién creadas en dispositivos sin instalaciones previas.",
-            "Si el icono de Recompensas no aparece o buscas simplemente ahorrar espacio y datos móviles, TikTok Lite sigue funcionando como reproductor ligero de videos cortos. Mantén la aplicación actualizada únicamente mediante la tienda oficial para evitar bloqueos de cuenta o fallos de seguridad."
-          ]
-        }
-      ],
-      "tables": [
-        {
-          "heading": "Comparativa entre TikTok Lite y TikTok estándar",
-          "columns": [
-            "Aspecto",
-            "TikTok Lite",
-            "TikTok estándar"
-          ],
-          "rows": [
-            [
-              "Objetivo",
-              "Ahorrar espacio, batería y datos móviles",
-              "Experiencia completa de grabación, efectos y lives"
-            ],
-            [
-              "Paquete Android",
-              "com.zhiliaoapp.musically.go (TikTok Pte. Ltd.)",
-              "com.zhiliaoapp.musically"
-            ],
-            [
-              "iPhone / App Store",
-              "Solo disponible en regiones seleccionadas",
-              "Disponible de forma general"
-            ],
-            [
-              "Código DL70959891",
-              "Para cuentas y equipos nuevos en regiones con campaña",
-              "Sujeto a promociones distintas por país"
-            ]
-          ],
-          "afterSectionIndex": 2
-        }
-      ],
-      "steps": [
-        "Pulsa el enlace oficial de invitación en tu móvil o busca TikTok Lite en Google Play.",
-        "Confirma el desarrollador TikTok Pte. Ltd. (paquete com.zhiliaoapp.musically.go) e instala la app.",
-        "Abre TikTok Lite y crea una cuenta nueva si ese dispositivo nunca tuvo la aplicación.",
-        "Entra al icono de moneda en las primeras 24 horas para confirmar la vinculación del código DL70959891."
-      ],
-      "stepsSectionIndex": 0,
-      "pros": [
-        "Ocupa menos espacio y funciona mejor en teléfonos Android modestos",
-        "Descarga directa y verificada desde Google Play o enlace oficial de TikTok"
-      ],
-      "cons": [
-        "No está publicado en la App Store de todos los países",
-        "Tiene menos filtros y funciones de edición que TikTok normal"
-      ],
-      "faq": [
-        {
-          "q": "¿Es gratis y seguro descargar TikTok Lite?",
-          "a": "Sí, siempre que lo bajes desde Google Play (TikTok Pte. Ltd.) o desde el enlace oficial de TikTok. Evita sitios de APK de terceros."
-        },
-        {
-          "q": "¿Qué código puedo usar al descargar TikTok Lite?",
-          "a": "Al entrar por https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/ o en la casilla manual de cuentas nuevas elegibles puedes usar el código DL70959891."
-        },
-        {
-          "q": "¿Por qué no me aparece TikTok Lite en el iPhone?",
-          "a": "TikTok Lite para iOS solo se distribuye en países específicos de la App Store. Si no sale en tu región, utiliza la app principal de TikTok."
-        }
-      ],
-      "verdict": "Descarga TikTok Lite únicamente desde Google Play o el enlace oficial de invitación para evitar archivos alterados. Si estrenas cuenta en un Android elegible, iniciar por el enlace con el código DL70959891 facilita el registro.",
-      "imageKey": "tiktoklite-tarefas",
-      "imageAlt": "Interfaz de TikTok Lite en Android con tareas diarias y recompensas",
-      "caption": "Pantalla de TikTok Lite en Android (com.zhiliaoapp.musically.go) con check-in y tareas diarias.",
-      "imageWide": false,
-      "secondImage": {
-        "key": "tiktoklite-convite",
-        "alt": "Pantalla de TikTok Lite con sección de invitar amigos y progreso de video",
-        "caption": "Sección de invitar amigos y barra de minutos vistos en TikTok Lite.",
-        "wide": false
-      },
-      "sources": [
-        {
-          "title": "TikTok Lite en Google Play (com.zhiliaoapp.musically.go)",
-          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=es"
-        },
-        {
-          "title": "Soporte de TikTok: Programa de referidos",
-          "url": "https://support.tiktok.com/es/using-tiktok/growing-your-audience/tiktok-referral-program"
-        },
-        {
-          "title": "Términos de servicio de TikTok",
-          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/es"
-        }
-      ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite",
-        "pinedrama-guide"
-      ],
-      "modifiedDate": "2026-11-19"
+      "relatedIds": ["tiktoklite"]
     },
     {
       "id": "tiktoklite",
@@ -16257,8 +11523,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Cómo se calculan los puntos y qué pagan las tareas diarias",
           "paragraphs": [
             "En las capturas de TikTok Lite en Brasil del 16 de noviembre de 2026, un saldo de 240.769 puntos equivale a R$ 8,02 — aproximadamente 30.000 puntos por cada R$ 1,00. La tasa exacta y la moneda dependen siempre del país y de la campaña activa.",
-            "Esa misma pantalla muestra una racha de check-in de 7 días de hasta 4.557 puntos (315 el día 1 hasta 1.428 el día 7), hasta 6.000 puntos viendo 30 anuncios diarios (200 puntos por cada 15 segundos) y hasta 1.500 puntos por ver videos hasta 120 minutos. Si vas a abrir una cuenta nueva elegible, puedes usar el enlace con el código DL70959891.",
-            "Si aún no tienes la aplicación instalada y quieres comprobar el paquete oficial en Android o su disponibilidad en iPhone, revisa nuestra guía para [descargar TikTok Lite de forma oficial](/es/descargar-tiktok-lite/)."
+            "Esa misma pantalla muestra una racha de check-in de 7 días de hasta 4.557 puntos (315 el día 1 hasta 1.428 el día 7), hasta 6.000 puntos viendo 30 anuncios diarios (200 puntos por cada 15 segundos) y hasta 1.500 puntos por ver videos hasta 120 minutos. Si vas a abrir una cuenta nueva elegible, puedes usar el enlace con el código DL70959891."
           ],
           "cta": {
             "label": "Entrar a TikTok Lite con el código DL70959891",
@@ -16391,10 +11656,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/es"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite-baixar"
-      ]
+      "relatedIds": ["tiktoklite-convite"]
     },
     {
       "id": "dramagood",
@@ -16524,15 +11786,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "dramagood-saque",
-        "dramagood-tarefas",
-        "cashdrama",
-        "dramastack",
-        "pinedrama",
-        "dramabox"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "dramagood-saque", "dramagood-tarefas", "cashdrama", "dramastack", "pinedrama", "dramabox"]
     },
     {
       "id": "dramagood-saque",
@@ -16654,13 +11908,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "dramagood",
-        "dramagood-tarefas",
-        "cashdrama-withdraw",
-        "cashdrama-proofs",
-        "freecash-bonus-cashout"
-      ]
+      "relatedIds": ["dramagood", "dramagood-tarefas", "cashdrama-withdraw", "cashdrama-proofs", "freecash"]
     },
     {
       "id": "dramagood-tarefas",
@@ -16791,14 +12039,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "dramagood",
-        "dramagood-saque",
-        "cashdrama",
-        "pinedrama",
-        "attapoll",
-        "tiktoklite"
-      ],
+      "relatedIds": ["dramagood", "dramagood-saque", "cashdrama", "pinedrama", "attapoll", "tiktoklite"],
       "modifiedDate": "2026-11-18"
     },
     {
@@ -17000,15 +12241,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.reward.drama.earn.watch.tool&hl=es"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "cashdrama",
-        "dramastack",
-        "dramagood",
-        "primeopinion",
-        "pawns",
-        "freecash"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "cashdrama", "dramastack", "dramagood", "primeopinion", "pawns", "freecash"]
     },
     {
       "id": "short-drama-apps-compared",
@@ -17092,7 +12325,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: centavos regionales vs. streaming puro",
           "paragraphs": [
             "A diferencia de esas apps, [PineDrama](/es/pinedrama-opiniones-es-confiable-que-es/) (com.ss.android.ttmd.video) pertenece a TikTok y muestra la conversión real donde el programa existe: en Brasil, 30.000 puntos equivalen a R$ 1 BRL (~$0,18 USD, ~$3,60 MXN o ~$750 COP), con retiros por PIX desde R$ 0,10 hasta R$ 2,00. Aun así, ver 30 anuncios diarios de 30 segundos (15 minutos de publicidad) deja como máximo 12.000 puntos (~R$ 0,40), y la pestaña de dinero no aparece en la mayoría de países hispanos —consulta nuestra guía para [descargar PineDrama oficial, iniciar sesión y disponibilidad en PC](/es/descargar-pinedrama-app-pc-iniciar-sesion/).",
-            "DramaBox (com.storymatrix.drama), por su parte, nunca promete efectivo: sus monedas (+10 a +30 por anuncio) sirven solo para desbloquear episodios dentro de su catálogo freemium de más de 16.000 dramas, que puedes reunir sin tarjeta siguiendo nuestro tutorial sobre [cómo ver DramaBox gratis y conseguir monedas](/es/como-ver-dramabox-gratis-conseguir-monedas/) o comparar con planes de pago en la guía de [precio de monedas y recarga vs. VIP en DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/).",
+            "DramaBox (com.storymatrix.drama), por su parte, nunca promete efectivo: sus monedas (+10 a +30 por anuncio) sirven solo para desbloquear episodios dentro de su catálogo freemium de más de 16.000 dramas, que puedes reunir sin tarjeta (lo explicamos en nuestro [análisis de DramaBox](/es/dramabox-es-confiable-gratis-o-de-paga/)) o comparar con planes de pago en la guía de [precio de monedas y recarga vs. VIP en DramaBox](/es/dramabox-cuanto-cuesta-como-cancelar-suscripcion/).",
             "Otra opción de una marca grande es [Melolo](/es/melolo-paga-de-verdad/), la app de microdramas de ByteDance. En una cuenta de prueba brasileña, el historial mostró un retiro de R$ 0,50 (~US$ 0,09) completado, la pantalla de retiro convertía 33.000 monedas en R$ 1 (~US$ 0,18) y los siguientes niveles, de R$ 2,50 y R$ 25, exigían 7 días seguidos de inicio de sesión. Como PineDrama, paga centavos y sus recompensas cambian según el país."
           ],
           "image": {
@@ -17124,7 +12357,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Comparativa con alternativas verificadas en PayPal y tarjetas regalo",
           "paragraphs": [
             "Para cobrar dinero real en PayPal desde cualquier país compatible sin depender de apps de novelas, las plataformas de encuestas y tareas tienen mínimos alcanzables. [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) muestra el pago exacto en dólares antes de empezar (como $0.27 USD por 2 minutos), paga por PayPal, Venmo, transferencia o tarjetas desde $5.25 USD y ofrece +10% durante 24 horas con el código ALNTFL. [AttaPoll](/es/attapoll-como-funciona-encuestas/) reúne encuestas rápidas con calificación en estrellas y retiros bajos por PayPal según el país ($3 USD en Google Play en inglés / €2,50 en español).",
-            "También destacan [Pawns.app](/es/pawns-app-como-funciona-guia-completo/), que combina compartir internet opcional con encuestas y juegos desde $5.00 USD por PayPal o Bitcoin (código 6823713 para el bono de $3 dividido en $1 tras tus tres primeros retiros válidos), y [Freecash](/es/freecash-ofertas-invitaciones/) (Almedia GmbH, código 3C7GKG), orientado a metas de juegos móviles —revisando siempre los requisitos del primer retiro (como $25 USD en regiones aplicables) y las comisiones de PayPal (5% + $1 USD en montos de $5 a $20) en nuestro análisis sobre si [Freecash es confiable y paga](/es/freecash-opiniones-es-confiable-si-paga/)."
+            "También destacan [Pawns.app](/es/pawns-app-como-funciona-guia-completo/), que combina compartir internet opcional con encuestas y juegos desde $5.00 USD por PayPal o Bitcoin (código 6823713 para el bono de $3 dividido en $1 tras tus tres primeros retiros válidos), y [Freecash](/es/freecash-ofertas-invitaciones/) (Almedia GmbH, código 3C7GKG), orientado a metas de juegos móviles —revisando siempre los requisitos del primer retiro (como $25 USD en regiones aplicables) y las comisiones de PayPal (5% + $1 USD en montos de $5 a $20)."
           ],
           "image": {
             "key": "primeopinion-rewards",
@@ -17263,210 +12496,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "DramaStack exhibe un mínimo de R$ 300 (~$55–$60 USD) y niveles desde R$ 1.510, mientras su política prohíbe convertir monedas virtuales en dinero.",
       "imageKey": "dramastack-payout",
       "imageWide": false,
-      "relatedIds": [
-        "dramastack",
-        "cashdrama",
-        "cashfortunedrama",
-        "dramagood",
-        "pinedrama-rewards",
-        "melolo",
-        "primeopinion",
-        "pawns",
-        "tiktoklite"
-      ]
-    },
-    {
-      "id": "opinion-vs-primeopinion-attapoll",
-      "app": "compare",
-      "category": "rewards",
-      "slug": "google-opinion-rewards-vs-prime-opinion-cual-paga-mejor",
-      "title": "Google Opinion Rewards vs Prime Opinion (2026): ¿Crédito Play o Dinero PayPal?",
-      "description": "Comparamos Google Opinion Rewards frente a Prime Opinion y AttaPoll: crédito en Google Play (con vencimiento de 1 año) vs. dinero real en PayPal y tarjetas regalo.",
-      "modifiedDate": "2026-11-18",
-      "intro": "Google Opinion Rewards es una de las apps de encuestas más populares en Android, pero muchos usuarios descubren tarde que sus recompensas se acreditan como saldo de Google Play Store y no como dinero retirable a PayPal o cuenta bancaria. Comparar [Google Opinion Rewards](/es/google-opinion-rewards-como-funciona/) frente a [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) y [AttaPoll](/es/attapoll-como-funciona-encuestas/) deja claro cuándo conviene cada plataforma.",
-      "topCallout": {
-        "title": "Consulta los análisis completos de cada app",
-        "text": "Revisa capturas reales, reglas de retiro y códigos oficiales antes de empezar:",
-        "links": [
-          {
-            "label": "Guía de Google Opinion Rewards (saldo Play y caducidad)",
-            "url": "/es/google-opinion-rewards-como-funciona/"
-          },
-          {
-            "label": "Opiniones de Prime Opinion (+10% código ALNTFL)",
-            "url": "/es/prime-opinion-opiniones-como-funciona-paga/"
-          },
-          {
-            "label": "Cómo funciona AttaPoll (estrellas y código cgfky)",
-            "url": "/es/attapoll-como-funciona-encuestas/"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Tipo de recompensa y caducidad: crédito en Google Play vs. dinero PayPal",
-          "paragraphs": [
-            "La diferencia principal está en dónde puedes gastar lo acumulado. Según la documentación oficial de Google, [Google Opinion Rewards en Android](/es/google-opinion-rewards-como-funciona/) entrega crédito de Google Play Store —sin retiro bancario ni PayPal— y cada abono caduca un año después de recibirse. En iOS, la disponibilidad y las reglas de pago cambian según el país, por lo que conviene revisar la ficha de cada sistema.",
-            "Por el contrario, [Prime Opinion](/es/como-cobrar-en-prime-opinion-paypal-codigo-bono/) muestra el saldo directamente en dólares estadounidenses y permite cobrar por PayPal, Venmo (donde esté disponible), transferencia bancaria y tarjetas de regalo digitales (como Google Play o Apple) desde $5.25 USD. [AttaPoll](/es/como-retirar-dinero-attapoll/) también ofrece carteras en efectivo como PayPal y Revolut, además de tarjetas regalo según tu país."
-          ]
-        },
-        {
-          "heading": "Disponibilidad de encuestas y control: Prime Opinion (ALNTFL) vs. avisos pasivos",
-          "paragraphs": [
-            "En Google Opinion Rewards no existe un muro continuo de cuestionarios: recibes invitaciones pasivas según tu perfil y elegibilidad, algunas caducan en 24 horas y el crédito puede tardar unos días en reflejarse, lo que impide planificar ganancias diarias.",
-            "Prime Opinion ofrece un panel activo con filtros de 'Mejor Coincidencia', 'Encuestas Cortas' (menos de 5 minutos) y 'Mayor Pago', junto con valoraciones de la comunidad en estrellas (como 5 estrellas sobre 110 opiniones), precios claros en dólares (por ejemplo, $0.27 USD por una encuesta de 2 minutos) y ofertas de juegos móviles. Quienes se registran mediante el enlace oficial o ingresan el código ALNTFL dentro de las primeras 24 horas reciben un bono del +10% en todas las encuestas completadas durante su primer día."
-          ],
-          "image": {
-            "key": "primeopinion-home",
-            "alt": "Panel principal de Prime Opinion con saldo en dólares, encuestas cortas y bonos del +25%",
-            "caption": "Prime Opinion permite filtrar encuestas cortas y mejor pagadas en dólares, con +10% adicional durante 24h usando el código ALNTFL.",
-            "wide": false
-          },
-          "cta": {
-            "label": "Regístrate en Prime Opinion con +10% de bono (código ALNTFL)",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Encuestas en AttaPoll, estrellas de probabilidad y código cgfky (7 días)",
-          "paragraphs": [
-            "[AttaPoll](/es/attapoll-como-funciona-encuestas/) también ofrece un listado activo de encuestas, juegos y tareas en el móvil. Cada tarjeta muestra el importe anunciado, la duración estimada y estrellas que, según la ayuda oficial de AttaPoll, indican la probabilidad relativa de terminar esa encuesta (en la cuenta de ejemplo se veían USD 0,12 en 12 minutos con 2 estrellas y USD 0,39 en 8 minutos con 3 estrellas, además de una tarjeta de USD 0,02 y 11 preguntas para desbloquear encuestas).",
-            "Al igual que en Prime Opinion, el abono depende de la validación del proveedor y pueden producirse descalificaciones o cuotas llenas. Si deseas aplicar el [código de invitación cgfky en AttaPoll](/es/codigo-invitacion-attapoll/), la ayuda oficial permite introducirlo en Configuración durante los siete días posteriores al registro, siempre que no exista otra invitación previa."
-          ],
-          "image": {
-            "key": "attapoll-pesquisas",
-            "alt": "Lista de encuestas en AttaPoll con importes, duración estimada y estrellas",
-            "caption": "Listado de AttaPoll: cada oferta muestra recompensa, minutos estimados y estrellas de probabilidad relativa de cierre.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Mínimos de retiro, plazos de envío y reglas por país",
-          "paragraphs": [
-            "Los requisitos de cobro varían según la región y la cuenta. Google Opinion Rewards no tiene mínimo de retiro en Android porque el saldo va directo a Google Play (con vencimiento de 1 año). En [Prime Opinion](/es/como-cobrar-en-prime-opinion-paypal-codigo-bono/), los retiros arrancan desde $5.25 USD en PayPal, Venmo y tarjetas regalo; los vales digitales suelen entregarse casi al instante y los envíos por PayPal llegan en minutos o hasta 24 horas (pueden aplicarse comisiones de terceros y solo se admite una cuenta verificada).",
-            "En [los retiros de AttaPoll](/es/como-retirar-dinero-attapoll/), no existe un único mínimo global: la propia app muestra el límite exacto según tu país y método. Como referencia de tienda, la ficha de Google Play en inglés cita $3 y la ficha en español cita €2,50, mientras la cuenta de ejemplo mostraba un saldo acumulado de USD 2,52 junto a PayPal, Revolut y tarjetas locales. La ayuda oficial indica que el envío del pago puede tardar hasta 72 horas."
-          ],
-          "image": {
-            "key": "primeopinion-rewards",
-            "alt": "Menú de retiros de Prime Opinion con PayPal, Venmo y tarjetas regalo desde $5.25 USD",
-            "caption": "Pantalla de cobro de Prime Opinion: PayPal, Venmo y tarjetas de regalo digitales a partir de $5.25 USD.",
-            "wide": false
-          },
-          "cta": {
-            "label": "Descargar AttaPoll con el código cgfky",
-            "url": "https://attapoll.app/join/cgfky",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "¿Conviene usar las tres aplicaciones al mismo tiempo?",
-          "paragraphs": [
-            "Sí, porque cumplen papeles distintos y no compiten por tu saldo. Mantén Google Opinion Rewards en Android si quieres pagar apps, libros o suscripciones dentro de Google Play Store antes de que cada crédito caduque al año.",
-            "Cuando prefieras dinero real en PayPal o métodos flexibles, prioriza Prime Opinion (aprovechando el +10% de las primeras 24h con ALNTFL) y combina AttaPoll en el móvil con el [código cgfky](/es/codigo-invitacion-attapoll/) para aprovechar encuestas cortas con mínimos regionales bajos."
-          ],
-          "image": {
-            "key": "attapoll-carteira",
-            "alt": "Cartera de AttaPoll mostrando saldo acumulado de USD 2,52 y botón de retiro",
-            "caption": "Pantalla de saldo en AttaPoll (ejemplo con USD 2,52): métodos disponibles y mínimos dependen de tu país y cuenta.",
-            "wide": false
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "Google Opinion Rewards vs. Prime Opinion vs. AttaPoll (Comparativa 2026)",
-          "columns": [
-            "Criterio",
-            "Google Opinion Rewards",
-            "Prime Opinion",
-            "AttaPoll"
-          ],
-          "rows": [
-            [
-              "Tipo de pago",
-              "Crédito en Google Play en Android (reglas distintas en iOS)",
-              "Dinero en USD (PayPal, Venmo, banco) y tarjetas regalo",
-              "Carteras (PayPal, Revolut) y tarjetas regalo regionales"
-            ],
-            [
-              "Caducidad / Mínimo",
-              "El crédito Play de Android caduca en 1 año; sin retiro a PayPal/banco",
-              "Desde $5.25 USD (minutos a 24h en PayPal; vales casi al instante)",
-              "Varía por país/método ($3 EN / €2,50 ES en Play Store; hasta 72h de envío)"
-            ],
-            [
-              "Control de encuestas",
-              "Notificaciones pasivas; frecuencia imprevisible; encuestas expiran en 24h",
-              "Panel activo con filtros (Mejor Coincidencia, Cortas <5 min, Mayor Pago) y juegos",
-              "Listado activo con importe, duración, estrellas de probabilidad, juegos y tareas"
-            ],
-            [
-              "Bono o código",
-              "Solo enlace genérico para compartir (sin bono de referido)",
-              "Código ALNTFL (+10% extra en encuestas durante 24h tras el registro)",
-              "Código cgfky (introducir en Configuración dentro de los primeros 7 días)"
-            ],
-            [
-              "Mejor uso práctico",
-              "Descontar compras puntuales dentro de Google Play Store",
-              "Cobros rápidos por PayPal con valores transparentes en dólares",
-              "Encuestas breves desde el móvil con mínimos regionales bajos"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ],
-      "steps": [
-        "Define si buscas saldo para Google Play (Google Opinion Rewards) o dinero real retirable (Prime Opinion y AttaPoll).",
-        "Usa Google Opinion Rewards en Android solo para compras de Play Store y vigila la caducidad de 1 año de cada crédito.",
-        "Regístrate en Prime Opinion desde el enlace oficial e introduce el código ALNTFL en las primeras 24 horas para activar el +10%.",
-        "Instala AttaPoll, aplica el código cgfky en Configuración dentro de 7 días y prioriza encuestas con mejor calificación en estrellas.",
-        "Revisa siempre los métodos y mínimos reales mostrados en tu cuenta antes de solicitar un retiro por PayPal o tarjeta regalo."
-      ],
-      "pros": [
-        "Aclara la diferencia real entre saldo cerrado de Google Play (con caducidad) y dinero retirable por PayPal.",
-        "Incluye capturas verificadas, ventanas oficiales de códigos (ALNTFL y cgfky) y límites reales por región."
-      ],
-      "cons": [
-        "Ninguna de las tres apps garantiza un flujo diario fijo de encuestas ni sustituye un salario.",
-        "Los métodos, divisas y mínimos exactos cambian según el país y la verificación de cada cuenta."
-      ],
-      "faq": [
-        {
-          "q": "¿Se puede retirar el dinero de Google Opinion Rewards a PayPal o al banco?",
-          "a": "En Android, no. Google indica que las recompensas de Android son crédito para compras elegibles en Google Play Store, sin retiro bancario ni a PayPal, y con caducidad de un año. En iOS la disponibilidad y reglas de pago varían según el país."
-        },
-        {
-          "q": "¿Cuál paga más rápido dinero real: Prime Opinion o AttaPoll?",
-          "a": "Prime Opinion permite retirar desde $5.25 USD por PayPal, Venmo o tarjetas regalo y suele procesar PayPal en minutos hasta 24 horas. AttaPoll ofrece mínimos regionales bajos en varios mercados ($3 o €2,50 citados en Google Play según el país) con un plazo oficial de envío de hasta 72 horas."
-        },
-        {
-          "q": "¿Vale la pena usar Google Opinion Rewards, Prime Opinion y AttaPoll juntos?",
-          "a": "Sí. Como Google Opinion Rewards envía avisos pasivos de vez en cuando para Play Store y Prime Opinion junto con AttaPoll ofrecen listados activos para cobrar en PayPal, usarlos en paralelo cubre ambos objetivos."
-        },
-        {
-          "q": "¿Cómo se activan los códigos ALNTFL y cgfky?",
-          "a": "En Prime Opinion, regístrate con el enlace oficial o introduce ALNTFL en 'Refer a Friend' dentro de las primeras 24 horas para sumar +10% durante un día. En AttaPoll, ingresa cgfky en Configuración dentro de los 7 días posteriores al registro si aún no tienes otra invitación aplicada."
-        },
-        {
-          "q": "¿Los saldos de Prime Opinion o AttaPoll caducan en 1 año como en Google Opinion Rewards?",
-          "a": "La regla de caducidad de 1 año aplica al crédito promocional de Google Play obtenido en Android con Google Opinion Rewards. Prime Opinion y AttaPoll no aplican esa regla de Play Store, aunque las cuentas siguen sujetas a las condiciones vigentes de cada servicio."
-        }
-      ],
-      "verdict": "Elige Google Opinion Rewards únicamente si ya consumes apps, juegos o suscripciones en Google Play. Si buscas dinero real en PayPal, transferencias o tarjetas más flexibles, Prime Opinion (+10% con ALNTFL) y AttaPoll (mínimos regionales bajos con cgfky) ofrecen control activo y cobros retirables—y usar los tres juntos maximiza ambos beneficios.",
-      "imageAlt": "Pantalla de tareas de Google Opinion Rewards con encuesta disponible y opciones de perfil",
-      "caption": "Interfaz de Google Opinion Rewards en Android: paga crédito para Play Store (caducidad de 1 año), no dinero retirable.",
-      "imageKey": "opinion",
-      "imageWide": false,
-      "relatedIds": [
-        "opinion",
-        "primeopinion",
-        "primeopinion-cashout",
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-convite"
-      ]
+      "relatedIds": ["dramastack", "cashdrama", "cashfortunedrama", "dramagood", "pinedrama-rewards", "melolo", "primeopinion", "pawns", "tiktoklite"]
     },
     {
       "id": "microsoft-catalog",
@@ -17485,8 +12515,8 @@ export const articles:Record<Locale,Article[]>={
             "url": "/es/guia-puntos-microsoft-rewards/"
           },
           {
-            "label": "Google Opinion Rewards vs. Prime Opinion y AttaPoll (PayPal)",
-            "url": "/es/google-opinion-rewards-vs-prime-opinion-cual-paga-mejor/"
+            "label": "Apps de recompensas comparadas: dinero, puntos o crédito",
+            "url": "/es/apps-recompensas-dinero-puntos-credito/"
           }
         ]
       },
@@ -17528,7 +12558,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Cuándo conviene Microsoft Rewards vs. encuestas que pagan en efectivo",
           "paragraphs": [
             "Microsoft Rewards tiene sentido si ya utilizas Bing, Edge o Xbox y quieres ahorrar en juegos, suscripciones o tarjetas de tiendas participantes—no si necesitas dinero en efectivo. Sus puntos jamás se transfieren a PayPal ni a una cuenta bancaria.",
-            "Si prefieres ingresos retirables en dinero real junto con tarjetas regalo, puedes complementar el programa con plataformas activas de encuestas como [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) (retiros desde $5.25 USD y bono +10% en las primeras 24 horas con el código ALNTFL) o [AttaPoll](/es/attapoll-como-funciona-encuestas/) (mínimos regionales bajos y código cgfky). Revisa nuestra [comparativa entre saldo de tienda y dinero en PayPal](/es/google-opinion-rewards-vs-prime-opinion-cual-paga-mejor/) para elegir según tu meta."
+            "Si prefieres ingresos retirables en dinero real junto con tarjetas regalo, puedes complementar el programa con plataformas activas de encuestas como [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) (retiros desde $5.25 USD y bono +10% en las primeras 24 horas con el código ALNTFL) o [AttaPoll](/es/attapoll-como-funciona-encuestas/) (mínimos regionales bajos y código cgfky). Revisa nuestra [comparativa entre saldo de tienda y dinero en PayPal](/es/apps-recompensas-dinero-puntos-credito/) para elegir según tu meta."
           ],
           "image": {
             "key": "primeopinion-rewards",
@@ -17624,12 +12654,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "Portal oficial de Microsoft Rewards: revisa siempre tus pestañas Ganar y Canjear para confirmar tasas regionales y sellos activos.",
       "imageKey": "microsoft",
       "imageWide": false,
-      "relatedIds": [
-        "microsoft",
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ]
+      "relatedIds": ["microsoft", "compare", "primeopinion", "attapoll"]
     }
   ],
   "pt": [
@@ -17839,11 +12864,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://apps.apple.com/br/app/melolo-dramas-curtos-tv/id6737513497"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "pinedrama-rewards",
-        "tiktoklite"
-      ],
+      "relatedIds": ["short-drama-apps-compared", "pinedrama-rewards", "tiktoklite"],
       "modifiedDate": "2026-12-11"
     },
 {
@@ -18042,12 +13063,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-gire-ganhe",
-        "tiktoklite-cofrinho",
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-gire-ganhe", "tiktoklite-cofrinho", "tiktoklite-convite", "tiktoklite"]
 },
 {
       "id": "tiktoklite-gire-ganhe",
@@ -18239,11 +13255,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/en"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-cofrinho",
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-cofrinho", "tiktoklite-convite", "tiktoklite"]
 },
 {
       "id": "tiktoklite-cofrinho",
@@ -18415,11 +13427,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/pt"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite-baixar",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite-convite", "tiktoklite"]
     },
 {
       "id": "blooppop",
@@ -18579,11 +13587,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.silentgujranwala.blooppop"
         }
       ],
-      "relatedIds": [
-        "referral-code-guide",
-        "attapoll-convite",
-        "freecash"
-      ],
+      "relatedIds": ["referral-code-guide", "attapoll-convite", "freecash"],
       "imageWide": false,
       "modifiedDate": "2026-12-04"
     },
@@ -18592,6 +13596,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "bancointer",
       "category": "rewards",
       "slug": "codigo-convite-banco-inter",
+      "noindex": true,
       "title": "Código de Convite Banco Inter: 2DGB2AU2",
       "description": "Código de convite Banco Inter 2DGB2AU2: abra a conta e ganhe 200 pontos no Inter Loop. Veja onde digitar o código e as regras oficiais da campanha.",
       "intro": "O código de convite do Banco Inter é 2DGB2AU2: quem abre a conta usando o código ganha 200 pontos no Inter Loop, segundo o regulamento da campanha Indique e Ganhe. O código, também chamado de código de indicação, é digitado durante a abertura da conta, no campo que aparece depois da criação da senha de acesso, e o prêmio só vale para quem ainda não é cliente. Neste guia, mostramos onde digitar o código, quantos pontos cada tipo de conta recebe e as regras oficiais da campanha; se quiser entender o conceito, veja também o nosso [guia sobre código de convite](/pt/o-que-e-codigo-de-convite-significado-e-exemplos/).",
@@ -18740,11 +13745,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.inter.co/"
         }
       ],
-      "relatedIds": [
-        "referral-code-guide",
-        "blooppop",
-        "attapoll-convite"
-      ],
+      "relatedIds": ["referral-code-guide", "blooppop", "attapoll-convite"],
       "imageWide": false,
       "modifiedDate": "2026-12-07"
     },
@@ -18814,8 +13815,8 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Testamos esses programas nas nossas próprias contas e registramos as telas. Os códigos abaixo são nossos, então podemos receber uma recompensa por indicação se você os usar. O bônus e as condições são definidos por cada empresa, não por nós, e podem mudar conforme o país ou a campanha.",
             "O código cgfky do AttaPoll dá $0.50 ao novo usuário e $0.50 a quem convida nos Estados Unidos, com valores diferentes em outros países. Ele deve ser inserido nos sete dias seguintes ao cadastro, e quem convida também ganha 10% dos ganhos de pesquisas concluídas do amigo para sempre. Mostramos as telas exatas no nosso [guia do código de convite do AttaPoll](/pt/codigo-convite-attapoll/).",
-            "O Freecash usa 3C7GKG como identificador de indicação. O link aplica automaticamente; a inserção manual funciona depois do cadastro, mas antes de abrir a caixa de boas-vindas. As recompensas variam por país, e usuários afiliados antigos não contam como novas indicações. Nosso [guia do código de bônus e saque do Freecash](/pt/freecash-codigo-bonus-como-sacar-dinheiro/) explica a diferença entre saldo de indicação, bônus e saque.",
-            "O Pawns.app usa o código numérico 6823713. O bônus anunciado de $3 não é pago de uma vez: é dividido em $1 após cada um dos três primeiros saques elegíveis, e regras de elegibilidade se aplicam. Nosso [guia do bônus de indicação e pagamentos do Pawns.app](/pt/pawns-app-como-sacar-metodos-bono-convite/) tem as condições completas. O código ALNTFL do Prime Opinion adiciona 10% aos ganhos de pesquisas por 24 horas; nosso [guia de saque e código de bônus do Prime Opinion](/pt/como-sacar-no-prime-opinion-paypal-codigo-bonus/) mostra onde inseri-lo.",
+            "O Freecash usa 3C7GKG como identificador de indicação. O link aplica automaticamente; a inserção manual funciona depois do cadastro, mas antes de abrir a caixa de boas-vindas. As recompensas variam por país, e usuários afiliados antigos não contam como novas indicações.",
+            "O Pawns.app usa o código numérico 6823713. O bônus anunciado de $3 não é pago de uma vez: é dividido em $1 após cada um dos três primeiros saques elegíveis, e regras de elegibilidade se aplicam. Nosso [guia do Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) tem as condições completas. O código ALNTFL do Prime Opinion adiciona 10% aos ganhos de pesquisas por 24 horas; nosso [guia de saque e código de bônus do Prime Opinion](/pt/como-sacar-no-prime-opinion-paypal-codigo-bonus/) mostra onde inseri-lo.",
             "Esses quatro exemplos mostram por que o número da manchete não basta. Um código de $0.50 com janela de sete dias e um campo claro em Configurações pode ser mais fácil de resgatar que uma oferta de $10 que exige um primeiro saque, um país específico e uma atividade mínima. Leia a coluna de condições antes da coluna de recompensa."
           ]
         },
@@ -18853,7 +13854,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Códigos de convite pagam mesmo? O que os nossos testes mostraram",
           "paragraphs": [
-            "Sim, mas normalmente menos do que a manchete sugere. No nosso próprio teste do AttaPoll, novembro de 2026 mostrou $0.83 em crédito de indicações e $0 em pesquisas e jogos; o pagamento de $3.32 veio de atividade anterior mais esse crédito. O comprovante é público na nossa [prova de pagamento do AttaPoll pelo PayPal](/pt/attapoll-pagou-paypal-comprovante/). É um bom contraste com a realidade: um código pode acrescentar um pouco, mas não transforma um app de recompensas em salário.",
+            "Sim, mas normalmente menos do que a manchete sugere. No nosso próprio teste do AttaPoll, novembro de 2026 mostrou $0.83 em crédito de indicações e $0 em pesquisas e jogos; o pagamento de $3.32 veio de atividade anterior mais esse crédito. O comprovante é público na nossa [prova de pagamento do AttaPoll pelo PayPal](/pt/como-sacar-no-attapoll/). É um bom contraste com a realidade: um código pode acrescentar um pouco, mas não transforma um app de recompensas em salário.",
             "A melhor pergunta é se você usaria o app sem o bônus. Se a resposta for sim, o código é um empurrão grátis. Se o código for a única razão para se cadastrar, compare antes o tempo, o saque mínimo e a forma de pagamento. Nosso [comparativo de apps de recompensas](/pt/apps-recompensas-dinheiro-pontos-credito/) separa dinheiro, pontos e crédito de loja para que o bônus da manchete não esconda o pagamento real."
           ]
         }
@@ -19017,13 +14018,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "A tela de convite do AttaPoll: o código cgfky e o link para compartilhar aparecem juntos. Um link de convite costuma levar o mesmo código.",
       "imageKey": "attapoll-convite",
       "imageWide": false,
-      "relatedIds": [
-        "attapoll-convite",
-        "freecash-bonus-cashout",
-        "pawns-cashout",
-        "primeopinion-cashout",
-        "compare"
-      ],
+      "relatedIds": ["attapoll-convite", "freecash", "pawns", "primeopinion-cashout", "compare"],
       "sources": [
         {
           "title": "AttaPoll: programa de indicações",
@@ -19048,250 +14043,11 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
-      "id": "attapoll-pagamento",
-      "app": "attapoll",
-      "category": "rewards",
-      "slug": "attapoll-pagou-paypal-comprovante",
-      "title": "AttaPoll paga mesmo? Testamos o saque de $3,32",
-      "description": "O AttaPoll pagou US$ 3,32 no PayPal em 30/11/2026. Comprovante de pagamento real, a carteira após o saque e por que os jogos de $64 não são dinheiro.",
-      "intro": "O AttaPoll pagou US$ 3,32 no PayPal da nossa conta de teste, e o comprovante está aqui. Se a sua dúvida é se o AttaPoll paga mesmo, a resposta do nosso teste é sim: o e-mail da ATTAPOLL LTD chegou em 30 de novembro de 2026. Mas o contexto importa: em novembro, nossas pesquisas e jogos somaram US$ 0, e o saldo vinha de atividade anterior mais US$ 0,83 de indicações. Este comprovante de pagamento do AttaPoll mostra o recibo, a carteira e as ofertas de jogos que parecem maiores do que são. Se você ainda não conhece o app, comece por [como o AttaPoll funciona](/pt/attapoll-como-funciona/).",
-      "modifiedDate": "2026-11-30",
-      "topCallout": {
-        "title": "Testado na nossa própria conta",
-        "text": "Pedimos este saque de US$ 3,32 nós mesmos e vimos o dinheiro cair no PayPal. Leia o guia de saque antes de tentar e o de jogos para não se iludir com os totais anunciados.",
-        "links": [
-          {
-            "label": "Como sacar no AttaPoll pelo PayPal",
-            "url": "/pt/como-sacar-no-attapoll/"
-          },
-          {
-            "label": "Jogos e recompensas do AttaPoll",
-            "url": "/pt/attapoll-jogos-como-funcionam/"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "O comprovante: US$ 3,32 da ATTAPOLL LTD no PayPal",
-          "paragraphs": [
-            "A notificação do PayPal chegou em 30 de novembro de 2026. O cabeçalho da mensagem marca 07:01, e a visualização do e-mail no celular mostra 7:05 — reportamos os dois horários como apareceram, sem inventar explicação. A notificação vem do PayPal, e o corpo identifica a ATTAPOLL LTD como quem enviou o dinheiro: \"ATTAPOLL LTD enviou US$ 3,32 para você\".",
-            "Como nossa conta de teste está configurada no Brasil, o recibo veio em português, mas o valor está em dólares. Antes de publicar o print, apagamos os dados pessoais: endereços de e-mail e identificadores da conta. Ficou visível quem enviou e quanto; a data está na legenda da imagem, registrada a partir da notificação original."
-          ]
-        },
-        {
-          "heading": "A carteira: US$ 3,32 e o botão de saque",
-          "paragraphs": [
-            "Dentro do app, a carteira mostra saldo de US$ 3,32 ao lado de um botão verde escrito \"Retirada\". O botão é a ação de saque, não um comprovante por si só: o que confirma o pagamento é o e-mail do PayPal, e o valor bate centavo por centavo com o saldo. O print da carteira marca 7:00, um minuto antes da notificação das 07:01.",
-            "Na mesma tela aparecem as formas de pagamento da conta: PayPal, Revolut e cartões-presente. Repare na mistura: a interface está em português, mas o saldo é em dólar. Se a sua conta estiver configurada em outro país, os rótulos e a moeda podem ser diferentes."
-          ]
-        },
-        {
-          "heading": "De onde vieram, de fato, os US$ 3,32",
-          "paragraphs": [
-            "Esta é a parte que a maioria dos prints de pagamento esconde. O painel de atividade de novembro na carteira mostra: Pesquisas US$ 0, Jogos US$ 0, Referências +US$ 0,83 e Outro US$ 0. Ou seja, nenhum centavo dos US$ 3,32 veio de pesquisas ou jogos feitos em novembro.",
-            "O saldo é a soma de atividade anterior com os US$ 0,83 de crédito de indicações registrado em novembro. Mostramos o mês zerado de propósito: mesmo um aplicativo que paga de verdade pode render pouco em um mês ruim, e este é o retrato honesto disso. A carteira chama isso de Referências. A ajuda do AttaPoll indica o campo de código em Configurações, dentro dos sete dias após o cadastro; se o app pedir um código, informe cgfky. Veja [nosso guia do código do AttaPoll](/pt/codigo-convite-attapoll/)."
-          ]
-        },
-        {
-          "heading": "A aba de jogos: US$ 64,66 no Candy Crush não são US$ 64 no seu bolso",
-          "paragraphs": [
-            "A aba de jogos anuncia totais chamativos: Candy Crush Saga por US$ 64,66, Coin Master por US$ 9,98, Solitaire Deluxe 2 por US$ 7,85 e o jogo de palavras cruzadas Wordscapes por US$ 5,92. Esses valores são totais por etapas: o máximo anunciado se você completar todos os passos dentro do prazo.",
-            "As condições aparecem ao lado de cada valor: Candy Crush Saga exige 22 etapas concluídas em 45 dias; Coin Master, 20 etapas em 30 dias; Wordscapes e Solitaire Deluxe 2, 7 etapas em 30 dias cada. Se você não cumpre uma etapa ou perde o prazo, aquela parte não é paga. Na nossa conta, o crédito de jogos em novembro foi US$ 0 — por isso tratamos esses totais como ofertas condicionais, não como renda. Detalhamos cada oferta em [nosso guia de jogos do AttaPoll](/pt/attapoll-jogos-como-funcionam/)."
-          ],
-          "image": {
-            "key": "attapoll-jogos-332",
-            "alt": "Aba de jogos do AttaPoll com Candy Crush Saga US$ 64,66, Coin Master US$ 9,98, Solitaire Deluxe 2 US$ 7,85 e Wordscapes US$ 5,92.",
-            "caption": "Totais por etapas anunciados na aba de jogos — não é dinheiro já ganho. Nosso crédito de jogos em novembro foi US$ 0. Interface em português, valores em dólar.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "PayPal, Revolut ou cartão-presente: o que a conta ofereceu",
-          "paragraphs": [
-            "A tela de formas de pagamento mostra duas opções diretas — PayPal e Revolut — além de uma lista de cartões-presente. Como a conta de teste está configurada no Brasil, os cartões são de lojas brasileiras: Carrefour, Assaí, Casas Bahia, Renner, C&A e Centauro, com mais opções abaixo, incluindo Decathlon e Petz.",
-            "Escolhemos o PayPal porque é o mais fácil de conferir: o dinheiro chega como uma transferência normal da ATTAPOLL LTD, com e-mail de comprovante que você pode comparar com a carteira. A disponibilidade de Revolut e dos cartões depende do país e da conta, então não espere ver a mesma lista que nós.",
-            "E as duas perguntas que mais aparecem por aqui: o AttaPoll paga em dólares? Sim — nosso saldo e o pagamento foram em USD, US$ 3,32, mesmo com a interface em português. E o AttaPoll paga no Pix? Na nossa conta, o Pix não apareceu: a tela de pagamento mostrava PayPal, Revolut e cartões-presente. Como os métodos variam por país e por conta, não afirmamos que o AttaPoll nunca ofereça Pix em outros lugares; relatamos apenas o que a nossa tela mostrou."
-          ],
-          "image": {
-            "key": "attapoll-metodos-332",
-            "alt": "Tela de formas de pagamento do AttaPoll com PayPal, Revolut e cartões-presente brasileiros como Carrefour, Assaí e Casas Bahia.",
-            "caption": "Opções de pagamento da nossa conta configurada no Brasil: transferências via PayPal e Revolut, além de cartões-presente brasileiros. As opções variam por país.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "AttaPoll paga mesmo? O que este saque prova — e como pedir o seu",
-          "paragraphs": [
-            "Nosso comprovante de pagamento do AttaPoll responde a uma pergunta: o app envia dinheiro real ao PayPal, pelo menos no nível de US$ 3,32 que testamos. Ele não prova que você vai ganhar rápido — nossas pesquisas e jogos de novembro pagaram US$ 0 — nem garante os mesmos métodos ou mínimos no seu país. A página do Google Play em inglês cita mínimo de US$ 3, e a versão em espanhol fala em € 2,50; use como referência, não como regra universal.",
-            "Sobre o prazo, a ajuda oficial do AttaPoll diz que o envio de um pagamento pode levar até 72 horas. Não cronometramos o pedido a partir do toque, então não vamos inventar um número mais rápido: o que podemos afirmar é que o comprovante chegou às 07:01 de 30 de novembro de 2026. Para pedir o seu saque, siga os seis passos abaixo e veja [nosso passo a passo do saque no PayPal](/pt/como-sacar-no-attapoll/) com as telas de cada etapa."
-          ],
-          "cta": {
-            "label": "Baixar o AttaPoll",
-            "url": "https://attapoll.app/join/cgfky",
-            "sponsored": true
-          },
-          "sources": [
-            {
-              "title": "Central de ajuda do AttaPoll (oficial)",
-              "url": "https://attapoll.com/en-us/help/"
-            },
-            {
-              "title": "AttaPoll no Google Play (página em português)",
-              "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=pt_BR"
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Abra a carteira do AttaPoll e confira o saldo — a nossa mostrava US$ 3,32 antes do saque.",
-        "Toque no botão de saque (\"Retirada\" na nossa interface em português) para iniciar o pedido.",
-        "Escolha a forma de pagamento: PayPal, Revolut ou cartão-presente, conforme o que a sua conta oferece.",
-        "Confirme o e-mail do PayPal vinculado à conta para a transferência cair no lugar certo.",
-        "Envie o pedido e aguarde: a ajuda oficial do AttaPoll diz que o pagamento pode levar até 72 horas.",
-        "Confira o e-mail do PayPal: a notificação da ATTAPOLL LTD deve chegar; compare o valor com o status de saque concluído na carteira."
-      ],
-      "stepsSectionIndex": 5,
-      "tables": [
-        {
-          "heading": "O pagamento em resumo",
-          "columns": [
-            "Dado",
-            "O que o teste mostrou"
-          ],
-          "rows": [
-            [
-              "Valor",
-              "US$ 3,32"
-            ],
-            [
-              "Recebimento",
-              "30 de novembro de 2026, 07:01 (cabeçalho do e-mail)"
-            ],
-            [
-              "Método",
-              "PayPal, enviado pela ATTAPOLL LTD"
-            ],
-            [
-              "Tela da carteira",
-              "Saldo de US$ 3,32 e botão verde \"Retirada\"; o e-mail do PayPal confirma o pagamento"
-            ],
-            [
-              "Prazo oficial",
-              "Até 72 horas segundo a ajuda do AttaPoll"
-            ],
-            [
-              "Mínimo",
-              "Varia: US$ 3 na página em inglês do Play, € 2,50 na versão em espanhol"
-            ]
-          ],
-          "afterSectionIndex": 0
-        },
-        {
-          "heading": "Totais anunciados nos jogos vs. o que creditamos",
-          "columns": [
-            "Jogo",
-            "Total anunciado",
-            "Etapas / prazo",
-            "Creditado em novembro"
-          ],
-          "rows": [
-            [
-              "Candy Crush Saga",
-              "US$ 64,66",
-              "22 etapas em 45 dias",
-              "US$ 0"
-            ],
-            [
-              "Coin Master",
-              "US$ 9,98",
-              "20 etapas em 30 dias",
-              "US$ 0"
-            ],
-            [
-              "Solitaire Deluxe 2",
-              "US$ 7,85",
-              "7 etapas em 30 dias",
-              "US$ 0"
-            ],
-            [
-              "Wordscapes (palavras cruzadas)",
-              "US$ 5,92",
-              "7 etapas em 30 dias",
-              "US$ 0"
-            ]
-          ],
-          "afterSectionIndex": 4
-        }
-      ],
-      "pros": [
-        "Transferência real no PayPal: US$ 3,32 da ATTAPOLL LTD, com e-mail de confirmação.",
-        "Saques pequenos funcionam: nosso pedido de US$ 3,32 foi processado.",
-        "Carteira transparente: a atividade de novembro aparece separada em pesquisas, jogos e indicações."
-      ],
-      "cons": [
-        "Ganhos irregulares: em novembro, pesquisas e jogos creditaram US$ 0.",
-        "Totais como US$ 64,66 nos jogos são ofertas por etapas, não dinheiro garantido.",
-        "Mínimos e métodos variam por país, e o pagamento pode levar até 72 horas."
-      ],
-      "faq": [
-        {
-          "q": "AttaPoll paga mesmo? Este comprovante é real?",
-          "a": "Sim, no nosso teste. O AttaPoll (ATTAPOLL LTD) enviou US$ 3,32 ao nosso PayPal, e a notificação chegou em 30 de novembro de 2026 às 07:01. Publicamos o recibo com dados pessoais ocultados e a carteira com o mesmo valor marcado como sacado."
-        },
-        {
-          "q": "AttaPoll paga quanto? Qual foi o valor do saque?",
-          "a": "US$ 3,32. O saldo somava atividade anterior com US$ 0,83 de indicações de novembro. Naquele mês, pesquisas e jogos creditaram US$ 0: ganhar dinheiro com pesquisas pode ter meses zerados, mesmo em um aplicativo para ganhar dinheiro de verdade, e mostramos isso em vez de esconder."
-        },
-        {
-          "q": "AttaPoll pagamento: quanto tempo demora para cair no PayPal?",
-          "a": "A ajuda oficial do AttaPoll diz que o envio de um pagamento pode levar até 72 horas. Não cronometramos o pedido a partir do toque, então só relatamos o que vimos: o comprovante chegou às 07:01 de 30 de novembro de 2026."
-        },
-        {
-          "q": "Por que os jogos mostram US$ 64,66 se vocês ganharam US$ 0?",
-          "a": "Porque são totais anunciados por etapas. Os US$ 64,66 do Candy Crush Saga exigem 22 etapas concluídas em 45 dias, e cada parte só é paga quando a etapa é cumprida. Nossa conta não completou essas condições em novembro, então o crédito de jogos foi US$ 0. E as pesquisas, a base de qualquer aplicativo para ganhar dinheiro respondendo perguntas, também creditaram US$ 0 naquele mês."
-        },
-        {
-          "q": "Qual é o valor mínimo do saque e dá para usar PayPal?",
-          "a": "Num aplicativo para ganhar dinheiro pelo celular, o mínimo e os métodos variam por país e por conta. A página do Google Play em inglês cita US$ 3 e a versão em espanhol, € 2,50; nosso saque de US$ 3,32 funcionou. Na nossa conta, o PayPal estava disponível junto com Revolut e cartões-presente, mas as opções exatas dependem de onde você mora."
-        }
-      ],
-      "verdict": "O AttaPoll pagou US$ 3,32 no PayPal da nossa conta de teste em 30 de novembro de 2026, então ele envia dinheiro de verdade. A ressalva é a velocidade: nossas pesquisas e jogos de novembro pagaram US$ 0, e os totais grandes dos jogos são ofertas condicionais. Se a pergunta é se o AttaPoll vale a pena, a resposta honesta é: como um trocado lento, sim; como renda, não.",
-      "imageAlt": "Comprovante de e-mail do PayPal mostrando a ATTAPOLL LTD enviando US$ 3,32, com dados pessoais ocultados.",
-      "caption": "A notificação do PayPal do nosso saque de US$ 3,32 no AttaPoll, recebida em 30 de novembro de 2026 às 07:01. O texto do e-mail está em português (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); os dados pessoais foram ocultados.",
-      "imageKey": "attapoll-paypal",
-      "imageWide": false,
-      "secondImage": {
-        "key": "attapoll-carteira-332",
-        "alt": "Carteira do AttaPoll com US$ 3,32 e o botão verde Retirada, ao lado do painel de atividade de novembro.",
-        "caption": "A carteira da conta de teste: US$ 3,32 e o botão de saque. O e-mail do PayPal é a confirmação do pagamento. A atividade de novembro mostra US$ 0 em pesquisas, US$ 0 em jogos e +US$ 0,83 em indicações. Interface em português; valores em dólar.",
-        "wide": false
-      },
-      "sources": [
-        {
-          "title": "Central de ajuda do AttaPoll (oficial)",
-          "url": "https://attapoll.com/en-us/help/"
-        },
-        {
-          "title": "Termos e condições do AttaPoll",
-          "url": "https://attapoll.com/en-us/terms-and-conditions/"
-        },
-        {
-          "title": "AttaPoll no Google Play (página em português)",
-          "url": "https://play.google.com/store/apps/details?id=com.requapp.requ&hl=pt_BR"
-        }
-      ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-jogos",
-        "attapoll-convite"
-      ]
-    },
-    {
       "id": "runteam-invite",
       "app": "runteam",
       "category": "rewards",
       "slug": "codigo-de-convite-run-team",
+      "noindex": true,
       "title": "Código de convite Run Team 67080261: onde colocar",
       "description": "Código de convite Run Team 67080261: insira o ID e receba R$5 (~US$1) na hora. Veja o campo exato, as telas de recompensa e as regras de indicação.",
       "intro": "67080261 é o código de convite do Run Team que testamos no Android: ao inseri-lo no formulário Invitation ID, R$5 (cerca de US$1) foram creditados no saldo de dinheiro na hora. Este guia mostra os botões exatos, as telas de recompensa após o envio e as regras de indicação, quer você tenha buscado o código de convite do Run Team, o ID de convite RunTeam ou um código de indicação do Run Team.",
@@ -19629,7 +14385,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Não baixe o Arrow Win esperando salário fixo ou retorno rápido por hora. O ganho com moedas (10.000 moedas por R$ 1) é lento, exige anúncios frequentes e a aprovação final do saque depende das regras internas do desenvolvedor.",
             "Regra de segurança inegociável: nenhum aplicativo legítimo de renda extra cobra taxa via Pix para liberar saque. Se qualquer tela ou anúncio externo pedir depósito antecipado, feche e desinstale imediatamente.",
-            "Para quem prefere plataformas de renda extra com histórico consolidado em pesquisas e ofertas de jogos, vale comparar opções já analisadas no site: [como funciona o Freecash](/pt/freecash-e-confiavel-paga-mesmo-avaliacoes/), [review do Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/), [guia do AttaPoll](/pt/attapoll-como-funciona/), [como funciona o Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) e o [comparativo Pawns.app vs. Freecash](/pt/pawns-app-vs-freecash-qual-o-melhor-para-ganhar-dinheiro/)."
+            "Para quem prefere plataformas de renda extra com histórico consolidado em pesquisas e ofertas de jogos, vale comparar opções já analisadas no site: [como funciona o Freecash](/pt/freecash-ofertas-convites/), [review do Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/), [guia do AttaPoll](/pt/attapoll-como-funciona/) e [como funciona o Pawns.app](/pt/pawns-app-como-funciona-guia-completo/)."
           ]
         }
       ],
@@ -19775,9 +14531,7 @@ export const articles:Record<Locale,Article[]>={
       "imageWide": false,
       "imageAlt": "Tela de carregamento do Arrow Win exibindo o logotipo do jogo, o camaleão verde e a barra em 100%",
       "caption": "Tela inicial de abertura do Arrow Win no Android (pacote com.qrgame.arrowwin).",
-      "relatedIds": [
-        "freecash"
-      ]
+      "relatedIds": ["freecash"]
     },
     {
       "id": "lens",
@@ -19862,7 +14616,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Como aproveitar o saldo e quando optar por saque em dinheiro",
           "paragraphs": [
             "O Google informa que os créditos podem levar alguns dias para aparecer no saldo. No Android, eles servem para abater compras elegíveis de aplicativos, livros, filmes ou assinaturas dentro da Google Play. Se você raramente compra na loja, pequenos valores podem ficar parados até vencerem em um ano.",
-            "Se o seu objetivo for sacar dinheiro via PayPal ou escolher gift cards fora da Play Store, veja nosso [comparativo de apps de recompensas (dinheiro, pontos ou crédito)](/pt/apps-recompensas-dinheiro-pontos-credito/) ou confira o duelo direto [Google Opinion Rewards vs. Prime Opinion e AttaPoll](/pt/google-opinion-rewards-vs-prime-opinion-qual-paga-mais/)."
+            "Se o seu objetivo for sacar dinheiro via PayPal ou escolher gift cards fora da Play Store, veja nosso [comparativo de apps de recompensas (dinheiro, pontos ou crédito)](/pt/apps-recompensas-dinheiro-pontos-credito/)."
           ],
           "source": {
             "title": "Google: resgatar recompensas",
@@ -19911,11 +14665,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Pode fazer sentido para quem já usa crédito na Google Play. Para despesas que exigem dinheiro, não trate essa recompensa do Android como substituto.",
       "imageAlt": "Google Opinion Rewards",
       "caption": "A área de tarefas reúne pesquisas disponíveis e opções para completar o perfil.",
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ],
+      "relatedIds": ["compare", "primeopinion", "attapoll"],
       "tables": [
         {
           "heading": "Resumo prático do Google Opinion Rewards (Android vs. iOS)",
@@ -20022,12 +14772,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Consulte primeiro seu catálogo. O programa faz mais sentido se oferecer algo útil por atividades que você já quer fazer.",
       "imageAlt": "Microsoft Rewards",
       "caption": "O Microsoft Rewards reúne pontos e recompensas vinculados à conta Microsoft.",
-      "relatedIds": [
-        "microsoft-catalog",
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ]
+      "relatedIds": ["microsoft-catalog", "compare", "primeopinion", "attapoll"]
     },
     {
       "id": "freecash",
@@ -20043,7 +14788,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Uma oferta é uma atividade com requisitos; a recompensa creditada resulta de uma atividade aceita; o saque é um pedido posterior para resgatar o saldo disponível. Instalar um jogo, ver um total promocional ou inserir um código não conclui essas três etapas.",
             "Comece conferindo se as atividades da sua conta e do seu aparelho interessam a você. Não planeje seus ganhos pelo catálogo de outra pessoa nem presuma que todas as pesquisas e formas de pagamento existem no seu país.",
-            "No sistema do Freecash, 1.000 moedas equivalem a US$ 1,00, mas cada tarefa lista etapas intermediárias e prazos próprios. Antes de escolher uma oferta longa, vale comparar a [análise de avaliações e regras do Freecash](/pt/freecash-e-confiavel-paga-mesmo-avaliacoes/) e entender o [guia de saque, mínimo inicial e taxas do Freecash](/pt/freecash-codigo-bonus-como-sacar-dinheiro/)."
+            "No sistema do Freecash, 1.000 moedas equivalem a US$ 1,00, mas cada tarefa lista etapas intermediárias e prazos próprios."
           ]
         },
         {
@@ -20062,22 +14807,18 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Antes de começar, guarde nome da oferta, requisitos, prazo, metas e compras exigidas. Decida quanto tempo pretende dedicar. Se a primeira ação não aparecer, investigue antes de continuar.",
             "Consulte Cashout para saber qual valor e verificação seriam exigidos da sua conta. Essa é uma conferência prévia, não um pedido de saque. Se as recompensas ou os dados pessoais exigidos não servirem para você, pare antes de acumular um saldo que não vai querer resgatar.",
-            "Se você quer testar outras plataformas antes de concentrar seu tempo em uma única conta, consulte também o comparativo [Swagbucks ou Freecash: qual vale mais a pena](/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/) e [Pawns.app vs. Freecash](/pt/pawns-app-vs-freecash-qual-o-melhor-para-ganhar-dinheiro/)."
+            "Se você quer testar outras plataformas antes de concentrar seu tempo em uma única conta, consulte também o [comparativo de apps de recompensas (dinheiro, pontos ou crédito)](/pt/apps-recompensas-dinheiro-pontos-credito/) e a [análise do Pawns.app](/pt/pawns-app-como-funciona-guia-completo/)."
           ],
           "source": {
             "title": "Freecash: requisitos do primeiro saque",
             "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          },
-          "cta": {
-            "label": "Veja como avaliar jogos e ofertas do Freecash",
-            "url": "/pt/freecash-jogos-e-ofertas-como-ganhar-mais/"
           }
         },
         {
           "heading": "O que verificar no rastreamento antes de investir horas em um jogo",
           "paragraphs": [
             "Grande parte das frustrações de iniciantes acontece quando o aplicativo parceiro não registra a instalação inicial. Sempre abra a oferta diretamente pelo link do Freecash, aceite as permissões de rastreamento do dispositivo, desative VPNs ou bloqueadores de anúncios e instale apenas jogos que nunca estiveram no seu aparelho antes.",
-            "Ao atingir a primeira meta simples da oferta, aguarde a confirmação no histórico da conta antes de avançar para níveis altos. Se o primeiro marco não aparecer registrado, interrompa a tentativa e revise o nosso [guia de jogos e rastreamento no Freecash](/pt/freecash-jogos-e-ofertas-como-ganhar-mais/)."
+            "Ao atingir a primeira meta simples da oferta, aguarde a confirmação no histórico da conta antes de avançar para níveis altos. Se o primeiro marco não aparecer registrado, interrompa a tentativa antes de investir mais tempo."
           ]
         }
       ],
@@ -20119,12 +14860,8 @@ export const articles:Record<Locale,Article[]>={
         "text": "O Freecash remunera ofertas de jogos, pesquisas e testes de parceiros em moedas (1.000 moedas = US$ 1,00). O código 3C7GKG é um identificador de indicação (não garante bônus fixo), e os requisitos do primeiro saque variam por região.",
         "links": [
           {
-            "label": "Ver saque, taxas e bônus no Freecash",
-            "url": "/pt/freecash-codigo-bonus-como-sacar-dinheiro/"
-          },
-          {
-            "label": "Comparar Swagbucks vs. Freecash",
-            "url": "/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/"
+            "label": "Comparar apps de recompensas (dinheiro, pontos ou crédito)",
+            "url": "/pt/apps-recompensas-dinheiro-pontos-credito/"
           }
         ]
       },
@@ -20161,11 +14898,7 @@ export const articles:Record<Locale,Article[]>={
           "afterSectionIndex": 1
         }
       ],
-      "relatedIds": [
-        "freecash-bonus-cashout",
-        "freecash-games-offers",
-        "swagbucks-vs-freecash"
-      ]
+      "relatedIds": ["compare"]
     },
     {
       "id": "dramastack",
@@ -20199,7 +14932,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Afinal, o DramaStack paga?",
           "paragraphs": [
             "Encontramos uma tela de saque com mínimo de R$ 300, mas não testamos um pagamento. A política escrita diz que moedas virtuais não podem ser convertidas em dinheiro, e as regras do app vinculam os bônus ao desbloqueio de episódios. Pelo que foi possível conferir, não conte o saldo ou as tarefas como renda.",
-            "Se você instalar para assistir aos dramas curtos, trate as recompensas como recursos do app sujeitos a condições. Não gaste dinheiro nem muitas horas com base apenas na tela de saque; antes, procure regras atuais e escritas que expliquem elegibilidade, método e comprovante de pagamento. Para alternativas com regras transparentes no celular, veja como ativar o [código de convite TikTok Lite](/pt/codigo-convite-tiktok-lite/), confira como funcionam as [pesquisas remuneradas no Pawns.app](/pt/pawns-app-pesquisas-remuneradas-ganhos/), compare [pesquisas e cashback no Swagbucks](/pt/pesquisas-remuneradas-e-cashback-swagbucks/) ou acesse o [comparativo completo de apps de novelas curtas 2026](/pt/apps-de-novelas-curtas-que-pagam-comparativo/)."
+            "Se você instalar para assistir aos dramas curtos, trate as recompensas como recursos do app sujeitos a condições. Não gaste dinheiro nem muitas horas com base apenas na tela de saque; antes, procure regras atuais e escritas que expliquem elegibilidade, método e comprovante de pagamento. Para alternativas com regras transparentes no celular, veja como ativar o [código de convite TikTok Lite](/pt/codigo-convite-tiktok-lite/), confira como funciona o [Pawns.app](/pt/pawns-app-como-funciona-guia-completo/), compare o [Swagbucks](/pt/como-funciona-swagbucks-e-confiavel-paga/) ou acesse o [comparativo completo de apps de novelas curtas 2026](/pt/apps-de-novelas-curtas-que-pagam-comparativo/)."
           ],
           "source": {
             "title": "DramaStack na Google Play",
@@ -20243,15 +14976,7 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Não recomendamos o DramaStack como app de renda. A tela de saque faz uma promessa chamativa, mas as regras escritas descrevem recompensas dentro do app e a política diz que moedas virtuais não viram dinheiro. Não conseguimos confirmar um pagamento.",
       "imageAlt": "Aba Benefícios do DramaStack em português, com tarefas diárias e recompensas",
       "caption": "A aba Benefícios lista tarefas e bônus diários junto de um saldo zerado.",
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "dramagood",
-        "cashdrama",
-        "pinedrama-rewards",
-        "tiktoklite-convite",
-        "pawns-surveys",
-        "swagbucks-surveys"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "dramagood", "cashdrama", "pinedrama-rewards", "tiktoklite-convite", "pawns", "swagbucks"]
     },
     {
       "id": "compare",
@@ -20327,12 +15052,7 @@ export const articles:Record<Locale,Article[]>={
       "imageAlt": "Google Opinion Rewards",
       "caption": "No Google Opinion Rewards, a área de tarefas mostra as pesquisas e opções do perfil.",
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "opinion",
-        "microsoft",
-        "freecash",
-        "swagbucks"
-      ],
+      "relatedIds": ["opinion", "microsoft", "freecash", "swagbucks"],
       "tables": [
         {
           "heading": "Os três modelos de aplicativos de recompensa lado a lado",
@@ -20403,7 +15123,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Cada canal de ganho tem uma dinâmica própria. As pesquisas rápidas da nossa captura pagavam entre 5 SB (5 minutos) e 25 SB (20 minutos), sendo uma opção sem custo financeiro, embora as perguntas de triagem possam desqualificar seu perfil se você não fizer parte do público-alvo procurado pela marca.",
             "Já as ofertas de jogos no celular anunciam tetos mais altos — como até 919 SB no Farm Craze ou até 2.373 SB no Puzzles & Chaos: Frozen Castle —, mas exigem atingir níveis elevados dentro de 30 dias e seguir à risca o rastreamento do aplicativo. Encare o Swagbucks como uma forma de fazer renda extra moderada no tempo livre, e não como substituto de uma renda mensal fixa.",
-            "Para aprofundar em cada canal da plataforma, veja nossos guias específicos de [pesquisas remuneradas e cashback no Swagbucks](/pt/pesquisas-remuneradas-e-cashback-swagbucks/), [jogos do Swagbucks e rastreamento por nível](/pt/jogos-swagbucks-como-ganhar-rastreamento/), [regras de saque no PayPal e gift cards](/pt/como-sacar-no-swagbucks-paypal-gift-cards/) e o comparativo [Swagbucks ou Freecash](/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/)."
+            "Para comparar o Swagbucks com outras plataformas de recompensas, veja nosso [comparativo de apps de recompensas (dinheiro, pontos ou crédito)](/pt/apps-recompensas-dinheiro-pontos-credito/)."
           ],
           "source": {
             "title": "Swagbucks: catálogo da Rewards Store",
@@ -20457,12 +15177,8 @@ export const articles:Record<Locale,Article[]>={
         "text": "Plataforma legítima da Prodege, LLC com paridade padrão de 100 SB = US$ 1,00. Permite combinar pesquisas, jogos mobile e cashback, mas exige paciência com pontos pendentes e diferenças de catálogo por país.",
         "links": [
           {
-            "label": "Como sacar no Swagbucks (PayPal e gift cards)",
-            "url": "/pt/como-sacar-no-swagbucks-paypal-gift-cards/"
-          },
-          {
-            "label": "Swagbucks ou Freecash: comparativo completo",
-            "url": "/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/"
+            "label": "Comparativo de apps de recompensas (dinheiro, pontos ou crédito)",
+            "url": "/pt/apps-recompensas-dinheiro-pontos-credito/"
           }
         ]
       },
@@ -20504,489 +15220,7 @@ export const articles:Record<Locale,Article[]>={
           "afterSectionIndex": 0
         }
       ],
-      "relatedIds": [
-        "swagbucks-surveys",
-        "swagbucks-cashout",
-        "swagbucks-vs-freecash"
-      ]
-    },
-    {
-      "id": "swagbucks-games",
-      "app": "swagbucks",
-      "category": "rewards",
-      "slug": "jogos-swagbucks-como-ganhar-rastreamento",
-      "title": "Jogos do Swagbucks: como funcionam as metas por nível, QR Code e rastreamento no celular",
-      "description": "Veja como ganhar pontos SB jogando no Android com exemplos reais do Swagbucks como Farm Craze (919 SB), metas de 30 dias e regras de rastreamento do aplicativo.",
-      "intro": "Os jogos de celular estão entre as tarefas que mais pagam pontos no Swagbucks porque não sofrem com a desqualificação no meio do caminho comum nas pesquisas. Porém, o valor anunciado no card de cada jogo é a soma máxima dividida em várias etapas — e receber cada ponto depende de manter o rastreamento do aplicativo ativo desde o momento em que você escaneia o QR Code.",
-      "sections": [
-        {
-          "heading": "Entendendo o catálogo Play Games: valor total versus metas por nível",
-          "paragraphs": [
-            "Na tela de Android que capturamos, o Swagbucks listava títulos casuais, de quebra-cabeça e de estratégia com diferentes tetos: Puzzles & Chaos: Frozen Castle (até 2.373 SB), Screw Out (até 1.233 SB), Merge Restaurant (até 1.100 SB), Farm Craze (até 919 SB), Box Away (até 618 SB), Viking Rise (até 596 SB) e Wood Block Jam (até 560 SB).",
-            "A expressão 'Earn up to' (ganhe até) merece atenção: você não recebe o valor cheio só por instalar o jogo. Ao abrir os detalhes de Farm Craze (até 919 SB no Android), a barra Goal Progress divide o prêmio em metas progressivas: instalar o app, uma meta opcional de fazer qualquer compra (+52 SB), alcançar o Nível 30 (+1 SB), alcançar o Nível 40 (+4 SB) e níveis superiores até chegar ao Nível 2000 dentro de 30 dias."
-          ],
-          "source": {
-            "title": "Swagbucks: seção oficial de jogos",
-            "url": "https://www.swagbucks.com/games"
-          }
-        },
-        {
-          "heading": "Como instalar pelo QR Code ou link sem perder o rastreamento",
-          "paragraphs": [
-            "Quando você abre a oferta de um jogo no computador, o Swagbucks exibe um QR Code ('Scan to Install') e opções para enviar o link de instalação por SMS ou e-mail para o seu celular. Sempre inicie o download diretamente por esse link oficial no aparelho Android ou iOS escolhido — e somente se você nunca tiver instalado aquele jogo antes no aparelho ou na sua conta da loja de aplicativos.",
-            "Você pode criar sua conta ou entrar pelo link oficial de convite abaixo para conferir a lista atual de jogos para o seu celular. Antes de jogar por horas, desative VPNs, bloqueadores de anúncios e recursos de retransmissão privada, aceite as permissões de rastreamento ao abrir o jogo pela primeira vez e confirme no seu histórico (Activity Ledger > Visited) que o clique foi registrado."
-          ],
-          "cta": {
-            "label": "Acessar o Swagbucks pelo convite para ver ofertas de jogos",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Prazo de 30 dias, compras no app e espera de 5 dias pendentes",
-          "paragraphs": [
-            "Na nossa captura de Farm Craze, o quadro 'Important Things to Know' trazia três regras essenciais: chegar ao nível máximo em até 30 dias após a instalação, seguir os passos de rastreamento do aplicativo ('Para ser recompensado pela sua jogabilidade, siga os passos de rastreamento do aplicativo aqui') e observar que o prêmio fica pendente por 5 dias ('Award will pend for 5 days'). Isso significa que, após bater uma meta, os pontos SB aguardam 5 dias antes de entrar no saldo liberado para saque.",
-            "Confira a barra Goal Progress logo após atingir a primeira meta curta (como o Nível 30). Se o primeiro nível não aparecer como pendente, pare de jogar antes de gastar dezenas de horas nos níveis altos. Avalie também se metas opcionais de compra (como +52 SB, ou US$ 0,52, por fazer uma compra) custam mais caro do que os pontos devolvidos.",
-            "Antes de começar uma nova meta longa, confira também a visão geral de [como funciona o Swagbucks (pontos SB e PayPal)](/pt/como-funciona-swagbucks-e-confiavel-paga/), o guia de [pesquisas remuneradas e cashback no Swagbucks](/pt/pesquisas-remuneradas-e-cashback-swagbucks/) e compare os catálogos de jogos em [Swagbucks ou Freecash](/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/)."
-          ],
-          "source": {
-            "title": "Prodege: termos de uso e elegibilidade de ofertas",
-            "url": "https://www.prodege.com/terms-of-use/"
-          }
-        }
-      ],
-      "steps": [
-        "Filtre a seção Play Games pelo sistema do seu celular (Android ou iOS) para ver apenas ofertas compatíveis.",
-        "Abra a ficha do jogo e leia todas as etapas da barra Goal Progress junto com o prazo em dias.",
-        "Escaneie o QR Code do Swagbucks ou abra o link enviado por e-mail/SMS em um celular onde o jogo nunca foi instalado.",
-        "Permita o rastreamento do aplicativo ao abrir o jogo pela primeira vez e mantenha VPNs e bloqueadores de anúncio desligados.",
-        "Confirme se a instalação e a primeira meta inicial aparecem no Goal Progress antes de dedicar horas às fases avançadas."
-      ],
-      "pros": [
-        "A barra Goal Progress mostra claramente quantos SB cada nível paga e o prazo de 30 dias.",
-        "Potencial de ganho maior do que pesquisas curtas para quem gosta de jogos de puzzle ou estratégia."
-      ],
-      "cons": [
-        "As metas finais (como atingir o Nível 2000 em 30 dias) exigem bastante tempo diário de tela.",
-        "O rastreamento falha se o jogo já tiver sido instalado antes no aparelho ou se a permissão for negada."
-      ],
-      "faq": [
-        {
-          "q": "Por que o nível que completei no jogo do Swagbucks não ficou pendente?",
-          "a": "O rastreamento costuma falhar quando você já instalou o jogo anteriormente, usou VPN ou bloqueador de anúncios, negou a permissão de rastreamento ou trocou de aparelho."
-        },
-        {
-          "q": "Preciso chegar até o último nível para ganhar alguma coisa?",
-          "a": "Não. Em ofertas com múltiplas metas como Farm Craze, cada etapa concluída (como Nível 30 e Nível 40) credita seus próprios pontos SB mesmo que você pare antes do nível final."
-        },
-        {
-          "q": "O que significa 'Award will pend for 5 days'?",
-          "a": "Significa que, depois que o Swagbucks registra a meta concluída no jogo, os pontos SB ficam 5 dias na fila de pendentes para validação do anunciante antes de ficarem disponíveis para resgate."
-        }
-      ],
-      "verdict": "Os jogos do Swagbucks valem a pena quando você foca nas metas intermediárias realistas e confirma que o rastreamento funcionou logo no primeiro nível.",
-      "imageAlt": "Catálogo de jogos Android no Swagbucks mostrando Screw Out, Farm Craze e Puzzles & Chaos",
-      "caption": "O catálogo de jogos para Android exibe o teto de pontos SB em jogos casuais, de puzzle e de estratégia.",
-      "imageKey": "swagbucks-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-offer",
-        "alt": "Detalhes da oferta Farm Craze no Swagbucks com QR Code, regras de rastreamento e metas de 30 dias",
-        "caption": "Por dentro da oferta Farm Craze: instalação via QR Code, prazo de 30 dias, aviso de rastreamento em português e 5 dias pendentes.",
-        "wide": true
-      },
-      "relatedIds": [
-        "swagbucks",
-        "swagbucks-vs-freecash",
-        "swagbucks-cashout"
-      ]
-    },
-    {
-      "id": "swagbucks-surveys",
-      "app": "swagbucks",
-      "category": "rewards",
-      "slug": "pesquisas-remuneradas-e-cashback-swagbucks",
-      "title": "Pesquisas e cashback no Swagbucks: desclassificação, rastreamento e SB pendentes",
-      "description": "Veja como comparar SB por minuto, distinguir pesquisas desclassificadas de créditos ausentes e conferir o rastreamento e os pontos pendentes das compras.",
-      "intro": "As pesquisas remuneradas do Swagbucks (aba Answer) pagam em pontos SB (100 SB = US$ 1,00) por questionários concluídos, enquanto o portal Shop & Earn devolve cashback em compras online elegíveis. Embora somem no mesmo saldo, exigem estratégias diferentes: nas pesquisas, o segredo é filtrar a relação de SB por minuto e manter consistência no perfil; no cashback, iniciar o clique sem bloqueadores e acompanhar os status Visited, Pending e Posted no histórico Activity.",
-      "sections": [
-        {
-          "heading": "Desclassificação no filtro, crédito ausente e pesquisas desativadas são diferentes",
-          "paragraphs": [
-            "Quando uma pesquisa na aba Answer avisa que você não se qualifica logo nas primeiras perguntas, significa que o estudo buscava outro perfil demográfico (idade, região, renda ou hábito de compra) ou já atingiu a cota de participantes no Brasil. Uma desclassificação de triagem é normal em painéis de pesquisa e é bem diferente de ter a aba Answer bloqueada na conta.",
-            "Para preservar sua conta, nunca altere sua data de nascimento, profissão ou cidade para tentar adivinhar o filtro do anunciante e leia com atenção as perguntas de verificação ('attention checks'). Se você quer comparar o volume de questionários do Swagbucks no Brasil com um painel focado exclusivamente em pesquisas rápidas, veja nosso comparativo [Prime Opinion vs. Swagbucks](/pt/prime-opinion-vs-swagbucks-qual-o-melhor-site-de-pesquisas/)."
-          ],
-          "source": {
-            "title": "Swagbucks: motivos de desclassificação",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642084-Why-did-the-survey-disqualify-me-before-I-finished"
-          }
-        },
-        {
-          "heading": "Como calcular a proporção de SB por minuto antes de abrir um questionário",
-          "paragraphs": [
-            "No painel de pesquisas, cada cartão informa a recompensa em SB e o tempo estimado — por exemplo, 5 SB por 5 minutos (1 SB/min), 10 SB por 5 minutos (2 SB/min) e 25 SB por 20 minutos (1,25 SB/min). Como 100 SB equivalem a US$ 1,00, um questionário longo de 25 SB paga menos por minuto investido do que um curto de 10 SB em 5 minutos.",
-            "Dê preferência a pesquisas curtas de 5 a 10 minutos com pelo menos 1,5 a 2 SB por minuto: caso ocorra uma desclassificação no filtro inicial, você perde poucos segundos em vez de 15 minutos. Nos dias em que a fila de pesquisas estiver vazia para o seu perfil, vale alternar com as [metas de jogos mobile do Swagbucks](/pt/jogos-swagbucks-como-ganhar-rastreamento/)."
-          ],
-          "source": {
-            "title": "Swagbucks: perfil e oportunidades de pesquisas",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642024-How-can-I-earn-more-SB-by-taking-surveys"
-          }
-        },
-        {
-          "heading": "Cashback no Shop & Earn: cálculo sobre o valor líquido e disponibilidade regional",
-          "paragraphs": [
-            "Ao abrir uma loja parceira pelo diretório Shop & Earn, leia sempre o quadro Special Terms antes de finalizar o pedido. O Swagbucks calcula os pontos apenas sobre o subtotal líquido elegível da compra — excluindo impostos, frete, cartões-presente e categorias fora da promoção — e cancelamentos ou devoluções estornam os pontos pendentes.",
-            "Na prática, se uma loja oferece 5 SB por dólar elegível e apenas o equivalente a US$ 40 de um pedido total de US$ 48 (já com frete e taxas) atende às regras, o crédito registrado será de 200 SB (US$ 2,00), e não 240 SB. Para usuários no Brasil, confira sempre se o varejista listado no Shop & Earn aceita pedidos locais ou se a oferta é restrita a compras internacionais."
-          ],
-          "source": {
-            "title": "Swagbucks: regras do Shop & Earn",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205641124-How-does-Shop-Earn-work"
-          }
-        },
-        {
-          "heading": "Confira o rastreamento da visita (cookies e extensões) antes de pagar",
-          "paragraphs": [
-            "Para que o Shop & Earn atribua a comissão à sua conta, a central oficial orienta iniciar a sessão com o carrinho vazio, clicar no link da loja dentro do Swagbucks e concluir o pagamento na mesma aba e aparelho. Extensões de cashback ou cupons concorrentes, bloqueadores de anúncios (AdBlock) e navegadores com bloqueio estrito de cookies quebram o link de afiliado e impedem o crédito.",
-            "Evite aplicar cupons encontrados fora do Swagbucks: se o código promocional não estiver listado na página da loja dentro do próprio Swagbucks, a venda é atribuída à origem do cupom externo e o cashback é invalidado."
-          ],
-          "source": {
-            "title": "Swagbucks: rastreamento de ofertas",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/36978174310548-How-does-offer-tracking-work"
-          }
-        },
-        {
-          "heading": "Visited, Pending e Posted: como auditar o histórico Activity",
-          "paragraphs": [
-            "O extrato Activity Ledger separa cada etapa em três status claros: Visited confirma apenas que o seu clique de saída para a loja ou pesquisa foi registrado; Pending mostra que a compra ou meta foi validada pelo anunciante e aguarda o prazo de carência (com a data exata de liberação); e Posted indica que os SB já somaram no seu saldo disponível.",
-            "Use os filtros de data e categoria no Activity Ledger para acompanhar cada transação. Enquanto um item estiver em Pending com data futura dentro do prazo (frequentemente de 7 a 32 dias em compras para cobrir o período de devolução da loja), basta aguardar a conversão automática para Posted."
-          ],
-          "source": {
-            "title": "Swagbucks: histórico Activity",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/360050460651-How-do-I-check-my-SB-in-the-Activity-ledger"
-          }
-        },
-        {
-          "heading": "O que fazer quando você concluiu a pesquisa ou compra e não recebeu SB",
-          "paragraphs": [
-            "Em pesquisas que chegam até a tela final de conclusão ('Congratulations') sem creditar os pontos, anote o Survey ID (número da pesquisa no histórico Answer > Visited), o valor em SB e uma captura da tela final. Caso a pesquisa informe crédito diferido ('Delayed Payout'), aguarde o prazo indicado; se era de crédito imediato, abra um chamado clicando em Get Help diretamente na linha daquela pesquisa dentro do Activity Ledger.",
-            "Quando seus pontos passarem para Posted e atingirem o mínimo de resgate, siga nosso tutorial de [como sacar no Swagbucks via PayPal e gift cards](/pt/como-sacar-no-swagbucks-paypal-gift-cards/), consulte o guia principal sobre [como funciona o Swagbucks e se paga mesmo](/pt/como-funciona-swagbucks-e-confiavel-paga/) ou compare com outra plataforma em [Swagbucks ou Freecash](/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/)."
-          ],
-          "source": {
-            "title": "Swagbucks: pesquisa concluída sem crédito",
-            "url": "https://help.swagbucks.com/hc/en-us/articles/205642184-I-completed-a-survey-but-did-not-receive-SB-What-can-I-do"
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "Exemplos do painel e status de crédito no Swagbucks",
-          "columns": [
-            "Categoria / Status",
-            "Dado verificado no guia",
-            "O que significa na prática"
-          ],
-          "rows": [
-            [
-              "Pesquisa curta (captura)",
-              "5 SB / 5 min (1 SB/min) e 10 SB / 5 min (2 SB/min)",
-              "Proporção por minuto supera ofertas mais longas da mesma tela"
-            ],
-            [
-              "Pesquisa média (captura)",
-              "25 SB / 20 min (1,25 SB/min)",
-              "Prêmio total maior não garante melhor retorno por minuto"
-            ],
-            [
-              "Shop & Earn (cálculo)",
-              "Exclui impostos, frete e taxas (ex.: US$ 40 elegíveis em US$ 48 = 200 SB)",
-              "Confira as Special Terms da loja antes de finalizar a compra"
-            ],
-            [
-              "Visited / Pending / Posted",
-              "Clique registrado → Aguardando prazo → Creditado",
-              "Apenas os SB em Posted estão disponíveis; Pending aguarda a data estimada"
-            ]
-          ],
-          "afterSectionIndex": 1
-        }
-      ],
-      "steps": [
-        "Confira quais pesquisas e lojas do Shop & Earn estão disponíveis para sua conta e seu país.",
-        "Nas pesquisas, compare SB e minutos estimados, responda com dados reais e anote o ID ao concluir.",
-        "Nas compras, compare primeiro o preço final e guarde a taxa, as exclusões e o prazo da loja.",
-        "Inicie a compra elegível pelo Swagbucks no mesmo aparelho e confira a visita em Activity.",
-        "Diferencie Pending de Posted e solicite ajuda na atividade correspondente quando o prazo informado terminar."
-      ],
-      "pros": [
-        "É possível avaliar as pesquisas sem fazer uma compra.",
-        "O histórico Activity separa visitas, recompensas pendentes e SB creditados."
-      ],
-      "cons": [
-        "A estimativa de uma pesquisa não garante qualificação, conclusão nem recompensa.",
-        "Cashback exige gasto e atribuição correta; taxas e prazos variam."
-      ],
-      "faq": [
-        {
-          "q": "Por que sou desclassificado das pesquisas do Swagbucks?",
-          "a": "O estudo pode procurar outro perfil ou já ter preenchido sua cota. Leia a mensagem final: a desclassificação é diferente de concluir a pesquisa e não receber o crédito anunciado."
-        },
-        {
-          "q": "Posso resgatar os SB que aparecem em Pending?",
-          "a": "Não. Pending registra uma recompensa ainda aguardando crédito. Confira sua data e verifique se já foi creditada antes de contar com ela para um resgate."
-        },
-        {
-          "q": "Posso combinar cupom e cashback do Swagbucks?",
-          "a": "Só conte com a combinação quando as Special Terms da loja permitirem. Extensões de compras e cupons externos podem afetar a atribuição ou a elegibilidade."
-        },
-        {
-          "q": "As taxas da captura continuam disponíveis?",
-          "a": "São exemplos da captura fornecida, não ofertas atuais verificadas na sua conta. Confira seu painel e as regras da loja antes de começar."
-        }
-      ],
-      "verdict": "Escolha pesquisas pelo tempo que você pode perder nos filtros e use cashback apenas em uma compra planejada com preço final competitivo. Diferencie clique, recompensa pendente e SB creditados antes de concluir que um pagamento está ausente.",
-      "imageAlt": "Lojas com cashback no Shop and Earn e lista de pesquisas do Swagbucks",
-      "caption": "Captura fornecida do painel: taxas e durações são exemplos daquela tela, não ofertas atuais para todas as contas.",
-      "imageKey": "swagbucks-shop",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-goals",
-        "alt": "Painel de regras da oferta e condições de indicação no Swagbucks",
-        "caption": "O painel de ofertas ilustra onde aparecem as condições; confira as regras atuais na sua conta para validar prazos e requisitos.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-23",
-      "relatedIds": [
-        "swagbucks",
-        "swagbucks-cashout",
-        "swagbucks-games",
-        "primeopinion-vs-swagbucks"
-      ]
-    },
-    {
-      "id": "swagbucks-cashout",
-      "app": "swagbucks",
-      "category": "guides",
-      "slug": "como-sacar-no-swagbucks-paypal-gift-cards",
-      "title": "Como sacar no Swagbucks: regras do PayPal, gift cards e pontos SB pendentes",
-      "description": "Saiba por que os pontos SB ficam pendentes antes da liberação, como converter seu saldo em dinheiro no PayPal ou vale-presente e quais verificações são exigidas.",
-      "intro": "Acumular pontos SB é apenas metade do caminho no Swagbucks; transformar esses pontos em dinheiro no PayPal ou em um vale-presente exige passar por duas etapas: aguardar a liberação dos pontos pendentes e cumprir os requisitos de verificação na Rewards Store. Entender como funcionam esses prazos evita surpresas no seu primeiro resgate.",
-      "sections": [
-        {
-          "heading": "Pontos SB pendentes versus saldo disponível: por que existe espera",
-          "paragraphs": [
-            "Quando você atinge uma meta em um jogo mobile, conclui um cadastro no Discover ou faz uma compra com cashback, os pontos raramente ficam livres para saque na mesma hora. Na oferta de Farm Craze que capturamos, as regras informam de forma direta: 'Award will pend for 5 days' (a recompensa ficará pendente por 5 dias). Durante esse período, os SB aparecem no seu Activity Ledger com a data de liberação enquanto o anunciante confirma a atividade.",
-            "Você só pode resgatar os pontos SB que já cumpriram o prazo pendente e entraram no seu saldo disponível. Pesquisas curtas costumam ser creditadas na hora, enquanto metas de jogos, ofertas como Coinbase e cashback em lojas têm prazos pendentes que variam de 5 a mais de 30 dias conforme o parceiro.",
-            "Se você ainda está montando sua rotina de pontos na plataforma, consulte o guia principal de [como funciona o Swagbucks e quanto valem os pontos SB](/pt/como-funciona-swagbucks-e-confiavel-paga/) e o passo a passo sobre [pesquisas remuneradas e cashback no Swagbucks](/pt/pesquisas-remuneradas-e-cashback-swagbucks/)."
-          ],
-          "source": {
-            "title": "Swagbucks: opções de resgate na Rewards Store",
-            "url": "https://www.swagbucks.com/rewards-store"
-          }
-        },
-        {
-          "heading": "Dinheiro no PayPal ou gift cards digitais: alinhe seus dados cadastrais",
-          "paragraphs": [
-            "Na loja de recompensas do Swagbucks, a base de conversão é 100 SB = US$ 1,00. Os gift cards digitais (como Amazon, Walmart ou Target nas regiões elegíveis) costumam ter valores mínimos iniciais baixos — muitas vezes a partir de 300 a 500 SB — e ocasionalmente oferecem desconto mensal no primeiro vale de determinada faixa.",
-            "Se você prefere receber via PayPal, o endereço de e-mail da sua conta no Swagbucks precisa ser exatamente o mesmo e-mail da sua conta verificada do PayPal, assim como seu nome e sobrenome. Cadastre-se pelo link oficial abaixo já utilizando o mesmo e-mail do seu PayPal para evitar divergências na hora de solicitar o pagamento."
-          ],
-          "cta": {
-            "label": "Cadastrar no Swagbucks usando o mesmo e-mail do seu PayPal",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Verificação do primeiro resgate e prazo de pagamento",
-          "paragraphs": [
-            "Ao confirmar um pedido de resgate, o Swagbucks exige uma validação de segurança — geralmente por meio de um código SMS enviado para um número de celular real (números virtuais VoIP não são aceitos) ou pela sua pergunta de segurança. No primeiro saque ou em valores maiores, a plataforma também pode solicitar uma verificação única de documento de identidade.",
-            "Depois que o pedido é confirmado, o envio não é imediato: tanto transferências para o PayPal quanto gift cards digitais costumam levar de 2 a 5 dias úteis (podendo chegar a 10 dias úteis em análises específicas). Você pode acompanhar o status de cada pedido na área My Rewards da sua conta."
-          ],
-          "source": {
-            "title": "Prodege: termos de uso e políticas de resgate",
-            "url": "https://www.prodege.com/terms-of-use/"
-          }
-        }
-      ],
-      "steps": [
-        "Abra o seu Activity Ledger para conferir em que data seus pontos SB pendentes serão liberados no saldo total.",
-        "Confirme se o seu e-mail de login e nome completo no Swagbucks são idênticos aos da sua conta verificada do PayPal.",
-        "Acesse a Rewards Store e escolha o gift card digital ou valor do PayPal compatível com o seu saldo disponível.",
-        "Conclua a confirmação por SMS no celular ou a etapa de segurança solicitada na tela.",
-        "Acompanhe o pedido em My Rewards e aguarde o prazo de 2 a 5 dias úteis para o recebimento."
-      ],
-      "pros": [
-        "Oferece escolha entre dinheiro no PayPal e vales-presente de grandes redes nas regiões atendidas.",
-        "O Activity Ledger informa com transparência o prazo pendente (como 5 dias nos jogos mobile)."
-      ],
-      "cons": [
-        "Pontos com status Pending não podem ser sacados antes do término da contagem regressiva.",
-        "Exige mesmo e-mail do PayPal, número de celular real (não VoIP) e de 2 a 5 dias úteis de processamento."
-      ],
-      "faq": [
-        {
-          "q": "Por que não consigo sacar meus pontos SB pendentes na hora?",
-          "a": "Os pontos pendentes ficam retidos por um prazo definido — como os 5 dias informados na oferta do jogo Farm Craze — para que o parceiro valide a conclusão antes de liberar o saldo."
-        },
-        {
-          "q": "O e-mail do PayPal precisa ser igual ao e-mail do Swagbucks?",
-          "a": "Sim. Para receber via PayPal, o Swagbucks exige que o e-mail da conta seja exatamente o mesmo de uma conta PayPal verificada e ativa."
-        },
-        {
-          "q": "Quanto tempo o Swagbucks demora para pagar no PayPal?",
-          "a": "Após a confirmação do pedido, a maioria dos resgates via PayPal e vales-presente digitais é processada entre 2 e 5 dias úteis."
-        }
-      ],
-      "verdict": "Crie sua conta no Swagbucks desde o início com o mesmo e-mail do seu PayPal verificado e mantenha um número de celular real para confirmação por SMS assim que seus pontos pendentes forem liberados.",
-      "imageAlt": "Painel de oferta do Swagbucks mostrando aviso Award will pend for 5 days e Goal Progress",
-      "caption": "Os termos da oferta indicam o prazo exato de retenção ('Award will pend for 5 days') logo acima do progresso das metas.",
-      "imageKey": "swagbucks-goals",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-offer",
-        "alt": "Janela completa da oferta Farm Craze no Swagbucks com QR Code e regras de níveis",
-        "caption": "Conferir a janela completa da oferta antes de instalar ajuda a ver o prazo pendente, o sistema exigido e o limite de 30 dias.",
-        "wide": true
-      },
-      "relatedIds": [
-        "swagbucks",
-        "swagbucks-surveys",
-        "swagbucks-vs-freecash"
-      ]
-    },
-    {
-      "id": "swagbucks-vs-freecash",
-      "app": "swagbucks",
-      "category": "guides",
-      "slug": "swagbucks-ou-freecash-comparativo-sites-recompensas",
-      "title": "Swagbucks ou Freecash: qual site de recompensas e renda extra vale mais a pena?",
-      "description": "Compare o Swagbucks e o Freecash em ofertas de jogos de celular, pesquisas remuneradas, cashback em compras, prazos pendentes e regras de saque.",
-      "intro": "Swagbucks e Freecash estão entre os sites Get-Paid-To (GPT) mais buscados por quem procura ganhar dinheiro extra pela internet. Ambos remuneram testes de jogos no celular, ofertas de parceiros e pesquisas, mas têm diferenças importantes em cashback de compras online, valor mínimo do primeiro saque e disponibilidade regional.",
-      "sections": [
-        {
-          "heading": "Onde o Swagbucks se diferencia: portal de cashback além de jogos e pesquisas",
-          "paragraphs": [
-            "O Freecash concentra seu catálogo em metas de jogos mobile, muros de ofertas e pesquisas. O Swagbucks cobre essas mesmas frentes — nossa captura no Android mostrou jogos como Puzzles & Chaos (até 2.373 SB) e Screw Out (até 1.233 SB), além da Coinbase na aba Discover —, mas acrescenta um portal próprio de cashback (Shop and Earn) com varejistas como Walmart (até 8%), eBay (até 5%) e The Home Depot (até 15%).",
-            "Para quem já faz compras online em lojas parceiras ou prefere começar com tarefas rápidas como pesquisas de 5 minutos (de 5 a 10 SB), o Swagbucks oferece mais caminhos para somar pontos quando a lista de jogos está parada.",
-            "Se você ainda não conhece os detalhes de cada painel, consulte antes o nosso guia [como funciona o Swagbucks e quanto valem os pontos SB](/pt/como-funciona-swagbucks-e-confiavel-paga/), o passo a passo de [pesquisas remuneradas e cashback no Swagbucks](/pt/pesquisas-remuneradas-e-cashback-swagbucks/) e o guia inicial [como funciona o Freecash (ofertas e convites)](/pt/freecash-ofertas-convites/)."
-          ],
-          "source": {
-            "title": "Swagbucks: funcionamento e canais de ganho",
-            "url": "https://www.swagbucks.com/g/how-it-works"
-          }
-        },
-        {
-          "heading": "Comparando metas de jogos mobile, rastreamento e convites",
-          "paragraphs": [
-            "Nas duas plataformas, os jogos de maior valor dividem a recompensa total em níveis progressivos com prazo de 30 dias e período pendente (como os 5 dias pendentes exibidos na oferta de Farm Craze no Swagbucks). Como cada oferta de jogo vale apenas para novos usuários que instalam o app pela primeira vez no aparelho, muitos usuários mantêm conta nos dois sites e comparam qual plataforma paga melhor por determinado jogo antes de baixá-lo.",
-            "Você pode abrir sua conta no Swagbucks pelo link oficial de convite abaixo e comparar o catálogo ativo de jogos com o do Freecash antes de escolher sua próxima oferta."
-          ],
-          "cta": {
-            "label": "Abrir conta no Swagbucks pelo convite oficial para comparar ofertas",
-            "url": "https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&rp=1",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Limites de saque, verificação e métodos de recebimento",
-          "paragraphs": [
-            "Como detalhamos no guia do Freecash, a central de ajuda do serviço informa um mínimo inicial de US$ 25 no primeiro saque (variável por região), além de verificação de e-mail e identidade, com opções de retirada em criptomoedas, transferência bancária e gift cards. Já o Swagbucks converte 100 SB em US$ 1,00 e permite resgatar gift cards digitais e dinheiro via PayPal com valores iniciais menores em diversos mercados, desde que seu e-mail coincida com o do PayPal verificado e você confirme o pedido por SMS.",
-            "Nenhuma das duas plataformas substitui um trabalho formal, e ambas proíbem o uso de VPN ou contas duplicadas. Consulte o catálogo real disponível no seu país em cada painel antes de dedicar horas a uma meta longa."
-          ],
-          "source": {
-            "title": "Freecash: requisitos do primeiro saque",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        }
-      ],
-      "steps": [
-        "Crie suas contas no Swagbucks e no Freecash usando sua localização real e seu e-mail principal.",
-        "Antes de instalar um jogo no celular, pesquise o título nas duas plataformas para comparar o valor total, os níveis exigidos e os dias pendentes.",
-        "Use a aba Shop and Earn do Swagbucks quando for fazer compras online planejadas em lojas parceiras.",
-        "Instale cada jogo escolhido somente pelo link da plataforma selecionada, mantendo o rastreamento do aplicativo ativo.",
-        "Acompanhe os prazos pendentes e o valor mínimo de retirada em cada painel para planejar seus resgates."
-      ],
-      "pros": [
-        "O Swagbucks adiciona de 1% a 15% de cashback em lojas e gift cards acessíveis ao lado dos jogos e pesquisas.",
-        "Comparar os dois catálogos permite escolher a melhor tabela de metas antes de instalar um jogo novo."
-      ],
-      "cons": [
-        "Não é permitido concluir a mesma oferta de novo usuário de um jogo nas duas plataformas usando o mesmo celular.",
-        "A disponibilidade de ofertas e métodos de pagamento varia bastante conforme o país nos dois sites."
-      ],
-      "faq": [
-        {
-          "q": "Posso usar o Swagbucks e o Freecash ao mesmo tempo?",
-          "a": "Sim, você pode ter conta nos dois sites, mas cada oferta de instalação de jogo para novos usuários só pode ser concluída em uma plataforma por aparelho e conta da loja."
-        },
-        {
-          "q": "Qual é melhor para ganhar cashback em compras online?",
-          "a": "O Swagbucks possui o portal integrado Shop and Earn com lojas como Walmart, eBay, Best Buy e Expedia, enquanto o Freecash foca em jogos e muros de ofertas."
-        },
-        {
-          "q": "Como comparar o valor dos pontos em cada site?",
-          "a": "No Swagbucks, 100 SB equivalem a US$ 1,00. No Freecash, 1.000 moedas equivalem a US$ 1,00. Compare sempre o valor equivalente em dólar e o esforço exigido nos níveis."
-        }
-      ],
-      "verdict": "Escolha o Swagbucks se você busca um painel completo que reúna cashback em compras, pesquisas e saques via PayPal ou gift cards. Mantenha conta nos dois serviços se você gosta de jogos mobile e quer comparar qual paga melhor antes de instalar um novo título.",
-      "imageAlt": "Ofertas de jogos mobile e seção Discover do Swagbucks no Android",
-      "caption": "O Swagbucks lista metas de jogos no Android ao lado de ofertas do Discover como a Coinbase.",
-      "imageKey": "swagbucks-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "swagbucks-shop",
-        "alt": "Portal de cashback Shop and Earn e pesquisas no Swagbucks",
-        "caption": "Diferente de sites focados apenas em offerwalls, o Swagbucks traz um portal de cashback que devolve até 15 SB por dólar em lojas parceiras.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-19",
-      "tables": [
-        {
-          "heading": "Comparativo direto: Swagbucks vs. Freecash (2026)",
-          "columns": [
-            "Critério",
-            "Swagbucks",
-            "Freecash"
-          ],
-          "rows": [
-            [
-              "Conversão interna",
-              "100 SB = US$ 1,00",
-              "1.000 moedas = US$ 1,00"
-            ],
-            [
-              "Cashback em lojas online",
-              "Sim (portal Shop & Earn com lojas parceiras)",
-              "Não é o foco principal (concentra-se em jogos e offerwalls)"
-            ],
-            [
-              "Jogos mobile e ofertas",
-              "Metas progressivas em 30 dias com dias pendentes",
-              "Metas progressivas em jogos, pesquisas e muros de ofertas"
-            ],
-            [
-              "Métodos de saque",
-              "PayPal verificado e gift cards digitais",
-              "Criptomoedas, transferência bancária, PayPal e gift cards (varia por país)"
-            ],
-            [
-              "Primeiro saque e verificação",
-              "Mesmo e-mail do PayPal + SMS (celular real) + 2–5 dias úteis",
-              "Central cita mínimo inicial variável (ex.: US$ 25) + verificação de e-mail/ID"
-            ],
-            [
-              "Regra crítica",
-              "Proíbe VPN, proxy e múltiplas contas",
-              "Proíbe VPN, proxy e ofertas repetidas no mesmo aparelho"
-            ]
-          ],
-          "afterSectionIndex": 1
-        }
-      ],
-      "relatedIds": [
-        "swagbucks",
-        "freecash",
-        "pawns-vs-freecash"
-      ]
+      "relatedIds": ["compare"]
     },
     {
       "id": "pawns",
@@ -21013,8 +15247,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Ganhos ativos: pesquisas diárias e jogos de celular",
           "paragraphs": [
             "A captura de pesquisas mostra exemplos de $0,14 a $0,67 com durações estimadas. São exemplos daquela tela, não uma faixa normal, e nem toda tentativa atende aos requisitos para receber.",
-            "A captura de ofertas inclui Clockmaker ($20,66) e Candy Crush Saga ($54,17) como totais anunciados. São metas condicionadas de uma tela histórica, não valores atuais garantidos por instalar ou jogar.",
-            "Para detalhes sobre desqualificação, valores e como filtrar questionários, veja o guia de [pesquisas remuneradas no Pawns.app](/pt/pawns-app-pesquisas-remuneradas-ganhos/)."
+            "A captura de ofertas inclui Clockmaker ($20,66) e Candy Crush Saga ($54,17) como totais anunciados. São metas condicionadas de uma tela histórica, não valores atuais garantidos por instalar ou jogar."
           ],
           "source": {
             "title": "Pawns.app: Guia oficial de funcionamento",
@@ -21026,7 +15259,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "O Pawns.app publica mínimo de saque de $5. Os métodos dependem do país; confira taxas, verificação e eventuais etapas de resgate antes de confirmar. O solicitado pode diferir do recebido.",
             "A regra atual divide o bônus anunciado de $3 em $1 após cada um dos três primeiros saques válidos, com prazos regionais mostrados no app. O código 6823713 não dispensa essas condições.",
-            "Confira o passo a passo completo de taxas, verificação e liberação das parcelas do bônus em [como sacar no Pawns.app](/pt/pawns-app-como-sacar-metodos-bono-convite/), ou compare com outra plataforma popular em [Pawns.app vs. Freecash](/pt/pawns-app-vs-freecash-qual-o-melhor-para-ganhar-dinheiro/)."
+            "Para comparar com outras plataformas populares, veja nosso [comparativo de apps de recompensas (dinheiro, pontos ou crédito)](/pt/apps-recompensas-dinheiro-pontos-credito/)."
           ],
           "source": {
             "title": "Pawns.app: referral bonus conditions",
@@ -21076,522 +15309,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": true
       },
       "modifiedDate": "2026-11-15",
-      "relatedIds": [
-        "pawns-cashout",
-        "pawns-surveys",
-        "pawns-vs-freecash"
-      ]
-    },
-    {
-      "id": "pawns-surveys",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-pesquisas-remuneradas-ganhos",
-      "title": "Pesquisas no Pawns.app: ganhos, desclassificação e saldo",
-      "description": "Como escolher pesquisas no Pawns.app, comparar centavos por minuto ($0,14 a $0,67), evitar desclassificações e reclamar crédito ausente no saldo.",
-      "intro": "A aba Pesquisas (Surveys) do Pawns.app reúne questionários de parceiros de pesquisa de mercado que pagam diretamente em dólares no seu saldo do aplicativo — com cartões que costumam variar de $0,14 a $0,67 ou mais nas capturas do painel, dependendo do tempo estimado e do país. Como cada estudo aplica um filtro demográfico antes de liberar o pagamento, saber calcular a relação de centavos por minuto, manter a consistência do perfil e auditar pesquisas não creditadas evita perda de tempo.",
-      "sections": [
-        {
-          "heading": "Como interpretar o valor ($0,14 a $0,67) e o tempo estimado no painel",
-          "paragraphs": [
-            "Ao abrir a aba Pesquisas no aplicativo, cada cartão exibe a recompensa em dólar (USD), a duração prevista em minutos e a avaliação do provedor. Nas telas capturadas para a nossa série do [guia completo de como funciona o Pawns.app](/pt/pawns-app-como-funciona-guia-completo/), aparecem questionários curtos entre $0,14 e $0,67 com tempos de 3 a 18 minutos. Esses valores mudam conforme a demanda de anunciantes na sua região e o preenchimento do seu perfil inicial.",
-            "Antes de iniciar um estudo longo de 20 a 30 minutos, divida o valor anunciado pelos minutos previstos. Um questionário de $0,35 para 5 minutos ($0,07/min) costuma oferecer melhor retorno prático do que um de $0,50 para 22 minutos ($0,02/min), especialmente porque uma recusa no filtro inicial consome menos tempo nas opções curtas."
-          ],
-          "source": {
-            "title": "Pawns.app: survey rewards by region",
-            "url": "https://help.pawns.app/en/articles/8646171-how-much-do-surveys-pay"
-          }
-        },
-        {
-          "heading": "Por que ocorrem desclassificações (screenouts) e como reduzir recusas",
-          "paragraphs": [
-            "Quase toda pesquisa começa com 3 a 5 perguntas eliminatórias sobre idade, cidade, renda familiar, profissão ou hábitos de consumo. Quando você recebe um aviso de desclassificação logo nessa triagem, significa apenas que o anunciante buscava outro recorte de consumidor ou já preencheu a cota da sua faixa etária — não é um bloqueio da sua conta no Pawns.app.",
-            "O erro que realmente causa bloqueio nos provedores de pesquisa é alterar dados demográficos de um dia para o outro, responder rápido demais sem ler as perguntas de atenção ('attention checks') ou usar VPN, proxy e roteadores com IP mascarado. Se a fila de pesquisas estiver com poucas opções para o seu perfil hoje, alterne com as [metas de jogos e ofertas do Pawns.app](/pt/pawns-app-jogos-e-ofertas-passo-a-passo/)."
-          ],
-          "source": {
-            "title": "Pawns.app: survey disqualifications",
-            "url": "https://help.pawns.app/en/articles/8646182-why-am-i-getting-disqualified-from-surveys"
-          }
-        },
-        {
-          "heading": "Gestão de sessão: como somar saldo até o saque mínimo de $5",
-          "paragraphs": [
-            "Segundo a central oficial do Pawns.app, os questionários duram de poucos minutos a cerca de meia hora, mas a estimativa é uma média dos participantes anteriores. Responder com pressa pode acionar travas automáticas de qualidade do parceiro de pesquisa e invalidar o crédito no final.",
-            "Para chegar ao mínimo de retirada de $5,00 USD sem desgaste, estabeleça blocos curtos (por exemplo, 15 a 20 minutos) e anote o identificador da pesquisa (Survey ID), o valor prometido e o horário de início. Você também pode comparar como esse ritmo de acumulação se sai diante de outras plataformas em [Pawns.app vs. Freecash](/pt/pawns-app-vs-freecash-qual-o-melhor-para-ganhar-dinheiro/)."
-          ],
-          "source": {
-            "title": "Pawns.app: survey length and estimates",
-            "url": "https://help.pawns.app/en/articles/8646112-how-long-are-the-surveys"
-          }
-        },
-        {
-          "heading": "Lista vazia ou pesquisa concluída até o fim sem crédito no saldo",
-          "paragraphs": [
-            "Em horários de menor movimento ou fins de semana, o mural de pesquisas no Brasil pode ficar temporariamente vazio. Isso reflete apenas a atualização das cotas dos institutos parceiros; manter as notificações do aplicativo ativas ajuda a pegar novos lotes assim que são abertos.",
-            "Se você chegou até a tela final de agradecimento ('Thank you / Completed') e o valor em dólar não entrou no saldo, salve uma captura da tela final com o Survey ID, a data e o valor anunciado e abra um chamado no suporte do provedor dentro do próprio Pawns.app. Assim que seu saldo atingir $5,00 USD, siga nosso passo a passo de [como sacar no Pawns.app (taxas do PayPal, Bitcoin e bônus de $3)](/pt/pawns-app-como-sacar-metodos-bono-convite/)."
-          ],
-          "source": {
-            "title": "Pawns.app: survey availability",
-            "url": "https://help.pawns.app/en/articles/8646179-how-often-will-i-receive-surveys"
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "O que avaliar antes de responder pesquisas no Pawns.app",
-          "columns": [
-            "Situação na aba Pesquisas",
-            "Como funciona na prática",
-            "O que fazer segundo as regras"
-          ],
-          "rows": [
-            [
-              "Valor e duração na lista",
-              "Estimativa condicionada (poucos minutos a cerca de meia hora)",
-              "Compare o valor com o tempo total da sessão, incluindo recusas"
-            ],
-            [
-              "Desclassificação no filtro",
-              "Perfil fora do público-alvo do estudo; sem crédito",
-              "Mantenha dados e localização reais (VPN ou proxy são proibidos)"
-            ],
-            [
-              "Lista vazia de questionários",
-              "Depende da região e da demanda dos clientes",
-              "Ative notificações e aguarde novas oportunidades no painel"
-            ],
-            [
-              "Concluída sem crédito",
-              "Oferta não lançada automaticamente no saldo",
-              "Guarde identificador, data, valor e mensagem final e contate o suporte"
-            ]
-          ],
-          "afterSectionIndex": 1
-        }
-      ],
-      "steps": [
-        "Leia valor, tempo estimado e condições da pesquisa.",
-        "Use seu perfil e localização reais, sem escondê-los com VPN.",
-        "Anote o identificador e o horário de início.",
-        "Responda com atenção e guarde a mensagem final se houver problema.",
-        "Confira o saldo creditado e avalie o tempo total da sessão."
-      ],
-      "pros": [
-        "Valores e durações estimadas ajudam a comparar questionários.",
-        "Um registro simples facilita explicar um caso de crédito ausente."
-      ],
-      "cons": [
-        "Desclassificações consomem tempo sem confirmar uma recompensa.",
-        "Disponibilidade e ganhos variam; não existe valor diário confiável."
-      ],
-      "faq": [
-        {
-          "q": "Quanto dá para ganhar por dia com pesquisas do Pawns.app?",
-          "a": "Esta análise não estabelece uma quantia diária verificada. Compare os valores creditados com todo o tempo gasto, incluindo tentativas recusadas."
-        },
-        {
-          "q": "Ser desclassificado significa que minha conta foi bloqueada?",
-          "a": "Por si só, não. Leia a mensagem: não se encaixar no público de um estudo é diferente de uma restrição explícita da conta."
-        },
-        {
-          "q": "O valor que aparece na pesquisa já pode ser sacado?",
-          "a": "Não. A oferta não é saldo creditado. Primeiro a recompensa precisa ser concluída e registrada; depois valem as regras de saque."
-        }
-      ],
-      "verdict": "Trate a lista como oportunidades condicionadas. Teste uma sessão limitada, registre o resultado e continue apenas se o retorno real compensar seu tempo. Promoções da roleta não tornam a renda das pesquisas previsível.",
-      "imageAlt": "Aba de pesquisas do Pawns.app mostrando valores em dólar e tempos",
-      "caption": "Tela de pesquisas fornecida para a análise: valores e durações ilustram a captura, não uma previsão atual de ganhos.",
-      "imageKey": "pawns-surveys",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-rewards",
-        "alt": "Tela de recompensas do Pawns.app com roleta e promoções",
-        "caption": "Os prêmios promocionais da captura são separados da remuneração por concluir uma pesquisa e podem mudar.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-23",
-      "relatedIds": [
-        "pawns",
-        "pawns-cashout",
-        "pawns-games",
-        "pawns-vs-freecash"
-      ]
-    },
-    {
-      "id": "pawns-games",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-jogos-e-ofertas-passo-a-passo",
-      "title": "Jogos e ofertas no Pawns.app: Candy Crush, Clockmaker e metas por nível",
-      "description": "Ofertas de jogos no Pawns.app: metas, compras exigidas, prazos, primeira instalação e como relatar progresso não registrado.",
-      "intro": "A captura de Ofertas fornecida inclui Candy Crush Saga ($54,17), Clockmaker ($20,66) e Wood Block Jam ($8,36) como totais anunciados. São ofertas históricas e condicionadas, não ganhos atuais garantidos. Este guia explica o que conferir antes de instalar e como lidar com progresso ausente.",
-      "sections": [
-        {
-          "heading": "Como funcionam as metas por nível em jogos de celular",
-          "paragraphs": [
-            "Diferente de apps que pagavam frações de centavo por minuto, o Pawns.app adota o modelo de marcos por progresso. Títulos como Wood Block Jam dividem a recompensa em metas parciais ao atingir os níveis 30, 40 e 50.",
-            "Apenas metas elegíveis listadas na oferta podem gerar a recompensa prevista. O total do destaque não é pago por instalar, e alcançar um nível não comprova, por si só, que o crédito foi registrado."
-          ],
-          "cta": {
-            "label": "Ver jogos disponíveis no Pawns.app com o código 6823713",
-            "url": "https://discoverpawns.eu/6823713",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Permissões de rastreamento e prazos de conclusão",
-          "paragraphs": [
-            "O Pawns.app informa que deve ser a primeira instalação pelo link da oferta. Confira localização e rastreamento publicitário solicitados e mantenha a VPN desligada; no iPhone, permita o rastreamento do jogo se decidir participar.",
-            "Use o prazo específico da sua oferta, sem presumir uma regra geral de 14 a 30 dias. A captura do Wood Block Jam mostra 29 dias restantes naquele momento, não uma regra para outros títulos."
-          ],
-          "source": {
-            "title": "Pawns.app: missing game progress and tracking requirements",
-            "url": "https://help.pawns.app/en/articles/15944782-why-isn-t-my-game-progress-being-tracked"
-          }
-        },
-        {
-          "heading": "Jogar gratuitamente vs. compras no aplicativo",
-          "paragraphs": [
-            "A captura de Wood Block Jam inclui uma meta de compra do Beginner Bundle. A compra pode ser exigida para aquela recompensa mesmo quando outras metas de nível não mencionam gastos. Leia cada tarefa em vez de tratar todas como gratuitas.",
-            "Calcule custo, recompensa e prazo antes de decidir e pule etapas pagas que não compensem. Para somar saldo sem instalar jogos, veja nosso guia de [pesquisas remuneradas no Pawns.app](/pt/pawns-app-pesquisas-remuneradas-ganhos/), confira as regras de retirada em [como sacar no Pawns.app](/pt/pawns-app-como-sacar-metodos-bono-convite/) ou leia a análise geral de [como funciona o Pawns.app](/pt/pawns-app-como-funciona-guia-completo/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Abra Ofertas e confira toda a lista de metas.",
-        "Guarde elegibilidade, valor, prazo e compras exigidas antes de começar.",
-        "Se for elegível, instale uma vez pelo link escolhido e abra o jogo.",
-        "Confira as permissões exigidas; não use VPN para alterar sua localização.",
-        "Verifique o progresso registrado e use Report a Problem do fornecedor se faltar uma meta válida."
-      ],
-      "pros": [
-        "A lista de metas permite conferir condições antes de jogar.",
-        "Etapas separadas ajudam a avaliar um objetivo menor em vez do total anunciado."
-      ],
-      "cons": [
-        "Níveis avançados exigem dedicação diária antes que o prazo expire.",
-        "Apenas instalações inéditas daquele jogo no aparelho são válidas."
-      ],
-      "faq": [
-        {
-          "q": "Preciso pagar alguma coisa dentro do jogo para ganhar no Pawns.app?",
-          "a": "Depende da meta. Uma tarefa de compra exige gasto para aquela recompensa; uma de nível tem condições próprias. Não comprovamos que todos os níveis sejam viáveis sem gastar."
-        },
-        {
-          "q": "Por que um nível que completei não foi registrado?",
-          "a": "Confira primeira instalação e regras da oferta. O Pawns.app informa que o registro pode levar até 48 horas; a oferta tem ícone de informação e Report a Problem para relatar progresso ausente."
-        },
-        {
-          "q": "Quanto tempo eu tenho para terminar as metas?",
-          "a": "Use o prazo escrito na oferta escolhida. Uma captura do tempo restante de um jogo não define um limite universal."
-        }
-      ],
-      "verdict": "Escolha uma meta moderada cujas condições consiga cumprir. Confira o progresso e compare recompensa com custos e tempo, sem interpretar o total anunciado como dinheiro já ganho.",
-      "imageAlt": "Aba de ofertas no Pawns.app exibindo Clockmaker e Candy Crush Saga",
-      "caption": "Totais históricos da captura fornecida; disponibilidade, recompensa e elegibilidade podem diferir na sua conta.",
-      "imageKey": "pawns-offers",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-games",
-        "alt": "Metas por nível no jogo Wood Block Jam dentro do Pawns.app",
-        "caption": "Tela de detalhes com pagamentos progressivos ao atingir os níveis 30, 40 e 50 dentro do prazo de 29 dias.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "pawns-cashout",
-      "app": "pawns",
-      "category": "rewards",
-      "slug": "pawns-app-como-sacar-metodos-bono-convite",
-      "title": "Como sacar no Pawns.app: mínimo de $5, taxas e bônus de $3",
-      "description": "Guia de saque do Pawns.app: mínimo de $5, taxas de PayPal (4%) e Bitcoin ($2), e-mail da Tremendous para resgate e regras do bônus de convite de $3.",
-      "intro": "O Pawns.app permite solicitar saque a partir de $5,00 USD acumulados entre internet compartilhada, pesquisas e jogos, mas o valor líquido que chega à sua conta depende do método escolhido, da taxa de processamento e do link de resgate enviado por e-mail. Neste guia prático de retirada, detalhamos quanto você realmente recebe via PayPal, Bitcoin ou vales-presente, como funciona o resgate pela Tremendous e por que o bônus de indicação de $3 (código 6823713) é liberado em três parcelas de $1.",
-      "sections": [
-        {
-          "heading": "Onde solicitar o saque e métodos disponíveis por país",
-          "paragraphs": [
-            "Assim que o seu saldo no topo do aplicativo atingir pelo menos $5,00 USD, toque na carteira, selecione Request Payout e escolha o seu país de residência. O Pawns.app filtra automaticamente as opções compatíveis com a sua região — no Brasil e na maioria dos mercados internacionais, os canais principais são PayPal (em dólar convertido pelo próprio PayPal), Bitcoin (on-chain) e cartões-presente digitais.",
-            "Se você ainda está juntando os primeiros dólares para atingir o piso de $5, veja como acelerar o saldo combinando o [guia completo do Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) com as dicas de [pesquisas remuneradas no Pawns.app](/pt/pawns-app-pesquisas-remuneradas-ganhos/) e [metas de jogos e ofertas](/pt/pawns-app-jogos-e-ofertas-passo-a-passo/)."
-          ],
-          "source": {
-            "title": "Pawns.app: requesting a payout",
-            "url": "https://help.pawns.app/en/articles/8646170-how-do-i-get-paid"
-          }
-        },
-        {
-          "heading": "Taxas de saque: compare o valor líquido no PayPal, Bitcoin e Gift Cards",
-          "paragraphs": [
-            "A documentação oficial de taxas do Pawns.app estabelece três regras distintas: para saques via PayPal, aplica-se uma tarifa de 4% com mínimo de $0,25 USD — ou seja, ao solicitar o saque mínimo de $5,00, você recebe exatamente $4,75 USD líquidos. Para retiradas em Bitcoin, a taxa fixa publicada é de $2,00 USD para cobrir custos de rede, enquanto os vales-presente virtuais têm taxa zero ($0).",
-            "Na prática, sacar exatamente $5,00 via Bitcoin consome 40% do valor em taxa ($2,00 de tarifa para receber $3,00), tornando o PayPal ($0,25 de taxa em $5,00) ou a acumulação de um saldo maior muito mais vantajosos. No PayPal brasileiro, o valor em USD recebido é convertido automaticamente para reais (BRL) segundo a cotação e regras da sua conta PayPal."
-          ],
-          "source": {
-            "title": "Pawns.app: payout fees",
-            "url": "https://help.pawns.app/en/articles/8658813-what-are-the-payout-fees"
-          }
-        },
-        {
-          "heading": "Saque pendente e como funciona o e-mail de resgate da Tremendous",
-          "paragraphs": [
-            "Diferente de transferências automáticas instantâneas, o Pawns.app processa os pedidos em até 72 horas (podendo levar um pouco mais em fins de semana e feriados). Para pagamentos via PayPal e cartões-presente, o dinheiro não entra sozinho no PayPal apenas por pedir no app: você recebe um e-mail da plataforma parceira Tremendous (rewards@reward.tremendous.com) contendo o botão oficial de resgate ('Redeem').",
-            "Ao abrir o link da Tremendous, você informa ou confirma o e-mail da sua conta PayPal para concluir o depósito. Por isso, sempre verifique a caixa de entrada, a aba Promoções e a pasta de Spam do e-mail cadastrado no Pawns.app antes de achar que o pagamento atrasou."
-          ],
-          "source": {
-            "title": "Pawns.app: payout not received",
-            "url": "https://help.pawns.app/en/articles/8658805-what-to-do-if-i-have-not-received-my-payout"
-          }
-        },
-        {
-          "heading": "Como o bônus de convite de $3 (código 6823713) é liberado em 3 saques",
-          "paragraphs": [
-            "Uma dúvida muito comum de quem cria conta pelo link promocional ou código de convite 6823713 é procurar os $3,00 inteiros liberados para saque imediato no primeiro dia. Pelas regras vigentes do programa de indicação do Pawns.app, o bônus total de $3,00 para novos usuários é dividido em três parcelas de $1,00 USD: você recebe +$1,00 no primeiro saque, +$1,00 no segundo saque e +$1,00 no terceiro saque válido.",
-            "Isso significa que no seu primeiro resgate você precisa acumular $4,00 pelas tarefas ou internet compartilhada para somar com o primeiro $1,00 de bônus e atingir o piso de $5,00 USD. Cada parcela possui um prazo de validade regional exibido na aba Comunidade/Indicações dentro do aplicativo."
-          ],
-          "source": {
-            "title": "Pawns.app: referral bonus conditions",
-            "url": "https://help.pawns.app/en/articles/8658858-how-does-your-referral-system-work"
-          }
-        },
-        {
-          "heading": "Verificação de identidade (KYC) e cuidados de segurança no resgate",
-          "paragraphs": [
-            "Dependendo do método de pagamento ou do volume acumulado, o sistema antifraude do parceiro de pagamentos pode solicitar uma verificação rápida de identidade (KYC) na hora de confirmar o pedido. O procedimento ocorre exclusivamente dentro da tela oficial de saque do Pawns.app.",
-            "Mantenha apenas uma conta por pessoa e nunca utilize VPN ao solicitar um pagamento, pois divergências de país entre o IP de acesso e a conta de destino bloqueiam a aprovação. Para comparar essas regras com o limite inicial de outras plataformas, confira nosso comparativo [Pawns.app vs. Freecash](/pt/pawns-app-vs-freecash-qual-o-melhor-para-ganhar-dinheiro/)."
-          ],
-          "source": {
-            "title": "Pawns.app: identity checks at payout",
-            "url": "https://help.pawns.app/en/articles/15943103-why-was-i-asked-for-an-id-check-when-requesting-a-payout"
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "Resumo de métodos, taxas e bônus de saque no Pawns.app",
-          "columns": [
-            "Item / Método",
-            "Taxa ou regra publicada",
-            "Impacto em saque de $5 ou condição"
-          ],
-          "rows": [
-            [
-              "PayPal",
-              "Taxa de 4% (mínimo de $0,25)",
-              "Saque de $5 resulta em $4,75; resgate via e-mail da Tremendous em até 72h"
-            ],
-            [
-              "Bitcoin",
-              "Taxa publicada de $2",
-              "Taxa fixa pesa mais em saques baixos; conferir resumo antes de confirmar"
-            ],
-            [
-              "Vales-presente virtuais",
-              "Taxa de saque zero",
-              "Link via Tremendous; uso restrito às regras do cartão escolhido"
-            ],
-            [
-              "Bônus de indicação (6823713)",
-              "$3 divididos em três saques",
-              "Libera $1 após cada um dos 3 primeiros saques válidos no prazo regional"
-            ]
-          ],
-          "afterSectionIndex": 1
-        }
-      ],
-      "steps": [
-        "Alcance o mínimo indicado e abra seu saldo.",
-        "Escolha país e método disponível.",
-        "Confira destino, taxa e valor líquido.",
-        "Conclua a verificação solicitada no fluxo oficial e confirme.",
-        "Guarde a confirmação e veja se há e-mail de resgate na entrada ou spam.",
-        "Após o prazo informado, procure o suporte se a recompensa continuar ausente."
-      ],
-      "pros": [
-        "Mínimo e taxas publicados permitem comparar opções.",
-        "Pode haver diferentes formas de resgate conforme o país."
-      ],
-      "cons": [
-        "Uma taxa pesa mais sobre um saque pequeno.",
-        "Processamento, verificação e prazos promocionais exigem atenção separada."
-      ],
-      "faq": [
-        {
-          "q": "Sacar no Pawns.app é grátis?",
-          "a": "Não presuma que sim. Consulte as taxas e o resumo final do método escolhido."
-        },
-        {
-          "q": "O código 6823713 adiciona $3 na hora?",
-          "a": "Não. É uma promoção de indicação com etapas de saque e prazos, não dinheiro disponível imediatamente."
-        },
-        {
-          "q": "O que guardar se o pagamento não chegar?",
-          "a": "Data, valor, método, confirmação e status da solicitação. Use o suporte oficial e oculte dados privados de recebimento."
-        }
-      ],
-      "verdict": "Compare o valor líquido, faça a verificação pelo fluxo oficial e confira o e-mail de resgate. Trate o bônus como uma promoção condicionada. O recebimento deve ser confirmado na conta de destino, não deduzido de uma tela promocional.",
-      "imageAlt": "Aba de convite do Pawns.app mostrando o bônus de 3 dólares",
-      "caption": "Tela da Comunidade fornecida para análise com anúncio de indicação; as regras atuais dividem o bônus entre saques válidos.",
-      "imageKey": "pawns-referral",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-rewards",
-        "alt": "Tela de recompensas do Pawns.app com roleta e prêmios",
-        "caption": "A área promocional de Recompensas é diferente de um saque confirmado ou comprovante de pagamento.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-23",
-      "relatedIds": [
-        "pawns",
-        "pawns-surveys",
-        "pawns-games",
-        "pawns-vs-freecash"
-      ]
-    },
-    {
-      "id": "pawns-vs-freecash",
-      "app": "pawns",
-      "category": "guides",
-      "slug": "pawns-app-vs-freecash-qual-o-melhor-para-ganhar-dinheiro",
-      "title": "Pawns.app vs Freecash (2026): Tarefas, Saque Mínimo, Taxas e Qual Escolher",
-      "description": "Compare Pawns.app e Freecash lado a lado: primeiro saque ($5 vs $25), internet compartilhada, ofertas de jogos, taxas do PayPal e qual vale mais a pena.",
-      "intro": "Na hora de escolher entre Pawns.app e Freecash para ganhar dinheiro em dólar no celular ou computador, a diferença central está no modelo de acumulação e na barreira do primeiro saque. Enquanto o Pawns.app combina compartilhamento opcional de internet em segundo plano com pesquisas, jogos e saque mínimo fixo de $5,00 USD (com bônus de $3 dividido nos três primeiros resgates via código 6823713), o Freecash (operado pela Almedia GmbH) foca em catálogos maiores de jogos e muros de ofertas, mas exige atenção ao piso regional do primeiro saque ($25 USD na documentação oficial) e às tarifas do PayPal.",
-      "sections": [
-        {
-          "heading": "Diferença principal: internet compartilhada em segundo plano vs. foco em offerwalls",
-          "paragraphs": [
-            "O Pawns.app é o único dos dois que oferece um canal passivo complementar: o compartilhamento residencial de banda larga (cobrado por gigabyte trafegado conforme a demanda de IP no seu país), que soma no mesmo saldo das pesquisas e jogos mobile. Você pode conferir todos os detalhes de funcionamento na nossa análise sobre [como funciona o Pawns.app e se paga mesmo](/pt/pawns-app-como-funciona-guia-completo/).",
-            "Já o Freecash não utiliza compartilhamento de rede: 100% dos ganhos vêm de atividades ativas, principalmente metas progressivas em jogos de celular, testes de aplicativos e pesquisas de parceiros. Se você não pretende ativar o compartilhamento de conexão do Pawns.app, a comparação entre os dois deve focar exclusivamente no valor pago por cada jogo ou pesquisa e na facilidade para sacar — veja nosso [guia de ofertas e convites do Freecash](/pt/freecash-ofertas-convites/)."
-          ],
-          "source": {
-            "title": "Pawns.app: official product overview",
-            "url": "https://pawns.app/"
-          }
-        },
-        {
-          "heading": "Primeiro saque lado a lado: piso de $5 no Pawns.app vs. regra de $25 no Freecash",
-          "paragraphs": [
-            "Para quem quer testar a plataforma e sacar rápido, o Pawns.app leva vantagem na barreira de entrada: o valor mínimo de retirada é de $5,00 USD desde o primeiro pedido (e quem usa o código de convite 6823713 recebe +$1,00 em cada um dos três primeiros saques, precisando acumular $4,00 para fechar os primeiros $5,00). Veja o cálculo completo em [como sacar no Pawns.app](/pt/pawns-app-como-sacar-metodos-bono-convite/).",
-            "No Freecash, embora saques subsequentes tenham pisos menores conforme o método, a documentação oficial de suporte informa um requisito de primeiro saque de US$ 25 (25.000 moedas, variável por região), acompanhado de verificação de e-mail e documento de identidade (KYC). Por isso, o Freecash exige mais horas de dedicação em metas de jogos antes de liberar a primeira retirada — confira todas as regras em [código de bônus e como sacar no Freecash](/pt/freecash-codigo-bonus-como-sacar-dinheiro/)."
-          ],
-          "source": {
-            "title": "Freecash: first withdrawal requirements",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        },
-        {
-          "heading": "Taxas de retirada no PayPal, criptomoedas e vales-presente",
-          "paragraphs": [
-            "O valor líquido que chega ao seu bolso também muda conforme a tabela de tarifas de cada serviço. No Pawns.app, o saque via PayPal desconta 4% (mínimo de $0,25, entregando $4,75 líquidos em um pedido de $5,00 via link da Tremendous), o Bitcoin cobra taxa fixa de $2,00 e os gift cards têm taxa zero.",
-            "No Freecash, os vales-presente também são isentos de tarifa e as criptomoedas (como Litecoin, Bitcoin e Ethereum) cobram apenas a taxa variável da rede blockchain, mas o saque via PayPal aplica uma tarifa combinada (como 5% + US$ 1,00 nos níveis iniciais de $5 a $20, segundo a tabela oficial). Compare também essa estrutura de resgate na nossa avaliação sobre se o [Freecash é confiável e paga mesmo](/pt/freecash-e-confiavel-paga-mesmo-avaliacoes/)."
-          ],
-          "source": {
-            "title": "Freecash: withdrawal limits and fees",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/withdrawal-limits"
-          }
-        },
-        {
-          "heading": "Jogos mobile e pesquisas: como comparar a mesma oferta nos dois apps",
-          "paragraphs": [
-            "Tanto as [ofertas de jogos do Pawns.app](/pt/pawns-app-jogos-e-ofertas-passo-a-passo/) quanto o catálogo do Freecash trabalham com metas escalonadas (por exemplo, instalar um jogo inédito no celular e atingir os níveis 30, 40 e 50 dentro de 29 ou 30 dias). Como as regras de rastreamento exigem que seja a primeira instalação daquele jogo no seu aparelho e conta Google Play/App Store, você nunca deve tentar concluir o mesmo jogo nos dois aplicativos ao mesmo tempo.",
-            "A melhor estratégia prática é manter conta gratuita nas duas plataformas e, antes de baixar um jogo novo, abrir a ficha dele no Pawns.app e no Freecash para comparar qual paga mais dólares pelas metas iniciais gratuitas (sem exigir compras caras dentro do jogo)."
-          ]
-        },
-        {
-          "heading": "Veredito: qual escolher para o seu perfil no Brasil e exterior",
-          "paragraphs": [
-            "Escolha o Pawns.app se você prioriza um primeiro saque baixo ($5,00 USD), quer aproveitar o bônus parcelado de $3,00 com o código 6823713, responde [pesquisas rápidas no celular](/pt/pawns-app-pesquisas-remuneradas-ganhos/) ou deseja somar centavos extras compartilhando internet residencial.",
-            "Escolha o Freecash se o seu foco principal é dedicar tempo a metas intermediárias e avançadas de jogos mobile para acumular mais de US$ 25 e sacar via criptomoedas (como Litecoin com taxa baixa) ou gift cards. Em ambos os serviços, mantenha sempre a VPN e o iCloud Private Relay desligados para não perder o rastreamento nem sofrer bloqueio de conta — e veja também nosso comparativo irmão [Swagbucks ou Freecash](/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/)."
-          ],
-          "source": {
-            "title": "Freecash: VPN and proxy restrictions",
-            "url": "https://freecash.com/academy/en/support/account/restrictions/can-i-use-vpn-proxy"
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "Comparativo prático: Pawns.app vs Freecash (2026)",
-          "columns": [
-            "Critério",
-            "Pawns.app",
-            "Freecash"
-          ],
-          "rows": [
-            [
-              "Primeiro saque publicado",
-              "Mínimo de $5,00 USD (com +$1 do bônus de $3 nos 3 primeiros saques)",
-              "Ajuda oficial informa $25,00 USD no 1º saque (varia por região + KYC)"
-            ],
-            [
-              "Compartilhamento de internet",
-              "Sim (opcional em segundo plano, além de pesquisas e jogos)",
-              "Não oferece; foco 100% em jogos mobile, ofertas e pesquisas"
-            ],
-            [
-              "Taxa de saque no PayPal",
-              "4% (mínimo de $0,25 — recebe $4,75 líquidos em saque de $5 via Tremendous)",
-              "Taxa combinada (ex.: 5% + $1 nos níveis de $5 a $20); gift cards sem taxa"
-            ],
-            [
-              "Criptomoedas e Gift Cards",
-              "Bitcoin ($2 de taxa fixa) e Gift Cards (taxa zero)",
-              "Litecoin/Bitcoin/Ethereum (taxa de rede baixa) e Gift Cards (taxa zero)"
-            ],
-            [
-              "VPN, proxy e elegibilidade",
-              "Proibido ocultar localização; exige conta única e 1ª instalação nos jogos",
-              "Proíbe VPN/proxy (incluindo iCloud Private Relay) e exige 1ª instalação"
-            ]
-          ],
-          "afterSectionIndex": 1
-        }
-      ],
-      "steps": [
-        "Crie sua conta no Pawns.app (código 6823713) e no Freecash usando seu IP real, sem VPN.",
-        "Se quiser um primeiro saque rápido de $5,00 USD via PayPal, comece pelas pesquisas e metas curtas do Pawns.app.",
-        "Antes de instalar qualquer jogo novo no celular, compare a tabela de níveis e prazos nos dois aplicativos.",
-        "Inicie o download do jogo apenas pela plataforma que pagar melhor nas metas gratuitas iniciais e aceite a permissão de rastreamento.",
-        "No momento do resgate, compare a taxa líquida (PayPal via Tremendous no Pawns.app vs. Litecoin ou Gift Cards no Freecash)."
-      ],
-      "pros": [
-        "O Pawns.app tem primeiro saque mais baixo ($5 USD) e opção de internet compartilhada.",
-        "O Freecash reúne maior variedade de muros de ofertas e saques cripto com taxa baixa após liberar o 1º resgate."
-      ],
-      "cons": [
-        "O requisito inicial de $25 USD documentado no Freecash demora mais para usuários casuais.",
-        "Cada oferta de jogo para novo usuário só pode ser concluída em uma das duas plataformas por aparelho."
-      ],
-      "faq": [
-        {
-          "q": "Qual paga mais rápido o primeiro saque: Pawns.app ou Freecash?",
-          "a": "Para chegar ao primeiro saque, o Pawns.app exige acumular apenas $5,00 USD ($4,00 + $1,00 da primeira parcela do bônus de convite 6823713), enquanto a documentação oficial do Freecash aponta um piso inicial de $25,00 USD sujeito à região e verificação de identidade."
-        },
-        {
-          "q": "Posso usar o Pawns.app e o Freecash no mesmo celular?",
-          "a": "Sim, você pode manter os dois aplicativos instalados, mas nunca faça a oferta do mesmo jogo nas duas contas: como os anunciantes exigem primeira instalação no aparelho, apenas a plataforma por onde você baixou o jogo pela primeira vez registrará os pontos."
-        },
-        {
-          "q": "Qual tem a menor taxa para sacar via PayPal?",
-          "a": "Em saques pequenos, o Pawns.app cobra 4% (mínimo de $0,25, restando $4,75 em um saque de $5), enquanto o Freecash aplica 5% mais uma tarifa fixa de $1,00 nos cartões de $5 a $20 do PayPal."
-        }
-      ],
-      "verdict": "Comece pelo Pawns.app se você quer destravar seu primeiro saque de $5,00 USD com taxa baixa no PayPal e somar pesquisas com internet compartilhada; use o Freecash em paralelo quando encontrar ofertas de jogos mobile que paguem mais pelos níveis intermediários.",
-      "imageAlt": "Tela da Comunidade do Pawns.app mostrando bônus de convite de 3 dólares",
-      "caption": "No Pawns.app, o piso de saque começa em $5 USD e o bônus de convite de $3 libera $1 em cada um dos três primeiros resgates.",
-      "imageKey": "pawns-referral",
-      "imageWide": true,
-      "secondImage": {
-        "key": "pawns-offers",
-        "alt": "Catálogo de ofertas de jogos do Pawns.app com metas por nível",
-        "caption": "Compare sempre o valor das metas intermediárias de cada jogo entre o Pawns.app e o Freecash antes de instalar.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-23",
-      "relatedIds": [
-        "pawns",
-        "freecash",
-        "pawns-cashout",
-        "swagbucks-vs-freecash"
-      ]
+      "relatedIds": []
     },
     {
       "id": "primeopinion",
@@ -21629,7 +15347,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Formas de saque e o código de bônus para as primeiras 24 horas",
           "paragraphs": [
             "O Prime Opinion permite resgatar fundos a partir de apenas $5,25 USD através do PayPal, Venmo, transferências bancárias e cartões-presente virtuais como Google Play. Os resgates são processados com rapidez após a validação.",
-            "Novos membros que criam a conta pelo link oficial ou ativam o código de convite ALNTFL nas primeiras 24 horas após o cadastro ganham um bônus adicional de +10% em todas as pesquisas respondidas durante um dia inteiro. Se quiser comparar saques no PayPal com o saldo da Play Store, confira nosso [comparativo entre Google Opinion Rewards, Prime Opinion e AttaPoll](/pt/google-opinion-rewards-vs-prime-opinion-qual-paga-mais/)."
+            "Novos membros que criam a conta pelo link oficial ou ativam o código de convite ALNTFL nas primeiras 24 horas após o cadastro ganham um bônus adicional de +10% em todas as pesquisas respondidas durante um dia inteiro. Se quiser comparar saques no PayPal com o saldo da Play Store, confira nosso [comparativo de apps de recompensas: dinheiro, pontos ou crédito](/pt/apps-recompensas-dinheiro-pontos-credito/)."
           ]
         }
       ],
@@ -21676,222 +15394,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Menu de saque exibindo opções de transferência a partir de $5,25 USD no PayPal e Venmo.",
         "wide": true
       },
-      "relatedIds": [
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion-cashout",
-        "primeopinion-surveys",
-        "attapoll"
-      ]
-    },
-    {
-      "id": "primeopinion-surveys",
-      "app": "primeopinion",
-      "category": "rewards",
-      "slug": "pesquisas-no-prime-opinion-como-aprovar-ganhos",
-      "title": "Pesquisas no Prime Opinion: filtros, questionários de 2 minutos e bônus de 25%",
-      "description": "Como aprovar mais pesquisas no Prime Opinion? Descubra o filtro de questionários de 2 minutos ($0,27 USD), bônus de 25% e dicas para evitar desqualificações.",
-      "intro": "Responder pesquisas na internet deve ser um aproveitamento inteligente do tempo livre. O Prime Opinion torna essa rotina muito mais prática ao disponibilizar filtros inteligentes, notas de aprovação dadas por outros usuários e multiplicadores temporários que elevam a remuneração das pesquisas em 25% ou mais.",
-      "sections": [
-        {
-          "heading": "Como filtrar com eficiência: Best Match vs. Pesquisas curtas",
-          "paragraphs": [
-            "A aba de pesquisas do [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) organiza os questionários em três visualizações práticas: Best Match, Short Surveys e Highest Payout. Ao escolher Short Surveys, aparecem pesquisas rápidas de cerca de 2 minutos pagando valores como US$ 0,27 em cards elegíveis.",
-            "Dar preferência a questionários curtos reduz muito o tempo desperdiçado. Se uma cota fechar na triagem inicial, você perde apenas segundos em vez de quinze minutos, tornando o uso diário bem mais consistente."
-          ],
-          "cta": {
-            "label": "Comece a responder pesquisas de 2 minutos no Prime Opinion com código ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Multiplicadores promocionais e notas em estrelas",
-          "paragraphs": [
-            "O Prime Opinion aplica periodicamente selos promocionais (como +25%) em pesquisas selecionadas, elevando um questionário base de US$ 0,22 para US$ 0,27 enquanto a campanha dura. Ao ativar o código de convite ALNTFL nas primeiras 24 horas após o cadastro, contas novas elegíveis ganham ainda +10% extras nas pesquisas nesse período inicial.",
-            "Cada card mostra também uma avaliação comunitária de 1 a 5 estrelas junto à quantidade de votos. Priorizar estudos com 4,5 ou 5 estrelas avaliados por dezenas de pessoas ajuda a evitar roteadores problemáticos que desqualificam perto do final."
-          ],
-          "source": {
-            "title": "Prime Opinion: Guia de pesquisas remuneradas",
-            "url": "https://primeopinion.com/help"
-          }
-        },
-        {
-          "heading": "Consistência de perfil e como evitar bloqueios",
-          "paragraphs": [
-            "Empresas de pesquisa inserem perguntas de atenção e medidores de velocidade para barrar respostas aleatórias. Ler cada enunciado em ritmo natural e evitar marcar sempre a mesma coluna protege sua reputação na plataforma.",
-            "Mantenha seus dados demográficos consistentes (idade, CEP, profissão e perfil familiar) e não use VPN enquanto responde pesquisas, pois divergências de localização geram desqualificação automática. Quando alcançar o mínimo, siga nosso [guia de saque no Prime Opinion](/pt/como-sacar-no-prime-opinion-paypal-codigo-bonus/) ou veja o comparativo [Prime Opinion vs. Swagbucks](/pt/prime-opinion-vs-swagbucks-qual-o-melhor-site-de-pesquisas/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Abra o Prime Opinion e acesse a aba Pesquisas no menu inferior.",
-        "Alterne para 'Short Surveys' para ver os questionários mais rápidos do momento.",
-        "Dê preferência a pesquisas com selo de bônus (+25%) e nota 5 estrelas.",
-        "Responda às perguntas iniciais com atenção e de maneira consistente.",
-        "Acompanhe o saldo em dólares atualizar imediatamente após a tela de conclusão."
-      ],
-      "pros": [
-        "Filtro dedicado para pesquisas rápidas de 2 minutos.",
-        "Avaliação em estrelas da comunidade para evitar questionários problemáticos.",
-        "Multiplicadores de +25% que aumentam os ganhos base."
-      ],
-      "cons": [
-        "As vagas das pesquisas mais concorridas podem se esgotar rápido.",
-        "Respostas com pressa excessiva podem levar a desqualificações."
-      ],
-      "faq": [
-        {
-          "q": "Por que algumas pesquisas no Prime Opinion exibem o selo +25%?",
-          "a": "São multiplicadores promocionais temporários que aumentam o valor base de pesquisas selecionadas enquanto a campanha está ativa."
-        },
-        {
-          "q": "Quantas pesquisas posso fazer por dia no Prime Opinion?",
-          "a": "Não há limite diário fixo. A lista se renova ao longo do dia conforme a demanda dos parceiros e o perfil da sua conta."
-        },
-        {
-          "q": "Por que fui desqualificado logo nas primeiras perguntas?",
-          "a": "Os estudos buscam cotas específicas (como faixa etária ou hábitos de compra). Quando a cota fecha ou o perfil diverge do público buscado, a pesquisa encerra cedo."
-        },
-        {
-          "q": "Posso usar VPN ao responder pesquisas no Prime Opinion?",
-          "a": "Não. Painéis de pesquisa cruzam seu IP com o país cadastrado, e o uso de VPN costuma causar desqualificações imediatas ou bloqueio de conta."
-        },
-        {
-          "q": "O que fazer se uma pesquisa der erro bem no final?",
-          "a": "Anote horário aproximado, valor e ID da pesquisa (se exibido) e acione o suporte dentro do próprio Prime Opinion para verificação do registro."
-        }
-      ],
-      "verdict": "Priorizar questionários de 2 minutos com boa avaliação e bônus ativos é a forma mais eficaz e rápida de somar saldo no Prime Opinion.",
-      "imageAlt": "Aba de pesquisas do Prime Opinion com filtros e valores em dólares",
-      "caption": "A tela de Pesquisas organiza questionários por duração, avaliação da comunidade e bônus de +25%.",
-      "imageKey": "primeopinion-surveys",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-home",
-        "alt": "Painel inicial com notificações de saldo atualizado no Prime Opinion",
-        "caption": "A página inicial mostra as melhores pesquisas do momento e avisos de saldo creditado.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "primeopinion-cashout",
-        "primeopinion-vs-swagbucks"
-      ],
-      "tables": [
-        {
-          "heading": "Filtros de pesquisas no Prime Opinion em resumo",
-          "columns": [
-            "Aba de filtro",
-            "O que prioriza",
-            "Principal vantagem ou risco",
-            "Quando usar"
-          ],
-          "rows": [
-            [
-              "Best Match (Melhor correspondência)",
-              "Pesquisas alinhadas ao seu perfil e histórico",
-              "Duração moderada com taxa de aprovação mais equilibrada",
-              "Como filtro padrão em sessões diárias"
-            ],
-            [
-              "Short Surveys (Pesquisas curtas)",
-              "Estudos rápidos de 2 a 5 minutos (ex.: US$ 0,27)",
-              "Valor menor por card, mas pouco tempo perdido se desqualificar",
-              "Em pausas curtas ou deslocamentos"
-            ],
-            [
-              "Highest Payout (Maior pagamento)",
-              "Questionários mais longos com valor maior",
-              "Cotas mais restritas e maior risco de corte no meio",
-              "Quando tiver 15+ minutos livres e cards com 4,5+ estrelas"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
-    },
-    {
-      "id": "primeopinion-games",
-      "app": "primeopinion",
-      "category": "rewards",
-      "slug": "jogos-no-prime-opinion-ofertas-e-grandes-recompensas",
-      "title": "Jogos no Prime Opinion: Rise of Kingdoms ($575), Amazon Music e rastreamento",
-      "description": "Explore as ofertas de jogos no Prime Opinion. Saiba como títulos como Rise of Kingdoms ($575,56) e testes da Amazon pagam recompensas em dólar.",
-      "intro": "Embora o Prime Opinion seja famoso pelas pesquisas, a sua aba de Jogos e ofertas oferece a oportunidade de conquistar ganhos muito maiores. Jogos conhecidos como Rise of Kingdoms ($575,56 USD) e serviços como o Amazon Music ($2,54 USD) permitem transformar o entretenimento no celular em valores expressivos na conta.",
-      "sections": [
-        {
-          "heading": "Grandes recompensas por metas em jogos de estratégia",
-          "paragraphs": [
-            "O catálogo de jogos do Prime Opinion reúne ofertas com valores acumulados surpreendentes. No Rise of Kingdoms: Lost Crusade, por exemplo, o total de metas por nível chega a $575,56 USD à medida que você desenvolve seu reino.",
-            "Cada nível concluído libera pagamentos parciais no seu saldo, garantindo recompensas intermediárias mesmo que você opte por não ir até o último nível."
-          ],
-          "cta": {
-            "label": "Ver jogos disponíveis no Prime Opinion com o código ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Testes gratuitos de serviços e assinaturas",
-          "paragraphs": [
-            "Além de jogos para celular, o Prime Opinion traz ofertas de marcas globais. Campanhas como 4 meses grátis de Amazon Music ($2,54 USD) e teste de 30 dias de Amazon Prime ($0,97 USD) pagam você para experimentar serviços oficiais.",
-            "Essas tarefas de teste levam poucos minutos e dão uma ajuda imediata para atingir o valor de saque."
-          ],
-          "source": {
-            "title": "Prime Opinion: Lista oficial de jogos e ofertas",
-            "url": "https://primeopinion.com/games"
-          }
-        },
-        {
-          "heading": "Regras de rastreamento no Android e iPhone",
-          "paragraphs": [
-            "Para garantir que seu progresso seja registrado corretamente, instale o jogo sempre pelo botão oficial dentro do Prime Opinion e conceda as permissões de rastreamento de uso solicitadas.",
-            "Nunca use VPN e certifique-se de que aquele jogo nunca foi instalado anteriormente no seu celular."
-          ]
-        }
-      ],
-      "steps": [
-        "Abra o Prime Opinion e toque na aba Jogos no menu inferior.",
-        "Explore a lista 'Best Games' e avalie as metas de jogos como Rise of Kingdoms.",
-        "Toque na oferta para ser direcionado à Google Play Store ou App Store.",
-        "Instale o jogo e ative as permissões de rastreamento ao abrir.",
-        "Cumpra os níveis exigidos dentro do prazo para receber os créditos automáticos."
-      ],
-      "pros": [
-        "Ganhos expressivos que superam $500 USD em jogos selecionados.",
-        "Inclui testes de serviços confiáveis como Amazon Music e Audible.",
-        "Pagamentos parciais a cada meta de nível atingida."
-      ],
-      "cons": [
-        "Níveis avançados de jogos de estratégia demandam dedicação diária.",
-        "Válido apenas para instalações inéditas do jogo no aparelho."
-      ],
-      "faq": [
-        {
-          "q": "É possível ganhar nos jogos do Prime Opinion sem gastar?",
-          "a": "Sim. Todas as principais metas de nível no Rise of Kingdoms e em outros jogos podem ser alcançadas gratuitamente apenas jogando com regularidade."
-        },
-        {
-          "q": "Onde acompanho meus jogos ativos?",
-          "a": "Na aba 'My Games' dentro da seção de Jogos, você confere todos os títulos instalados e o andamento das suas metas."
-        },
-        {
-          "q": "Quanto tempo demora para a recompensa do jogo cair?",
-          "a": "Geralmente os marcos de jogos são creditados entre 15 minutos e poucas horas após você atingir o nível estipulado."
-        }
-      ],
-      "verdict": "A área de jogos do Prime Opinion complementa as pesquisas com ofertas de alto valor, sendo ideal para quem quer acumular somas maiores no celular.",
-      "imageAlt": "Aba de jogos no Prime Opinion mostrando Rise of Kingdoms e Amazon Music",
-      "caption": "A seção de Jogos reúne campanhas com pagamentos acumulados de até $575,56 USD e testes de serviços.",
-      "imageKey": "primeopinion-games",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-home",
-        "alt": "Painel do Prime Opinion com atalho para jogos e ofertas",
-        "caption": "Ofertas em destaque podem ser iniciadas diretamente pelo painel principal.",
-        "wide": true
-      }
+      "relatedIds": ["compare", "primeopinion-cashout", "attapoll"]
     },
     {
       "id": "primeopinion-cashout",
@@ -21918,7 +15421,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Velocidade de pagamento e verificações de segurança",
           "paragraphs": [
             "O Prime Opinion costuma liberar gift cards e transferências PayPal rapidamente — muitas vezes entre poucos minutos e 24 horas — após os controles de rotina. O primeiro saque pode demorar um pouco mais caso haja confirmação adicional de e-mail ou telefone.",
-            "Para evitar atrasos, confira se sua conta PayPal está ativa e verificada, respeite o limite de uma conta por residência e mantenha respostas coerentes conforme explicamos no [guia de pesquisas do Prime Opinion](/pt/pesquisas-no-prime-opinion-como-aprovar-ganhos/)."
+            "Para evitar atrasos, confira se sua conta PayPal está ativa e verificada, respeite o limite de uma conta por residência e mantenha respostas coerentes conforme explicamos no [guia de pesquisas do Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/)."
           ],
           "source": {
             "title": "Prime Opinion: Regras e opções de resgate",
@@ -21929,7 +15432,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Como o código bônus ALNTFL ativa +10% extras",
           "paragraphs": [
             "Novos usuários que entram pelo link oficial de convite ou aplicam o código ALNTFL em até 24 horas após o cadastro liberam um acréscimo de +10% sobre todas as pesquisas concluídas durante esse primeiro dia. Vale ativar o código quando você tiver tempo livre para responder vários questionários curtos.",
-            "Depois de criar sua conta, também é possível compartilhar seu próprio link na aba Refer a Friend para receber 10% de comissão sobre as pesquisas dos convidados sem descontar nada do saldo deles. Quer comparar o prazo de saque com outra plataforma famosa? Leia [Prime Opinion vs. Swagbucks](/pt/prime-opinion-vs-swagbucks-qual-o-melhor-site-de-pesquisas/)."
+            "Depois de criar sua conta, também é possível compartilhar seu próprio link na aba Refer a Friend para receber 10% de comissão sobre as pesquisas dos convidados sem descontar nada do saldo deles. Quer ver como outros apps de recompensas pagam? Leia nosso [comparativo de apps de recompensas](/pt/apps-recompensas-dinheiro-pontos-credito/)."
           ]
         }
       ],
@@ -21983,11 +15486,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": true
       },
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "primeopinion-surveys",
-        "primeopinion-vs-swagbucks"
-      ],
+      "relatedIds": ["primeopinion", "compare"],
       "tables": [
         {
           "heading": "Métodos de saque no Prime Opinion e pontos de atenção",
@@ -22028,145 +15527,11 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
-      "id": "primeopinion-vs-swagbucks",
-      "app": "primeopinion",
-      "category": "guides",
-      "slug": "prime-opinion-vs-swagbucks-qual-o-melhor-site-de-pesquisas",
-      "title": "Prime Opinion ou Swagbucks: qual site de pesquisas paga mais rápido?",
-      "description": "Compare o Prime Opinion e o Swagbucks lado a lado: clareza dos pagamentos em dólar, facilidade para aprovar pesquisas, jogos e velocidade de saque.",
-      "intro": "O Swagbucks é uma das plataformas de recompensas mais antigas da internet, mas o Prime Opinion conquistou milhares de usuários ao oferecer um formato moderno, sem moedas virtuais e focado em pesquisas rápidas. Se você está em dúvida sobre onde concentrar seu tempo, comparar a facilidade de aprovação e o tempo de pagamento torna a decisão evidente.",
-      "sections": [
-        {
-          "heading": "Clareza de moeda: dólares reais vs. pontos SB",
-          "paragraphs": [
-            "A diferença mais perceptível no dia a dia entre [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) e [Swagbucks](/pt/como-funciona-swagbucks-e-confiavel-paga/) está na forma de exibir o saldo. O Prime Opinion mostra cada pesquisa e o saldo acumulado diretamente em dólares (US$ 0,27, US$ 0,65 etc.), eliminando contas mentais.",
-            "O Swagbucks trabalha com o sistema proprietário de pontos SB, no qual 100 SB equivalem a US$ 1,00. Apesar de funcional, exigir conversão constante torna a leitura menos direta do que a interface em dólar do Prime Opinion."
-          ],
-          "cta": {
-            "label": "Experimente a facilidade de receber em dólares no Prime Opinion com o código ALNTFL",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Taxa de aprovação em pesquisas vs. variedade de recursos",
-          "paragraphs": [
-            "O Prime Opinion foi construído especificamente para pesquisas remuneradas. As abas Best Match e Short Surveys, somadas às avaliações de 1 a 5 estrelas feitas pela comunidade, facilitam escolher questionários de 2 a 5 minutos — estratégia que detalhamos em [como aprovar pesquisas no Prime Opinion](/pt/pesquisas-no-prime-opinion-como-aprovar-ganhos/).",
-            "Já o Swagbucks vence em amplitude. Além de pesquisas, reúne cashback em compras online, envio de notas fiscais elegíveis e metas em jogos móveis, conforme mostramos no [guia de pesquisas e cashback do Swagbucks](/pt/pesquisas-remuneradas-e-cashback-swagbucks/). Para quem compra pela internet, esse cashback adiciona valor extra."
-          ],
-          "source": {
-            "title": "Prime Opinion: Comparativo e recursos",
-            "url": "https://primeopinion.com/"
-          }
-        },
-        {
-          "heading": "Mínimos de resgate e rapidez para receber",
-          "paragraphs": [
-            "As duas plataformas mantêm pisos acessíveis perto de US$ 5 (US$ 5,25 no Prime Opinion via PayPal/Venmo; cerca de US$ 5,00 / 500 SB no Swagbucks dependendo da recompensa). A diferença prática está na velocidade de entrega.",
-            "No Prime Opinion, pagamentos via PayPal e cartões digitais costumam cair entre minutos e 24 horas após verificação (veja [como sacar no Prime Opinion](/pt/como-sacar-no-prime-opinion-paypal-codigo-bonus/)). No Swagbucks, os resgates costumam levar de 2 a 5 dias úteis para compensar, como detalhamos em [como sacar no Swagbucks](/pt/como-sacar-no-swagbucks-paypal-gift-cards/)."
-          ]
-        }
-      ],
-      "steps": [
-        "Cadastre-se no Prime Opinion via primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d.",
-        "Ative o código ALNTFL nas primeiras 24 horas para aproveitar o bônus de +10% em pesquisas.",
-        "Aproveite a aba 'Short Surveys' para responder questionários rápidos de 2 minutos.",
-        "Se você costuma fazer compras online, mantenha o Swagbucks para aproveitar o cashback de lojas parceiras.",
-        "Resgate seus fundos no Prime Opinion a partir de $5,25 USD pelo PayPal com agilidade."
-      ],
-      "pros": [
-        "O Prime Opinion paga diretamente em dólares sem pontos virtuais.",
-        "Pesquisas rápidas de 2 minutos com notas da comunidade.",
-        "Saques via PayPal consideravelmente mais velozes do que no Swagbucks."
-      ],
-      "cons": [
-        "O Swagbucks traz uma loja de cashback em compras mais completa.",
-        "Ambos exigem perguntas de filtro de perfil no início das pesquisas."
-      ],
-      "faq": [
-        {
-          "q": "Qual é melhor para quem quer focar apenas em pesquisas pagas?",
-          "a": "O Prime Opinion costuma ser mais prático para pesquisas por exibir valores diretos em dólar, oferecer filtro de 2 minutos e mostrar notas em estrelas."
-        },
-        {
-          "q": "Em que cenários o Swagbucks leva vantagem?",
-          "a": "O Swagbucks se destaca quando você quer cashback em compras online que já faria e um catálogo amplo de ofertas em jogos móveis."
-        },
-        {
-          "q": "Posso usar Prime Opinion e Swagbucks ao mesmo tempo?",
-          "a": "Sim. Muitos usuários usam o Prime Opinion para pesquisas rápidas com saque ágil no PayPal e mantêm o Swagbucks para cashback e ofertas pontuais."
-        },
-        {
-          "q": "Ambos pagam pelo PayPal?",
-          "a": "Sim. Tanto Prime Opinion quanto Swagbucks permitem saque em contas verificadas do PayPal perto da faixa de US$ 5 em regiões elegíveis."
-        },
-        {
-          "q": "Como funciona o código ALNTFL no Prime Opinion?",
-          "a": "Ao ativá-lo nas primeiras 24 horas de uma conta nova, ele concede +10% extras sobre os ganhos de pesquisas concluídas nesse primeiro dia."
-        }
-      ],
-      "verdict": "Para quem quer responder pesquisas e receber rapidamente no PayPal em dólar, o Prime Opinion é a escolha mais eficiente. O Swagbucks é um ótimo aliado para cashback em compras.",
-      "imageAlt": "Painel do Prime Opinion focado em pesquisas diretas",
-      "caption": "O Prime Opinion traz uma interface limpa, com pagamentos em dólares e agilidade nas pesquisas.",
-      "imageKey": "primeopinion-home",
-      "imageWide": true,
-      "secondImage": {
-        "key": "primeopinion-rewards",
-        "alt": "Tela de pagamentos rápidos via PayPal no Prime Opinion",
-        "caption": "Os saques rápidos via PayPal garantem que o valor conquistado chegue à sua conta sem longas esperas.",
-        "wide": true
-      },
-      "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "primeopinion",
-        "swagbucks",
-        "primeopinion-cashout",
-        "swagbucks-cashout"
-      ],
-      "tables": [
-        {
-          "heading": "Comparativo direto: Prime Opinion vs. Swagbucks (2026)",
-          "columns": [
-            "Critério",
-            "Prime Opinion",
-            "Swagbucks"
-          ],
-          "rows": [
-            [
-              "Formato do saldo",
-              "Dólares diretos (ex.: US$ 0,27 ou US$ 5,25)",
-              "Pontos próprios SB (100 SB = US$ 1,00)"
-            ],
-            [
-              "Ponto mais forte",
-              "Pesquisas rápidas com filtros e notas em estrelas",
-              "Ecossistema amplo: cashback em compras, jogos e pesquisas"
-            ],
-            [
-              "Mínimo de saque observado",
-              "A partir de US$ 5,25 (PayPal / Venmo)",
-              "Em torno de US$ 5,00 (500 SB), conforme o resgate"
-            ],
-            [
-              "Prazo habitual de pagamento",
-              "De minutos a 24 horas após revisão",
-              "Geralmente de 2 a 5 dias úteis"
-            ],
-            [
-              "Mais indicado para",
-              "Quem busca agilidade e clareza em pesquisas diárias",
-              "Quem combina cashback em compras online com metas de jogos"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ]
-    },
-    {
       "id": "nordvpn",
       "app": "nordvpn",
       "category": "tools",
       "slug": "nordvpn-como-funciona-guia-wifi-publico",
+      "noindex": true,
       "title": "NordVPN (Guia 2026): Como funciona, proteção em Wi-Fi público e configuração",
       "description": "Entenda como a NordVPN criptografa sua conexão no celular e PC em redes Wi-Fi públicas, o que a Proteção contra ameaças bloqueia e como configurar.",
       "intro": "Redes Wi-Fi públicas de aeroportos, hotéis e cafés podem expor dados não criptografados a outros usuários na mesma rede. A NordVPN cria um túnel criptografado entre o seu aparelho e um servidor remoto para proteger navegação, logins e aplicativos.",
@@ -22194,7 +15559,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "O que a VPN não substitui (e comparativo com Surfshark)",
           "paragraphs": [
             "Uma VPN criptografa os dados em trânsito, mas não substitui senhas fortes, autenticação em dois fatores nem um antivírus para verificar downloads ou arquivos APK no celular. Para proteção local contra arquivos maliciosos, veja nosso [guia do Kaspersky para celular e PC](/pt/kaspersky-antivirus-protecao-celular-pc-guia/).",
-            "Se você precisa conectar dispositivos ilimitados para toda a família, compare os detalhes em [NordVPN vs. Surfshark 2026](/pt/nordvpn-vs-surfshark-comparativo-2026/) ou leia o [guia completo do Surfshark VPN](/pt/surfshark-vpn-como-funciona-dispositivos-guia/)."
+            "Se você precisa conectar dispositivos ilimitados para toda a família, leia o [guia completo do Surfshark VPN](/pt/surfshark-vpn-como-funciona-dispositivos-guia/)."
           ]
         }
       ],
@@ -22240,11 +15605,7 @@ export const articles:Record<Locale,Article[]>={
       "imageKey": "nordvpn",
       "imageWide": true,
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "nordvpn-vs-surfshark",
-        "surfshark",
-        "kaspersky"
-      ],
+      "relatedIds": ["surfshark", "kaspersky"],
       "tables": [
         {
           "heading": "Resumo técnico da NordVPN em 2026",
@@ -22311,7 +15672,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Surfshark ou NordVPN: qual faz mais sentido",
           "paragraphs": [
             "Se a prioridade for cobrir todos os celulares, notebooks e Smart TVs da família sem se preocupar com limite de conexões, o Surfshark entrega um diferencial claro. Na configuração inicial, vale instalar o app oficial em cada aparelho, definir o WireGuard como protocolo padrão e ativar a conexão automática para redes Wi-Fi abertas.",
-            "Para comparar recursos lado a lado com o concorrente direto, acesse nosso [comparativo NordVPN vs. Surfshark 2026](/pt/nordvpn-vs-surfshark-comparativo-2026/) ou o [guia da NordVPN](/pt/nordvpn-como-funciona-guia-wifi-publico/). Lembre-se ainda de que nenhuma VPN substitui verificação local de arquivos e APKs; para proteção contra malware no aparelho, confira nosso [guia do Kaspersky para celular e PC](/pt/kaspersky-antivirus-protecao-celular-pc-guia/)."
+            "Para comparar recursos lado a lado com o concorrente direto, acesse nosso [guia da NordVPN](/pt/nordvpn-como-funciona-guia-wifi-publico/). Lembre-se ainda de que nenhuma VPN substitui verificação local de arquivos e APKs; para proteção contra malware no aparelho, confira nosso [guia do Kaspersky para celular e PC](/pt/kaspersky-antivirus-protecao-celular-pc-guia/)."
           ]
         }
       ],
@@ -22357,11 +15718,7 @@ export const articles:Record<Locale,Article[]>={
       "imageKey": "surfshark",
       "imageWide": true,
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "nordvpn-vs-surfshark",
-        "nordvpn",
-        "kaspersky"
-      ],
+      "relatedIds": ["nordvpn", "kaspersky"],
       "tables": [
         {
           "heading": "Resumo dos principais recursos do Surfshark VPN",
@@ -22401,6 +15758,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "kaspersky",
       "category": "tools",
       "slug": "kaspersky-antivirus-protecao-celular-pc-guia",
+      "noindex": true,
       "title": "Kaspersky (Guia 2026): Como funciona a proteção antivírus no celular e no PC",
       "description": "Saiba como o Kaspersky protege Android e Windows contra malware, links de phishing e downloads falsos, além de como configurar passo a passo.",
       "intro": "Links falsos enviados por SMS ou WhatsApp, arquivos APK adulterados e extensões maliciosas estão entre os golpes mais comuns no dia a dia. O Kaspersky combina varredura de malware em tempo real com defesa anti-phishing para PC e celular.",
@@ -22474,11 +15832,7 @@ export const articles:Record<Locale,Article[]>={
       "imageKey": "kaspersky",
       "imageWide": true,
       "modifiedDate": "2026-11-20",
-      "relatedIds": [
-        "nordvpn",
-        "surfshark",
-        "nordvpn-vs-surfshark"
-      ],
+      "relatedIds": ["nordvpn", "surfshark"],
       "tables": [
         {
           "heading": "Escopo de proteção do Kaspersky por sistema operacional",
@@ -22549,7 +15903,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Quando instalado diretamente pela Google Play ou App Store, o PineDrama é seguro, passa pelas verificações do Google Play Protect e opera sob a política de privacidade oficial do TikTok. Ele não solicita depósitos antecipados, taxas de desbloqueio de saque nem permissões invasivas fora do padrão de um app de vídeo.",
             "O único risco real de segurança vem de páginas externas que oferecem 'PineDrama APK mod moedas infinitas' ou supostos geradores de pontos: além de violarem os termos da conta, arquivos APK modificados podem instalar adware ou roubar credenciais.",
-            "Para instalar a versão autêntica no Android ou iPhone e entender por que não existe executável para computador, consulte nosso guia técnico de [como baixar o PineDrama, fazer login e disponibilidade no PC](/pt/como-baixar-pinedrama-pc-login-novelas/). Se a sua dúvida é especificamente sobre a matemática dos pontos e resgate via PIX, veja o teste dedicado [PineDrama paga mesmo no PIX?](/pt/pinedrama-paga-mesmo-como-sacar-pix/) e o comparativo direto [PineDrama vs. DramaStack](/pt/pinedrama-vs-dramastack-qual-melhor-paga-mais/)."
+            "Para instalar a versão autêntica no Android ou iPhone e entender por que não existe executável para computador, consulte nosso guia técnico de [como baixar o PineDrama, fazer login e disponibilidade no PC](/pt/como-baixar-pinedrama-pc-login-novelas/). Se a sua dúvida é especificamente sobre a matemática dos pontos e resgate via PIX, veja o teste dedicado [PineDrama paga mesmo no PIX?](/pt/pinedrama-paga-mesmo-como-sacar-pix/) e o [comparativo de apps de novelas curtas que dizem pagar](/pt/apps-de-novelas-curtas-que-pagam-comparativo/)."
           ]
         }
       ],
@@ -22637,12 +15991,7 @@ export const articles:Record<Locale,Article[]>={
           "afterSectionIndex": 0
         }
       ],
-      "relatedIds": [
-        "pinedrama-rewards",
-        "pinedrama-guide",
-        "pinedrama-vs-dramastack",
-        "short-drama-apps-compared"
-      ]
+      "relatedIds": ["pinedrama-rewards", "pinedrama-guide", "short-drama-apps-compared"]
     },
     {
       "id": "pinedrama-rewards",
@@ -22728,15 +16077,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": false
       },
       "modifiedDate": "2026-11-18",
-      "relatedIds": [
-        "pinedrama",
-        "pinedrama-guide",
-        "short-drama-apps-compared",
-        "dramastack",
-        "cashdrama",
-        "primeopinion",
-        "tiktoklite"
-      ]
+      "relatedIds": ["pinedrama", "pinedrama-guide", "short-drama-apps-compared", "dramastack", "cashdrama", "primeopinion", "tiktoklite"]
     },
     {
       "id": "pinedrama-guide",
@@ -22784,7 +16125,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Dá para baixar ou assistir PineDrama no PC?",
           "paragraphs": [
             "Ao acessar shortdrama.tiktok.com pelo navegador do computador, o portal oficial exibe apenas a página institucional com QR Code e botões para a Google Play e a App Store — não há um player web para assistir às séries direto no navegador nem um programa nativo para Windows (.exe) ou macOS (.dmg).",
-            "Como a TikTok Pte. Ltd. não disponibiliza versão oficial para desktop, evite sites de terceiros que prometem 'baixar PineDrama para PC grátis', pois costumam distribuir instaladores com adware ou emuladores não oficiais. Prefira assistir pelo aplicativo oficial no celular ou tablet e veja também como ele se sai diante de outros aplicativos em [PineDrama vs. DramaStack](/pt/pinedrama-vs-dramastack-qual-melhor-paga-mais/) e no [comparativo de apps de novelas curtas que dizem pagar](/pt/apps-de-novelas-curtas-que-pagam-comparativo/)."
+            "Como a TikTok Pte. Ltd. não disponibiliza versão oficial para desktop, evite sites de terceiros que prometem 'baixar PineDrama para PC grátis', pois costumam distribuir instaladores com adware ou emuladores não oficiais. Prefira assistir pelo aplicativo oficial no celular ou tablet e veja também como ele se sai diante de outros aplicativos no [comparativo de apps de novelas curtas que dizem pagar](/pt/apps-de-novelas-curtas-que-pagam-comparativo/)."
           ],
           "source": {
             "title": "PineDrama: portal oficial de download",
@@ -22881,91 +16222,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": false
       },
       "modifiedDate": "2026-11-23",
-      "relatedIds": [
-        "pinedrama",
-        "pinedrama-rewards",
-        "pinedrama-vs-dramastack",
-        "short-drama-apps-compared"
-      ]
-    },
-    {
-      "id": "pinedrama-vs-dramastack",
-      "app": "pinedrama",
-      "category": "rewards",
-      "slug": "pinedrama-vs-dramastack-qual-melhor-paga-mais",
-      "title": "PineDrama vs. DramaStack (2026): Qual É Melhor, Tem Menos Anúncios e Paga?",
-      "description": "Comparamos PineDrama (do TikTok) e DramaStack lado a lado: saque mínimo (R$ 0,10 no PIX vs R$ 300), anúncios, regras e experiência para assistir mininovelas.",
-      "intro": "Tanto o PineDrama quanto o DramaStack entregam mininovelas verticais junto com uma aba de tarefas e recompensas, gerando dúvida sobre qual vale mais a pena baixar. Quando colocamos os desenvolvedores, as regras escritas e os limites de saque lado a lado, a diferença fica bem evidente.",
-      "sections": [
-        {
-          "heading": "Desenvolvedor e transparência nas regras de pagamento",
-          "paragraphs": [
-            "O PineDrama é publicado pela TikTok Pte. Ltd. (com.ss.android.ttmd.video), dentro da estrutura oficial do TikTok. Já o DramaStack é publicado pela HK Reel Time Technology Limited (com.reeltime.dramastack).",
-            "Enquanto a política de privacidade escrita do DramaStack afirma que moedas virtuais não podem ser convertidas em dinheiro (apesar de uma tela promocional de saque de R$ 300), o PineDrama exibe no Brasil a conversão clara de 30.000 pontos = R$ 1 e opções de PIX começando em R$ 0,10 até R$ 2,00."
-          ],
-          "source": {
-            "title": "PineDrama - Short Dramas na Google Play",
-            "url": "https://play.google.com/store/apps/details?id=com.ss.android.ttmd.video&hl=pt_BR"
-          }
-        },
-        {
-          "heading": "Mínimo de saque versus tempo gasto nos anúncios",
-          "paragraphs": [
-            "No DramaStack, a barra de saque mínimo de R$ 300 é altíssima e não conseguimos comprovar nenhum pagamento, além do conflito com a política escrita. No PineDrama, os valores de saque são pequenos e coerentes com o valor dos pontos, mas o ganho continua mínimo: assistir a 30 anúncios de 30 segundos rende de R$ 0,20 a R$ 0,40 em pontos, e 60 minutos de novelas somam de R$ 0,03 a R$ 0,05.",
-            "Ou seja, nenhum dos dois aplicativos deve ser tratado como fonte de renda."
-          ],
-          "source": {
-            "title": "DramaStack: política de privacidade",
-            "url": "https://www.dramastack.video/privacypolicy.html"
-          }
-        },
-        {
-          "heading": "Qual aplicativo escolher em 2026",
-          "paragraphs": [
-            "Se o seu foco é assistir a dramas curtos com catálogo atualizado e integração com o TikTok, o PineDrama é a escolha mais confiável. Se você procura recompensas reais em dólar ou PayPal no tempo livre, plataformas focadas em pesquisas como Prime Opinion e Pawns.app fazem muito mais sentido do que aplicativos de vídeo."
-          ]
-        }
-      ],
-      "steps": [
-        "Defina seu objetivo: assistir a mininovelas (PineDrama) ou responder pesquisas remuneradas (sites dedicados).",
-        "Verifique sempre o desenvolvedor oficial na Google Play antes de instalar.",
-        "Compare o saque mínimo realista (R$ 0,10 no PIX do PineDrama) contra metas altas como R$ 300.",
-        "Calcule o tempo nos anúncios antes de tentar completar cotas diárias.",
-        "Não gaste dinheiro no app esperando retorno financeiro."
-      ],
-      "pros": [
-        "PineDrama tem respaldo oficial da TikTok Pte. Ltd. e conversão explícita de 30.000 pontos = R$ 1.",
-        "Saques menores no PIX (R$ 0,10 a R$ 2,00) evitam metas quase inalcançáveis de R$ 300."
-      ],
-      "cons": [
-        "Ambos exigem muitos anúncios para quem persegue pontos.",
-        "Nenhum dos dois entrega ganho financeiro relevante por hora."
-      ],
-      "faq": [
-        {
-          "q": "PineDrama ou DramaStack: qual é melhor?",
-          "a": "O PineDrama é superior pelo respaldo do TikTok, interface melhor organizada e regras de pontos bem mais transparentes no Brasil."
-        },
-        {
-          "q": "Por que o DramaStack mostra R$ 300 e o PineDrama começa em R$ 0,10?",
-          "a": "O PineDrama trabalha com micro-recompensas condizentes com sua taxa de 30.000 pontos por R$ 1, enquanto o DramaStack exibe uma barra de R$ 300 junto a termos que dizem que moedas virtuais não são conversíveis."
-        },
-        {
-          "q": "Posso usar o PineDrama só para ver novelas grátis?",
-          "a": "Sim, essa é a melhor maneira de aproveitar o app sem perder tempo com anúncios extras por centavos."
-        }
-      ],
-      "verdict": "O PineDrama vence o DramaStack em confiança, catálogo e transparência nas regras, mas ambos servem apenas para assistir a dramas curtos—não para ganhar dinheiro.",
-      "imageAlt": "Tela de tarefas diárias do PineDrama com taxa de 30.000 = R$ 1",
-      "caption": "No PineDrama, a taxa de 30.000 pontos = R$ 1 aparece visível ao lado das tarefas diárias.",
-      "imageKey": "pinedrama-daily",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramastack-payout",
-        "alt": "Tela de saque do DramaStack com mínimo de R$ 300",
-        "caption": "Já o DramaStack exibe saque mínimo de R$ 300 enquanto a política escrita proíbe conversão de moedas.",
-        "wide": false
-      }
+      "relatedIds": ["pinedrama", "pinedrama-rewards", "short-drama-apps-compared"]
     },
     {
       "id": "cashdrama",
@@ -23048,13 +16305,7 @@ export const articles:Record<Locale,Article[]>={
         "wide": false
       },
       "modifiedDate": "2026-11-18",
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "cashdrama-withdraw",
-        "cashfortunedrama",
-        "dramastack",
-        "primeopinion"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "cashdrama-withdraw", "cashfortunedrama", "dramastack", "primeopinion"]
     },
     {
       "id": "cashdrama-withdraw",
@@ -23223,13 +16474,9 @@ export const articles:Record<Locale,Article[]>={
       "modifiedDate": "2026-11-23",
       "intro": "O DramaBox (publicado pela StoryMatrix Pte. Ltd. na Google Play e na App Store) é um dos principais aplicativos de dramas curtos e mininovelas verticais, com mais de 16 mil séries no catálogo. Ele é gratuito para baixar e libera os primeiros episódios de graça, mas bloqueia a continuação da história exigindo moedas de recompensa, visualização de anúncios ou assinatura paga.",
       "topCallout": {
-        "title": "Atalhos rápidos do DramaBox: Moedas Grátis ou Cancelar Assinatura",
-        "text": "Acesse direto nossos guias passo a passo para desbloquear episódios sem pagar ou cancelar a renovação automática.",
+        "title": "Atalho rápido do DramaBox: Assinatura",
+        "text": "Confira os preços dos planos e como cancelar a renovação automática antes de assinar.",
         "links": [
-          {
-            "label": "Como assistir DramaBox grátis e ganhar moedas (+10 a +60)",
-            "url": "/pt/como-assistir-dramabox-gratis-ganhar-moedas/"
-          },
           {
             "label": "DramaBox: quanto custa e como cancelar a assinatura",
             "url": "/pt/dramabox-quanto-custa-como-cancelar-assinatura/"
@@ -23252,7 +16499,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "DramaBox é pago ou gratuito? Como funcionam os episódios bloqueados",
           "paragraphs": [
             "O DramaBox usa o modelo freemium (misto de acesso grátis e pago). Os primeiros capítulos de qualquer série vêm liberados sem custo para você testar a história; depois disso, os episódios seguintes ficam bloqueados.",
-            "Para continuar assistindo sem pagar em dinheiro, você pode seguir nosso guia de [como ganhar moedas grátis no DramaBox](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) via Earn Rewards (10 a 30 moedas por anúncio, check-in diário e tarefas). Quem quiser liberar tudo na hora precisa comprar pacotes de moedas (Top Up) ou assinar um plano — confira [quanto custa o DramaBox, moedas vs. assinatura VIP e como cancelar](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
+            "Para continuar assistindo sem pagar em dinheiro, você pode ganhar moedas grátis no DramaBox pela tela Earn Rewards (10 a 30 moedas por anúncio, check-in diário e tarefas). Quem quiser liberar tudo na hora precisa comprar pacotes de moedas (Top Up) ou assinar um plano — confira [quanto custa o DramaBox, moedas vs. assinatura VIP e como cancelar](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
           ]
         },
         {
@@ -23307,86 +16554,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Na aba Profile ficam My Wallet, Earn Rewards (+60), Top Up e o atalho Join Membership.",
         "wide": false
       },
-      "relatedIds": [
-        "dramabox-coins",
-        "dramabox-subscription",
-        "pinedrama"
-      ]
-    },
-    {
-      "id": "dramabox-coins",
-      "app": "dramabox",
-      "category": "rewards",
-      "slug": "como-assistir-dramabox-gratis-ganhar-moedas",
-      "title": "Como Assistir DramaBox Grátis (2026): Ganhar Moedas, Anúncios e Tarefas",
-      "description": "Veja como conseguir moedas grátis no DramaBox para desbloquear episódios bloqueados: check-in de 7 dias (+10 a +50), anúncios de 30 e 10 moedas e bônus de tarefas.",
-      "modifiedDate": "2026-11-18",
-      "intro": "Depois dos primeiros episódios gratuitos no DramaBox, o restante da série fica bloqueado por moedas. Mesmo assim, você não precisa assinar nem gastar dinheiro: o aplicativo oferece a central Earn Rewards, onde é possível acumular Reward Coins assistindo anúncios, fazendo check-in diário e concluindo tarefas simples.",
-      "sections": [
-        {
-          "heading": "Todas as formas oficiais de ganhar moedas grátis no DramaBox",
-          "paragraphs": [
-            "Entre em Profile e toque em Earn Rewards (ou no ícone de presente no topo da tela inicial) para acompanhar seu saldo de Reward Coins. Na nossa inspeção do app, o check-in diário de 7 dias paga +10 moedas nos dias 1 e 2, +20 nos dias 3 e 4, +25 no dia 5, +30 no dia 6 e +50 moedas no dia 7.",
-            "Logo abaixo do calendário aparece o botão 'Watch Ad to earn 30 coins'. Descendo a tela em Earn Rewards, você também encontra a missão repetível 'Earn rewards (0/30) — Watch a video to earn 10 coins' (até 30 vídeos por ciclo), além de tarefas únicas: Login with any account (+60), ativar notificações push (+60), entrar no canal do Telegram (+30), seguir no Facebook (+20) e seguir no YouTube (+20)."
-          ]
-        },
-        {
-          "heading": "Quantos episódios dá para liberar e por que evitar APK mod",
-          "paragraphs": [
-            "Juntando o check-in inicial, as tarefas únicas (+190 moedas somadas) e os anúncios diários de 10 a 30 moedas, você já consegue destravar vários capítulos sem pagar nada. Como muitas mininovelas passam de 60 episódios, quem assiste só no modo gratuito costuma liberar alguns capítulos por dia — ou avaliar se vale mais comprar um pacote avulso frente ao plano VIP em nosso guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/).",
-            "Evite sites que prometem 'gerador de moedas grátis no DramaBox' ou 'DramaBox APK infinito'. O controle das moedas fica nos servidores da StoryMatrix e APKs modificados podem roubar dados do celular. Se quiser conhecer outra opção de dramas curtos gratuita, confira também nosso [review completo do PineDrama](/pt/pinedrama-e-confiavel-review-completo/)."
-          ],
-          "source": {
-            "title": "DramaBox na Google Play (StoryMatrix)",
-            "url": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&hl=pt_BR"
-          }
-        }
-      ],
-      "steps": [
-        "Abra o DramaBox, toque em Profile no canto inferior direito e entre em Earn Rewards.",
-        "Faça o check-in diário para receber de +10 a +50 moedas conforme a sequência de dias.",
-        "Toque em 'Watch Ad to earn 30 coins' e use também os vídeos diários de 10 moedas (até 30 por dia).",
-        "Conclua as tarefas únicas como vincular conta (+60), ativar notificações (+60) e seguir redes sociais (+20 a +30).",
-        "Volte ao episódio bloqueado da sua série e confirme o desbloqueio com suas Reward Coins."
-      ],
-      "pros": [
-        "Diversas formas gratuitas de ganhar moedas (check-in de 7 dias, anúncio de 30 moedas e até 30 vídeos de 10 moedas).",
-        "Não exige cadastrar cartão de crédito nem ativar teste pago."
-      ],
-      "cons": [
-        "Assistir anúncios para juntar 10–30 moedas por vez é lento para maratonar séries longas no mesmo dia.",
-        "As tarefas de login e redes sociais pagam o bônus apenas uma vez por conta."
-      ],
-      "faq": [
-        {
-          "q": "Como ganhar moedas grátis no DramaBox?",
-          "a": "Acesse Profile -> Earn Rewards para resgatar o check-in de 7 dias (+10 a +50 moedas), assistir anúncios de 30 e 10 moedas e fazer tarefas como login (+60)."
-        },
-        {
-          "q": "DramaBox APK com moedas infinitas funciona?",
-          "a": "Não é seguro e não libera acesso real no servidor. Use apenas o app oficial da Google Play ou App Store."
-        },
-        {
-          "q": "Dá para assistir DramaBox de graça sem pagar assinatura?",
-          "a": "Sim. Os primeiros capítulos são livres e os seguintes podem ser desbloqueados aos poucos com moedas ganhas em anúncios e tarefas diárias."
-        }
-      ],
-      "verdict": "Dá para assistir DramaBox grátis combinando os episódios iniciais liberados com o check-in diário e os anúncios da aba Earn Rewards — basta ter paciência e evitar APKs modificados.",
-      "imageAlt": "Tela Reward coins do DramaBox com check-in de 7 dias, Watch Ad to earn 30 coins e tarefas Earn Rewards",
-      "caption": "Na tela Reward coins ficam o check-in de 7 dias (+10 a +50), o botão de 30 moedas por anúncio e as tarefas de +20 a +60.",
-      "imageKey": "dramabox-coins",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramabox-catalog",
-        "alt": "Catálogo de mininovelas do DramaBox",
-        "caption": "As Reward Coins acumuladas servem para desbloquear capítulos em qualquer série do catálogo.",
-        "wide": false
-      },
-      "relatedIds": [
-        "dramabox",
-        "dramabox-subscription",
-        "pinedrama"
-      ]
+      "relatedIds": ["dramabox-subscription", "pinedrama"]
     },
     {
       "id": "dramabox-subscription",
@@ -23402,8 +16570,8 @@ export const articles:Record<Locale,Article[]>={
         "text": "Quer liberar capítulos sem cartão de crédito ou já assinou e precisa desativar a cobrança semanal?",
         "links": [
           {
-            "label": "Como ganhar moedas grátis no DramaBox (+10 a +60)",
-            "url": "/pt/como-assistir-dramabox-gratis-ganhar-moedas/"
+            "label": "Análise do DramaBox: moedas grátis e uso sem pagar",
+            "url": "/pt/dramabox-e-pago-ou-gratuito-confiavel-review/"
           }
         ]
       },
@@ -23423,7 +16591,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Preço das moedas (Top Up) vs. plano VIP semanal e anual: o que compensa",
           "paragraphs": [
             "Na nossa inspeção verificada na Google Play Brasil, o DramaBox exibiu o Plano Semanal promocional a R$ 34,99/semana nas 3 primeiras semanas (24%–25% de desconto sobre o valor cheio de R$ 45,99/semana) e o Plano Anual por R$ 459,99/ano (equivalente a R$ 8,83/semana). Embora o valor mude fora do Brasil, a lógica financeira é a mesma: o VIP semanal pesa bastante se ficar renovando, o plano anual só compensa para quem assiste o ano inteiro e a recarga Top Up serve para destravar capítulos pontuais sem compromisso recorrente.",
-            "A melhor escolha depende do seu ritmo de consumo. Se você quer apenas concluir uma série eventual de 60 a 100 episódios, use primeiro todas as missões grátis de [moedas no Earn Rewards](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) e avalie se uma recarga pontual em Top Up fecha a conta sem risco de renovação. Se vai maratonar várias séries completas dentro de poucos dias, o VIP semanal libera tudo na hora (desde que você cancele logo em seguida), enquanto quem assiste sem pressa economiza usando apenas anúncios diários."
+            "A melhor escolha depende do seu ritmo de consumo. Se você quer apenas concluir uma série eventual de 60 a 100 episódios, use primeiro todas as missões grátis de [moedas no Earn Rewards](/pt/dramabox-e-pago-ou-gratuito-confiavel-review/) e avalie se uma recarga pontual em Top Up fecha a conta sem risco de renovação. Se vai maratonar várias séries completas dentro de poucos dias, o VIP semanal libera tudo na hora (desde que você cancele logo em seguida), enquanto quem assiste sem pressa economiza usando apenas anúncios diários."
           ],
           "image": {
             "key": "dramabox-membership",
@@ -23561,353 +16729,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "Na aba Profile ficam separadas as três opções do DramaBox: Top Up (recarga avulsa), Earn Rewards (moedas grátis) e Join Membership (VIP).",
       "imageKey": "dramabox-profile",
       "imageWide": false,
-      "relatedIds": [
-        "dramabox",
-        "dramabox-coins",
-        "pinedrama",
-        "short-drama-apps-compared"
-      ]
-    },
-    {
-      "id": "nordvpn-vs-surfshark",
-      "app": "nordvpn",
-      "category": "tools",
-      "slug": "nordvpn-vs-surfshark-comparativo-2026",
-      "title": "NordVPN vs. Surfshark (2026): Velocidade, Preço, Dispositivos e Qual Escolher",
-      "description": "Compare NordVPN vs. Surfshark em 2026: preços dos planos de 2 anos, limite de aparelhos (10 vs. ilimitados), velocidade NordLynx vs. WireGuard e segurança.",
-      "intro": "NordVPN e Surfshark pertencem ao mesmo grupo controlador, a Nord Security, mas atendem perfis diferentes. A NordVPN foca em velocidade consistente em conexões distantes, rede maior de servidores e recursos avançados, enquanto o Surfshark se destaca pelo preço mais baixo em planos longos e conexões simultâneas ilimitadas.",
-      "sections": [
-        {
-          "heading": "Preço e limite de aparelhos: 10 dispositivos vs. ilimitados",
-          "paragraphs": [
-            "A diferença mais prática no dia a dia está em quantas telas uma única assinatura protege. A NordVPN limita cada conta a 10 dispositivos simultâneos, o que atende bem uma pessoa com celular, notebook, tablet e TV. Já o Surfshark libera conexões simultâneas ilimitadas, facilitando proteger toda a família com um único login.",
-            "Nos planos de 2 anos, o Surfshark costuma ter o valor inicial mais baixo (na faixa de US$ 2,39–2,49/mês em promoções), enquanto a NordVPN normalmente começa um pouco acima (cerca de US$ 2,99–3,49/mês). Confira sempre o valor de renovação na página final antes de assinar."
-          ],
-          "cta": {
-            "label": "Conferir planos do Surfshark com aparelhos ilimitados",
-            "url": "https://www.dpbolvw.net/click-101927870-15438560-1759355883000",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Velocidade, rede de servidores e recursos extras",
-          "paragraphs": [
-            "Ambas usam servidores de 10 Gbps, infraestrutura somente em RAM, política auditada de zero registros e protocolos baseados em WireGuard. A NordVPN roda o protocolo próprio NordLynx em mais de 8.400 servidores em 111+ países, entregando latência ligeiramente menor em rotas internacionais. O Surfshark usa WireGuard padrão em cerca de 4.500+ servidores em 100 países, mantendo folga para streaming em 4K e videochamadas.",
-            "Nos extras, a NordVPN traz Proteção contra ameaças Pro (bloqueio de rastreadores e domínios maliciosos), Double VPN e Meshnet para conectar seus próprios dispositivos em rede privada. O Surfshark responde com bloqueador CleanWeb, túnel dividido Bypasser e pacotes Surfshark One com antivírus e ID alternativo."
-          ],
-          "cta": {
-            "label": "Ver planos oficiais da NordVPN e NordLynx",
-            "url": "https://www.kqzyfj.com/click-101927870-14471514-1764883017000",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Qual VPN combina mais com a sua rotina?",
-          "paragraphs": [
-            "Escolha a NordVPN se você viaja bastante, depende de servidores distantes para trabalho ou streaming e quer Meshnet ou Double VPN. Escolha o Surfshark se busca o menor custo no plano de 2 anos ou precisa proteger mais de 10 celulares, notebooks e TVs ao mesmo tempo."
-          ],
-          "source": {
-            "title": "NordVPN: O que é NordLynx?",
-            "url": "https://nordvpn.com/features/nordlynx/"
-          }
-        }
-      ],
-      "steps": [
-        "Conte quantos celulares, notebooks, tablets e smart TVs ficam conectados ao mesmo tempo (até 10 na NordVPN; ilimitados no Surfshark).",
-        "Compare a tarifa promocional de 2 anos e o preço de renovação nos dois sites oficiais.",
-        "Instale o app oficial no aparelho principal e ative o Kill Switch junto com Proteção contra ameaças ou CleanWeb.",
-        "Conecte-se ao servidor mais próximo usando NordLynx (NordVPN) ou WireGuard (Surfshark) para ter menor latência."
-      ],
-      "pros": [
-        "NordVPN oferece rede maior (8.400+ servidores), ótima estabilidade no NordLynx e Meshnet.",
-        "Surfshark garante dispositivos simultâneos ilimitados e menor preço inicial em planos de 2 anos."
-      ],
-      "cons": [
-        "Ambas ficam mais caras na cobrança mensal avulsa ou após a renovação do ciclo promocional.",
-        "NordVPN limita a conta a 10 aparelhos simultâneos e o Surfshark tem rede total menor."
-      ],
-      "faq": [
-        {
-          "q": "NordVPN e Surfshark são da mesma empresa?",
-          "a": "Sim, ambas fazem parte da Nord Security, mas operam com servidores, aplicativos e tabelas de preços independentes."
-        },
-        {
-          "q": "Qual é mais rápida em 2026: NordVPN ou Surfshark?",
-          "a": "As duas entregam alta velocidade via WireGuard para vídeo em 4K, com leve vantagem da NordVPN (NordLynx) em servidores internacionais distantes."
-        },
-        {
-          "q": "Qual VPN vale mais a pena para família ou muitos aparelhos?",
-          "a": "O Surfshark leva vantagem se você precisa conectar mais de 10 dispositivos ao mesmo tempo por oferecer conexões ilimitadas."
-        }
-      ],
-      "verdict": "Vá de Surfshark pelo custo-benefício e aparelhos ilimitados em casa; vá de NordVPN pela maior rede de servidores, velocidade internacional e Meshnet.",
-      "imageAlt": "Comparativo NordVPN vs. Surfshark 2026 em velocidade, preço e dispositivos",
-      "caption": "Comparativo entre NordVPN e Surfshark em planos de 2 anos, protocolo NordLynx/WireGuard e limite de dispositivos.",
-      "imageKey": "nordvpn",
-      "imageWide": true
-    },
-    {
-      "id": "freecash-reviews",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-e-confiavel-paga-mesmo-avaliacoes",
-      "title": "Freecash é Confiável? Avaliação de Pagamentos, Saldo Pendente e Regras",
-      "description": "Avaliação documental do Freecash: quem opera o serviço, o que significam os estados do saldo, restrições e limites do que verificamos sobre pagamentos.",
-      "intro": "O Freecash tem uma empresa identificável e regras públicas de recompensas e resgate. Isso demonstra a existência do serviço, mas não garante que uma oferta específica será rastreada ou que todo saque será aprovado. Esta avaliação separa essas questões sem prometer renda fácil.",
-      "sections": [
-        {
-          "heading": "O que verificamos e o que não foi testado",
-          "paragraphs": [
-            "Revisamos a ajuda e os termos oficiais em 15 de novembro de 2026, além de imagens guardadas anteriormente. Nossa captura do Android informa que não há ofertas; ela não demonstra o catálogo de outras contas. Não completamos um ciclo de ganhos nem testamos um saque de forma independente para esta avaliação.",
-            "Os termos identificam a Almedia GmbH como responsável pelo serviço principal e condicionam o resgate à elegibilidade e à verificação. Compare as regras com o histórico da sua conta: um total promocional ou uma nota isolada não determina seu resultado provável."
-          ],
-          "source": {
-            "title": "Freecash: termos e empresa responsável",
-            "url": "https://freecash.com/en/policies/terms"
-          }
-        },
-        {
-          "heading": "Sem registro, não reivindicada e pendente são situações diferentes",
-          "paragraphs": [
-            "Uma ação sem registro ainda não aparece como concluída. Uma recompensa não reivindicada (Unclaimed) espera o botão Claim quando essa função se aplica. Pending indica uma verificação antes de entrar no saldo disponível. Um saque pendente depois do pedido de pagamento pertence a outra etapa.",
-            "Identifique a etapa antes de procurar suporte. Guarde nome da oferta, prova da meta e status, em vez de repetir a atividade ou comprar outra meta na tentativa de fazer a anterior aparecer."
-          ],
-          "source": {
-            "title": "Freecash: como reivindicar recompensas de ofertas",
-            "url": "https://freecash.com/academy/en/support/offer/miscellaneous/how-to-claim-offer-rewards"
-          },
-          "cta": {
-            "label": "Confira requisitos e status do saque no Freecash",
-            "url": "/pt/freecash-codigo-bonus-como-sacar-dinheiro/"
-          }
-        },
-        {
-          "heading": "Regras de conta e escolha sobre privacidade",
-          "paragraphs": [
-            "As regras oficiais limitam o serviço a uma conta por residência e proíbem VPN, incluindo iCloud Private Relay. Use dados verdadeiros e procure suporte para resolver uma conta existente em vez de criar outra.",
-            "O rastreamento utiliza dados de atividade e determinadas permissões. Leia cada solicitação antes de aceitar. Se os dados exigidos para uma oferta ou verificação de identidade não forem adequados para você, pule a atividade; a recompensa não obriga a aceitar uma permissão."
-          ],
-          "source": {
-            "title": "Freecash: restrições de conta",
-            "url": "https://freecash.com/academy/en/support/account/restrictions/how-can-i-ensure-that-my-freecash-account-will-not-be-banned"
-          }
-        },
-        {
-          "heading": "Quando continuar e quando parar",
-          "paragraphs": [
-            "Continue apenas se entender as condições, uma primeira ação for registrada e a possível recompensa justificar seu tempo. Pare de acrescentar esforço ou compras quando o rastreamento falhar, o prazo for inviável ou você não aceitar os requisitos de saque.",
-            "A ausência de crédito, sozinha, não identifica a causa. Peça a investigação do registro específico e guarde a resposta. Abrir um chamado não garante aprovação da recompensa."
-          ]
-        }
-      ],
-      "steps": [
-        "Confira a empresa responsável e as regras atuais.",
-        "Identifique se o problema é rastreamento, reivindicação, revisão da recompensa ou saque.",
-        "Guarde as condições e as provas da meta exata.",
-        "Use o suporte adequado sem abrir outra conta.",
-        "Reavalie tempo e dados exigidos antes de continuar."
-      ],
-      "pros": [
-        "Empresa identificável e ajuda pública para problemas de conta e recompensas.",
-        "Os estados permitem investigar cada atraso separadamente."
-      ],
-      "cons": [
-        "Esta avaliação não verifica um saque de forma independente.",
-        "Rastreamento, verificação e condições podem impedir a liberação da recompensa."
-      ],
-      "faq": [
-        {
-          "q": "Ter uma conta real no Freecash garante pagamento?",
-          "a": "Não. A atividade precisa cumprir suas regras, ser creditada e passar pelos controles de resgate e verificação aplicáveis."
-        },
-        {
-          "q": "Saldo pendente significa que perdi o dinheiro?",
-          "a": "Não necessariamente. Diferencie a recompensa em análise do saque em processamento: os estados e os caminhos de suporte são distintos."
-        },
-        {
-          "q": "Duas pessoas na mesma casa podem criar contas?",
-          "a": "As regras publicadas limitam o Freecash a uma conta por residência. Consulte o suporte antes de outra pessoa se cadastrar."
-        }
-      ],
-      "verdict": "O Freecash é um serviço de recompensas identificável; a decisão útil é se uma oferta concreta compensa suas condições. Não apresentamos ganhos garantidos nem capturas como provas independentes de pagamento.",
-      "imageAlt": "Painel do link de indicação do Freecash com identificador 3C7GKG",
-      "caption": "Esta captura guardada mostra um link de indicação, não um comprovante de saque.",
-      "modifiedDate": "2026-11-15"
-    },
-    {
-      "id": "freecash-bonus-cashout",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-codigo-bonus-como-sacar-dinheiro",
-      "title": "Código Freecash e Como Sacar (2026): Mínimo, Taxas do PayPal e Status",
-      "description": "Diferença entre convite e bônus, mínimo regional do primeiro saque, percentual e taxa fixa do PayPal, e como acompanhar o pedido de pagamento.",
-      "intro": "Um identificador de convite, um bônus promocional e o saldo disponível para saque são coisas diferentes. Este guia explica cada etapa e corrige uma simplificação comum: sacar pelo PayPal pode custar mais que o percentual de 5%.",
-      "sections": [
-        {
-          "heading": "Código de convite, bônus ou sorteio?",
-          "paragraphs": [
-            "3C7GKG é o identificador do nosso [guia de ofertas e convite do Freecash](/pt/freecash-ofertas-convites/). Ele não promete um bônus fixo. O Freecash documenta separadamente códigos de bônus e de loteria: estes últimos entregam participações em sorteio, não um valor garantido em dinheiro.",
-            "Use a opção e a promoção exibidas na sua conta. Um código pode expirar, esgotar ou ser restrito a determinados perfis. Não pague terceiros para desbloquear códigos nem compartilhe seu acesso com um suposto gerador."
-          ],
-          "source": {
-            "title": "Freecash: tipos e disponibilidade de códigos",
-            "url": "https://freecash.com/academy/en/support/account/rewards/where-freecash-codes"
-          }
-        },
-        {
-          "heading": "Confira o requisito inicial da sua região",
-          "paragraphs": [
-            "A ajuda atual informa US$25 como mínimo do primeiro saque, com diferenças regionais, além de verificação de e-mail e identidade. A tela Cashout mostra o valor exato da sua conta. Depois, vale o mínimo do método escolhido. Para entender o funcionamento geral e as avaliações da plataforma, veja também nossa análise sobre se o [Freecash é confiável e paga mesmo](/pt/freecash-e-confiavel-paga-mesmo-avaliacoes/).",
-            "Confira isso antes de juntar saldo — especialmente ao escolher metas no nosso guia de [jogos e ofertas do Freecash](/pt/freecash-jogos-e-ofertas-como-ganhar-mais/). Envie a verificação apenas pelo processo oficial e não use uma captura de outro país como confirmação da sua elegibilidade."
-          ],
-          "source": {
-            "title": "Freecash: requisitos do primeiro saque",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/first-cashout-requirements"
-          }
-        },
-        {
-          "heading": "PayPal: 5% e taxa fixa em valores pequenos",
-          "paragraphs": [
-            "O guia do PayPal informa 5%, mais US$1 nas opções de US$5, US$10 e US$20. As opções maiores não acrescentam esse dólar. Confira o custo exato na sua tela antes de confirmar ou compare com alternativas nos guias [Pawns.app vs Freecash](/pt/pawns-app-vs-freecash-qual-o-melhor-para-ganhar-dinheiro/) e [Swagbucks ou Freecash](/pt/swagbucks-ou-freecash-comparativo-sites-recompensas/).",
-            "Exemplo: se essas regras se aplicarem à opção de US$10, as taxas somam US$1,50 e restam US$8,50 depois desses custos do Freecash, antes de eventual conversão adicional. É um exemplo de cálculo, não um pagamento que recebemos. Compare o valor final utilizável."
-          ],
-          "source": {
-            "title": "Freecash: taxas atuais de saque pelo PayPal",
-            "url": "https://freecash.com/academy/en/support/withdrawal/cash/how-withdraw-to-paypal"
-          }
-        },
-        {
-          "heading": "Acompanhe o pedido e o e-mail de resgate",
-          "paragraphs": [
-            "Depois de pedir a retirada, consulte My Withdrawals. A ajuda explica que o PayPal normalmente usa a Tremendous — fluxo semelhante ao detalhado em nosso guia sobre [como sacar no Pawns.app e taxas por método](/pt/pawns-app-como-sacar-metodos-bono-convite/); siga o e-mail de resgate quando o pedido for enviado. Confira a caixa do endereço informado e a pasta de spam.",
-            "Uma análise de segurança e uma transferência bancária têm esperas diferentes. Consulte o prazo do método escolhido e procure suporte se aparecer Rejected ou a janela informada for ultrapassada. Não repita o pedido apenas porque o e-mail ainda não chegou."
-          ],
-          "source": {
-            "title": "Freecash: análise e entrega de saques",
-            "url": "https://freecash.com/academy/en/support/withdrawal/issues/why-withdrawal-pending"
-          }
-        }
-      ],
-      "steps": [
-        "Leia as condições do código e não conte um bônus sem crédito como saldo disponível.",
-        "Confira mínimo regional e verificação na tela Cashout.",
-        "Compare valor, taxa, moeda e método antes de confirmar.",
-        "Use o e-mail correto e guarde a referência da transação.",
-        "Acompanhe My Withdrawals e o e-mail de resgate aplicável."
-      ],
-      "pros": [
-        "A ajuda explica a verificação e o processo para receber o pagamento.",
-        "A confirmação permite conferir o custo final antes de enviar o pedido."
-      ],
-      "cons": [
-        "Saques pequenos no PayPal podem acrescentar taxa fixa aos 5%.",
-        "Mínimos, disponibilidade e processamento dependem da região e do método."
-      ],
-      "faq": [
-        {
-          "q": "O primeiro mínimo é sempre US$25?",
-          "a": "A ajuda informa US$25, mas admite diferenças regionais. Confira o valor na sua tela Cashout."
-        },
-        {
-          "q": "O PayPal cobra só 5%?",
-          "a": "O guia atual acrescenta US$1 nas opções de US$5, US$10 e US$20. Confirme a tarifa aplicável à sua conta."
-        },
-        {
-          "q": "E-mail de confirmação já é o pagamento?",
-          "a": "Nem sempre. Algumas mensagens confirmam o pedido; o e-mail de resgate da Tremendous pode exigir outra ação. Confira status e instruções na sua conta."
-        }
-      ],
-      "verdict": "Confira o mínimo regional e o valor líquido antes de pedir o pagamento. Não escolha uma recompensa menos útil só para evitar taxa nem presuma que o convite garante um bônus.",
-      "imageAlt": "Painel do link de indicação do Freecash com identificador 3C7GKG",
-      "caption": "Esta captura guardada mostra um link de indicação, não um comprovante de saque.",
-      "relatedIds": [
-        "freecash",
-        "freecash-reviews",
-        "freecash-games-offers",
-        "pawns-vs-freecash",
-        "swagbucks-vs-freecash"
-      ],
-      "modifiedDate": "2026-11-18"
-    },
-    {
-      "id": "freecash-games-offers",
-      "app": "freecash",
-      "category": "rewards",
-      "slug": "freecash-jogos-e-ofertas-como-ganhar-mais",
-      "title": "Jogos e Ofertas no Freecash (2026): Como Escolher e Acompanhar Metas",
-      "description": "Compare jogos do Freecash por metas alcançáveis, prazos e gastos. Confira o rastreamento e documente créditos ausentes sem perseguir o total anunciado.",
-      "intro": "A maior recompensa anunciada não identifica o melhor jogo do Freecash para você. O catálogo muda e o total pode juntar metas difíceis ou pagas. Este é um método para avaliar as ofertas da sua conta, não um ranking de jogos que testamos.",
-      "sections": [
-        {
-          "heading": "Compare metas alcançáveis, não o máximo",
-          "paragraphs": [
-            "Anote cada meta separadamente: ação exigida, prazo, recompensa, regra de novo usuário e compra necessária. Confira se o prazo começa ao abrir a oferta, instalar o jogo ou concluir outra etapa; siga a descrição daquela oferta.",
-            "Separe as etapas que espera cumprir sem gastar das que exigem compra ou progresso final incerto. Se as etapas gratuitas não interessam, um total alto não é um bom motivo para instalar."
-          ]
-        },
-        {
-          "heading": "Um exemplo simples para comparar duas ofertas",
-          "paragraphs": [
-            "Exemplo hipotético: a oferta A anuncia US$100, mas apenas US$2 das metas cabem no seu tempo disponível. A oferta B anuncia US$8, com US$4 de metas que você pretende tentar no mesmo período. Compare os US$2 e US$4 alcançáveis, não os US$100 e US$8 do anúncio. São valores inventados para explicar a conta, não ofertas atuais.",
-            "Desconte compras necessárias e considere a incerteza. Uma meta que depende de gasto é um custo que você pode perder se a atividade não for validada. Defina limites antes de jogar, em vez de aumentá-los para recuperar tempo já gasto."
-          ]
-        },
-        {
-          "heading": "Confira o rastreamento antes de investir mais tempo",
-          "paragraphs": [
-            "A lista oficial orienta instalar pelo caminho da oferta, manter o mesmo aparelho, evitar jogos já instalados e conferir as permissões de rastreamento. VPN, bloqueadores e DNS personalizado podem interromper o registro.",
-            "Leia as permissões primeiro. Se não quiser permitir o rastreamento, pule a oferta. Não remova proteções sem entender a mudança nem presuma que alterar uma configuração depois da conclusão recriará eventos perdidos."
-          ],
-          "source": {
-            "title": "Freecash: conferências de rastreamento",
-            "url": "https://freecash.com/academy/en/support/offer/tracking/avoid-these-mistakes-while-tracking"
-          }
-        },
-        {
-          "heading": "O que guardar quando uma instalação ou meta não aparece",
-          "paragraphs": [
-            "Guarde condições originais, nome da oferta, horário de início, prazo, identificador de jogador e capturas da meta concluída. Consulte My Offers e a ferramenta de solução de problemas antes de gastar mais ou reinstalar.",
-            "Para uma primeira instalação que não aparece, o guia oficial pede esperar 48 horas antes de abrir um chamado manual com as provas. Siga o prazo ou processo específico da sua tarefa. A investigação não garante crédito."
-          ],
-          "source": {
-            "title": "Freecash: problemas da primeira instalação",
-            "url": "https://freecash.com/academy/en/support/offer/tracking/troubleshoot-first-install-tracking"
-          }
-        }
-      ],
-      "steps": [
-        "Anote ação, prazo e recompensa de cada meta.",
-        "Compare somente as etapas que tentaria dentro dos seus limites.",
-        "Confira a elegibilidade de novo usuário e as permissões antes de instalar.",
-        "Comece pela oferta e confirme o registro de uma ação inicial.",
-        "Guarde provas e use o suporte indicado se o crédito não aparecer."
-      ],
-      "pros": [
-        "Comparar metas individuais deixa o compromisso real mais claro.",
-        "Guardar provas desde o início facilita explicar um crédito ausente."
-      ],
-      "cons": [
-        "O catálogo muda e a oferta de outra pessoa pode não estar disponível.",
-        "Metas finais, compras e falhas de rastreamento podem tornar o total anunciado inviável."
-      ],
-      "faq": [
-        {
-          "q": "Qual jogo do Freecash paga mais?",
-          "a": "O total anunciado não permite uma resposta universal. Compare metas elegíveis, prazo, gastos e tempo nas ofertas da sua conta."
-        },
-        {
-          "q": "Vale comprar no jogo para conseguir uma recompensa?",
-          "a": "Só considere uma compra depois de entender as regras e aceitar que pode não haver recompensa. Uma meta anunciada não garante reembolso."
-        },
-        {
-          "q": "Reinstalar o jogo me torna um novo usuário?",
-          "a": "Não. O guia alerta que jogos já instalados não cumprem a condição de nova instalação. Reinstalar não apaga esse histórico."
-        }
-      ],
-      "verdict": "Escolha pelas metas alcançáveis e pelos seus limites. Confira o primeiro registro cedo e guarde as condições originais antes de dedicar mais tempo ou dinheiro.",
-      "imageAlt": "Painel do link de indicação do Freecash com identificador 3C7GKG",
-      "caption": "Esta captura guardada mostra um link de indicação, não um comprovante de saque.",
-      "modifiedDate": "2026-11-15"
+      "relatedIds": ["dramabox", "pinedrama", "short-drama-apps-compared"]
     },
     {
       "id": "attapoll",
@@ -23981,7 +16803,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Como avaliar se vale seu tempo",
           "paragraphs": [
             "Para avaliar se o app vale seu tempo, observe o que aconteceu nas suas próprias participações. Anote o tempo realmente gasto e confira o saldo que foi confirmado. Esse registro pode incluir tentativas sem recompensa; olhar só para pesquisas aprovadas daria uma impressão incompleta.",
-            "O tempo estimado na lista ajuda a escolher uma oferta, mas não basta para projetar renda por hora ou por mês. Defina quanto tempo pretende dedicar ao aplicativo e reavalie conforme a sua experiência, sem assumir que o resultado de uma pesquisa se repetirá. Se estiver decidindo entre crédito da Play Store e saque em dinheiro, veja nosso [comparativo entre Google Opinion Rewards, Prime Opinion e AttaPoll](/pt/google-opinion-rewards-vs-prime-opinion-qual-paga-mais/)."
+            "O tempo estimado na lista ajuda a escolher uma oferta, mas não basta para projetar renda por hora ou por mês. Defina quanto tempo pretende dedicar ao aplicativo e reavalie conforme a sua experiência, sem assumir que o resultado de uma pesquisa se repetirá. Se estiver decidindo entre crédito da Play Store e saque em dinheiro, veja nosso [comparativo de apps de recompensas: dinheiro, pontos ou crédito](/pt/apps-recompensas-dinheiro-pontos-credito/)."
           ]
         }
       ],
@@ -24040,12 +16862,7 @@ export const articles:Record<Locale,Article[]>={
         }
       ],
       "modifiedDate": "2026-11-18",
-      "relatedIds": [
-        "attapoll-convite",
-        "attapoll-saque",
-        "opinion-vs-primeopinion-attapoll",
-        "attapoll-jogos"
-      ],
+      "relatedIds": ["attapoll-convite", "attapoll-saque", "compare", "attapoll-jogos"],
       "tables": [
         {
           "heading": "Exemplos de pesquisas na conta da captura (15/11/2026)",
@@ -24086,6 +16903,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "attapoll",
       "category": "rewards",
       "slug": "como-sacar-no-attapoll",
+      "modifiedDate": "2026-12-16",
       "title": "Como sacar no AttaPoll: PayPal, mínimo e prazo",
       "description": "Saiba como solicitar um saque no AttaPoll, consultar o mínimo e conferir PayPal, Revolut e cartões-presente. Entenda também o que fazer se houver atraso.",
       "intro": "Para solicitar um saque no AttaPoll, abra a Carteira, escolha Retirada e consulte as opções da sua conta. Confira o mínimo do método escolhido e os dados de uma conta de pagamento que pertença a você antes de enviar o pedido. A seguir, veja como interpretar as telas, acompanhar a solicitação e procurar ajuda quando o pagamento não chegar.",
@@ -24166,6 +16984,18 @@ export const articles:Record<Locale,Article[]>={
             "url": "https://attapoll.app/join/cgfky",
             "sponsored": true
           }
+        },
+        {
+          "heading": "Nossa prova de pagamento: US$ 3,32 da ATTAPOLL LTD no PayPal",
+          "paragraphs": [
+            "A notificação do PayPal chegou em 30 de novembro de 2026. O cabeçalho da mensagem marca 07:01, e a visualização do e-mail no celular mostra 7:05 — reportamos os dois horários como apareceram, sem inventar explicação. A notificação vem do PayPal, e o corpo identifica a ATTAPOLL LTD como quem enviou o dinheiro: \"ATTAPOLL LTD enviou US$ 3,32 para você\".",
+            "Como nossa conta de teste está configurada no Brasil, o recibo veio em português, mas o valor está em dólares. Antes de publicar o print, apagamos os dados pessoais: endereços de e-mail e identificadores da conta. Ficou visível quem enviou e quanto; a data está na legenda da imagem, registrada a partir da notificação original."
+          ],
+          "image": {
+            "key": "attapoll-paypal",
+            "alt": "Comprovante de e-mail do PayPal mostrando a ATTAPOLL LTD enviando US$ 3,32, com dados pessoais ocultados.",
+            "caption": "A notificação do PayPal do nosso saque de US$ 3,32 no AttaPoll, recebida em 30 de novembro de 2026 às 07:01. O texto do e-mail está em português (\"ATTAPOLL LTD enviou US$ 3,32 para você\"); os dados pessoais foram ocultados."
+          }
         }
       ],
       "steps": [
@@ -24232,9 +17062,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/pt-pt/como-pedir-um-pagamento-por-paypal-com-attapoll/"
         }
       ],
-      "relatedIds": [
-        "attapoll"
-      ],
+      "relatedIds": ["attapoll"],
       "tables": [
         {
           "heading": "Métodos de pagamento exibidos na conta da captura",
@@ -24386,10 +17214,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/pt-br/termos-e-condicoes/"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque"
-      ],
+      "relatedIds": ["attapoll", "attapoll-saque"],
       "tables": [
         {
           "heading": "Ofertas de jogos na lista da captura (15/11/2026)",
@@ -24589,11 +17414,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/pt-br/ajuda/"
         }
       ],
-      "relatedIds": [
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-jogos"
-      ],
+      "relatedIds": ["attapoll", "attapoll-saque", "attapoll-jogos"],
       "stepsSectionIndex": 0,
       "imageWide": false,
       "modifiedDate": "2026-11-19",
@@ -24780,156 +17601,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/pt"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-baixar",
-        "tiktoklite"
-      ]
-    },
-    {
-      "id": "tiktoklite-baixar",
-      "app": "tiktoklite",
-      "category": "guides",
-      "slug": "baixar-tiktok-lite",
-      "title": "Baixar TikTok Lite 2026: link oficial, Android, iPhone e código DL70959891",
-      "description": "Veja como baixar o TikTok Lite grátis e seguro no Android (com.zhiliaoapp.musically.go), o que observar no iPhone e como começar usando o link de convite e o código DL70959891.",
-      "intro": "O TikTok Lite é a versão oficial mais leve e rápida do TikTok, pensada para economizar espaço na memória do celular e gastar menos internet móvel. Baixar pelo link oficial de convite ou diretamente pela Google Play Store protege seu aparelho contra arquivos APK adulterados.",
-      "sections": [
-        {
-          "heading": "Onde baixar o TikTok Lite oficial no Android com segurança",
-          "paragraphs": [
-            "No Android, o aplicativo oficial publicado pela TikTok Pte. Ltd. aparece na Google Play Store com o pacote com.zhiliaoapp.musically.go (e, em alguns mercados, com.ss.android.ugc.tiktok.lite). Confira sempre o nome da desenvolvedora TikTok Pte. Ltd. antes de instalar e evite baixar APKs de sites desconhecidos.",
-            "Se você também quer aproveitar a campanha de indicação como novo usuário, pode iniciar o download diretamente pelo link de convite abaixo, que já leva o código DL70959891 (#DL70959891)."
-          ],
-          "cta": {
-            "label": "Baixar TikTok Lite pelo link de convite oficial",
-            "url": "https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/",
-            "sponsored": true
-          },
-          "sources": [
-            {
-              "title": "TikTok Lite na Google Play (com.zhiliaoapp.musically.go)",
-              "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=pt_BR"
-            }
-          ]
-        },
-        {
-          "heading": "Tem como baixar TikTok Lite no iPhone (iOS)?",
-          "paragraphs": [
-            "Diferente do Android, o TikTok Lite na Apple App Store é liberado apenas em países selecionados e não aparece em todas as lojas regionais (diversos links regionais da App Store retornam página indisponível/404). Se o TikTok Lite não aparecer na busca da sua App Store no Brasil, a alternativa oficial para iOS é o aplicativo padrão do TikTok.",
-            "Nunca instale perfis corporativos de terceiros ou aplicativos fora da loja oficial prometendo versão Lite com bônus dobrado, pois isso compromete a segurança da sua conta."
-          ],
-          "sources": [
-            {
-              "title": "Termos de Serviço do TikTok",
-              "url": "https://www.tiktok.com/legal/page/row/terms-of-service/pt"
-            }
-          ]
-        },
-        {
-          "heading": "Diferença entre TikTok Lite e TikTok tradicional",
-          "paragraphs": [
-            "O TikTok Lite prioriza o carregamento rápido de vídeos curtos e minidramas ocupando menos espaço e consumindo menos dados. No Brasil, ele também traz a aba Recompensas com check-in diário, anúncios remunerados em pontos e convite com o código DL70959891 para novas contas.",
-            "Já o TikTok tradicional concentra recursos avançados de edição, filtros pesados e transmissões ao vivo completas. Se o foco for leveza no Android ou participar do programa de pontos, o Lite faz mais sentido."
-          ],
-          "sources": [
-            {
-              "title": "Suporte do TikTok: Programa de indicação",
-              "url": "https://support.tiktok.com/pt/using-tiktok/growing-your-audience/tiktok-referral-program"
-            }
-          ]
-        }
-      ],
-      "tables": [
-        {
-          "heading": "TikTok Lite x TikTok tradicional: o que muda",
-          "columns": [
-            "Critério",
-            "TikTok Lite",
-            "TikTok tradicional"
-          ],
-          "rows": [
-            [
-              "Proposta principal",
-              "App leve, rápido e com menor gasto de dados",
-              "App completo para assistir, gravar, editar e fazer lives"
-            ],
-            [
-              "Pacote na Google Play",
-              "com.zhiliaoapp.musically.go (TikTok Pte. Ltd.)",
-              "com.zhiliaoapp.musically"
-            ],
-            [
-              "Disponibilidade no iPhone",
-              "Apenas em regiões selecionadas da App Store",
-              "Disponível amplamente na App Store"
-            ],
-            [
-              "Código DL70959891",
-              "Aceito em contas e aparelhos novos elegíveis",
-              "Campanhas próprias conforme a região"
-            ]
-          ],
-          "afterSectionIndex": 2
-        }
-      ],
-      "steps": [
-        "Toque no link de convite oficial deste guia pelo navegador do seu celular ou abra a Google Play Store.",
-        "Confirme o aplicativo TikTok Lite da desenvolvedora TikTok Pte. Ltd. (com.zhiliaoapp.musically.go) e instale.",
-        "Crie uma conta nova (caso o celular nunca tenha tido o app) confirmando idade acima de 18 anos.",
-        "Acesse o ícone de moeda na tela inicial nas primeiras 24 horas e verifique se o código DL70959891 já foi aplicado ou insira manualmente."
-      ],
-      "stepsSectionIndex": 0,
-      "pros": [
-        "Mais leve para celulares com pouca memória e conexões lentas",
-        "Instalação segura pela Google Play ou link oficial de convite"
-      ],
-      "cons": [
-        "Disponibilidade restrita na App Store de iPhone dependendo do país",
-        "Menos ferramentas de edição de vídeo do que no TikTok principal"
-      ],
-      "faq": [
-        {
-          "q": "Baixar o TikTok Lite é grátis e seguro?",
-          "a": "Sim, desde que você baixe pela Google Play oficial (TikTok Pte. Ltd.) ou pelo link oficial de convite do TikTok. Evite arquivos APK de terceiros."
-        },
-        {
-          "q": "Qual link e código usar ao baixar o TikTok Lite?",
-          "a": "Você pode baixar pelo link https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/ e, se o app pedir código manual em conta nova elegível, inserir DL70959891."
-        },
-        {
-          "q": "Por que não encontro o TikTok Lite na App Store do iPhone?",
-          "a": "A versão Lite para iOS só é distribuída em algumas regiões. Quando não aparece na loja do seu país, o aplicativo oficial disponível para iPhone é o TikTok padrão."
-        }
-      ],
-      "verdict": "Prefira sempre baixar o TikTok Lite pela Google Play Store ou pelo link oficial de convite para evitar APKs modificados. Em celulares Android elegíveis, começar pelo link com o código DL70959891 já deixa o cadastro pronto para as recompensas.",
-      "imageKey": "tiktoklite-tarefas",
-      "imageAlt": "Tela do TikTok Lite no Android com tarefas diárias e 264 pontos resgatados",
-      "caption": "Tela de tarefas do TikTok Lite no Android (pacote com.zhiliaoapp.musically.go) capturada em 16 de novembro de 2026.",
-      "imageWide": false,
-      "secondImage": {
-        "key": "tiktoklite-convite",
-        "alt": "Tela do TikTok Lite com área de convidar amigos e tarefas de vídeo",
-        "caption": "Aba Recompensas com acompanhamento de minutos assistidos e convite de amigos.",
-        "wide": false
-      },
-      "sources": [
-        {
-          "title": "TikTok Lite na Google Play (com.zhiliaoapp.musically.go)",
-          "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically.go&hl=pt_BR"
-        },
-        {
-          "title": "Suporte do TikTok: Programa de indicação",
-          "url": "https://support.tiktok.com/pt/using-tiktok/growing-your-audience/tiktok-referral-program"
-        },
-        {
-          "title": "Termos de Serviço do TikTok",
-          "url": "https://www.tiktok.com/legal/page/row/terms-of-service/pt"
-        }
-      ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite"
-      ]
+      "relatedIds": ["tiktoklite"]
     },
     {
       "id": "tiktoklite",
@@ -25078,10 +17750,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.tiktok.com/legal/page/row/terms-of-service/pt"
         }
       ],
-      "relatedIds": [
-        "tiktoklite-convite",
-        "tiktoklite-baixar"
-      ]
+      "relatedIds": ["tiktoklite-convite"]
     },
     {
       "id": "dramagood",
@@ -25207,15 +17876,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "dramagood-saque",
-        "dramagood-tarefas",
-        "cashdrama",
-        "dramastack",
-        "pinedrama",
-        "dramabox"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "dramagood-saque", "dramagood-tarefas", "cashdrama", "dramastack", "pinedrama", "dramabox"]
     },
     {
       "id": "dramagood-saque",
@@ -25337,13 +17998,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "dramagood",
-        "dramagood-tarefas",
-        "cashdrama-withdraw",
-        "cashdrama-proofs",
-        "freecash-bonus-cashout"
-      ]
+      "relatedIds": ["dramagood", "dramagood-tarefas", "cashdrama-withdraw", "cashdrama-proofs", "freecash"]
     },
     {
       "id": "dramagood-tarefas",
@@ -25474,14 +18129,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": [
-        "dramagood",
-        "dramagood-saque",
-        "cashdrama",
-        "pinedrama",
-        "attapoll",
-        "tiktoklite"
-      ]
+      "relatedIds": ["dramagood", "dramagood-saque", "cashdrama", "pinedrama", "attapoll", "tiktoklite"]
     },
     {
       "id": "cashfortunedrama",
@@ -25682,15 +18330,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://play.google.com/store/apps/details?id=com.reward.drama.earn.watch.tool&hl=pt_BR"
         }
       ],
-      "relatedIds": [
-        "short-drama-apps-compared",
-        "cashdrama",
-        "dramastack",
-        "dramagood",
-        "primeopinion",
-        "pawns",
-        "freecash"
-      ]
+      "relatedIds": ["short-drama-apps-compared", "cashdrama", "dramastack", "dramagood", "primeopinion", "pawns", "freecash"]
     },
     {
       "id": "short-drama-apps-compared",
@@ -25774,7 +18414,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: centavos no PIX vs. streaming sem saque",
           "paragraphs": [
             "Ao contrário dos clones acima, o [PineDrama](/pt/pinedrama-e-confiavel-review-completo/) (com.ss.android.ttmd.video) é oficial do TikTok e mostra a matemática real na tela do Brasil: 30.000 pontos = R$ 1 (~$0,18 USD), com Central de resgate no PIX em R$ 0,10 (único), R$ 0,50, R$ 1,00 e R$ 2,00. O limite está no retorno por hora: assistir a todos os 30 anúncios diários de 30 segundos (15 minutos de propaganda) rende no máximo 12.000 pontos (~R$ 0,40), e fora de mercados promocionais a aba nem existe — veja também nosso passo a passo de [como baixar o PineDrama, fazer login e disponibilidade no PC](/pt/como-baixar-pinedrama-pc-login-novelas/).",
-            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular pontos gratuitos em [como assistir DramaBox grátis e ganhar moedas](/pt/como-assistir-dramabox-gratis-ganhar-moedas/) e compare os custos no guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/).",
+            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular moedas grátis na nossa [análise do DramaBox](/pt/dramabox-e-pago-ou-gratuito-confiavel-review/) e compare os custos no guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/).",
             "Outra opção de marca grande é o [Melolo](/pt/melolo-paga-mesmo/), app de minidramas da ByteDance. Na conta de teste, o histórico mostrou um saque de R$ 0,50 concluído, a tela de saque convertia 33.000 moedas em R$ 1 e os próximos níveis, de R$ 2,50 e R$ 25, exigiam 7 dias seguidos de login. Assim como o PineDrama, ele paga centavos."
           ],
           "image": {
@@ -25806,7 +18446,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Alternativas reais que pagam no PayPal, Bitcoin e gift cards",
           "paragraphs": [
             "Se o objetivo é renda extra real em dinheiro sem promessas irreais, plataformas dedicadas de pesquisas e tarefas oferecem mínimos baixos e comprovados. O [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) exibe o valor exato em dólar antes de cada questionário (como $0,27 USD em 2 minutos), libera saque via PayPal, Venmo, transferência ou gift cards a partir de $5,25 USD e dá +10% por 24h com o código ALNTFL. O [AttaPoll](/pt/attapoll-como-funciona/) traz pesquisas e jogos no celular com avaliação em estrelas e mínimos baixos no PayPal conforme o país ($3 na Google Play em inglês / €2,50 em espanhol).",
-            "Para diversificar entre internet compartilhada opcional, pesquisas e metas de jogos, o [Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) tem saque mínimo de $5,00 USD no PayPal ou Bitcoin (e código 6823713 com bônus de $3 dividido em $1 após os três primeiros saques válidos). Já o [Freecash](/pt/freecash-ofertas-convites/) (operado pela Almedia GmbH, código 3C7GKG) concentra ofertas maiores em jogos, exigindo atenção ao mínimo regional de primeiro saque (como US$ 25 na ajuda oficial) e às taxas do PayPal (5% + US$ 1 em saques de $5 a $20), detalhadas na nossa avaliação sobre se o [Freecash é confiável e paga mesmo](/pt/freecash-e-confiavel-paga-mesmo-avaliacoes/)."
+            "Para diversificar entre internet compartilhada opcional, pesquisas e metas de jogos, o [Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) tem saque mínimo de $5,00 USD no PayPal ou Bitcoin (e código 6823713 com bônus de $3 dividido em $1 após os três primeiros saques válidos). Já o [Freecash](/pt/freecash-ofertas-convites/) (operado pela Almedia GmbH, código 3C7GKG) concentra ofertas maiores em jogos, exigindo atenção ao mínimo regional de primeiro saque (como US$ 25 na ajuda oficial) e às taxas do PayPal (5% + US$ 1 em saques de $5 a $20)."
           ],
           "image": {
             "key": "primeopinion-rewards",
@@ -25945,210 +18585,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "O DramaStack exibe saque mínimo de R$ 300 e níveis de R$ 1,51 mil+, mas sua política de privacidade afirma que moedas virtuais não se convertem em dinheiro.",
       "imageKey": "dramastack-payout",
       "imageWide": false,
-      "relatedIds": [
-        "dramastack",
-        "cashdrama",
-        "cashfortunedrama",
-        "dramagood",
-        "pinedrama-rewards",
-        "melolo",
-        "primeopinion",
-        "pawns",
-        "tiktoklite"
-      ]
-    },
-    {
-      "id": "opinion-vs-primeopinion-attapoll",
-      "app": "compare",
-      "category": "rewards",
-      "slug": "google-opinion-rewards-vs-prime-opinion-qual-paga-mais",
-      "title": "Google Opinion Rewards vs Prime Opinion (2026): Saldo Play ou Dinheiro no PayPal?",
-      "description": "Google Opinion Rewards ou Prime Opinion e AttaPoll? Compare quanto paga cada app, validade do saldo na Play Store vs. saque em dinheiro real no PayPal e PIX.",
-      "modifiedDate": "2026-11-18",
-      "intro": "O Google Opinion Rewards é um dos apps de pesquisas mais baixados no Android, mas muita gente só descobre depois que o saldo cai apenas como crédito na Google Play Store — sem saque direto para PayPal ou PIX. Comparar o [Google Opinion Rewards](/pt/google-opinion-rewards-como-funciona/) lado a lado com [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) e [AttaPoll](/pt/attapoll-como-funciona/) deixa claro quando vale ficar no crédito da loja e quando migrar para plataformas que pagam dinheiro de verdade.",
-      "topCallout": {
-        "title": "Leia os guias completos de cada plataforma",
-        "text": "Confira prints reais, regras de saque e códigos oficiais antes de começar:",
-        "links": [
-          {
-            "label": "Google Opinion Rewards (crédito Play e validade)",
-            "url": "/pt/google-opinion-rewards-como-funciona/"
-          },
-          {
-            "label": "Prime Opinion (+10% com código ALNTFL)",
-            "url": "/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/"
-          },
-          {
-            "label": "AttaPoll (estrelas e código cgfky)",
-            "url": "/pt/attapoll-como-funciona/"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "heading": "Tipo de recompensa e validade: crédito na Play Store vs. dinheiro no PayPal",
-          "paragraphs": [
-            "A maior diferença entre os três aplicativos está no destino do dinheiro. Segundo a documentação oficial do Google, o [Google Opinion Rewards no Android](/pt/google-opinion-rewards-como-funciona/) paga exclusivamente em créditos da Google Play Store — não permite transferência bancária, PayPal ou saque via PIX no Android — e cada crédito vence após um ano. No iOS, a disponibilidade e as regras de pagamento são diferentes e variam por país.",
-            "Já o [Prime Opinion](/pt/como-sacar-no-prime-opinion-paypal-codigo-bonus/) exibe seus ganhos diretamente em dólar e libera resgates via PayPal (onde a conversão para Reais ocorre na sua carteira), Venmo, transferências bancárias e vales-presente digitais (incluindo Google Play e Apple) a partir de $5,25 USD. O [AttaPoll](/pt/como-sacar-no-attapoll/) também oferece carteiras como PayPal e Revolut, além de cartões-presente brasileiros na conta analisada (Carrefour, Assaí, Casas Bahia, Renner, C&A, Centauro, Decathlon e Petz)."
-          ]
-        },
-        {
-          "heading": "Frequência e controle de pesquisas: Prime Opinion (ALNTFL) vs. notificações passivas",
-          "paragraphs": [
-            "No Google Opinion Rewards, o usuário não escolhe pesquisas em uma lista aberta: as perguntas chegam de forma passiva conforme o perfil e a elegibilidade do serviço, algumas expiram em 24 horas e o crédito pode levar alguns dias para aparecer, sem rotina diária previsível.",
-            "No Prime Opinion, você acessa um painel ativo com filtros práticos — 'Best Match' (Mais Relevantes), 'Short Surveys' (menos de 5 minutos) e 'Highest Payout' (Maiores Ganhos) — além de notas da comunidade em estrelas (como 5 estrelas em 110 avaliações), valores exatos em dólar antes de começar (por exemplo, $0,27 USD por um questionário de 2 minutos) e ofertas de jogos. Quem cria conta pelo link oficial ou informa o código ALNTFL nas primeiras 24 horas recebe um bônus de +10% em todas as pesquisas respondidas durante o primeiro dia."
-          ],
-          "image": {
-            "key": "primeopinion-home",
-            "alt": "Tela inicial do Prime Opinion mostrando saldo em dólar, pesquisas curtas e bônus de +25%",
-            "caption": "Painel do Prime Opinion: filtros por pesquisas curtas, valores em dólar e bônus de +10% nas primeiras 24h com código ALNTFL.",
-            "wide": false
-          },
-          "cta": {
-            "label": "Cadastrar no Prime Opinion com +10% de bônus (código ALNTFL)",
-            "url": "https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Pesquisas no AttaPoll, sistema de estrelas e código cgfky (7 dias)",
-          "paragraphs": [
-            "O [AttaPoll](/pt/attapoll-como-funciona/) também coloca pesquisas remuneradas, jogos e tarefas em uma lista ativa no celular. Cada cartão mostra o valor ofertado, o tempo estimado e estrelas — que, segundo a ajuda oficial, indicam a chance relativa de concluir aquela pesquisa (na conta das capturas havia ofertas de US$ 0,12 em 12 min com 2 estrelas, US$ 0,39 em 8 min com 3 estrelas e US$ 0,02 para desbloquear questionários em 11 perguntas).",
-            "Assim como no Prime Opinion, a aprovação depende do perfil e da validação do provedor, podendo haver desqualificações ou cotas encerradas. Para usar o [código de convite cgfky no AttaPoll](/pt/codigo-convite-attapoll/), o próprio app e a ajuda oficial permitem inseri-lo em Configurações em até sete dias após o cadastro, desde que nenhuma outra indicação já tenha sido vinculada."
-          ],
-          "image": {
-            "key": "attapoll-pesquisas",
-            "alt": "Lista de pesquisas do AttaPoll com valores em dólar, duração estimada e estrelas",
-            "caption": "Lista de pesquisas no AttaPoll: valores exibidos antes de iniciar e estrelas indicando probabilidade relativa de conclusão.",
-            "wide": false
-          }
-        },
-        {
-          "heading": "Mínimos de saque, prazos e disponibilidade de PayPal ou PIX",
-          "paragraphs": [
-            "Os métodos, moedas e mínimos mudam conforme o país e a conta. No Google Opinion Rewards (Android), não há mínimo de saque porque o crédito entra direto na Google Play para compras na loja em até 1 ano. No [resgate do Prime Opinion](/pt/como-sacar-no-prime-opinion-paypal-codigo-bonus/), o mínimo começa em $5,25 USD para PayPal, Venmo e cartões-presente — vales costumam sair quase na hora e transferências no PayPal chegam em minutos ou até 24 horas úteis (taxas de terceiros podem incidir e só é permitida uma conta verificada).",
-            "No [saque do AttaPoll](/pt/como-sacar-no-attapoll/), não existe um mínimo global único: a carteira do aplicativo mostra o limite exato da sua conta. A ficha da Google Play em inglês cita $3 e a em espanhol cita €2,50, enquanto a captura brasileira exibiu saldo acumulado de US$ 2,52 (com indicador superior de US$ 3), opções de PayPal, Revolut e cartões-presente nacionais — sem PIX visível nas capturas inspecionadas (confira sua própria carteira no app). A ajuda oficial informa prazo de até 72 horas para envio do pagamento."
-          ],
-          "image": {
-            "key": "primeopinion-rewards",
-            "alt": "Menu de resgate do Prime Opinion exibindo PayPal, Venmo e cartões-presente a partir de $5,25 USD",
-            "caption": "Tela de resgate do Prime Opinion: opções em dinheiro no PayPal e vales-presente a partir de $5,25 USD.",
-            "wide": false
-          },
-          "cta": {
-            "label": "Baixar o AttaPoll com código de convite cgfky",
-            "url": "https://attapoll.app/join/cgfky",
-            "sponsored": true
-          }
-        },
-        {
-          "heading": "Vale a pena usar os três aplicativos juntos?",
-          "paragraphs": [
-            "Sim, porque eles atendem objetivos diferentes sem conflito. Mantenha o Google Opinion Rewards instalado no Android se você costuma comprar apps, jogos ou assinaturas na Play Store e lembre-se de gastar os créditos antes do prazo de 1 ano.",
-            "Quando o foco for dinheiro real no PayPal ou vales fora da Play Store, concentre sua rotina no Prime Opinion (aproveitando o bônus de +10% nas primeiras 24h com ALNTFL) e deixe o AttaPoll aberto como segunda opção no celular com o [código cgfky](/pt/codigo-convite-attapoll/) para pesquisas curtas e saques menores conforme sua região."
-          ],
-          "image": {
-            "key": "attapoll-carteira",
-            "alt": "Carteira do AttaPoll exibindo saldo acumulado de US$ 2,52 e botão Retirada",
-            "caption": "Carteira do AttaPoll (exemplo com US$ 2,52 acumulados): métodos disponíveis e mínimo variam por país e conta.",
-            "wide": false
-          }
-        }
-      ],
-      "tables": [
-        {
-          "heading": "Google Opinion Rewards vs. Prime Opinion vs. AttaPoll (Comparativo 2026)",
-          "columns": [
-            "Critério",
-            "Google Opinion Rewards",
-            "Prime Opinion",
-            "AttaPoll"
-          ],
-          "rows": [
-            [
-              "Tipo de pagamento",
-              "Crédito Google Play no Android (regras distintas no iOS)",
-              "Dinheiro em USD (PayPal, Venmo, banco) e gift cards",
-              "Carteiras (PayPal, Revolut) e cartões-presente locais"
-            ],
-            [
-              "Validade / Mínimo",
-              "Crédito Play no Android vence em 1 ano; sem saque PIX/PayPal",
-              "A partir de $5,25 USD (PayPal em minutos a 24h; vales quase na hora)",
-              "Varia por país/método ($3 EN / €2,50 ES na Play Store; envio em até 72h)"
-            ],
-            [
-              "Controle de pesquisas",
-              "Notificações passivas; frequência imprevisível; pesquisas vencem em 24h",
-              "Painel ativo com filtros (Best Match, Curtas <5 min, Maiores Ganhos) + jogos",
-              "Lista ativa com valor, duração, estrelas de conclusão, jogos e tarefas"
-            ],
-            [
-              "Bônus de convite",
-              "Apenas link genérico de compartilhamento (sem bônus de indicação)",
-              "Código ALNTFL (+10% nas pesquisas por 24h após o cadastro)",
-              "Código cgfky (inserir em Configurações em até 7 dias após cadastro)"
-            ],
-            [
-              "Melhor uso prático",
-              "Abater compras ocasionais dentro da Google Play Store",
-              "Saques rápidos no PayPal com valores transparentes em dólar",
-              "Pesquisas rápidas no celular com mínimos regionais baixos"
-            ]
-          ],
-          "afterSectionIndex": 0
-        }
-      ],
-      "steps": [
-        "Defina primeiro seu objetivo: crédito na Google Play Store (Google Opinion Rewards) ou dinheiro sacável (Prime Opinion e AttaPoll).",
-        "No Android, use o Google Opinion Rewards apenas para abater compras na Play Store e acompanhe o vencimento de 1 ano dos créditos.",
-        "Crie sua conta no Prime Opinion pelo link oficial e aplique o código ALNTFL nas primeiras 24 horas para ativar o bônus de +10%.",
-        "Instale o AttaPoll, insira o código cgfky em Configurações em até 7 dias e dê prioridade às pesquisas com mais estrelas.",
-        "Confira sempre os métodos e o mínimo exibidos na sua própria conta antes de pedir um saque no PayPal ou vale-presente."
-      ],
-      "pros": [
-        "Mostra com clareza a diferença entre saldo preso na Google Play (com validade de 1 ano) e saque em dinheiro no PayPal.",
-        "Reúne prints reais, prazos oficiais dos códigos (ALNTFL em 24h e cgfky em 7 dias) e regras regionais sem promessas irreais."
-      ],
-      "cons": [
-        "Nenhum dos três aplicativos garante volume diário fixo de pesquisas ou renda fixa.",
-        "Métodos de pagamento (como PayPal, Revolut ou vales locais), moedas e mínimos variam conforme país e conta."
-      ],
-      "faq": [
-        {
-          "q": "Dá para sacar o saldo do Google Opinion Rewards no PayPal ou PIX?",
-          "a": "No Android, não. A documentação oficial do Google informa que as recompensas no Android são créditos para compras elegíveis na Google Play Store, sem saque para conta bancária, PayPal ou PIX, e com validade de 1 ano. No iOS, a disponibilidade e as regras de pagamento variam por país."
-        },
-        {
-          "q": "Qual paga mais rápido em dinheiro real: Prime Opinion ou AttaPoll?",
-          "a": "O Prime Opinion libera saques a partir de $5,25 USD via PayPal, Venmo ou gift cards e costuma processar pedidos no PayPal em minutos até 24 horas. O AttaPoll tem mínimos regionais baixos em vários países (como $3 ou €2,50 citados na Google Play, conforme método e conta) com prazo oficial de envio de até 72 horas."
-        },
-        {
-          "q": "Vale usar os três apps juntos (Google Opinion Rewards, Prime Opinion e AttaPoll)?",
-          "a": "Sim. Como o Google Opinion Rewards envia alertas esporádicos para crédito na Play Store enquanto Prime Opinion e AttaPoll trazem painéis ativos para sacar no PayPal, usar os três em paralelo cobre tanto gastos na loja quanto dinheiro livre."
-        },
-        {
-          "q": "Como ativar os códigos ALNTFL e cgfky?",
-          "a": "No Prime Opinion, cadastre-se pelo link oficial ou digite o código ALNTFL na aba 'Refer a Friend' dentro das primeiras 24 horas para ganhar +10% nas pesquisas por um dia. No AttaPoll, insira o código cgfky em Configurações em até 7 dias após criar a conta (caso não haja outra indicação ativa)."
-        },
-        {
-          "q": "O saldo do Prime Opinion ou do AttaPoll vence em 1 ano como no Google Opinion Rewards?",
-          "a": "O vencimento de 1 ano é uma regra informada pelo Google para créditos do Google Opinion Rewards no Android gastos na Play Store. Prime Opinion e AttaPoll não aplicam essa validade de loja, embora sigam os termos de uso e regras regionais de cada plataforma."
-        }
-      ],
-      "verdict": "Fique no Google Opinion Rewards apenas se você já gasta com aplicativos, jogos ou assinaturas na Play Store. Se a meta é dinheiro real no PayPal ou cartões fora da loja do Google, o Prime Opinion (com +10% via código ALNTFL) e o AttaPoll (com mínimos regionais baixos e código cgfky) entregam muito mais flexibilidade — e usar os três juntos aproveita o melhor de cada um.",
-      "imageAlt": "Tela de tarefas do Google Opinion Rewards mostrando pesquisa disponível e opções de perfil",
-      "caption": "Interface do Google Opinion Rewards no Android: pesquisas pagam crédito na Play Store (validade de 1 ano), sem saque em dinheiro.",
-      "imageKey": "opinion",
-      "imageWide": false,
-      "relatedIds": [
-        "opinion",
-        "primeopinion",
-        "primeopinion-cashout",
-        "attapoll",
-        "attapoll-saque",
-        "attapoll-convite"
-      ]
+      "relatedIds": ["dramastack", "cashdrama", "cashfortunedrama", "dramagood", "pinedrama-rewards", "melolo", "primeopinion", "pawns", "tiktoklite"]
     },
     {
       "id": "microsoft-catalog",
@@ -26167,8 +18604,8 @@ export const articles:Record<Locale,Article[]>={
             "url": "/pt/guia-pontos-microsoft-rewards/"
           },
           {
-            "label": "Google Opinion Rewards vs. Prime Opinion e AttaPoll (PayPal)",
-            "url": "/pt/google-opinion-rewards-vs-prime-opinion-qual-paga-mais/"
+            "label": "Apps de recompensas comparados: dinheiro, pontos ou crédito",
+            "url": "/pt/apps-recompensas-dinheiro-pontos-credito/"
           }
         ]
       },
@@ -26210,7 +18647,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Quando usar o Microsoft Rewards vs. complementar com pesquisas pagas",
           "paragraphs": [
             "O Microsoft Rewards compensa mais para quem já usa Bing, Edge ou Xbox no dia a dia e quer abater jogos, assinaturas ou compras em lojas parceiras — não para quem precisa de dinheiro vivo. Os pontos nunca se convertem em Pix, PayPal ou transferência bancária.",
-            "Se o seu objetivo é complementar com dinheiro sacável em dólar ou moeda local, vale combinar o uso com aplicativos de pesquisas remuneradas como o [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) (saques a partir de $5,25 USD e +10% nas primeiras 24h com o código ALNTFL) ou o [AttaPoll](/pt/attapoll-como-funciona/) (mínimos regionais baixos e código cgfky). Veja as diferenças práticas no nosso [comparativo de apps de pesquisas pagas](/pt/google-opinion-rewards-vs-prime-opinion-qual-paga-mais/)."
+            "Se o seu objetivo é complementar com dinheiro sacável em dólar ou moeda local, vale combinar o uso com aplicativos de pesquisas remuneradas como o [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) (saques a partir de $5,25 USD e +10% nas primeiras 24h com o código ALNTFL) ou o [AttaPoll](/pt/attapoll-como-funciona/) (mínimos regionais baixos e código cgfky). Veja as diferenças práticas no nosso [comparativo de apps de pesquisas pagas](/pt/apps-recompensas-dinheiro-pontos-credito/)."
           ],
           "image": {
             "key": "primeopinion-rewards",
@@ -26306,12 +18743,7 @@ export const articles:Record<Locale,Article[]>={
       "caption": "Portal oficial do Microsoft Rewards: confira as abas Ganhar e Resgatar da sua própria conta antes de planejar pontos ou selos.",
       "imageKey": "microsoft",
       "imageWide": false,
-      "relatedIds": [
-        "microsoft",
-        "opinion-vs-primeopinion-attapoll",
-        "primeopinion",
-        "attapoll"
-      ]
+      "relatedIds": ["microsoft", "compare", "primeopinion", "attapoll"]
     }
   ]
 };
