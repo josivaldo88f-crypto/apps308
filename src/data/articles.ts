@@ -1988,7 +1988,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Know what kind of reward you are earning",
           "paragraphs": [
             "Google describes Android rewards as Google Play credit rather than a withdrawable bank transfer. Its iOS version follows different regional availability and payout rules, so always check Google’s official support page for your operating system and country instead of assuming that a screenshot from another region applies to your account.",
-            "On Android, Google states that Play credits earned from surveys expire one year after they are issued. Keeping the same Google account signed in across both Google Opinion Rewards and the Google Play Store prevents missing balances at checkout and makes it easier to track older credits before they lapse."
+            "On Android, Google states that Play credits earned from surveys expire one year after they are issued. Keeping the same Google account signed in across both Google Opinion Rewards and the Google Play Store prevents missing balances at checkout and makes it easier to track older credits before they lapse. If you are comparing survey apps, our [Swagbucks review: is it legit or a scam?](/en/swagbucks-review-how-it-works-is-it-legit/) shows what a points-based platform pays instead of Play credit."
           ]
         },
         {
@@ -2201,7 +2201,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Understand the three stages before joining",
           "paragraphs": [
             "An offer is an activity with its own requirements; a credited reward is the result of an accepted activity; a withdrawal is a separate request to redeem available rewards. Installing a game, seeing a large promotional total or entering a code does not complete all three stages.",
-            "Start by checking whether the offers on your own device and account interest you. Do not plan around another person’s catalog or assume that surveys and every payment method are available in your region. Choose an activity you understand before considering its advertised maximum."
+            "Start by checking whether the offers on your own device and account interest you. Do not plan around another person’s catalog or assume that surveys and every payment method are available in your region. Choose an activity you understand before considering its advertised maximum. Wondering how it compares with an older platform? See [is Swagbucks legit or a scam](/en/swagbucks-review-how-it-works-is-it-legit/)."
           ]
         },
         {
@@ -2465,7 +2465,7 @@ export const articles:Record<Locale,Article[]>={
       "slug": "swagbucks-review-how-it-works-is-it-legit",
       "title": "Is Swagbucks Legit or a Scam? 2026 Review & Payouts",
       "description": "Is Swagbucks legit or a scam? See who runs it, how SB points convert (100 SB = $1), what surveys and games pay, and why some users get paid less than expected.",
-      "intro": "Swagbucks is one of the longest-running get-paid-to (GPT) and cashback platforms online, operated by Prodege, LLC. Instead of promising a salary, it rewards everyday digital tasks—answering market research surveys, reaching milestones in mobile games and shopping at partner retailers—with points called SB. Knowing how those points convert and which tasks actually respect your time is the key to deciding whether the platform fits your routine.",
+      "intro": "Yes, Swagbucks is legit: it is free to join, run by Prodege, LLC, and pays in gift cards and PayPal—but it is a side income, not a salary, and most complaints come from survey disqualifications and offers that never hit their milestone. Swagbucks is one of the longest-running get-paid-to (GPT) and cashback platforms online, operated by Prodege, LLC. Instead of promising a salary, it rewards everyday digital tasks—answering market research surveys, reaching milestones in mobile games and shopping at partner retailers—with points called SB. Knowing how those points convert and which tasks actually respect your time is the key to deciding whether the platform fits your routine. If you want other options, compare it with [Freecash](/en/freecash-offers-referrals-guide/), [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) and [Google Opinion Rewards](/en/google-opinion-rewards-how-it-works/), or see the [reward apps comparison](/en/reward-apps-cash-points-credit/).",
       "sections": [
         {
           "heading": "What Swagbucks is and how much SB points are worth",
@@ -2655,7 +2655,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Transparent dollar payouts with zero confusing point conversions",
           "paragraphs": [
             "Unlike legacy reward sites that hide reward values behind thousands of virtual credits, Prime Opinion displays your earnings balance and survey rewards in clear US dollars. Live surveys directly show their dollar amount (such as $0.27 USD for a 2-minute poll) along with real-time percentage multipliers.",
-            "The platform features an intuitive interface showing your exact wallet balance at the top of the screen alongside daily survey streak counters and community level rankings, ensuring you always know where you stand."
+            "The platform features an intuitive interface showing your exact wallet balance at the top of the screen alongside daily survey streak counters and community level rankings, ensuring you always know where you stand. For another survey and rewards option, read our [Swagbucks review: is it legit or a scam?](/en/swagbucks-review-how-it-works-is-it-legit/)."
           ],
           "cta": {
             "label": "Sign up on Prime Opinion & activate +10% bonus with code ALNTFL",
