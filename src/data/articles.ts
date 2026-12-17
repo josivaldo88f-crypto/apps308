@@ -6270,7 +6270,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "microsoft",
       "category": "rewards",
       "slug": "microsoft-rewards-catalog-points-value-stamps-guide",
-      "title": "Microsoft Rewards Catalog (2026): Points Value, Gift Cards & Stamps Guide",
+      "title": "Microsoft Rewards Catalog 2026: What Your Points Are Worth",
       "description": "Explore the Microsoft Rewards catalog in 2026: how Level 1 vs. Level 2 point values work, gift card redemptions, daily streaks, and how stamps/punch cards work.",
       "intro": "Before spending weeks collecting Microsoft Rewards points, open the Redeem tab inside your own Microsoft account. Because Microsoft points have no fixed global cash value, the exact number of points required for Microsoft/Xbox gift cards, partner retail cards, or sweepstakes entries depends on your country catalog, your Level 1 vs. Level 2 status, and whether promotional stamps or daily streaks are active on your dashboard. If you are new to the program, pair this breakdown with our [Microsoft Rewards starter points guide](/en/microsoft-rewards-points-guide/).",
       "topCallout": {
@@ -9644,7 +9644,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "rewards",
       "slug": "pinedrama-opiniones-es-confiable-que-es",
-      "title": "¿PineDrama Es Seguro y Confiable? Opiniones de la App de TikTok 2026",
+      "title": "¿PineDrama Es Confiable y Seguro? Opiniones (2026)",
       "description": "¿La app PineDrama es segura y gratis? Descubre quién está detrás de la plataforma oficial de mininovelas de TikTok, opiniones reales y permisos en móvil.",
       "intro": "PineDrama (también buscada como Pine Drama) es la aplicación oficial de mininovelas y dramas cortos verticales publicada por TikTok Pte. Ltd. Pensada para episodios rápidos de 1 a 3 minutos, se sincroniza con tu cuenta de TikTok y, en mercados como Brasil, incluye además una pestaña de recompensas. Antes de instalarla conviene distinguir entre su función real de entretenimiento y los videos virales sobre dinero fácil.",
       "modifiedDate": "2026-11-18",
@@ -12503,7 +12503,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "microsoft",
       "category": "rewards",
       "slug": "catalogo-microsoft-rewards-valor-puntos-tarjetas-regalo",
-      "title": "Catálogo Microsoft Rewards (2026): Cuánto Valen los Puntos y Cómo Canjear",
+      "title": "Catálogo Microsoft Rewards 2026: Cuánto Valen los Puntos",
       "description": "Guía del catálogo Microsoft Rewards 2026: cómo funcionan los puntos, diferencias entre Nivel 1 y Nivel 2, tarjetas regalo, rachas diarias y sellos (stamps).",
       "intro": "Antes de pasar semanas acumulando puntos en Microsoft Rewards, abre la pestaña Canjear dentro de tu propia cuenta de Microsoft. Como los puntos no tienen un valor universal en efectivo, la cantidad exacta necesaria para tarjetas Microsoft/Xbox, tarjetas regalo de comercios o sorteos depende del catálogo de tu país, de tu Nivel 1 vs. Nivel 2 y de los sellos o rachas activas en tu panel. Si recién empiezas, revisa primero nuestra [guía básica de puntos Microsoft Rewards](/es/guia-puntos-microsoft-rewards/).",
       "topCallout": {
@@ -15872,7 +15872,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "rewards",
       "slug": "pinedrama-e-confiavel-review-completo",
-      "title": "PineDrama é Confiável? Review Completo do App de Dramas do TikTok (2026)",
+      "title": "PineDrama é Confiável? Review do App do TikTok (2026)",
       "description": "PineDrama é confiável e gratuito em 2026? Veja a análise de segurança do app oficial de dramas curtos do TikTok, catálogo, permissões, anúncios e reputação.",
       "intro": "O PineDrama (muito pesquisado como Pine Drama) é o aplicativo oficial de dramas curtos e mininovelas verticais publicado pela TikTok Pte. Ltd. Criado para episódios rápidos de 1 a 3 minutos no celular, ele se integra ao login do TikTok, organiza o histórico por episódio e oferece streaming gratuito com suporte a anúncios. Neste review completo, avaliamos a segurança do pacote oficial, a experiência de reprodução, o catálogo dublado e legendado no Brasil e o que esperar das missões promocionais.",
       "sections": [
@@ -15998,7 +15998,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "rewards",
       "slug": "pinedrama-paga-mesmo-como-sacar-pix",
-      "title": "PineDrama Paga Mesmo no PIX? Valor dos Pontos e Saque Real (2026)",
+      "title": "PineDrama Paga Mesmo no PIX? Pontos e Saque (2026)",
       "description": "O PineDrama dá dinheiro de verdade? Fizemos a conta real: 30.000 pontos valem R$ 1 no PIX. Veja quanto tempo leva para sacar e o limite diário de vídeos.",
       "intro": "Muita gente pergunta se o PineDrama (também pesquisado como Pine Drama ou, por variação fonética, Painel Drama) paga mesmo depois de ver vídeos falando em saque no PIX. Diferente de outros países onde o app exibe apenas dramas, no Brasil o PineDrama mostra sim uma aba Recompensas e uma Central de resgate via PIX — mas os números reais dentro do aplicativo mostram que o retorno é de poucos centavos.",
       "sections": [
@@ -16084,7 +16084,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "guides",
       "slug": "como-baixar-pinedrama-pc-login-novelas",
-      "title": "PineDrama: Como Baixar, Fazer Login e Disponibilidade no PC (2026)",
+      "title": "PineDrama no PC: Como Baixar e Assistir no Computador (2026)",
       "description": "Baixe o PineDrama oficial no Android ou iPhone, conecte sua conta do TikTok, recupere seus episódios salvos e veja o suporte oficial para celular e PC.",
       "intro": "O PineDrama (publicado pela TikTok Pte. Ltd.) possui aplicativos oficiais para Android e iPhone vinculados ao portal shortdrama.tiktok.com, enquanto muitos usuários procuram como assistir pelo computador. Este guia prático mostra como identificar os pacotes autênticos na Google Play e na App Store, sincronizar seu histórico com o login do TikTok, recuperar novelas que sumiram do perfil e evitar falsos instaladores do PineDrama para PC.",
       "sections": [
@@ -16229,7 +16229,7 @@ export const articles:Record<Locale,Article[]>={
       "app": "cashdrama",
       "category": "rewards",
       "slug": "cashdrama-e-confiavel-paga-mesmo-review",
-      "title": "CashDrama Paga Mesmo e é Confiável? A Trava dos $100 no Saque (2026)",
+      "title": "CashDrama Paga Mesmo? A Trava dos $100 no Saque (2026)",
       "description": "O app CashDrama (e clones como Cash Fortune Drama) paga mesmo ou é golpe? Veja por que o saldo trava em $99,86 e o que acontece na fila de saque de $100.",
       "intro": "O CashDrama (também pesquisado como Cash Drama; pacote com.reward.drama.earn.watch.tool na Google Play) promete pagar em dólar para assistir a mininovelas verticais. Na nossa inspeção real no Android, o saldo saltou para $99,86 e passou de $106,84 já no Dia 1 — mas o botão 'Withdraw Now' continuou bloqueado por travas de episódios e de dias.",
       "sections": [
