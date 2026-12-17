@@ -101,7 +101,7 @@ for(const [file,html] of htmls){
  for(const schema of schemas)assert(!schema.aggregateRating,relative+' no invented ratings');
  assert(!schemas.some(s=>s['@type']==='SoftwareApplication'),relative+' no SoftwareApplication item (it requires ratings)');
 }
-assert.equal(articleCount,126,'126 localized articles');
+assert.equal(articleCount,129,'129 localized articles');
 for(const route of noindexRoutes){const home=htmls.get(path.join(root,route.split('/')[1],'index.html'));assert(home&&!home.includes(`href="${route}"`),route+' not listed on home');}
 for(const route of meloloRoutes)assert(htmls.has(path.join(root,route)),route+' generated');
 const redirects=await readFile(path.join(root,'_redirects'),'utf8');

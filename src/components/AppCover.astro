@@ -11,6 +11,7 @@ const names=
   app==='swagbucks'?['swagbucks-shop','swagbucks-games']:
   variant==='short-drama-apps-compared'?['dramastack-payout','cashfortunedrama-withdraw']:
   variant==='referral-code-guide'?['attapoll-convite','primeopinion-referral','pawns-referral']:
+  variant==='paid-surveys-guide'?['primeopinion-surveys','swagbucks-shop','pawns-surveys']:
   app==='compare'?['opinion','microsoft','freecash']:
   app==='freecash'?['freecash-main','freecash']:
   variant==='pinedrama-rewards'?['pinedrama-cashout','pinedrama-tasks']:
@@ -48,6 +49,7 @@ const label=
   variant==='cashdrama-proofs'?{en:'CashDrama vs. DramaStack',es:'CashDrama vs. DramaStack',pt:'CashDrama vs. DramaStack'}[locale]:
   variant==='short-drama-apps-compared'?{en:'Short Drama Apps Compared',es:'Apps de Novelas Comparadas',pt:'Apps de Novelas Comparados'}[locale]:
   variant==='referral-code-guide'?{en:'Referral codes, explained.',es:'Códigos de referido, explicados.',pt:'Códigos de convite, explicados.'}[locale]:
+  variant==='paid-surveys-guide'?{en:'Paid surveys, tested.',es:'Encuestas pagadas, probadas.',pt:'Pesquisas pagas, testadas.'}[locale]:
   app==='compare'?{en:'Rewards, compared.',es:'Compara recompensas.',pt:'Compare recompensas.'}[locale]:
   apps[app].name;
 const tag:Record<Locale,Record<string,string>>={
@@ -72,6 +74,7 @@ const tag:Record<Locale,Record<string,string>>={
     'dramagood-saque':'R$ 240 minimum · Cash out test',
     'dramagood-tarefas':'R$ 7,777 tasks · 5-star review trap',
     compare:'Cash · Points · Credit',
+    'paid-surveys-guide':'Prime Opinion · Swagbucks · Pawns',
     'referral-code-guide':'Meaning · Optional · Examples',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternatives',
     swagbucks:'Surveys · Games · Cashback',
@@ -118,6 +121,7 @@ const tag:Record<Locale,Record<string,string>>={
     'dramagood-saque':'Mínimo R$ 240 · Prueba de retiro',
     'dramagood-tarefas':'Tareas de R$ 7.777 · Reseña 5 estrellas',
     compare:'Dinero · Puntos · Crédito',
+    'paid-surveys-guide':'Prime Opinion · Swagbucks · Pawns',
     'referral-code-guide':'Significado · Opcional · Ejemplos',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternativas',
     swagbucks:'Encuestas · Juegos · Cashback',
@@ -164,6 +168,7 @@ const tag:Record<Locale,Record<string,string>>={
     'dramagood-saque':'Mínimo R$ 240 · Saque na prática',
     'dramagood-tarefas':'Tarefas R$ 7.777 · Avaliação 5 estrelas',
     compare:'Dinheiro · Pontos · Crédito',
+    'paid-surveys-guide':'Prime Opinion · Swagbucks · Pawns',
     'referral-code-guide':'Significado · Opcional · Exemplos',
     'short-drama-apps-compared':'DramaStack · CashDrama · PineDrama · Alternativas',
     swagbucks:'Pesquisas · Jogos · Cashback',

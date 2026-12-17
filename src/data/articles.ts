@@ -2459,6 +2459,182 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
+      "id": "paid-surveys-guide",
+      "app": "compare",
+      "category": "rewards",
+      "slug": "paid-surveys-for-money-legit-apps-and-sites",
+      "title": "Paid Surveys for Money (2026): Legit Apps & Real Pay",
+      "description": "Do paid surveys really pay? Real examples: $0.05 for 5 minutes on Swagbucks, a $5.25 PayPal minimum on Prime Opinion, and which survey sites to try first.",
+      "intro": "Short answer: yes, surveys pay, but not much. On the screens we captured, one survey paid $0.05 and another $0.67, which is well under a dollar an hour. The legit sites do pay out through PayPal or gift cards, but nobody quits a job over them. Here is what [Swagbucks](/en/swagbucks-review-how-it-works-is-it-legit/), [Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/), [Pawns.app](/en/pawns-app-review-how-it-works/) and [Google Opinion Rewards](/en/google-opinion-rewards-how-it-works/) actually showed us, so you can decide if any of it is worth your spare time.",
+      "modifiedDate": "2026-12-17",
+      "topCallout": {
+        "title": "If you only read one thing",
+        "text": "Start with one site that shows prices in dollars and has a low minimum, like Prime Opinion ($5.25 to cash out). Add Swagbucks if you shop online anyway. If a site wants money from you to join, close the tab.",
+        "links": [
+          {
+            "label": "Prime Opinion review",
+            "url": "/en/prime-opinion-review-how-it-works-is-it-legit/"
+          },
+          {
+            "label": "Swagbucks review",
+            "url": "/en/swagbucks-review-how-it-works-is-it-legit/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "How much do paid surveys really pay?",
+          "paragraphs": [
+            "Not a lot, and the reason is simple. Market research companies pay the survey site, and the site passes a small slice to you. On the Swagbucks screens we captured, a 5-minute survey gave 5 SB and a 20-minute one gave 25 SB. With 100 SB = $1.00, that is $0.05 and $0.25, so roughly $0.60 to $0.75 for an hour of answering questions.",
+            "The Pawns.app survey list we captured showed examples between $0.14 and $0.67, each with an estimated time. That was one screen on one day, so do not read it as a typical rate. You will also get kicked out of some surveys halfway in, because each one wants a specific kind of person.",
+            "So think of surveys as pocket change for dead time, like a waiting room or a bus ride. If you need money you can count on, this is the wrong tool."
+          ],
+          "image": {
+            "key": "swagbucks-shop",
+            "alt": "Swagbucks Shop and Earn and Answer Surveys dashboard",
+            "caption": "Swagbucks puts surveys, games and shopping cashback on one dashboard, so survey time is only part of what you earn.",
+            "wide": true
+          }
+        },
+        {
+          "heading": "Which survey apps and sites actually pay out?",
+          "paragraphs": [
+            "[Prime Opinion](/en/prime-opinion-review-how-it-works-is-it-legit/) lists every survey with a price in dollars, and you can cash out from $5.25 through PayPal, Venmo or gift cards. [Swagbucks](/en/swagbucks-review-how-it-works-is-it-legit/) mixes surveys with shopping cashback and game offers, with points at 100 SB = $1. [Pawns.app](/en/pawns-app-review-how-it-works/) has a $5.00 minimum, and it also offers optional internet sharing, which you should read up on before turning it on.",
+            "[Google Opinion Rewards](/en/google-opinion-rewards-how-it-works/) works differently. On Android it pays Google Play credit, not cash, and that credit expires after a year. [Freecash](/en/freecash-offers-referrals-guide/) and [AttaPoll](/en/attapoll-how-it-works/) lean on offers and game milestones, so the big numbers they advertise come with conditions you have to read first."
+          ],
+          "image": {
+            "key": "pawns-surveys",
+            "alt": "Pawns.app daily survey list with reward and time estimate",
+            "caption": "Pawns.app lists each survey with its reward and estimated time before you start.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "How long until your first payout?",
+          "paragraphs": [
+            "Here is the math nobody puts on the sign-up page. Prime Opinion lets you cash out at $5.25. At the Swagbucks pace we measured ($0.60 to $0.75 an hour), reaching $5 takes roughly 7 to 9 hours of surveys. Spread over a month, that is 15 to 20 minutes a day, and the first payout still only lands if you are not screened out too often.",
+            "Pawns.app asks for $5.00. Its captured examples ($0.14 to $0.67) mean somewhere between 8 and 36 surveys to get there, depending on which ones you are offered. Neither number is a promise: if your profile gets fewer matches, it takes longer. This is why we suggest testing one platform for two weeks before adding another."
+          ]
+        },
+        {
+          "heading": "Are paid surveys legit or a scam?",
+          "paragraphs": [
+            "The established platforms are legit. They are free to join and they say how and when they pay. The scams look different: a sign-up fee, a promise of a fixed monthly income, or a request for your bank password. A real survey site needs none of that.",
+            "Stick to the official website or app, fill in your profile honestly, and skip VPNs and second accounts. Those are the usual reasons rewards get rejected or accounts get closed. And if a survey ends on the first question, that is just screening. It is not a scam."
+          ],
+          "image": {
+            "key": "primeopinion-rewards",
+            "alt": "Prime Opinion rewards screen with cashout options",
+            "caption": "Prime Opinion shows the cashout options and your balance in one place.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Getting a bit more out of them",
+          "paragraphs": [
+            "Finish your profile, because that decides which surveys you see. Turn on notifications where the site offers them, since the better surveys fill up fast.",
+            "Cash out when you hit the minimum instead of letting points sit there, and jot down what each site paid you. After two or three weeks you will know which one suits your profile and country. If you also want to weigh cash against points and store credit, our [reward apps comparison](/en/reward-apps-cash-points-credit/) covers that."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Paid survey options side by side",
+          "columns": [
+            "Platform",
+            "What you receive",
+            "Minimum cashout",
+            "Survey example we captured"
+          ],
+          "rows": [
+            [
+              "Prime Opinion",
+              "Cash via PayPal, Venmo or gift cards",
+              "$5.25",
+              "Prices shown in dollars"
+            ],
+            [
+              "Swagbucks",
+              "SB points (100 SB = $1) for gift cards or PayPal",
+              "Varies by reward",
+              "5 SB for 5 min, 25 SB for 20 min"
+            ],
+            [
+              "Pawns.app",
+              "PayPal, Bitcoin or gift cards",
+              "$5.00",
+              "$0.14 to $0.67 per survey"
+            ],
+            [
+              "Google Opinion Rewards (Android)",
+              "Google Play credit, expires in 1 year",
+              "Not a cash payout",
+              "Short questionnaires"
+            ],
+            [
+              "Freecash / AttaPoll",
+              "Offers and game milestones",
+              "See each guide",
+              "Depends on offer conditions"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Pick one platform from the table and read its official payout terms.",
+        "Sign up for free and fill in the whole profile questionnaire.",
+        "Do a few short surveys and write down what was really credited, not what was advertised.",
+        "Reach the minimum and cash out through PayPal or a gift card.",
+        "After two weeks, compare and keep only the platform that paid you best."
+      ],
+      "pros": [
+        "Free to join on the platforms listed, so you do not need to spend anything.",
+        "Some pay real cash through PayPal once you pass a low minimum."
+      ],
+      "cons": [
+        "Pay per hour is low, well under $1 in our examples.",
+        "Disqualifications, regional catalogs and pending periods eat into what you actually collect."
+      ],
+      "faq": [
+        {
+          "q": "Do paid surveys really pay money?",
+          "a": "Yes, just not much. In our captured examples, a survey paid anywhere from $0.05 to $0.67. The money arrives by PayPal or gift card once you reach the site's minimum."
+        },
+        {
+          "q": "What is the best site for paid surveys?",
+          "a": "There is no single winner. Prime Opinion is a good first test because it shows dollar prices and has a $5.25 minimum. Swagbucks makes more sense if you also shop online. What you can use depends on your country."
+        },
+        {
+          "q": "How much can you earn from online surveys per hour?",
+          "a": "From the Swagbucks examples we captured, around $0.60 to $0.75 an hour. Your own number will depend on your profile, your country and how often you get screened out."
+        },
+        {
+          "q": "Can I get paid for surveys without paying anything?",
+          "a": "Yes. Every platform in this guide is free to join. Be careful with any site that asks for a membership fee before it pays you."
+        },
+        {
+          "q": "Are paid surveys safe and legit?",
+          "a": "The established platforms are. Use only the official site or app and never share your password. A site that promises guaranteed monthly income is a red flag."
+        },
+        {
+          "q": "Does Swagbucks pay for surveys?",
+          "a": "Yes. It gives SB points for finished surveys, and 100 SB equals $1 toward gift cards or PayPal where supported. Our Swagbucks review goes deeper on the legit-or-scam question."
+        }
+      ],
+      "verdict": "Paid surveys are legit but they pay little. Try one or two platforms with a clear minimum, set a time limit, and judge them by what lands in your account.",
+      "imageAlt": "Prime Opinion survey list showing prices in dollars",
+      "caption": "Prime Opinion lists each survey with its dollar price and estimated time.",
+      "imageKey": "primeopinion-surveys",
+      "relatedIds": [
+        "primeopinion",
+        "swagbucks",
+        "pawns",
+        "opinion",
+        "compare"
+      ]
+    },
+    {
       "id": "swagbucks",
       "app": "swagbucks",
       "category": "rewards",
@@ -8922,6 +9098,182 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
+      "id": "paid-surveys-guide",
+      "app": "compare",
+      "category": "rewards",
+      "slug": "encuestas-pagadas-dinero-apps-y-sitios-confiables",
+      "title": "Encuestas Pagadas (2026): Apps Confiables y Cuánto Pagan",
+      "description": "¿Las encuestas pagadas pagan? Ejemplos reales: $0,05 por 5 minutos en Swagbucks y mínimo de $5,25 por PayPal en Prime Opinion. Dónde probar primero.",
+      "intro": "Respuesta corta: sí pagan, pero poco. En las pantallas que capturamos, una encuesta pagó $0,05 y otra $0,67, bastante menos de un dólar por hora. Los sitios serios sí pagan por PayPal o tarjetas de regalo, pero nadie deja su trabajo por esto. Aquí va lo que nos mostraron [Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/), [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/), [Pawns.app](/es/pawns-app-como-funciona-guia-completo/) y [Google Opinion Rewards](/es/google-opinion-rewards-como-funciona/), para que decidas si te vale la pena dedicarles tus ratos libres.",
+      "modifiedDate": "2026-12-17",
+      "topCallout": {
+        "title": "Si solo vas a leer una cosa",
+        "text": "Empieza con un sitio que muestre precios en dólares y tenga un mínimo bajo, como Prime Opinion ($5,25 para retirar). Suma Swagbucks si de todos modos compras por internet. Si un sitio te pide dinero para entrar, ciérralo.",
+        "links": [
+          {
+            "label": "Reseña de Prime Opinion",
+            "url": "/es/prime-opinion-opiniones-como-funciona-paga/"
+          },
+          {
+            "label": "Reseña de Swagbucks",
+            "url": "/es/como-funciona-swagbucks-opiniones-paga/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "¿Cuánto pagan de verdad las encuestas pagadas?",
+          "paragraphs": [
+            "No mucho, y la razón es sencilla. Las empresas de estudios de mercado le pagan al sitio, y el sitio te pasa una parte pequeña. En las pantallas de Swagbucks que capturamos, una encuesta de 5 minutos dio 5 SB y una de 20 minutos dio 25 SB. Con 100 SB = $1,00, son $0,05 y $0,25: más o menos entre $0,60 y $0,75 por una hora respondiendo preguntas.",
+            "La lista de encuestas de Pawns.app que capturamos mostraba ejemplos de $0,14 a $0,67, cada uno con su tiempo estimado. Era una sola pantalla en un solo día, así que no la tomes como tarifa típica. También te van a sacar de algunas encuestas a mitad de camino, porque cada una busca un tipo de persona concreto.",
+            "Por eso conviene verlas como monedas sueltas para ratos muertos, como una sala de espera o un trayecto en bus. Si necesitas dinero seguro, esta no es la herramienta."
+          ],
+          "image": {
+            "key": "swagbucks-shop",
+            "alt": "Panel de Swagbucks con compras y encuestas",
+            "caption": "Swagbucks junta encuestas, juegos y cashback en un solo panel, así que el tiempo en encuestas es solo una parte de lo que ganas.",
+            "wide": true
+          }
+        },
+        {
+          "heading": "¿Qué apps y sitios de encuestas sí pagan?",
+          "paragraphs": [
+            "[Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) muestra cada encuesta con su precio en dólares y deja retirar desde $5,25 por PayPal, Venmo o tarjetas de regalo. [Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/) mezcla encuestas con cashback en compras y ofertas de juegos, con puntos a 100 SB = $1. [Pawns.app](/es/pawns-app-como-funciona-guia-completo/) tiene un mínimo de $5,00 y ofrece además compartir internet de forma opcional; infórmate bien antes de activarlo.",
+            "[Google Opinion Rewards](/es/google-opinion-rewards-como-funciona/) funciona distinto. En Android paga crédito de Google Play, no efectivo, y ese crédito caduca al año. [Freecash](/es/freecash-ofertas-invitaciones/) y [AttaPoll](/es/attapoll-como-funciona-encuestas/) se apoyan en ofertas y metas de juegos, así que las cifras grandes que anuncian traen condiciones que debes leer antes."
+          ],
+          "image": {
+            "key": "pawns-surveys",
+            "alt": "Lista de encuestas diarias de Pawns.app con recompensa y tiempo",
+            "caption": "Pawns.app muestra cada encuesta con su recompensa y su tiempo estimado antes de empezar.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "¿Cuánto tardas en cobrar por primera vez?",
+          "paragraphs": [
+            "Esta es la cuenta que nadie pone en la página de registro. En Prime Opinion puedes retirar desde $5,25. Con el ritmo de Swagbucks que medimos ($0,60 a $0,75 por hora), llegar a $5 lleva entre 7 y 9 horas de encuestas. Repartido en un mes son 15 o 20 minutos al día, y aun así el primer cobro solo llega si no te descartan demasiadas veces.",
+            "Pawns.app pide $5,00. Con los ejemplos que capturamos ($0,14 a $0,67) harían falta entre 8 y 36 encuestas, según cuáles te toquen. Ninguna cifra es una promesa: si tu perfil recibe menos coincidencias, tarda más. Por eso sugerimos probar una plataforma dos semanas antes de sumar otra."
+          ]
+        },
+        {
+          "heading": "¿Son confiables las encuestas pagadas o es una estafa?",
+          "paragraphs": [
+            "Las plataformas establecidas son legítimas. Son gratis y explican cómo y cuándo pagan. Las estafas se ven distinto: una cuota de inscripción, la promesa de un ingreso mensual fijo o que te pidan la contraseña de tu banco. Un sitio de encuestas de verdad no necesita nada de eso.",
+            "Usa solo el sitio o la app oficial, completa tu perfil con sinceridad y evita VPN y segundas cuentas. Son las causas más comunes de recompensas rechazadas y cuentas cerradas. Y si una encuesta termina en la primera pregunta, es solo un filtro. No es una estafa."
+          ],
+          "image": {
+            "key": "primeopinion-rewards",
+            "alt": "Pantalla de recompensas de Prime Opinion con opciones de retiro",
+            "caption": "Prime Opinion muestra las opciones de retiro y tu saldo en un mismo lugar.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Cómo sacarles un poco más de provecho",
+          "paragraphs": [
+            "Completa tu perfil, porque de eso depende qué encuestas ves. Activa las notificaciones donde las ofrezcan: las mejores se llenan rápido.",
+            "Retira apenas llegues al mínimo en vez de dejar los puntos ahí y apunta cuánto te pagó cada sitio. A las dos o tres semanas sabrás cuál va mejor con tu perfil y tu país. Si además quieres comparar efectivo, puntos y crédito de tienda, mira nuestra [comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/)."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Opciones de encuestas pagadas lado a lado",
+          "columns": [
+            "Plataforma",
+            "Qué recibes",
+            "Retiro mínimo",
+            "Ejemplo de encuesta capturado"
+          ],
+          "rows": [
+            [
+              "Prime Opinion",
+              "Efectivo por PayPal, Venmo o tarjetas de regalo",
+              "$5,25",
+              "Precios en dólares"
+            ],
+            [
+              "Swagbucks",
+              "Puntos SB (100 SB = $1) para tarjetas de regalo o PayPal",
+              "Varía según la recompensa",
+              "5 SB por 5 min, 25 SB por 20 min"
+            ],
+            [
+              "Pawns.app",
+              "PayPal, Bitcoin o tarjetas de regalo",
+              "$5,00",
+              "$0,14 a $0,67 por encuesta"
+            ],
+            [
+              "Google Opinion Rewards (Android)",
+              "Crédito de Google Play, caduca en 1 año",
+              "No es pago en efectivo",
+              "Cuestionarios cortos"
+            ],
+            [
+              "Freecash / AttaPoll",
+              "Ofertas y metas de juegos",
+              "Consulta cada guía",
+              "Depende de las condiciones de la oferta"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Elige una plataforma de la tabla y lee sus condiciones oficiales de pago.",
+        "Regístrate gratis y completa todo el cuestionario de perfil.",
+        "Haz algunas encuestas cortas y apunta lo que realmente se acreditó, no lo anunciado.",
+        "Llega al mínimo y retira por PayPal o tarjeta de regalo.",
+        "A las dos semanas compara y quédate solo con la plataforma que mejor te pagó."
+      ],
+      "pros": [
+        "Son gratis en las plataformas citadas, así que no necesitas gastar nada.",
+        "Algunas pagan efectivo por PayPal al pasar un mínimo bajo."
+      ],
+      "cons": [
+        "El pago por hora es bajo, muy por debajo de $1 en nuestros ejemplos.",
+        "Las descalificaciones, los catálogos por país y los plazos pendientes reducen lo que realmente cobras."
+      ],
+      "faq": [
+        {
+          "q": "¿Las encuestas pagadas realmente pagan dinero?",
+          "a": "Sí, pero poco. En los ejemplos que capturamos, una encuesta pagó entre $0,05 y $0,67. El dinero llega por PayPal o tarjeta de regalo cuando alcanzas el mínimo del sitio."
+        },
+        {
+          "q": "¿Cuál es el mejor sitio de encuestas pagadas?",
+          "a": "No hay un ganador único. Prime Opinion es una buena primera prueba porque muestra precios en dólares y tiene un mínimo de $5,25. Swagbucks tiene más sentido si además compras en línea. Lo que puedas usar depende de tu país."
+        },
+        {
+          "q": "¿Cuánto se gana por hora con encuestas en línea?",
+          "a": "Según los ejemplos de Swagbucks que capturamos, entre $0,60 y $0,75 por hora. Tu cifra dependerá de tu perfil, tu país y de cuántas veces te descarten."
+        },
+        {
+          "q": "¿Puedo cobrar por encuestas sin pagar nada?",
+          "a": "Sí. Todas las plataformas de esta guía son gratis. Ojo con cualquier sitio que pida una cuota de membresía antes de pagarte."
+        },
+        {
+          "q": "¿Son seguras y confiables las encuestas pagadas?",
+          "a": "Las plataformas establecidas, sí. Usa solo el sitio o la app oficial y nunca compartas tu contraseña. Un sitio que promete ingresos mensuales garantizados es una señal de alerta."
+        },
+        {
+          "q": "¿Swagbucks paga por encuestas?",
+          "a": "Sí. Da puntos SB por encuestas terminadas, y 100 SB equivalen a $1 en tarjetas de regalo o PayPal donde esté disponible. En nuestra reseña de Swagbucks vemos a fondo si es confiable o estafa."
+        }
+      ],
+      "verdict": "Las encuestas pagadas son legítimas, pero pagan poco. Prueba una o dos plataformas con un mínimo claro, ponte un límite de tiempo y júzgalas por lo que llega a tu cuenta.",
+      "imageAlt": "Lista de encuestas de Prime Opinion con precios en dólares",
+      "caption": "Prime Opinion muestra cada encuesta con su precio en dólares y su duración estimada.",
+      "imageKey": "primeopinion-surveys",
+      "relatedIds": [
+        "primeopinion",
+        "swagbucks",
+        "pawns",
+        "opinion",
+        "compare"
+      ]
+    },
+    {
       "id": "swagbucks",
       "app": "swagbucks",
       "category": "rewards",
@@ -15099,6 +15451,182 @@ export const articles:Record<Locale,Article[]>={
       ]
     },
     {
+      "id": "paid-surveys-guide",
+      "app": "compare",
+      "category": "rewards",
+      "slug": "pesquisas-remuneradas-dinheiro-apps-e-sites-confiaveis",
+      "title": "Pesquisas Remuneradas (2026): Apps Confiáveis e Quanto Pagam",
+      "description": "Pesquisas pagas pagam mesmo? Exemplos reais: US$ 0,05 por 5 minutos no Swagbucks e mínimo de US$ 5,25 por PayPal no Prime Opinion. Onde testar primeiro.",
+      "intro": "Resposta curta: pagam, mas pouco. Nas telas que capturamos, uma pesquisa pagou US$ 0,05 e outra US$ 0,67, bem menos de um dólar por hora. Os sites sérios pagam por PayPal ou vale-presente, só que ninguém larga o emprego por causa disso. Aqui está o que [Swagbucks](/pt/como-funciona-swagbucks-e-confiavel-paga/), [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/), [Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) e [Google Opinion Rewards](/pt/google-opinion-rewards-como-funciona/) realmente nos mostraram, para você decidir se vale usar seu tempo livre nisso.",
+      "modifiedDate": "2026-12-17",
+      "topCallout": {
+        "title": "Se for ler só uma coisa",
+        "text": "Comece por um site que mostre preços em dólar e tenha mínimo baixo, como o Prime Opinion (US$ 5,25 para sacar). Some o Swagbucks se você já compra online. Se um site pedir dinheiro para entrar, feche a aba.",
+        "links": [
+          {
+            "label": "Análise do Prime Opinion",
+            "url": "/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/"
+          },
+          {
+            "label": "Análise do Swagbucks",
+            "url": "/pt/como-funciona-swagbucks-e-confiavel-paga/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Quanto as pesquisas remuneradas pagam de verdade?",
+          "paragraphs": [
+            "Não muito, e o motivo é simples. As empresas de pesquisa de mercado pagam o site, e o site repassa uma fatia pequena para você. Nas telas do Swagbucks que capturamos, uma pesquisa de 5 minutos deu 5 SB e uma de 20 minutos deu 25 SB. Com 100 SB = US$ 1,00, são US$ 0,05 e US$ 0,25: algo entre US$ 0,60 e US$ 0,75 por uma hora respondendo perguntas.",
+            "A lista de pesquisas do Pawns.app que capturamos mostrava exemplos de US$ 0,14 a US$ 0,67, cada um com o tempo estimado. Era uma única tela em um único dia, então não trate como taxa típica. Também vão te tirar de algumas pesquisas no meio do caminho, porque cada uma procura um perfil específico.",
+            "Por isso, pense nas pesquisas como trocado para tempo morto, tipo sala de espera ou viagem de ônibus. Se você precisa de dinheiro certo, essa não é a ferramenta."
+          ],
+          "image": {
+            "key": "swagbucks-shop",
+            "alt": "Painel do Swagbucks com compras e pesquisas",
+            "caption": "O Swagbucks junta pesquisas, jogos e cashback em um só painel, então o tempo em pesquisas é só uma parte do que você ganha.",
+            "wide": true
+          }
+        },
+        {
+          "heading": "Quais apps e sites de pesquisas pagam de verdade?",
+          "paragraphs": [
+            "O [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) mostra cada pesquisa com preço em dólar e libera saque a partir de US$ 5,25 por PayPal, Venmo ou vale-presente. O [Swagbucks](/pt/como-funciona-swagbucks-e-confiavel-paga/) mistura pesquisas com cashback em compras e ofertas de jogos, com pontos a 100 SB = US$ 1. O [Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) tem mínimo de US$ 5,00 e também oferece compartilhar internet de forma opcional; leia bem sobre isso antes de ativar.",
+            "O [Google Opinion Rewards](/pt/google-opinion-rewards-como-funciona/) funciona de outro jeito. No Android ele paga crédito do Google Play, não dinheiro, e esse crédito expira em um ano. O [Freecash](/pt/freecash-ofertas-convites/) e o [AttaPoll](/pt/attapoll-como-funciona/) se apoiam em ofertas e metas de jogos, então os números grandes que anunciam vêm com condições que você precisa ler antes."
+          ],
+          "image": {
+            "key": "pawns-surveys",
+            "alt": "Lista de pesquisas diárias do Pawns.app com recompensa e tempo",
+            "caption": "O Pawns.app mostra cada pesquisa com sua recompensa e o tempo estimado antes de você começar.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Quanto tempo até o primeiro saque?",
+          "paragraphs": [
+            "Esta é a conta que ninguém coloca na página de cadastro. No Prime Opinion o saque começa em US$ 5,25. No ritmo do Swagbucks que medimos (US$ 0,60 a US$ 0,75 por hora), chegar a US$ 5 leva de 7 a 9 horas de pesquisas. Espalhado em um mês, são 15 a 20 minutos por dia, e mesmo assim o primeiro saque só sai se você não for barrado vezes demais.",
+            "O Pawns.app pede US$ 5,00. Com os exemplos que capturamos (US$ 0,14 a US$ 0,67), seriam entre 8 e 36 pesquisas, dependendo de quais aparecerem. Nenhum número é promessa: se seu perfil casa com menos pesquisas, demora mais. Por isso sugerimos testar uma plataforma por duas semanas antes de somar outra."
+          ]
+        },
+        {
+          "heading": "Pesquisas remuneradas são confiáveis ou golpe?",
+          "paragraphs": [
+            "As plataformas estabelecidas são legítimas. São gratuitas e explicam como e quando pagam. Os golpes têm outra cara: taxa de inscrição, promessa de renda mensal fixa ou pedido da senha do seu banco. Um site de pesquisas de verdade não precisa de nada disso.",
+            "Fique no site ou app oficial, preencha o perfil com sinceridade e fuja de VPN e de segunda conta. São os motivos mais comuns de recompensa recusada e conta encerrada. E se uma pesquisa acaba na primeira pergunta, é só uma triagem. Não é golpe."
+          ],
+          "image": {
+            "key": "primeopinion-rewards",
+            "alt": "Tela de recompensas do Prime Opinion com opções de saque",
+            "caption": "O Prime Opinion mostra as opções de saque e seu saldo em um só lugar.",
+            "wide": false
+          }
+        },
+        {
+          "heading": "Como tirar um pouco mais delas",
+          "paragraphs": [
+            "Complete o perfil, porque é ele que decide quais pesquisas aparecem. Ative as notificações onde houver: as melhores lotam rápido.",
+            "Saque assim que bater o mínimo, em vez de deixar os pontos parados, e anote quanto cada site pagou. Em duas ou três semanas você vai saber qual combina com seu perfil e seu país. Se também quiser comparar dinheiro, pontos e crédito de loja, veja nossa [comparação de apps de recompensas](/pt/apps-recompensas-dinheiro-pontos-credito/)."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "heading": "Opções de pesquisas remuneradas lado a lado",
+          "columns": [
+            "Plataforma",
+            "O que você recebe",
+            "Saque mínimo",
+            "Exemplo de pesquisa capturado"
+          ],
+          "rows": [
+            [
+              "Prime Opinion",
+              "Dinheiro por PayPal, Venmo ou vale-presente",
+              "US$ 5,25",
+              "Preços em dólar"
+            ],
+            [
+              "Swagbucks",
+              "Pontos SB (100 SB = US$ 1) para vale-presente ou PayPal",
+              "Varia conforme a recompensa",
+              "5 SB por 5 min, 25 SB por 20 min"
+            ],
+            [
+              "Pawns.app",
+              "PayPal, Bitcoin ou vale-presente",
+              "US$ 5,00",
+              "US$ 0,14 a US$ 0,67 por pesquisa"
+            ],
+            [
+              "Google Opinion Rewards (Android)",
+              "Crédito do Google Play, expira em 1 ano",
+              "Não é pagamento em dinheiro",
+              "Questionários curtos"
+            ],
+            [
+              "Freecash / AttaPoll",
+              "Ofertas e metas de jogos",
+              "Veja cada guia",
+              "Depende das condições da oferta"
+            ]
+          ],
+          "afterSectionIndex": 0
+        }
+      ],
+      "steps": [
+        "Escolha uma plataforma da tabela e leia as condições oficiais de pagamento.",
+        "Cadastre-se de graça e preencha todo o questionário de perfil.",
+        "Faça algumas pesquisas curtas e anote o que foi realmente creditado, não o anunciado.",
+        "Atinja o mínimo e saque por PayPal ou vale-presente.",
+        "Depois de duas semanas, compare e fique só com a plataforma que pagou melhor."
+      ],
+      "pros": [
+        "Gratuitas nas plataformas citadas, então você não precisa gastar nada.",
+        "Algumas pagam dinheiro por PayPal depois de um mínimo baixo."
+      ],
+      "cons": [
+        "O ganho por hora é baixo, bem abaixo de US$ 1 nos nossos exemplos.",
+        "Desqualificações, catálogos por país e prazos pendentes diminuem o que você realmente recebe."
+      ],
+      "faq": [
+        {
+          "q": "Pesquisas remuneradas pagam dinheiro de verdade?",
+          "a": "Pagam, só que pouco. Nos exemplos que capturamos, uma pesquisa pagou de US$ 0,05 a US$ 0,67. O dinheiro chega por PayPal ou vale-presente quando você bate o mínimo do site."
+        },
+        {
+          "q": "Qual é o melhor site de pesquisas remuneradas?",
+          "a": "Não existe um vencedor único. O Prime Opinion é um bom primeiro teste porque mostra preços em dólar e tem mínimo de US$ 5,25. O Swagbucks faz mais sentido se você também compra online. O que dá para usar depende do seu país."
+        },
+        {
+          "q": "Quanto dá para ganhar por hora com pesquisas online?",
+          "a": "Pelos exemplos do Swagbucks que capturamos, entre US$ 0,60 e US$ 0,75 por hora. O seu número depende do perfil, do país e de quantas vezes você é barrado."
+        },
+        {
+          "q": "Dá para receber por pesquisas sem pagar nada?",
+          "a": "Dá. Todas as plataformas deste guia são gratuitas. Desconfie de qualquer site que peça taxa de adesão antes de pagar você."
+        },
+        {
+          "q": "Pesquisas remuneradas são seguras e confiáveis?",
+          "a": "As plataformas estabelecidas são. Use só o site ou app oficial e nunca passe sua senha. Site que promete renda mensal garantida é sinal de alerta."
+        },
+        {
+          "q": "O Swagbucks paga por pesquisas?",
+          "a": "Paga. Ele dá pontos SB por pesquisas concluídas, e 100 SB valem US$ 1 em vale-presente ou PayPal onde houver suporte. Na nossa análise do Swagbucks vemos a fundo se é confiável ou golpe."
+        }
+      ],
+      "verdict": "Pesquisas remuneradas são legítimas, mas pagam pouco. Teste uma ou duas plataformas com mínimo claro, defina um limite de tempo e julgue pelo que cair na sua conta.",
+      "imageAlt": "Lista de pesquisas do Prime Opinion com preços em dólar",
+      "caption": "O Prime Opinion mostra cada pesquisa com seu preço em dólar e a duração estimada.",
+      "imageKey": "primeopinion-surveys",
+      "relatedIds": [
+        "primeopinion",
+        "swagbucks",
+        "pawns",
+        "opinion",
+        "compare"
+      ]
+    },
+    {
       "id": "swagbucks",
       "app": "swagbucks",
       "category": "rewards",
@@ -19050,7 +19578,7 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
     ]
   }
 };
-const defaultSourcesFor=(article:Article)=>article.id==='compare'?[...apps.opinion.sources.slice(0,1),...apps.microsoft.sources.slice(0,1),...apps.freecash.sources.slice(0,1),...apps.swagbucks.sources.slice(0,1)]:article.id==='opinion-vs-primeopinion-attapoll'?[...apps.opinion.sources,...apps.primeopinion.sources,...apps.attapoll.sources]:article.id==='short-drama-apps-compared'?[...apps.dramastack.sources.slice(0,2),...apps.cashdrama.sources.slice(0,1),...apps.dramagood.sources.slice(0,2),...apps.pinedrama.sources.slice(0,2),...apps.dramabox.sources.slice(0,2),...apps.tiktoklite.sources.slice(0,2),...apps.primeopinion.sources.slice(0,2),...apps.pawns.sources.slice(0,2),...apps.freecash.sources.slice(0,1),...apps.attapoll.sources.slice(0,2)]:article.id==='nordvpn-vs-surfshark'?[...apps.nordvpn.sources,...apps.surfshark.sources]:article.id==='swagbucks-vs-freecash'?[...apps.swagbucks.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='pawns-vs-freecash'?[...apps.pawns.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='primeopinion-vs-swagbucks'?[...apps.primeopinion.sources.slice(0,3),...apps.swagbucks.sources.slice(0,2)]:article.id==='pinedrama-vs-dramastack'?[...apps.pinedrama.sources,...apps.dramastack.sources.slice(0,2)]:article.id==='cashdrama-proofs'?[...apps.cashdrama.sources,...apps.dramastack.sources.slice(0,2)]:(article.id==='referral-code-guide'||article.app==='attapoll'||article.app==='tiktoklite'||article.app==='dramagood'||article.app==='cashfortunedrama')&&article.sources?.length?[]:apps[article.app].sources;
+const defaultSourcesFor=(article:Article)=>article.id==='paid-surveys-guide'?[...apps.primeopinion.sources.slice(0,2),...apps.swagbucks.sources.slice(0,2),...apps.pawns.sources.slice(0,2),...apps.opinion.sources.slice(0,1)]:article.id==='compare'?[...apps.opinion.sources.slice(0,1),...apps.microsoft.sources.slice(0,1),...apps.freecash.sources.slice(0,1),...apps.swagbucks.sources.slice(0,1)]:article.id==='opinion-vs-primeopinion-attapoll'?[...apps.opinion.sources,...apps.primeopinion.sources,...apps.attapoll.sources]:article.id==='short-drama-apps-compared'?[...apps.dramastack.sources.slice(0,2),...apps.cashdrama.sources.slice(0,1),...apps.dramagood.sources.slice(0,2),...apps.pinedrama.sources.slice(0,2),...apps.dramabox.sources.slice(0,2),...apps.tiktoklite.sources.slice(0,2),...apps.primeopinion.sources.slice(0,2),...apps.pawns.sources.slice(0,2),...apps.freecash.sources.slice(0,1),...apps.attapoll.sources.slice(0,2)]:article.id==='nordvpn-vs-surfshark'?[...apps.nordvpn.sources,...apps.surfshark.sources]:article.id==='swagbucks-vs-freecash'?[...apps.swagbucks.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='pawns-vs-freecash'?[...apps.pawns.sources.slice(0,3),...apps.freecash.sources.slice(0,2)]:article.id==='primeopinion-vs-swagbucks'?[...apps.primeopinion.sources.slice(0,3),...apps.swagbucks.sources.slice(0,2)]:article.id==='pinedrama-vs-dramastack'?[...apps.pinedrama.sources,...apps.dramastack.sources.slice(0,2)]:article.id==='cashdrama-proofs'?[...apps.cashdrama.sources,...apps.dramastack.sources.slice(0,2)]:(article.id==='referral-code-guide'||article.app==='attapoll'||article.app==='tiktoklite'||article.app==='dramagood'||article.app==='cashfortunedrama')&&article.sources?.length?[]:apps[article.app].sources;
 
 export const sourcesFor=(article:Article)=>{
  const all=[...(article.sources||[]),...defaultSourcesFor(article),...article.sections.flatMap(section=>[...(section.source?[section.source]:[]),...(section.sources||[])])];
