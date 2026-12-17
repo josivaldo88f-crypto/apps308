@@ -9887,7 +9887,7 @@ export const articles:Record<Locale,Article[]>={
           ],
           "source": {
             "title": "PineDrama: ficha oficial de la App Store",
-            "url": "https://apps.apple.com/es/app/pinedrama-short-dramas/id6754134922"
+            "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922"
           }
         },
         {
@@ -18839,7 +18839,7 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
       },
       {
         "title": "Freecash: affiliate program policy",
-        "url": "https://freecash.com/policies/affiliate-policy"
+        "url": "https://freecash.com/policies/affiliate"
       }
     ]
   },
@@ -18859,10 +18859,8 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
     "os": "Web, Android, iOS",
     "sources": [
       {"title":"Prime Opinion: Paid Surveys for Cash","url":"https://primeopinion.com/"},
-      {"title":"Prime Opinion: How Surveys Work","url":"https://primeopinion.com/help"},
-      {"title":"Prime Opinion: Mobile Games and Offers","url":"https://primeopinion.com/games"},
-      {"title":"Prime Opinion: Rewards and Payout Options","url":"https://primeopinion.com/rewards"},
-      {"title":"Prime Opinion: Referral Program Policy","url":"https://primeopinion.com/referrals"}
+      {"title":"Prime Opinion: Help Center","url":"https://help.primeopinion.com/"},
+      {"title":"Prime Opinion: Rewards and Payout Options","url":"https://primeopinion.com/rewards"}
     ]
   },
   "pawns": {
@@ -18907,7 +18905,7 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
     "sources": [
       {"title":"Surfshark: Official Website","url":"https://surfshark.com/"},
       {"title":"Surfshark: Features & CleanWeb","url":"https://surfshark.com/features/"},
-      {"title":"Surfshark: Bypasser Split Tunneling","url":"https://surfshark.com/features/bypasser/"}
+      {"title":"Surfshark: Bypasser Split Tunneling","url":"https://surfshark.com/features/split-tunneling"}
     ]
   },
   "kaspersky": {
