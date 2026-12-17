@@ -2571,8 +2571,8 @@ export const articles:Record<Locale,Article[]>={
             "The offer capture includes Clockmaker ($20.66) and Candy Crush Saga ($54.17) as advertised totals. These are conditional milestones from a historical screen, not a current guaranteed amount for installing or playing."
           ],
           "source": {
-            "title": "Pawns.app: How It Works & Earning Guide",
-            "url": "https://pawns.app/how-it-works/"
+            "title": "Pawns.app: About the App",
+            "url": "https://pawns.app/blog/about-pawns-app/"
           }
         },
         {
@@ -9024,8 +9024,8 @@ export const articles:Record<Locale,Article[]>={
             "La captura de ofertas incluye Clockmaker ($20.66) y Candy Crush Saga ($54.17) como totales anunciados. Son metas condicionadas de una pantalla histórica, no un importe actual garantizado por instalar o jugar."
           ],
           "source": {
-            "title": "Pawns.app: Guía oficial de funcionamiento",
-            "url": "https://pawns.app/how-it-works/"
+            "title": "Pawns.app: Sobre la app (oficial)",
+            "url": "https://pawns.app/blog/about-pawns-app/"
           }
         },
         {
@@ -15250,8 +15250,8 @@ export const articles:Record<Locale,Article[]>={
             "A captura de ofertas inclui Clockmaker ($20,66) e Candy Crush Saga ($54,17) como totais anunciados. São metas condicionadas de uma tela histórica, não valores atuais garantidos por instalar ou jogar."
           ],
           "source": {
-            "title": "Pawns.app: Guia oficial de funcionamento",
-            "url": "https://pawns.app/how-it-works/"
+            "title": "Pawns.app: Sobre o app (oficial)",
+            "url": "https://pawns.app/blog/about-pawns-app/"
           }
         },
         {
@@ -18870,11 +18870,11 @@ export const apps:Record<string,{name:string;url:string;os:string;sources:{title
     "url": "https://pawns.app/",
     "os": "Android, iOS, Windows, macOS, Linux",
     "sources": [
-      {"title":"Pawns.app: How It Works","url":"https://pawns.app/how-it-works/"},
-      {"title":"Pawns.app: Paid Online Surveys","url":"https://pawns.app/surveys/"},
-      {"title":"Pawns.app: Play Games & Complete Offers","url":"https://pawns.app/games/"},
-      {"title":"Pawns.app: Payment Methods & Rules","url":"https://pawns.app/payment-methods/"},
-      {"title":"Pawns.app: Referral Program Guide","url":"https://pawns.app/referral-program/"}
+      {"title":"Pawns.app: About the App","url":"https://pawns.app/blog/about-pawns-app/"},
+      {"title":"Pawns.app: Paid Online Surveys","url":"https://pawns.app/paid-surveys/"},
+      {"title":"Pawns.app: Play Games & Complete Offers","url":"https://pawns.app/paid-games/"},
+      {"title":"Pawns.app: Cashout Methods","url":"https://pawns.app/cashout/"},
+      {"title":"Pawns.app: Referral Program","url":"https://pawns.app/referral/"}
     ]
   },
   "swagbucks": {
