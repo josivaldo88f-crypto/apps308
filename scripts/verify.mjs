@@ -70,7 +70,7 @@ for(const [file,html] of htmls){
  if(schemas.some(s=>s['@type']==='Article')){articleCount++;assert.equal(/<meta name="robots" content="noindex,follow"\/?>/.test(html),noindexRoutes.has('/'+relative.split(path.sep).join('/').replace(/index\.html$/,'')),relative+' noindex only on guides kept out of search');assert(schemas.some(s=>s['@type']==='FAQPage'),relative+' faq');if(!arrowWinEarnRoutes.has(relative)&&!runTeamRoutes.has(relative)&&!relative.includes('freecash')&&!relative.includes('pawns')&&!relative.includes('prime')&&!relative.includes('attapoll')&&!relative.includes('tiktok-lite'))assert(!/<script(?![^>]*type="application\/ld\+json")[^>]*>/g.test(html.replace(analyticsTag,'')),relative+' zero client JS');assert(html.includes('srcset=')||html.includes('<img'),relative+' screenshot included');if(relative.includes('swagbucks')&&!relative.includes('prime')){assert(html.includes('https://www.swagbucks.com/p/register?rb=NPHSOu1zhQuqNHgx&amp;rp=1'),relative+' swagbucks affiliate link');assert(html.includes('rel="sponsored noopener"'),relative+' sponsored rel');}if(relative.includes('pawns')){assert(html.includes('https://discoverpawns.eu/6823713'),relative+' pawns affiliate link');}if(relative.includes('prime')){assert(html.includes('https://primeopinion.com/register?ref=a32dad65-3bc5-4c37-af10-4f7590595b0d'),relative+' primeopinion affiliate link');}if(relative.includes('attapoll')){assert(html.includes('https://attapoll.app/join/cgfky'),relative+' attapoll invite link');assert(html.includes('rel="sponsored noopener"'),relative+' attapoll sponsored rel');}if(relative.includes('bloop-pop')){assert(html.includes('https://blooppop.silentgujranwala.com/invite.br.html?code=xaw6mm'),relative+' blooppop invite link');assert(html.includes('rel="sponsored noopener"'),relative+' blooppop sponsored rel');}if(relative.includes('banco-inter')){assert(html.includes('https://inter-co.onelink.me/Qyu7/ste2n6tb'),relative+' bancointer invite link');assert(html.includes('rel="sponsored noopener"'),relative+' bancointer sponsored rel');}if(relative.includes('tiktok-lite')){assert(html.includes('https://www.tiktok.com/d/4/ZS9fcGCx9xhYn-v2KXS/'),relative+' tiktoklite invite link');assert(html.includes('rel="sponsored noopener"'),relative+' tiktoklite sponsored rel');}}
  if(arrowWinEarnRoutes.has(relative)){
   assert(articleSchema,relative+' Arrow Win earn article schema');
-  assert(schemas.some(s=>s['@type']==='SoftwareApplication'&&s.url===arrowWinStore),relative+' verified Arrow Win store schema');
+  assert(articleSchema.about?.url===arrowWinStore,relative+' verified Arrow Win store in Article about');
   const copyButtons=[...html.matchAll(/<button\b[^>]*>/g)].filter(([tag])=>attr(tag,'data-copy')==='V15TT');
   assert.equal(copyButtons.length,1,relative+' arrowwin earn copy button');
   assert(html.includes(arrowWinEarnInviteUrl),relative+' arrowwin invite link');
@@ -82,7 +82,7 @@ for(const [file,html] of htmls){
  }
  if(runTeamRoutes.has(relative)){
   assert(articleSchema,relative+' Run Team article schema');
-  assert(schemas.some(s=>s['@type']==='SoftwareApplication'&&s.url==='https://play.google.com/store/apps/details?id=com.runteam.android'),relative+' verified Run Team store schema');
+  assert(articleSchema.about?.url==='https://play.google.com/store/apps/details?id=com.runteam.android',relative+' verified Run Team store in Article about');
   const copyButtons=[...html.matchAll(/<button\b[^>]*>/g)].filter(([tag])=>attr(tag,'data-copy')==='67080261');
   assert.equal(copyButtons.length,1,relative+' runteam copy button');
   assert(html.includes(runTeamInviteUrl),relative+' runteam invite link');
@@ -93,12 +93,13 @@ for(const [file,html] of htmls){
  }
  if(meloloRoutes.has(relative)){
   assert(articleSchema,relative+' Melolo article schema');
-  assert(schemas.some(s=>s['@type']==='SoftwareApplication'&&s.url===meloloStore),relative+' verified Melolo store schema');
+  assert(articleSchema.about?.url===meloloStore,relative+' verified Melolo store in Article about');
   assert.equal((html.match(/<figure class="article-figure[" ]/g)||[]).length,3,relative+' three Melolo screenshots');
   assert(html.includes(`href="${meloloStore}"`),relative+' Melolo Google Play link');
  }
  for(const m of html.matchAll(/<img\b[^>]*>/g)){assert(attr(m[0],'alt'),relative+' alt');assert(attr(m[0],'width')&&attr(m[0],'height'),relative+' dimensions');assert(attr(m[0],'loading')==='lazy',relative+' lazy image');imageCount++;}
  for(const schema of schemas)assert(!schema.aggregateRating,relative+' no invented ratings');
+ assert(!schemas.some(s=>s['@type']==='SoftwareApplication'),relative+' no SoftwareApplication item (it requires ratings)');
 }
 assert.equal(articleCount,126,'126 localized articles');
 for(const route of noindexRoutes){const home=htmls.get(path.join(root,route.split('/')[1],'index.html'));assert(home&&!home.includes(`href="${route}"`),route+' not listed on home');}

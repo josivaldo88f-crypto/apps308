@@ -5,7 +5,7 @@ Site editorial multilíngue em **Astro**, com geração estática para **Cloudfl
 - 5 pautas originais localizadas em inglês, espanhol e português: **15 artigos**.
 - 26 páginas HTML, incluindo homes, política editorial, privacidade, seleção de idioma e 404.
 - Canonical, hreflang recíproco e x-default por conteúdo, sitemap multilíngue e robots.txt.
-- Article, SoftwareApplication e FAQPage em JSON-LD, sem avaliações ou resultados de pagamento inventados.
+- Article (com o app em `about`), FAQPage e BreadcrumbList em JSON-LD, sem avaliações ou resultados de pagamento inventados. Não usamos o tipo SoftwareApplication, que exige `aggregateRating` ou `review`.
 - Capturas Android originais obtidas via ADB, recortadas para excluir dados pessoais e otimizadas por `astro:assets`.
 - Artigos sem JavaScript por padrão; apenas os artigos Freecash carregam o botão de copiar identificador. Busca e filtros usam um script pequeno nas homes.
 - Fontes do sistema, CSS responsivo, FAQ e seletor de idioma com elementos nativos.

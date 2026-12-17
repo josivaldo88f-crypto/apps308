@@ -96,7 +96,7 @@ Em `src/pages/[locale]/[slug].astro`, apenas `article.intro` e `section.paragrap
   - Zero `<script>` cliente extra em páginas de artigo fora das exceções de cópia de código (`freecash`, `pawns`, `prime`, `attapoll`, `tiktok-lite`).
   - Exatamente 1 `<h1>` por página; `<title>` único contendo `apps308`.
   - Canonical válido, **4 tags `<link rel="alternate">` (`en`, `es`, `pt`, `x-default`) com `hreflang` recíproco** entre os 3 idiomas, e zero links internos quebrados.
-  - Schemas JSON-LD válidos: `Article` (`datePublished`, `dateModified >= datePublished` idêntico a `<time datetime="...">` e ao `<lastmod>` de `dist/sitemap-0.xml`), `FAQPage`, `BreadcrumbList`, e `SoftwareApplication` (para `app !== 'compare'`), com **zero `aggregateRating` inventado**.
+  - Schemas JSON-LD válidos: `Article` (`datePublished`, `dateModified >= datePublished` idêntico a `<time datetime="...">` e ao `<lastmod>` de `dist/sitemap-0.xml`), `FAQPage` e `BreadcrumbList`; para `app !== 'compare'` o app vai em `Article.about` (`Thing` com nome e URL). **Não use `SoftwareApplication`**: ele exige `aggregateRating` ou `review`, e nunca inventamos notas.
   - Toda `<img>` deve ter `alt`, `width`, `height` e `loading="lazy"`.
   - A contagem total de artigos renderizados deve bater exatamente com o valor esperado em `scripts/verify.mjs` (`assert.equal(articleCount, ...)`).
 
@@ -120,7 +120,7 @@ Siga esta sequência na ordem exata:
    - Registre `publishedDate` do novo `id` (ou novo `app`) **antes** de regras amplas por `article.app` (ex.: `article.id === 'dramabox-recharge'` precisa vir antes de `article.app === 'dramabox'` para não herdar data antiga).
 5. **`apps308/src/pages/[locale]/[slug].astro`:**
    - Se for **novo app**:
-     - Inclua na lógica de `applicationCategory` do schema `SoftwareApplication` (`UtilitiesApplication`, `EntertainmentApplication` ou `LifestyleApplication`) e verifique a `url` usada no schema (use a URL canônica do próprio artigo quando não houver listagem oficial confiável na loja, evitando inventar `packageId`).
+     - Verifique a `url` do app usada em `Article.about` (use a URL canônica do próprio artigo quando não houver listagem oficial confiável na loja, evitando inventar `packageId`).
      - Inclua `article.app` na lista de screenshot principal (linha 58) ou configure via `imageKey` / `section.image`.
      - Se o app tiver **2 ou mais artigos**, adicione-o em `isCluster` e `clusterHeading` (nos 3 idiomas) para ativar o `<nav class="cluster-box">` e o rodapé de série.
      - Se **não** deve exibir `AffiliateBox` ao final do artigo (ex.: app sem link oficial ou comparativo multi-app), inclua na lista de exclusão da linha 69 (`!['compare','freecash','pawns','primeopinion','cashfortunedrama'].includes(article.app)`).

@@ -6,7 +6,7 @@ Data: 5 de novembro de 2026, America/Fortaleza.
 
 Astro 7.4.5, SSG, três idiomas em subdiretórios, fontes do sistema e CSS responsivo. Cinco pautas originais com versões localizadas em inglês, espanhol e português, totalizando **15 artigos**. São **26 páginas HTML** no build completo. A raiz oferece escolha de idioma no HTML e Cloudflare `_redirects` encaminha `/` para `/en/`, sem geolocalização.
 
-Canonical absoluto em todas as páginas, quatro alternates (en, es, pt e x-default), hreflang recíproco por ID editorial mesmo com slugs diferentes. `@astrojs/sitemap` gera alternates correspondentes e x-default no sitemap. Article e FAQPage correspondem ao conteúdo visível. SoftwareApplication aparece nos guias de ferramentas; preço zero somente para o Lens. Não inventamos avaliações editoriais, notas de usuários nem preços de ofertas variáveis.
+Canonical absoluto em todas as páginas, quatro alternates (en, es, pt e x-default), hreflang recíproco por ID editorial mesmo com slugs diferentes. `@astrojs/sitemap` gera alternates correspondentes e x-default no sitemap. Article e FAQPage correspondem ao conteúdo visível. Nos guias de apps, o app aparece como `about` do Article (nome e URL da loja); não usamos SoftwareApplication, que exige nota ou review. Não inventamos avaliações editoriais, notas de usuários nem preços de ofertas variáveis.
 
 Busca e categorias usam JavaScript pequeno apenas na home. Artigos são HTML estático; os três artigos Freecash têm um script adicional mínimo para copiar o identificador do link. Os campos não verificados não exibem botões de copiar.
 
