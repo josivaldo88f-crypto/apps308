@@ -13960,13 +13960,12 @@ export const articles:Record<Locale,Article[]>={
       "app": "bancointer",
       "category": "rewards",
       "slug": "codigo-convite-banco-inter",
-      "noindex": true,
-      "title": "Código de Convite Banco Inter: 2DGB2AU2",
-      "description": "Código de convite Banco Inter 2DGB2AU2: abra a conta e ganhe 200 pontos no Inter Loop. Veja onde digitar o código e as regras oficiais da campanha.",
-      "intro": "O código de convite do Banco Inter é 2DGB2AU2: quem abre a conta usando o código ganha 200 pontos no Inter Loop, segundo o regulamento da campanha Indique e Ganhe. O código, também chamado de código de indicação, é digitado durante a abertura da conta, no campo que aparece depois da criação da senha de acesso, e o prêmio só vale para quem ainda não é cliente. Neste guia, mostramos onde digitar o código, quantos pontos cada tipo de conta recebe e as regras oficiais da campanha; se quiser entender o conceito, veja também o nosso [guia sobre código de convite](/pt/o-que-e-codigo-de-convite-significado-e-exemplos/).",
+      "title": "Código de Indicação Inter: 2DGB2AU2 (Convite Banco Inter)",
+      "description": "Código de indicação Inter 2DGB2AU2, o código de convite do Banco Inter: abra a conta e ganhe 200 pontos no Inter Loop. Veja onde digitar o código.",
+      "intro": "O código de indicação do Inter é 2DGB2AU2: quem abre a conta usando o código ganha 200 pontos no Inter Loop, segundo o regulamento da campanha Indique e Ganhe. O código, também chamado de código de convite do Banco Inter, é digitado durante a abertura da conta, no campo que aparece depois da criação da senha de acesso, e o prêmio só vale para quem ainda não é cliente. Neste guia, mostramos onde digitar o código, quantos pontos cada tipo de conta recebe e as regras oficiais da campanha; se quiser entender o conceito, veja também o nosso [guia sobre código de convite](/pt/o-que-e-codigo-de-convite-significado-e-exemplos/).",
       "sections": [
         {
-          "heading": "Como funciona o Indique e Ganhe do Inter",
+          "heading": "Como funciona o código de indicação do Inter (Indique e Ganhe)",
           "paragraphs": [
             "O Indique e Ganhe é a campanha de indicação do Banco Inter: cada cliente tem um código próprio na aba Indique e Ganhe do Super App, e quem abre a conta informando esse código participa da campanha. Na captura deste guia, a tela mostra o código 2DGB2AU2 e o contador de indicações em zero.",
             "A captura também mostra a tabela de premiação de quem indica: 1.000 pontos por conta pessoa física indicada e 2.000 pontos por conta PJ. Esses pontos são de quem convida; o prêmio de quem abre a conta com o código é outro, detalhado na próxima seção."
@@ -13993,7 +13992,7 @@ export const articles:Record<Locale,Article[]>={
           ]
         },
         {
-          "heading": "Código de convite Banco Inter: regras da campanha",
+          "heading": "Código de indicação e convite Banco Inter: regras da campanha",
           "paragraphs": [
             "A campanha está em vigor desde 1º de novembro de 2026, por prazo indeterminado. O regulamento permite ao Inter revogar a campanha a qualquer momento, com aviso prévio mínimo de 10 dias aos participantes, então as condições válidas são sempre as do regulamento atual no app.",
             "Só pode ser indicado quem ainda não é correntista do Inter, e cada pessoa só pode ser indicada uma vez. Para o prêmio valer, o indicado precisa se cadastrar, abrir a conta com o código e ter a conta aprovada, sem ressalvas, dentro do período de vigência."
@@ -14022,7 +14021,7 @@ export const articles:Record<Locale,Article[]>={
           ],
           "rows": [
             [
-              "Código de convite",
+              "Código de indicação (convite)",
               "2DGB2AU2"
             ],
             [
@@ -14069,8 +14068,8 @@ export const articles:Record<Locale,Article[]>={
       ],
       "faq": [
         {
-          "q": "Qual é o código de convite do Banco Inter?",
-          "a": "2DGB2AU2. Digite o código durante a abertura da conta, no campo que aparece depois da criação da senha de acesso, ou comece pelo botão da seção de regras deste guia."
+          "q": "Qual é o código de indicação do Inter?",
+          "a": "2DGB2AU2, que é também o código de convite do Banco Inter. Digite o código durante a abertura da conta, no campo que aparece depois da criação da senha de acesso, ou comece pelo botão da seção de regras deste guia."
         },
         {
           "q": "Quantos pontos ganha quem abre a conta?",
@@ -14089,7 +14088,7 @@ export const articles:Record<Locale,Article[]>={
           "a": "Não. Só pode ser indicado quem ainda não é correntista e abre uma conta nova, e somente uma vez. Quem já é cliente participa indicando outras pessoas e ganha 1.000 pontos por conta pessoa física indicada, até o limite de 40.000 pontos por CPF."
         },
         {
-          "q": "O código de convite do Banco Inter expira?",
+          "q": "O código de indicação do Inter expira?",
           "a": "A campanha está em vigor desde 1º de novembro de 2026, por prazo indeterminado. O regulamento permite ao Inter revogá-la com aviso prévio mínimo de 10 dias, então confira as condições atuais no app antes de abrir a conta."
         }
       ],
@@ -14111,7 +14110,7 @@ export const articles:Record<Locale,Article[]>={
       ],
       "relatedIds": ["referral-code-guide", "blooppop", "attapoll-convite"],
       "imageWide": false,
-      "modifiedDate": "2026-12-07"
+      "modifiedDate": "2026-12-18"
     },
     {
       "id": "referral-code-guide",
