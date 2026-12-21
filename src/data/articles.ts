@@ -223,15 +223,15 @@ export const articles:Record<Locale,Article[]>={
       "title": "TikTok Lite Gol de Prêmios: Kick Your Way to R$123",
       "description": "TikTok Lite Gol de Prêmios (Prize Goal): R$123 (~$22) goal, on-screen kicks and a 24-hour round. In the captures the bar went R$82 to R$121. See the rules.",
       "intro": "Gol de Prêmios (Prize Goal) is the new TikTok Lite promotion where you spend kicks to push balls off the platform and add amounts to a bar with an R$123 (~$22) goal, inside a 24-hour round. In the captures for this guide, the bar went from R$82 to R$113 and then to R$121, only R$2 short, with the Collect button still disabled. If you already know [Spin and Win](/en/tiktok-lite-spin-and-win-extra-spin-180/) or the [Piggy Bank](/en/tiktok-lite-piggy-bank-earn-107/), this is the third goal-bar promotion in the app.",
-      "modifiedDate": "2026-12-11",
+      "modifiedDate": "2026-12-21",
       "topCallout": {
         "title": "Gol de Prêmios: TikTok Lite invite code",
         "text": "R$123 goal in a 24-hour round. Use the invite code below or open the link on your phone, check that the app is the official TikTok Lite and read the rules and timer on your own screen.",
-        "copyCode": "609871506",
+        "copyCode": "DL70959891",
         "links": [
           {
             "label": "Open Gol de Prêmios with the invite link",
-            "url": "https://www.tiktok.com/d/1/ZS953wXHMKxBJ-GVUqd/",
+            "url": "https://www.tiktok.com/d/4/ZS9aqYrJHVt8D-0DWsK/",
             "sponsored": true
           }
         ]
@@ -268,14 +268,14 @@ export const articles:Record<Locale,Article[]>={
           }
         },
         {
-          "heading": "How to join with invite code 609871506",
+          "heading": "How to join with invite code DL70959891",
           "paragraphs": [
-            "Open the invite link on your phone, check that the app is the official TikTok Lite by TikTok Pte. Ltd., and sign in to your account. The invite code used in this guide is 609871506, which you can also paste on the app's invite screen.",
+            "Open the invite link on your phone, check that the app is the official TikTok Lite by TikTok Pte. Ltd., and sign in to your account. The invite code used in this guide is DL70959891, which you can also paste on the app's invite screen.",
             "The link is a referral invite: TikTok may offer rewards to the person who invites and the person who joins, but the conditions that apply to your account are the ones shown on your own screen."
           ],
           "cta": {
             "label": "Open Gol de Prêmios with the invite link",
-            "url": "https://www.tiktok.com/d/1/ZS953wXHMKxBJ-GVUqd/",
+            "url": "https://www.tiktok.com/d/4/ZS9aqYrJHVt8D-0DWsK/",
             "sponsored": true
           }
         },
@@ -339,7 +339,7 @@ export const articles:Record<Locale,Article[]>={
             ],
             [
               "Invite code",
-              "609871506"
+              "DL70959891"
             ]
           ],
           "afterSectionIndex": 0
@@ -347,7 +347,7 @@ export const articles:Record<Locale,Article[]>={
       ],
       "steps": [
         "Open the invite link on your phone and check that the app is the official TikTok Lite.",
-        "Sign in and open Gol de Prêmios; if you want, paste code 609871506 on the invite screen.",
+        "Sign in and open Gol de Prêmios; if you want, paste code DL70959891 on the invite screen.",
         "Tap the question mark and read the How it works tab, including Step 5.",
         "Check the countdown, the accumulated amount and how much is left to reach R$123.",
         "Tap Kick and follow the amount added by each kick.",
@@ -6826,15 +6826,15 @@ export const articles:Record<Locale,Article[]>={
       "title": "Gol de Premios TikTok Lite: tiros hasta R$ 123",
       "description": "Gol de Premios en TikTok Lite: meta de R$ 123 (~US$ 22), tiros en pantalla y ronda de 24 horas. La barra pasó de R$ 82 a R$ 121 en las capturas. Reglas.",
       "intro": "Gol de Premios es la nueva promoción de TikTok Lite en la que usas tiros para empujar balones fuera de la plataforma y sumar valores en una barra con meta de R$ 123 (~US$ 22 / ~19 € / ~$400 MXN), dentro de una ronda de 24 horas. En las capturas de esta guía, la barra pasó de R$ 82 a R$ 113 y luego a R$ 121, a solo R$ 2 de la meta, con el botón Coletar todavía desactivado. Si ya conoces [Gira y Gana](/es/gira-y-gana-tiktok-lite-giro-extra-180-reales/) o [Cofrinho](/es/cofrinho-tiktok-lite-ganar-107-reales/), esta es la tercera promoción de barra de metas de la app.",
-      "modifiedDate": "2026-12-11",
+      "modifiedDate": "2026-12-21",
       "topCallout": {
         "title": "Gol de Premios: código de invitación de TikTok Lite",
         "text": "Meta de R$ 123 en una ronda de 24 horas. Usa el código de invitación de abajo o abre el enlace en el móvil, confirma que la app es la TikTok Lite oficial y revisa las reglas y el cronómetro en tu propia pantalla.",
-        "copyCode": "609871506",
+        "copyCode": "DL70959891",
         "links": [
           {
             "label": "Abrir Gol de Premios con el enlace de invitación",
-            "url": "https://www.tiktok.com/d/1/ZS953wXHMKxBJ-GVUqd/",
+            "url": "https://www.tiktok.com/d/4/ZS9aqYrJHVt8D-0DWsK/",
             "sponsored": true
           }
         ]
@@ -6871,14 +6871,14 @@ export const articles:Record<Locale,Article[]>={
           }
         },
         {
-          "heading": "Cómo entrar con el código de invitación 609871506",
+          "heading": "Cómo entrar con el código de invitación DL70959891",
           "paragraphs": [
-            "Abre el enlace de invitación en el móvil, confirma que la app es TikTok Lite oficial, de TikTok Pte. Ltd., e inicia sesión en tu cuenta. El código de invitación usado en esta guía es 609871506, que también puedes pegar en la pantalla de invitación de la app.",
+            "Abre el enlace de invitación en el móvil, confirma que la app es TikTok Lite oficial, de TikTok Pte. Ltd., e inicia sesión en tu cuenta. El código de invitación usado en esta guía es DL70959891, que también puedes pegar en la pantalla de invitación de la app.",
             "El enlace es una invitación de referido: TikTok puede ofrecer recompensas a quien invita y a quien entra, pero las condiciones que valen para tu cuenta son las que aparecen en tu pantalla."
           ],
           "cta": {
             "label": "Abrir Gol de Premios con el enlace de invitación",
-            "url": "https://www.tiktok.com/d/1/ZS953wXHMKxBJ-GVUqd/",
+            "url": "https://www.tiktok.com/d/4/ZS9aqYrJHVt8D-0DWsK/",
             "sponsored": true
           }
         },
@@ -6942,7 +6942,7 @@ export const articles:Record<Locale,Article[]>={
             ],
             [
               "Código de invitación",
-              "609871506"
+              "DL70959891"
             ]
           ],
           "afterSectionIndex": 0
@@ -6950,7 +6950,7 @@ export const articles:Record<Locale,Article[]>={
       ],
       "steps": [
         "Abre el enlace de invitación en el móvil y confirma que la app es TikTok Lite oficial.",
-        "Inicia sesión en tu cuenta y abre Gol de Premios; si quieres, pega el código 609871506 en la pantalla de invitación.",
+        "Inicia sesión en tu cuenta y abre Gol de Premios; si quieres, pega el código DL70959891 en la pantalla de invitación.",
         "Toca el signo de interrogación y lee la pestaña Como funciona, incluido el Paso 5.",
         "Mira el cronómetro, el valor acumulado y cuánto falta para los R$ 123.",
         "Toca Chutar y sigue el valor que suma cada tiro.",
@@ -13239,15 +13239,15 @@ export const articles:Record<Locale,Article[]>={
       "title": "Gol de Prêmios TikTok Lite: como ganhar R$ 123 chutando",
       "description": "Gol de Prêmios do TikTok Lite: meta de R$ 123 (~US$ 22), chutes na tela e rodada de 24 horas. Na captura, a barra foi de R$ 82 a R$ 121. Veja as regras.",
       "intro": "O Gol de Prêmios é a nova promoção do TikTok Lite em que você gasta chutes para empurrar bolas para fora da plataforma e somar valores numa barra com meta de R$ 123 (~US$ 22), dentro de uma rodada de 24 horas. Nas capturas deste guia, a barra foi de R$ 82 para R$ 113 e depois para R$ 121, faltando só R$ 2, com o botão Coletar ainda desativado. Se você já conhece o [Gire e Ganhe](/pt/gire-e-ganhe-tiktok-lite-giro-extra-180-reais/) ou o [Cofrinho](/pt/cofrinho-tiktok-lite-ganhar-107-reais/), esta é a terceira promoção de barra de metas do aplicativo.",
-      "modifiedDate": "2026-12-11",
+      "modifiedDate": "2026-12-21",
       "topCallout": {
         "title": "Gol de Prêmios: código de convite do TikTok Lite",
         "text": "Meta de R$ 123 numa rodada de 24 horas. Use o código de convite abaixo ou abra o link no celular, confirme que o app é o TikTok Lite oficial e confira as regras e o cronômetro na sua própria tela.",
-        "copyCode": "609871506",
+        "copyCode": "DL70959891",
         "links": [
           {
             "label": "Abrir o Gol de Prêmios pelo link de convite",
-            "url": "https://www.tiktok.com/d/1/ZS953wXHMKxBJ-GVUqd/",
+            "url": "https://www.tiktok.com/d/4/ZS9aqYrJHVt8D-0DWsK/",
             "sponsored": true
           }
         ]
@@ -13284,14 +13284,14 @@ export const articles:Record<Locale,Article[]>={
           }
         },
         {
-          "heading": "Como entrar com o código de convite 609871506",
+          "heading": "Como entrar com o código de convite DL70959891",
           "paragraphs": [
-            "Abra o link de convite no celular, confirme que o aplicativo é o TikTok Lite oficial, da TikTok Pte. Ltd., e entre na sua conta. O código de convite usado neste guia é 609871506, que você também pode colar na tela de convite do aplicativo.",
+            "Abra o link de convite no celular, confirme que o aplicativo é o TikTok Lite oficial, da TikTok Pte. Ltd., e entre na sua conta. O código de convite usado neste guia é DL70959891, que você também pode colar na tela de convite do aplicativo.",
             "O link é um convite de indicação: o TikTok pode oferecer recompensas a quem convida e a quem entra, mas as condições que valem para a sua conta são as que aparecem na sua tela."
           ],
           "cta": {
             "label": "Abrir o Gol de Prêmios pelo link de convite",
-            "url": "https://www.tiktok.com/d/1/ZS953wXHMKxBJ-GVUqd/",
+            "url": "https://www.tiktok.com/d/4/ZS9aqYrJHVt8D-0DWsK/",
             "sponsored": true
           }
         },
@@ -13355,7 +13355,7 @@ export const articles:Record<Locale,Article[]>={
             ],
             [
               "Código de convite",
-              "609871506"
+              "DL70959891"
             ]
           ],
           "afterSectionIndex": 0
@@ -13363,7 +13363,7 @@ export const articles:Record<Locale,Article[]>={
       ],
       "steps": [
         "Abra o link de convite no celular e confirme que o aplicativo é o TikTok Lite oficial.",
-        "Entre na sua conta e abra o Gol de Prêmios; se quiser, cole o código 609871506 na tela de convite.",
+        "Entre na sua conta e abra o Gol de Prêmios; se quiser, cole o código DL70959891 na tela de convite.",
         "Toque no ponto de interrogação e leia a aba Como funciona, incluindo o Passo 5.",
         "Veja o cronômetro, o valor acumulado e quanto falta para os R$ 123.",
         "Toque em Chutar e acompanhe o valor somado a cada chute.",
