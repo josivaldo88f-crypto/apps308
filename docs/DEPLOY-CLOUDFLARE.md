@@ -23,6 +23,8 @@ Depois do deploy, adicione `www.apps308.com` em Custom domains dentro do própri
 
 O canônico configurado é `https://www.apps308.com`. A raiz `/` é redirecionada pelo Worker (`worker/index.js`) com status 302 conforme `Accept-Language`: português para `/pt/`, espanhol para `/es/` e inglês quando o navegador não indica pt nem es. Só a raiz é redirecionada; quem abre `/en/`, `/es/` ou `/pt/` diretamente permanece nessa versão, e os links de idioma continuam visíveis. As demais regras de URL antiga seguem em `public/_redirects`.
 
+Nas branches de pull request, o Workers Builds executa `npx wrangler preview`. Por isso `wrangler.jsonc` inclui `"previews": {}`. Esse bloco não altera o deploy de produção em `main`.
+
 Sitemap: `/sitemap-index.xml`. Robots: `/robots.txt`. Não há inscrição, cookies de análise ou publicidade nesta versão.
 
 ## Validar após o deploy
