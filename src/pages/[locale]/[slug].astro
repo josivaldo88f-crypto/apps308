@@ -5,6 +5,8 @@ import {articleDates} from '../../data/articleDates';
 export function getStaticPaths(){return locales.flatMap(locale=>articles[locale].map(article=>({params:{locale,slug:article.slug},props:{article}})));}
 const locale=Astro.params.locale as Locale;const {article}=Astro.props as {article:Article};const t=text[locale];
 const alternates=Object.fromEntries(locales.flatMap(l=>{const match=articles[l].find(a=>a.id===article.id);return match?[[l,href(l,match.slug)]]:[];}));
+const languageAlternates={...alternates};
+if(article.id==='dramagood-saque'&&!languageAlternates.pt)languageAlternates.pt='/pt/dramagood-saque-minimo/';
 const url=`https://www.apps308.com${href(locale,article.slug)}`;const source=sourcesFor(article);
 const imageFiles=import.meta.glob<{default:ImageMetadata}>('../../assets/screenshots/*.webp',{eager:true});
 const imageKey=article.imageKey||(article.app==='compare'?'opinion':article.app==='swagbucks'?'swagbucks-shop':article.app);
@@ -66,7 +68,7 @@ const hasSponsoredLinks=Boolean(article.topCallout?.links.some(l=>l.sponsored)||
 const showAffiliateNotice=hasVerifiedBox||hasSponsoredLinks;
 const prioritizeTopCallout=article.app==='arrowwin';
 ---
-<Layout locale={locale} title={`${article.title} | apps308`} description={article.description} alternates={alternates} schema={schema} noindex={Boolean(article.noindex)}>
+<Layout locale={locale} title={article.title} description={article.description} alternates={alternates} languageAlternates={languageAlternates} schema={schema} noindex={Boolean(article.noindex)}>
 <div class="wrap"><div class="breadcrumb"><a href={href(locale)}>{t.back}</a><Icon name="chevron" size={10}/><span>{category(locale,article.category)}</span></div><header class="article-header"><span class="eyebrow">{category(locale,article.category)}</span><h1>{article.title}</h1><p class="article-description">{article.description}</p><div class="article-meta"><a href={href(locale,'about')}>{t.author}</a><span>{t.updated}: <time datetime={modifiedDate}>{date}</time></span><span><Icon name="clock" size={13}/>{readTime} {t.minutes}</span></div></header>
 <div class="article-layout"><article class="article-body">{!prioritizeTopCallout&&<div class="article-art"><AppCover app={article.app} variant={article.id} locale={locale} large/></div>}{!prioritizeTopCallout&&showAffiliateNotice&&<p class="affiliate-disclosure">{t.affiliateNotice} <a href={href(locale,'terms')}>{t.terms}</a>.</p>}<p class="intro">{parseParagraph(article.intro).map(tok=>tok.type==='link'?<a href={tok.url} rel={tok.url.startsWith('/')?undefined:'noopener'}>{tok.label}</a>:tok.value)}</p>
 {article.topCallout&&<aside class="article-callout" aria-label={article.topCallout.title}><p class="article-callout-title"><strong>{article.topCallout.title}</strong></p>{article.topCallout.text&&<p class="article-callout-text">{article.topCallout.text}</p>}{article.topCallout.copyCode&&<CopyCode code={article.topCallout.copyCode} locale={locale}/>}<div class="article-callout-links">{article.topCallout.links.map(link=><a href={link.url} rel={link.sponsored?'sponsored noopener':link.url.startsWith('/')?undefined:'noopener'}>{link.label}<Icon name="arrow" size={13}/></a>)}</div></aside>}

@@ -3,9 +3,33 @@ import Layout from '../../layouts/Layout.astro';import Icon from '../../componen
 export function getStaticPaths(){return locales.map(locale=>({params:{locale}}));}
 const locale=Astro.params.locale as Locale;const t=text[locale];const list=articles[locale].filter(a=>!a.noindex);
 const homeTitle={
-  en:'apps308 — Best Reward Apps, Paid Survey Reviews & Tech Guides (2026)',
-  es:'apps308 — Análisis de Apps para Ganar Dinero, Encuestas y Herramientas (2026)',
-  pt:'apps308 — Análises de Apps que Pagam, Pesquisas Remuneradas e Guias (2026)'
+  en:'apps308 — Best Reward Apps, Paid Survey Reviews & Tech Guides',
+  es:'apps308 — Análisis de Apps para Ganar Dinero, Encuestas y Herramientas',
+  pt:'apps308 — Análises de Apps que Pagam, Pesquisas Remuneradas e Guias'
+}[locale];
+const popularHeading={en:'Most popular guides',es:'Guías más populares',pt:'Guias mais populares'}[locale];
+const popularGuides={
+  en:[
+    {href:'/en/dramagood-app-review/',label:'Does Drama Good pay real money? See our withdrawal test'},
+    {href:'/en/cashdrama-review-is-it-legit-or-scam/',label:'CashDrama review: is it legit or a scam?'},
+    {href:'/en/pinedrama-rewards-does-it-pay-cash-withdrawal/',label:'Does PineDrama pay real money and how do you withdraw?'},
+    {href:'/en/dramastack-pays-or-not/',label:'Does DramaStack pay real money?'},
+    {href:'/en/microsoft-rewards-catalog-points-value-stamps-guide/',label:'Microsoft Rewards catalog: what your points are worth'}
+  ],
+  es:[
+    {href:'/es/dramagood-paga-de-verdad/',label:'¿Drama Good paga de verdad por ver videos?'},
+    {href:'/es/dramastack-paga-o-no/',label:'¿DramaStack paga de verdad o es una estafa?'},
+    {href:'/es/pinedrama-paga-dinero-real-como-retirar/',label:'PineDrama: si paga dinero real y cómo retirar'},
+    {href:'/es/apps-de-novelas-cortas-que-pagan-por-ver-videos/',label:'Comparativa de apps que pagan por ver novelas cortas'},
+    {href:'/es/encuestas-pagadas-dinero-apps-y-sitios-confiables/',label:'Encuestas pagadas: apps confiables y cuánto pagan'}
+  ],
+  pt:[
+    {href:'/pt/dramagood-saque-minimo/',label:'Drama Good paga mesmo? Veja o saque mínimo'},
+    {href:'/pt/pinedrama-paga-mesmo-como-sacar-pix/',label:'PineDrama paga mesmo? Veja como sacar via PIX'},
+    {href:'/pt/como-baixar-pinedrama-pc-login-novelas/',label:'PineDrama no PC: download e login no aplicativo'},
+    {href:'/pt/pinedrama-e-confiavel-review-completo/',label:'PineDrama é confiável e seguro?'},
+    {href:'/pt/gol-de-premios-tiktok-lite-chutes-123-reais/',label:'TikTok Lite Gol de Prêmios: como funciona o evento'}
+  ]
 }[locale];
 const homeDesc={
   en:'Honest 2026 reviews of reward apps and survey sites (Swagbucks, Prime Opinion, Pawns.app, Freecash, DramaStack, Google Opinion Rewards) plus practical mobile guides.',
@@ -18,6 +42,7 @@ const homeSchema=[{'@context':'https://schema.org','@type':'WebSite',name:'apps3
 <section class="hero-section wrap"><div class="hero-copy"><span class="eyebrow"><span class="tiny-dot"></span>{t.kicker}</span><h1>{t.hero.split('\n')[0]}<br/><span>{t.hero.split('\n')[1]}</span></h1><p>{t.sub}</p><a href="#guides" class="button-primary">{t.explore}<Icon name="arrow" size={19}/></a><div class="hero-footnote"><span class="circle-check"><Icon name="check" size={12}/></span>{t.latestSub}</div></div>
 <div class="hero-display"><div class="hero-grid"></div><span class="hero-corner top-left">+</span><span class="hero-corner bottom-right">+</span><div class="floating-label"><span class="tiny-dot"></span>{t.feature}</div><div class="hero-phone"><div class="phone-notch"></div><div class="phone-brand">apps<span>308</span><b>✳</b></div><div class="phone-heading">{t.compare}</div><div class="phone-tile"><AppArt app="lens"/></div><div class="phone-mini-tiles"><AppArt app="microsoft"/><AppArt app="opinion"/></div><div class="phone-line"></div><div class="phone-line short"></div><div class="phone-home"></div></div><div class="floating-spark">✳</div><div class="floating-note"><span class="note-icon"><Icon name="spark" size={21}/></span><div>{t.featureTitle.split('\n')[0]}<strong>{t.featureTitle.split('\n')[1]}</strong></div><Icon name="arrow" size={18}/></div><div class="hero-number">308</div></div></section>
 <div class="trust-strip"><div class="wrap"><span><Icon name="book" size={18}/>{t.guides}</span><span><Icon name="shield" size={18}/>{t.source}</span><span><Icon name="globe" size={18}/>English · Español · Português</span><span class="strip-spark">✳</span></div></div>
+<section class="popular-section wrap" id="popular"><div class="section-heading"><div><h2>{popularHeading}<span class="heading-dot">.</span></h2></div></div><ol class="popular-list">{popularGuides.map(item=><li><a href={item.href}>{item.label}<Icon name="arrow" size={15}/></a></li>)}</ol></section>
 <section class="guide-section wrap" id="guides"><div class="section-heading"><div><span class="eyebrow">{t.browseLabel}</span><h2>{t.latest}<span class="heading-dot">.</span></h2><p>{t.latestSub}</p></div><span class="guide-count">{String(list.length).padStart(2,'0')} <span>{t.guides.toLowerCase()}</span></span></div>
 <div class="guide-toolbar"><div class="filter-tabs" role="group" aria-label={t.browseLabel}>{['all','rewards','tools','guides'].map((c,i)=><a href="#guides" data-filter={c} class:list={['filter-tab',{'is-active':i===0}]} aria-current={i===0?'true':undefined}>{t[c as 'all'|'rewards'|'tools'|'guides']}</a>)}</div><form class="search-form" id="search" role="search"><Icon name="search" size={17}/><label class="sr-only" for="guide-search">{t.search}</label><input type="search" id="guide-search" name="q" placeholder={t.search}/><button type="submit" aria-label={t.searchButton}><Icon name="right" size={17}/></button></form></div>
 <div class="cards-grid">{list.map(article=><Card article={article} locale={locale}/>)}</div><p class="empty-results" role="status" hidden>{t.noResults}</p></section>

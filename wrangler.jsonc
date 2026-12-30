@@ -1,12 +1,20 @@
 {
   // Config do Worker "apps308" — site estático Astro (output: 'static').
   // O conteúdo do site é publicado como Assets estáticos a partir de dist/.
+  // A raiz / passa pelo Worker para redirecionar conforme Accept-Language.
   // Rotas (www.apps308.com/*) ficam no painel do Cloudflare e são preservadas nos deploys.
   "name": "apps308",
+  "main": "./worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/"]
+  },
+  // Workers Builds runs `wrangler preview` on pull request branches.
+  // The block can stay empty: this Worker has no preview-only bindings,
+  // and production continues to deploy with the top-level settings above.
+  "previews": {}
 }

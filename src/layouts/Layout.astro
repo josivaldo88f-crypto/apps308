@@ -2,12 +2,14 @@
 import {text,locales,href,type Locale} from '../data/i18n';
 import Icon from '../components/Icon.astro';
 import '../styles/global.css';
-interface Props {locale:Locale;title:string;description:string;alternates?:Record<string,string>;schema?:any;noindex?:boolean;}
-const {locale,title,description,alternates,schema,noindex=false}=Astro.props;
+interface Props {locale:Locale;title:string;description:string;alternates?:Record<string,string>;languageAlternates?:Record<string,string>;schema?:any;noindex?:boolean;}
+const {locale,title,description,alternates,languageAlternates,schema,noindex=false}=Astro.props;
 const t=text[locale];
 const current=new URL(Astro.url.pathname,'https://www.apps308.com').href;
 const translations=alternates||Object.fromEntries(locales.map(l=>[l,href(l)]));
+const languageLinks=languageAlternates||translations;
 const availableLocales=locales.filter(l=>Boolean(translations[l]));
+const switcherLocales=locales.filter(l=>Boolean(languageLinks[l]));
 const xDefaultHref=translations.en||translations[locale]||translations[availableLocales[0]];
 ---
 <!doctype html><html lang={locale}><head>
@@ -29,8 +31,8 @@ const xDefaultHref=translations.en||translations[locale]||translations[available
 <a href="#main" class="skip-link">{t.skip}</a>
 <header class="header wrap"><a class="brand" href={href(locale)} aria-label="apps308"><span class="brand-symbol"><i></i><i></i><i></i><i></i></span>apps<span class="brand-num">308</span><span class="brand-period">.</span></a>
 <nav class="main-nav" aria-label={locale==='pt'?'Navegação principal':locale==='es'?'Navegación principal':'Main navigation'}><a class="nav-active" href={href(locale)}>{t.nav[0]}</a><a href={`${href(locale)}#guides`} data-nav-filter="all">{t.nav[1]}</a><a href={`${href(locale)}#rewards`} data-nav-filter="rewards">{t.nav[2]}</a><a href={`${href(locale)}#tools`} data-nav-filter="tools">{t.nav[3]}</a></nav>
-<div class="header-actions"><details class="language-picker"><summary><Icon name="globe" size={17}/>{locale.toUpperCase()}<span class="down-caret">⌄</span></summary><div class="language-options">{locales.map(l=><a href={translations[l]||href(l)} lang={l} hreflang={l} aria-current={l===locale?'page':undefined}>{text[l].name}<span>{l===locale?'✓':''}</span></a>)}</div></details><a class="header-search" href={`${href(locale)}#search`} aria-label={t.search}><Icon name="search"/></a></div>
+<div class="header-actions"><details class="language-picker"><summary><Icon name="globe" size={17}/>{locale.toUpperCase()}<span class="down-caret">⌄</span></summary><div class="language-options">{switcherLocales.map(l=><a href={languageLinks[l]} lang={l} hreflang={l} aria-current={l===locale?'page':undefined}>{text[l].name}<span>{l===locale?'✓':''}</span></a>)}</div></details><a class="header-search" href={`${href(locale)}#search`} aria-label={t.search}><Icon name="search"/></a></div>
 </header>
 <main id="main"><slot/></main>
-<footer><div class="footer-main wrap"><div><a class="brand" href={href(locale)}><span class="brand-symbol"><i></i><i></i><i></i><i></i></span>apps<span class="brand-num">308</span><span class="brand-period">.</span></a><p class="footer-slogan">{t.footer}</p><p class="footer-description">{t.footerSub}</p></div><div class="footer-links"><a href={href(locale,'about')}>{t.about}<Icon name="arrow" size={16}/></a><a href={href(locale,'contact')}>{t.contact}<Icon name="arrow" size={16}/></a><a href={href(locale,'privacy')}>{t.privacy}<Icon name="arrow" size={16}/></a><a href={href(locale,'terms')}>{t.terms}<Icon name="arrow" size={16}/></a><div class="footer-languages">{locales.map(l=><a lang={l} href={translations[l]||href(l)} aria-current={l===locale?'page':undefined}>{text[l].name}</a>)}</div></div></div><div class="footer-bottom wrap"><span>© {new Date().getUTCFullYear()} apps308</span><span>Made for the curious <span class="footer-star">✳</span></span></div></footer>
+<footer><div class="footer-main wrap"><div><a class="brand" href={href(locale)}><span class="brand-symbol"><i></i><i></i><i></i><i></i></span>apps<span class="brand-num">308</span><span class="brand-period">.</span></a><p class="footer-slogan">{t.footer}</p><p class="footer-description">{t.footerSub}</p></div><div class="footer-links"><a href={href(locale,'about')}>{t.about}<Icon name="arrow" size={16}/></a><a href={href(locale,'contact')}>{t.contact}<Icon name="arrow" size={16}/></a><a href={href(locale,'privacy')}>{t.privacy}<Icon name="arrow" size={16}/></a><a href={href(locale,'terms')}>{t.terms}<Icon name="arrow" size={16}/></a><div class="footer-languages">{switcherLocales.map(l=><a lang={l} href={languageLinks[l]} aria-current={l===locale?'page':undefined}>{text[l].name}</a>)}</div></div></div><div class="footer-bottom wrap"><span>© {new Date().getUTCFullYear()} apps308</span><span>Made for the curious <span class="footer-star">✳</span></span></div></footer>
 </body></html>
