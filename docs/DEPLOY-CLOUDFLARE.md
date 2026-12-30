@@ -21,7 +21,7 @@ Depois do deploy, adicione `www.apps308.com` em Custom domains dentro do própri
 
 ## Domínio canônico
 
-O canônico configurado é `https://www.apps308.com`. A raiz `/` encaminha para `/en/` por `_redirects`, com status 302 e sem lógica de geolocalização. Os idiomas permanecem acessíveis em `/en/`, `/es/` e `/pt/`.
+O canônico configurado é `https://www.apps308.com`. A raiz `/` é redirecionada pelo Worker (`worker/index.js`) com status 302 conforme `Accept-Language`: português para `/pt/`, espanhol para `/es/` e inglês quando o navegador não indica pt nem es. Só a raiz é redirecionada; quem abre `/en/`, `/es/` ou `/pt/` diretamente permanece nessa versão, e os links de idioma continuam visíveis. As demais regras de URL antiga seguem em `public/_redirects`.
 
 Sitemap: `/sitemap-index.xml`. Robots: `/robots.txt`. Não há inscrição, cookies de análise ou publicidade nesta versão.
 

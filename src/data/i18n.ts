@@ -10,7 +10,7 @@ export const text = {
       "Useful tools"
     ],
     "kicker": "A LITTLE CURIOSITY. A BETTER DIGITAL LIFE.",
-    "hero": "Good apps.\nReal possibilities.",
+    "hero": "Apps That Pay Real Money:\nReviews & Extra Income Guides",
     "sub": "Discover useful tools, understand reward apps, and make your time online count.",
     "explore": "Explore the guides",
     "feature": "THE APPS308 EDIT",
@@ -72,7 +72,7 @@ export const text = {
       "Herramientas útiles"
     ],
     "kicker": "UN POCO DE CURIOSIDAD. UNA MEJOR VIDA DIGITAL.",
-    "hero": "Buenas apps.\nPosibilidades reales.",
+    "hero": "Apps que Pagan Dinero Real:\nAnálisis y Guías de Ingresos Extra",
     "sub": "Descubre herramientas útiles, entiende las apps de recompensas y aprovecha mejor tu tiempo en internet.",
     "explore": "Explorar las guías",
     "feature": "LA SELECCIÓN APPS308",
@@ -134,7 +134,7 @@ export const text = {
       "Ferramentas úteis"
     ],
     "kicker": "UM POUCO DE CURIOSIDADE. UMA VIDA DIGITAL MELHOR.",
-    "hero": "Bons apps.\nPossibilidades reais.",
+    "hero": "Apps que Pagam Dinheiro:\nAnálises e Guias de Renda Extra",
     "sub": "Descubra ferramentas úteis, entenda os apps de recompensas e faça seu tempo na internet valer mais.",
     "explore": "Explorar os guias",
     "feature": "A SELEÇÃO APPS308",

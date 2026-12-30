@@ -3462,9 +3462,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "rewards",
       "slug": "pinedrama-rewards-does-it-pay-cash-withdrawal",
-      "title": "Does PineDrama Pay Real Money? (2026 Rewards Test)",
-      "description": "Can you earn money on PineDrama? See the real coin math (30,000 coins ≈ $0.18–$0.20), daily ad limits, and where cashout is actually available.",
-      "modifiedDate": "2026-11-26",
+      "title": "Does Pine Drama Pay Real Money? See What Coins Are Worth",
+      "description": "PineDrama converts 30,000 points into only about $0.18–$0.20, and only in supported countries. See the daily ad limits and how withdrawals work.",
+      "modifiedDate": "2026-12-30",
       "intro": "If you found PineDrama through a 'get paid to watch dramas' video, you probably noticed a Rewards tab inside the app—or wondered why others say it does not pay at all. Both reactions stem from regional rollouts: in supported markets like Brazil, PineDrama actually displays point tasks and PIX withdrawal options, but the math tells a very modest story.",
       "sections": [
         {
@@ -5619,9 +5619,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "dramagood",
       "category": "rewards",
       "slug": "dramagood-app-review",
-      "title": "Does Drama Good (DramaGood) Pay Real Money? (2026 Test)",
-      "description": "We tested Drama Good (DramaGood): wallet stalls at R$ 106.60 (~$20), cashout starts at R$ 240 (~$45). See the withdrawal lock and what Google Play says.",
-      "modifiedDate": "2026-12-11",
+      "title": "Does Drama Good Pay Real Money? The $45 Withdrawal Catch",
+      "description": "Our Drama Good test showed R$ 106.60 (~$20) in the wallet, but cashout starts at R$ 240 (~$45). See the screenshots and what Google Play says.",
+      "modifiedDate": "2026-12-30",
       "intro": "DramaGood (also searched as Drama Good) promises money for watching short vertical dramas: banners celebrating withdrawals of R$ 240 to R$ 1,000 cross the screen, the tasks tab dangles R$ 7,777 prizes and the wallet shows R$ 106.60 from the first session. We tested the app on November 16, 2026, and the answer is direct: it doesn't pay. The balance climbs fast at the start and stalls short of the required minimum, and no official document from the developer mentions cash payouts. Amounts below are in Brazilian reais because we tested the app's Portuguese version in Brazil.",
       "sections": [
         {
@@ -6458,8 +6458,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "microsoft",
       "category": "rewards",
       "slug": "microsoft-rewards-catalog-points-value-stamps-guide",
-      "title": "Microsoft Rewards Catalog 2026: What Your Points Are Worth",
-      "description": "Explore the Microsoft Rewards catalog in 2026: how Level 1 vs. Level 2 point values work, gift card redemptions, daily streaks, and how stamps/punch cards work.",
+      "modifiedDate": "2026-12-30",
+      "title": "Microsoft Rewards Catalog: Point Values, Gifts & Stamps",
+      "description": "About 1,000 Microsoft Rewards points ≈ $1 in US-style gift card catalogs. Compare Level 1 and Level 2 values, stamps and gift cards before redeeming.",
       "intro": "Before spending weeks collecting Microsoft Rewards points, open the Redeem tab inside your own Microsoft account. Because Microsoft points have no fixed global cash value, the exact number of points required for Microsoft/Xbox gift cards, partner retail cards, or sweepstakes entries depends on your country catalog, your Level 1 vs. Level 2 status, and whether promotional stamps or daily streaks are active on your dashboard. If you are new to the program, pair this breakdown with our [Microsoft Rewards starter points guide](/en/microsoft-rewards-points-guide/).",
       "topCallout": {
         "title": "Start with your regional rules or compare cash-paying alternatives",
@@ -8598,7 +8599,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Por qué las encuestas no son un ingreso predecible",
           "paragraphs": [
             "La frecuencia de las encuestas y el monto de cada recompensa dependen de campañas activas de investigación y de cómo encaja tu perfil. No existe una cuota diaria ni mensual garantizada: algunas semanas llegan varios cuestionarios breves y otras ninguno.",
-            "Responde siempre con honestidad y lee cada pregunta con atención. Inventar respuestas para intentar recibir más encuestas puede afectar los filtros de calidad y reducir futuras invitaciones. Como muchas encuestas caducan en 24 horas, mantener activas las notificaciones ayuda a aprovecharlas a tiempo."
+            "Responde siempre con honestidad y lee cada pregunta con atención. Inventar respuestas para intentar recibir más encuestas puede afectar los filtros de calidad y reducir futuras invitaciones. Como muchas encuestas caducan en 24 horas, mantener activas las notificaciones ayuda a aprovecharlas a tiempo. Si buscas pago retirable, y no solo crédito de Play, compara [sitios de encuestas pagadas que dan dinero real](/es/encuestas-pagadas-dinero-apps-y-sitios-confiables/)."
           ]
         },
         {
@@ -8613,7 +8614,6 @@ export const articles:Record<Locale,Article[]>={
           }
         }
       ],
-      "modifiedDate": "2026-11-20",
       "steps": [
         "Busca la app oficial y comprueba que el desarrollador sea Google LLC.",
         "Revisa los países disponibles y el requisito de edad de tu plataforma.",
@@ -8654,7 +8654,8 @@ export const articles:Record<Locale,Article[]>={
       "verdict": "Puede tener sentido si ya utilizas crédito de Google Play. No lo consideres un sustituto de dinero para gastos cotidianos.",
       "imageAlt": "Google Opinion Rewards",
       "caption": "El área de tareas reúne encuestas disponibles y opciones para completar el perfil.",
-      "relatedIds": ["compare", "primeopinion", "attapoll"],
+      "modifiedDate": "2026-12-30",
+      "relatedIds": ["paid-surveys-guide", "compare", "primeopinion", "attapoll"],
       "tables": [
         {
           "heading": "Datos rápidos de Google Opinion Rewards (Android vs. iOS)",
@@ -8997,14 +8998,14 @@ export const articles:Record<Locale,Article[]>={
       "title": "Mejores Apps de Recompensas (2026): ¿Dinero en PayPal, Puntos o Crédito?",
       "description": "Compara Google Opinion Rewards, Microsoft Rewards y Freecash en 2026 según el tipo de pago (PayPal vs saldo), tiempo necesario y retiro mínimo.",
       "intro": "Dos apps pueden anunciar recompensas y ofrecer cosas muy distintas. El crédito de Play, los puntos de fidelidad y los retiros sujetos a ofertas tienen usos diferentes. Identifica lo que realmente podrás usar antes de comparar las cifras más grandes.",
-      "modifiedDate": "2026-12-03",
+      "modifiedDate": "2026-12-30",
       "sections": [
         {
           "heading": "Tres modelos, tres decisiones diferentes",
           "paragraphs": [
             "Dos aplicaciones pueden prometer recompensas y ofrecer utilidades muy distintas. En Android, [Google Opinion Rewards](/es/google-opinion-rewards-como-funciona/) otorga crédito de Google Play por encuestas cortas. [Microsoft Rewards](/es/guia-puntos-microsoft-rewards/) acumula puntos hacia un catálogo propio de cada país. En cambio, plataformas como [Freecash](/es/freecash-ofertas-invitaciones/), [Swagbucks](/es/como-funciona-swagbucks-opiniones-paga/) y [Prime Opinion](/es/prime-opinion-opiniones-como-funciona-paga/) permiten canjes en PayPal o tarjetas bajo condiciones específicas.",
             "Comparar estas opciones mirando solo la cifra más grande en pantalla lleva a errores. Antes de instalar nada, revisa tres factores: en qué formato te pagan, si realmente puedes usarlo en tu país y qué requisitos existen entre completar la tarea y cobrar.",
-            "Antes de comparar ofertas de registro, conviene saber qué pide el campo del código. Nuestra [guía del código de referido](/es/que-es-un-codigo-de-referido-significado-y-ejemplos/) separa códigos, enlaces, ID y códigos promocionales, y muestra qué condiciones deciden realmente la recompensa."
+            "Antes de comparar ofertas de registro, conviene saber qué pide el campo del código. Nuestra [guía del código de referido](/es/que-es-un-codigo-de-referido-significado-y-ejemplos/) separa códigos, enlaces, ID y códigos promocionales, y muestra qué condiciones deciden realmente la recompensa. Si tu duda es solo de encuestas, lee la [guía de encuestas pagadas: apps confiables y pagos](/es/encuestas-pagadas-dinero-apps-y-sitios-confiables/)."
           ]
         },
         {
@@ -9063,7 +9064,7 @@ export const articles:Record<Locale,Article[]>={
       "imageAlt": "Google Opinion Rewards",
       "caption": "En Google Opinion Rewards, el área de tareas muestra encuestas y opciones del perfil.",
       "modifiedDate": "2026-11-20",
-      "relatedIds": ["opinion", "microsoft", "freecash", "swagbucks"],
+      "relatedIds": ["paid-surveys-guide", "opinion", "microsoft", "freecash", "swagbucks"],
       "tables": [
         {
           "heading": "Comparativa rápida de los tres modelos de recompensas",
@@ -9310,7 +9311,7 @@ export const articles:Record<Locale,Article[]>={
           "paragraphs": [
             "Cada canal tiene un ritmo distinto. Las encuestas cortas de nuestra captura pagaban entre 5 SB (5 minutos) y 25 SB (20 minutos): no requieren gastar dinero, aunque las preguntas filtro iniciales pueden descartarte si tu perfil no coincide con el público buscado.",
             "Los juegos móviles anuncian recompensas totales más altas —como hasta 919 SB en Farm Craze o hasta 2.373 SB en Puzzles & Chaos: Frozen Castle—, pero exigen superar niveles progresivos dentro de un plazo de 30 días y permitir el seguimiento de la app. Toma Swagbucks como un complemento para sumar saldo extra o tarjetas regalo en ratos libres, no como un ingreso mensual fijo.",
-            "Para comparar Swagbucks con otras plataformas de recompensas, consulta nuestra [guía comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/)."
+            "Para comparar Swagbucks con otras plataformas de recompensas, consulta nuestra [guía comparativa de apps de recompensas](/es/apps-recompensas-dinero-puntos-credito/). También reunimos los [mejores sitios de encuestas pagadas](/es/encuestas-pagadas-dinero-apps-y-sitios-confiables/)."
           ],
           "source": {
             "title": "Swagbucks: tienda de recompensas (Rewards Store)",
@@ -9358,7 +9359,8 @@ export const articles:Record<Locale,Article[]>={
         "caption": "La sección Play Games and Earn muestra títulos para Android con metas que van desde 26 SB hasta 2.373 SB.",
         "wide": true
       },
-      "relatedIds": []
+      "modifiedDate": "2026-12-30",
+      "relatedIds": ["paid-surveys-guide"]
     },
     {
       "id": "pawns",
@@ -9460,7 +9462,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Valores transparentes en dólares sin conversiones de puntos",
           "paragraphs": [
             "A diferencia de sitios tradicionales que ocultan el valor real tras miles de puntos virtuales, Prime Opinion muestra tus ganancias y el pago de cada encuesta en dólares reales (por ejemplo, $0.27 USD por un cuestionario de 2 minutos).",
-            "El panel muestra de forma clara tu saldo acumulado en la parte superior, junto con contadores de racha diaria y niveles de usuario, facilitando el seguimiento de tus metas de retiro."
+            "El panel muestra de forma clara tu saldo acumulado en la parte superior, junto con contadores de racha diaria y niveles de usuario, facilitando el seguimiento de tus metas de retiro. Si quieres ver más opciones lado a lado, consulta la [comparativa de encuestas pagadas y cuánto pagan](/es/encuestas-pagadas-dinero-apps-y-sitios-confiables/)."
           ],
           "cta": {
             "label": "Regístrate en Prime Opinion y activa tu bono del +10% con el código ALNTFL",
@@ -9530,7 +9532,8 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Pantalla de retiros con métodos de cobro a partir de $5.25 USD por PayPal y Venmo.",
         "wide": true
       },
-      "relatedIds": ["compare", "primeopinion-cashout", "attapoll"]
+      "modifiedDate": "2026-12-30",
+      "relatedIds": ["paid-surveys-guide", "compare", "primeopinion-cashout", "attapoll"]
     },
     {
       "id": "primeopinion-cashout",
@@ -10090,9 +10093,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "rewards",
       "slug": "pinedrama-paga-dinero-real-como-retirar",
-      "title": "¿PineDrama Paga por Ver Videos? Valor Real de las Monedas y Retiro",
-      "description": "¿PineDrama te paga dinero real en dólares o moneda local? Calculamos cuánto valen 30.000 puntos ($0.20 USD), el límite diario de anuncios y cómo retirar.",
-      "modifiedDate": "2026-11-18",
+      "title": "Pine Drama te Paga por Ver Videos: Países y Cuánto Ganas",
+      "description": "Pine Drama solo muestra retiros en algunos países, como Brasil. Mira cuánto valen 30.000 puntos (~$0,18 USD) y qué aparece en México, Colombia y España.",
+      "modifiedDate": "2026-12-30",
       "intro": "En la mayoría de países de habla hispana (España, México, Argentina, Colombia), PineDrama funciona solo como app gratuita de mininovelas sin pestaña de retiro; donde el programa promocional está activo (como Brasil), 30.000 puntos equivalen a solo ~$0,18 USD (R$ 1). Por eso quienes buscan si Pine Drama te paga por ver videos encuentran respuestas opuestas: la función existe en mercados concretos, pero su tasa de conversión deja ganancias mínimas.",
       "sections": [
         {
@@ -10885,7 +10888,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "Qué puedes hacer en AttaPoll",
           "paragraphs": [
             "ATTAPOLL LTD publica AttaPoll, que figura en Google Play como una app de encuestas pagadas. Las empresas buscan respuestas de públicos concretos y la app relaciona los estudios con tu perfil. También ofrece juegos y tareas, cada uno con sus condiciones. Esta guía se centra en las encuestas; las relacionadas explican los juegos, los pagos y las invitaciones.",
-            "Las capturas muestran una cuenta de ejemplo con la interfaz en portugués e importes en USD. El idioma, la moneda y las ofertas de tu cuenta pueden ser diferentes. Los métodos de pago y los mínimos de retiro también varían según el país y la cuenta. Usa las imágenes para entender la pantalla y consulta los valores de tu propia app."
+            "Las capturas muestran una cuenta de ejemplo con la interfaz en portugués e importes en USD. El idioma, la moneda y las ofertas de tu cuenta pueden ser diferentes. Los métodos de pago y los mínimos de retiro también varían según el país y la cuenta. Usa las imágenes para entender la pantalla y consulta los valores de tu propia app. Para comparar AttaPoll con otras opciones, revisa [otras apps y sitios de encuestas pagadas confiables](/es/encuestas-pagadas-dinero-apps-y-sitios-confiables/)."
           ],
           "sources": [
             {
@@ -11036,8 +11039,8 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://attapoll.com/es-mx/ayuda/"
         }
       ],
-      "modifiedDate": "2026-11-18",
-      "relatedIds": ["compare", "attapoll-saque", "attapoll-jogos", "attapoll-convite"],
+      "modifiedDate": "2026-12-30",
+      "relatedIds": ["paid-surveys-guide", "compare", "attapoll-saque", "attapoll-jogos", "attapoll-convite"],
       "tables": [
         {
           "heading": "Encuestas de la cuenta de ejemplo",
@@ -12027,9 +12030,9 @@ export const articles:Record<Locale,Article[]>={
       "app": "dramagood",
       "category": "rewards",
       "slug": "dramagood-paga-de-verdad",
-      "title": "¿Drama Good Paga de Verdad? La Traba de R$ 240 (2026)",
-      "description": "Probamos Drama Good (DramaGood): saldo de R$ 106,60 (~$20 USD), retiro mínimo de R$ 240 (~$45) y premios de R$ 7.777. Mira la traba y qué dice Google Play.",
-      "modifiedDate": "2026-12-11",
+      "title": "Drama Good: ¿sí paga de verdad por ver videos? Test real",
+      "description": "¿Es verdad que Drama Good paga por ver videos? En nuestro test, el retiro mínimo era de R$ 240 (~$45 USD). Mira las capturas y la ficha de Google Play.",
+      "modifiedDate": "2026-12-30",
       "intro": "DramaGood (también buscada como Drama Good) promete dinero por ver mininovelas cortas: banners de retiros de R$ 240 a R$ 1.000 cruzan la pantalla, la pestaña de tareas anuncia premios de R$ 7.777 y la cartera marca R$ 106,60 desde la primera sesión. Lo probamos el 16 de noviembre de 2026 y la respuesta es directa: no paga. El saldo sube rápido al inicio y se frena antes del mínimo exigido, y ningún documento oficial del desarrollador menciona retiros en efectivo. Los valores aparecen en reales brasileños (R$) porque el testeo se hizo en la versión en portugués de la app, en Brasil.",
       "sections": [
         {
@@ -15270,14 +15273,14 @@ export const articles:Record<Locale,Article[]>={
       "slug": "dramastack-paga-mesmo",
       "title": "DramaStack Paga Mesmo em 2026? A Verdade Sobre o Saque de R$ 300",
       "description": "O app DramaStack paga mesmo por assistir vídeos ou é golpe? Analisamos o limite de saque de R$ 300, as regras de anúncios e os termos na Play Store.",
-      "modifiedDate": "2026-11-18",
+      "modifiedDate": "2026-12-30",
       "intro": "O DramaStack (também buscado como Drama Stack e, por variação de digitação, Drama Stark) é um app de dramas curtos, mas a aba Benefícios também exibe tarefas, saldo e opções de saque. A tela parece oferecer dinheiro. As regras do próprio aplicativo descrevem as recompensas de outro jeito, então vale conferir os termos antes de gastar tempo nas tarefas.",
       "sections": [
         {
           "heading": "Uma tela de saque com valor mínimo alto",
           "paragraphs": [
             "Na versão Android que abrimos, Benefícios mostrava saldo zerado, tarefas diárias e uma página de saque. Nela, os níveis começavam em R$ 1,51 mil e o texto dizia que o saque oficial em dinheiro começa em R$ 300. Também aparecia uma mensagem parabenizando outra pessoa por um suposto saque de R$ 300, mas a tela não apresentava comprovação independente desse pagamento.",
-            "Os valores e o botão “Sacar” são afirmações exibidas na interface, repetindo um padrão de meta elevada visto também em nossas análises sobre se o [DramaGood paga mesmo ou trava nos R$ 240](/pt/dramagood-paga-mesmo/) e se o [CashDrama é confiável e libera o saque de $100](/pt/cashdrama-e-confiavel-paga-mesmo-review/). Não concluímos tarefas, atingimos o mínimo nem solicitamos um saque; portanto, não confirmamos que o usuário receba dinheiro."
+            "Os valores e o botão “Sacar” são afirmações exibidas na interface, repetindo um padrão de meta elevada visto também em nossas análises sobre se o [DramaGood paga mesmo ou trava nos R$ 240](/pt/dramagood-saque-minimo/) e se o [CashDrama é confiável e libera o saque de $100](/pt/cashdrama-e-confiavel-paga-mesmo-review/). Não concluímos tarefas, atingimos o mínimo nem solicitamos um saque; portanto, não confirmamos que o usuário receba dinheiro."
           ]
         },
         {
@@ -16411,15 +16414,16 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "rewards",
       "slug": "pinedrama-e-confiavel-review-completo",
-      "title": "PineDrama é Confiável? Review do App do TikTok (2026)",
-      "description": "PineDrama é confiável e gratuito em 2026? Veja a análise de segurança do app oficial de dramas curtos do TikTok, catálogo, permissões, anúncios e reputação.",
+      "title": "PineDrama é Confiável? Veja Segurança, Gratuidade e APKs",
+      "description": "O PineDrama é o app de mininovelas do TikTok e é gratuito com anúncios. Veja privacidade, permissões, catálogo em português e cuidados com APKs.",
       "intro": "O PineDrama (muito pesquisado como Pine Drama) é o aplicativo oficial de dramas curtos e mininovelas verticais publicado pela TikTok Pte. Ltd. Criado para episódios rápidos de 1 a 3 minutos no celular, ele se integra ao login do TikTok, organiza o histórico por episódio e oferece streaming gratuito com suporte a anúncios. Neste review completo, avaliamos a segurança do pacote oficial, a experiência de reprodução, o catálogo dublado e legendado no Brasil e o que esperar das missões promocionais.",
       "sections": [
         {
           "heading": "O que é o PineDrama e quem desenvolveu o app",
           "paragraphs": [
             "Na Google Play Store e na Apple App Store, o PineDrama - Short Dramas é registrado oficialmente pela desenvolvedora TikTok Pte. Ltd. (pacote Android com.ss.android.ttmd.video e App Store ID 6754134922), com portal institucional em shortdrama.tiktok.com. Ao contrário de clones genéricos de novelas que surgem em anúncios de redes sociais sem CNPJ ou política clara, o PineDrama faz parte direta da infraestrutura da ByteDance/TikTok.",
-            "A interface é dividida em quatro áreas principais: Home (feed vertical contínuo), Descobrir (busca por nome e filtros de Categorias, Populares e Novos), Recompensas (campanha promocional regional) e Perfil, onde a aba Dramas salva automaticamente o episódio exato em que você parou — como EP 42/74 em Resolving Crisis At 30,000 Feet ou EP 43/47 em Fell Into the Giant's Arms."
+            "A interface é dividida em quatro áreas principais: Home (feed vertical contínuo), Descobrir (busca por nome e filtros de Categorias, Populares e Novos), Recompensas (campanha promocional regional) e Perfil, onde a aba Dramas salva automaticamente o episódio exato em que você parou — como EP 42/74 em Resolving Crisis At 30,000 Feet ou EP 43/47 em Fell Into the Giant's Arms.",
+            "Outro app de novelas curtas com cobrança dentro do catálogo é o DramaBox. Se a dúvida for preço, e não recompensa, veja [quanto custa o DramaBox e como cancelar](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
           ],
           "source": {
             "title": "PineDrama: Portal Oficial de Dramas Curtos do TikTok",
@@ -16491,7 +16495,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Catálogo na aba Descobrir com filtros Categorias, Populares e Novos e milhões de visualizações.",
         "wide": false
       },
-      "modifiedDate": "2026-11-23",
+      "modifiedDate": "2026-12-30",
       "tables": [
         {
           "heading": "Ficha técnica de segurança e funcionamento do PineDrama (2026)",
@@ -16537,8 +16541,8 @@ export const articles:Record<Locale,Article[]>={
       "app": "pinedrama",
       "category": "rewards",
       "slug": "pinedrama-paga-mesmo-como-sacar-pix",
-      "title": "PineDrama Paga Mesmo no PIX? Pontos e Saque (2026)",
-      "description": "O PineDrama dá dinheiro de verdade? Fizemos a conta real: 30.000 pontos valem R$ 1 no PIX. Veja quanto tempo leva para sacar e o limite diário de vídeos.",
+      "title": "Pine Drama Paga Mesmo? 30.000 Pontos = R$ 1 no Saque PIX",
+      "description": "No PineDrama, 30.000 pontos valem R$ 1 e o saque via PIX começa em R$ 0,10. Veja quanto tempo leva para juntar esse valor e os limites diários.",
       "intro": "Muita gente pergunta se o PineDrama (também pesquisado como Pine Drama ou, por variação fonética, Painel Drama) paga mesmo depois de ver vídeos falando em saque no PIX. Diferente de outros países onde o app exibe apenas dramas, no Brasil o PineDrama mostra sim uma aba Recompensas e uma Central de resgate via PIX — mas os números reais dentro do aplicativo mostram que o retorno é de poucos centavos.",
       "sections": [
         {
@@ -16615,7 +16619,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Missões diárias incluem até 30 anúncios (12.000 pts), recompensas cronometradas (2.880 pts) e série completa (1.800 pts).",
         "wide": false
       },
-      "modifiedDate": "2026-11-18",
+      "modifiedDate": "2026-12-30",
       "relatedIds": ["pinedrama", "pinedrama-guide", "short-drama-apps-compared", "dramastack", "cashdrama", "primeopinion", "tiktoklite"]
     },
     {
@@ -16642,7 +16646,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "iPhone e iPad: como baixar pela App Store oficial",
           "paragraphs": [
             "No iOS, o portal oficial aponta para PineDrama - Short Dramas na App Store sob o ID 6754134922, listando TikTok Ltd. como desenvolvedor e TikTok Pte. Ltd. como fornecedor. Abra a ficha na região do seu Apple ID para verificar os requisitos de sistema antes de instalar.",
-            "A página da App Store registra compras opcionais dentro do app e eventuais planos com renovação automática. Leia sempre o valor e as condições na tela de confirmação do iPhone antes de autorizar qualquer assinatura."
+            "A página da App Store registra compras opcionais dentro do app e eventuais planos com renovação automática. Leia sempre o valor e as condições na tela de confirmação do iPhone antes de autorizar qualquer assinatura. Em outro app de novelas, o caminho é diferente: veja [como cancelar uma assinatura do DramaBox no Android ou iPhone](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
           ],
           "source": {
             "title": "PineDrama: ficha oficial na App Store",
@@ -16760,7 +16764,7 @@ export const articles:Record<Locale,Article[]>={
         "caption": "Em Perfil > Dramas, o app registra exatamente o episódio assistido em cada minissérie.",
         "wide": false
       },
-      "modifiedDate": "2026-11-23",
+      "modifiedDate": "2026-12-30",
       "relatedIds": ["pinedrama", "pinedrama-rewards", "short-drama-apps-compared"]
     },
     {
@@ -18295,17 +18299,34 @@ export const articles:Record<Locale,Article[]>={
       "id": "dramagood",
       "app": "dramagood",
       "category": "rewards",
-      "slug": "dramagood-paga-mesmo",
-      "title": "DramaGood Paga Mesmo? A Trava do Saque de R$ 240",
-      "description": "O app DramaGood é confiável e paga mesmo em 2026? Testamos o saldo de R$ 106,60, a trava do saque mínimo de R$ 240 e o aviso oculto na Google Play Store.",
-      "modifiedDate": "2026-11-26",
-      "intro": "O DramaGood (também buscado como Drama Good) promete dinheiro por assistir a mininovelas curtas: banners de saques de R$ 240 a R$ 1.000 desfilam sobre os vídeos, a aba de tarefas anuncia prêmios de R$ 7.777 e a carteira marca R$ 106,60 já na primeira sessão. Testamos o app em 16 de novembro de 2026 e a resposta é direta: ele não paga. O saldo sobe rápido no começo e fica antes do mínimo exigido, e nenhum documento oficial do desenvolvedor menciona saque em dinheiro. Este artigo mostra o que o app faz, o que a ficha da Google Play e a Política de Privacidade dizem dele e por que as contas não fecham.",
+      "slug": "dramagood-saque-minimo",
+      "title": "Drama Good Paga Mesmo? Veja por que o Saque Trava em R$ 240",
+      "description": "No teste, o Drama Good mostrava R$ 106,60, mas exigia R$ 240 para sacar. Veja os prints, por que as recompensas diminuem e se o app é confiável.",
+      "intro": "O Drama Good (DramaGood) não paga dinheiro de verdade: no teste de 16/11/2026 a carteira marcava R$ 106,60 e o saque mínimo era R$ 240. Esse saldo não é um teto — a carteira continua subindo —, mas, conforme ele se aproxima dos R$ 240, o valor de cada recompensa diminui e a meta nunca é alcançada. Registramos os cinco valores de saque exibidos (de R$ 240 a R$ 1.600), os ícones de Pix e cartões, a frase sobre uma 'plataforma parceira de pagamentos' e o aviso de que faltavam R$ 133,40 naquele momento. Nada disso virou dinheiro. Este artigo mostra o que o app é, abre a tela Minha Carteira e explica, com números, por que o saque do DramaGood não acontece.",
+      "modifiedDate": "2026-12-30",
       "sections": [
         {
           "heading": "O que é o aplicativo Drama Good (DramaGood) e se é confiável",
           "paragraphs": [
             "DramaGood é um aplicativo Android de dramas curtos verticais, publicado na Google Play pelo desenvolvedor Short Drama Workgroup sob o pacote com.drama.good.shortplay.atsab. O catálogo segue o padrão dos apps de microdrama: episódios de poucos minutos em formato vertical, organizados em abas como Topo, Popular, Novo, Homens e Mulheres. Na tela inicial do teste apareciam Dramas Pop como O Segredo da Minha Esposa e A Filha Perdida da Família Bilionária, além de lançamentos como A Herdeira Esperada e Pesadelo no Campus.",
-            "O detalhe importante está no que a ficha oficial não diz. A descrição do app na Google Play fala em assistir a dramas curtos e coletar itens e benefícios de visualização dentro do aplicativo — não menciona Pix, saque nem dinheiro real em nenhum momento. A Política de Privacidade publicada em drama-good.com/privacy.html, com vigência de 12 de janeiro de 2026, descreve o serviço como streaming e lista a coleta de identificadores do aparelho (IMEI, Android ID), endereço IP, localização aproximada e histórico de visualização, mas não cita nenhum programa de recompensa em dinheiro."
+            "O detalhe importante está no que a ficha oficial não diz. A descrição do app na Google Play fala em assistir a dramas curtos e coletar itens e benefícios de visualização dentro do aplicativo — não menciona Pix, saque nem dinheiro real em nenhum momento. A Política de Privacidade publicada em drama-good.com/privacy.html, com vigência de 12 de janeiro de 2026, descreve o serviço como streaming e lista a coleta de identificadores do aparelho (IMEI, Android ID), endereço IP, localização aproximada e histórico de visualização, mas não cita nenhum programa de recompensa em dinheiro. Como app de novelas, o catálogo abre; como fonte de renda, os documentos oficiais não sustentam a promessa de saque."
+          ],
+          "image": {
+            "key": "dramagood-home",
+            "alt": "Tela inicial do DramaGood com saldo de R$ 106,60, catálogo de mininovelas e aviso de saque de R$ 240,00",
+            "caption": "Tela inicial no teste de 16/11/2026: saldo de R$ 106,60 e aviso de que faltam R$ 133,40 para liberar o saque de R$ 240,00.",
+            "wide": false
+          },
+          "source": {
+            "title": "DramaGood na Google Play (com.drama.good.shortplay.atsab)",
+            "url": "https://play.google.com/store/apps/details?id=com.drama.good.shortplay.atsab&hl=pt_BR"
+          }
+        },
+        {
+          "heading": "O saldo não para em R$ 106,60 — o que muda é o ritmo perto dos R$ 240",
+          "paragraphs": [
+            "O DramaGood credita 'dinheiro' por quase tudo: minutos de vídeo, episódios assistidos, tarefas concluídas e baús da aba de prêmios. No início, o ritmo é agressivo: os valores por tarefa e por vídeo são altos e a carteira dispara — na sessão de teste, ela já marcava R$ 106,60 quando o aviso ao lado dizia: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00'. Esse saldo não é um teto: a carteira continua subindo. O que muda é o tamanho de cada recompensa.",
+            "As tarefas sustentam a expectativa de chegar lá: 'Tempo de assistir R$ 7777 Top Prêmio' promete bônus a cada 10 minutos, 'Assistir episódios R$ 3333 Top Prêmio' a cada 3 episódios, e a lista 'Tarefas e Dinheiro' ainda pede 'Avaliação cinco estrelas' e 'Ativar notificações'. Acontece que, à medida que o saldo se aproxima dos R$ 240, cada crédito encolhe: os centavos substituem os valores altos e a barra de progresso desacelera. O desenho é justamente esse — a recompensa diminui quando o mínimo se aproxima, para que os R$ 240 nunca sejam alcançados e o saque nunca seja liberado."
           ],
           "source": {
             "title": "DramaGood na Google Play (com.drama.good.shortplay.atsab)",
@@ -18313,18 +18334,25 @@ export const articles:Record<Locale,Article[]>={
           }
         },
         {
-          "heading": "O que aparece na tela: saldo alto e promessas maiores",
+          "heading": "Os valores de saque exibidos: de R$ 240 a R$ 1.600",
           "paragraphs": [
-            "Ao abrir o app, o saldo de R$ 106,60 fica fixo no topo, com o aviso 'Ganhe mais R$ 133,40, pode sacar R$ 240,00' acompanhado de ícones de cartões. A carteira exibe cinco valores de saque — R$ 240,00 (marcado como 'Assistir & Sacar'), R$ 400,00, R$ 650,00, R$ 1.000,00 e R$ 1.600,00 — junto de ícones de Pix, Visa, Mastercard, Hipercard e Amex, e explica que 'o valor mínimo de saque é R$ 240' segundo os requisitos de uma 'plataforma parceira de pagamentos' que nenhuma página do desenvolvedor identifica.",
-            "Enquanto isso, faixas flutuantes cruzam o player anunciando 'Parabéns! ... sacou com sucesso R$ 240', 'R$ 650' e 'R$ 1.000', sempre com nomes brasileiros. A aba Ganhe Mais completa o quadro: 'Assistir vídeo -> dinheiro. R$ 7777 Top Prêmio' com seis baús para resgatar, 'Tempo de assistir R$ 7777 Top Prêmio' a cada 10 minutos e 'Assistir episódios R$ 3333 Top Prêmio' a cada 3 episódios. No teste, com as tarefas de 'Avaliação cinco estrelas' e 'Ativar notificações' já concluídas, o saldo seguia em R$ 106,60, a R$ 133,40 do mínimo."
+            "A tela Minha Carteira apresenta cinco opções: R$ 240,00 (marcado como 'Assistir & Sacar'), R$ 400,00, R$ 650,00, R$ 1.000,00 e R$ 1.600,00. As 'Instruções de Saque' afirmam: 'De acordo com os requisitos da plataforma parceira de pagamentos DramaGood, o valor mínimo de saque é R$ 240'. Ícones de Pix, Visa, Mastercard, Hipercard e Amex completam a cenografia de pagamento — mas a 'plataforma parceira' não aparece em nenhum documento público do desenvolvedor, nem na ficha da loja nem na Política de Privacidade.",
+            "O aviso central resume o bloqueio: 'Para sacar R$ 240,00, ainda faltam R$ 133,40', com barra de progresso e o botão 'Sacar R$ para Conta'. Em outras palavras: mesmo com tarefas concluídas e minutos assistidos, o valor liberado para saque é zero, porque o mínimo nunca é atingido. O quadro abaixo mostra cada opção exibida e o que ela significa diante do saldo observado."
           ]
         },
         {
-          "heading": "Por que o DramaGood não paga: as contas não fecham",
+          "heading": "Por que o mínimo de R$ 240 nunca é alcançado",
           "paragraphs": [
-            "Um app gratuito se sustenta com anúncios, e cada exibição rende alguns centavos. Para cumprir o que promete, o DramaGood precisaria pagar R$ 240 para cada usuário que assiste a alguns minutos — e ainda manter prêmios de R$ 7.777 e saques de R$ 1.600. Nenhum ecossistema de publicidade paga isso: por isso o saldo é inflado no início e o mínimo exigido fica sempre adiante, como mostram os R$ 133,40 que faltavam no teste.",
-            "Os documentos oficiais reforçam a conclusão. Nem a ficha da Google Play nem a Política de Privacidade mencionam programa de saque, transferência bancária ou pagamento em dinheiro; se uma 'plataforma parceira de pagamentos' existisse, ela precisaria aparecer nas regras do serviço — e não aparece. O quadro abaixo contrasta o que o app mostra na tela com o que o desenvolvedor declara oficialmente. Os banners de 'Parabéns!' são a única 'prova' de pagamento, sem qualquer comprovação externa, como mostramos no [comparativo de apps de novelas curtas 2026](/pt/apps-de-novelas-curtas-que-pagam-comparativo/)."
+            "Faça a conta: um anúncio de recompensa rende alguns centavos por visualização, e poucos usuários assistem a horas de vídeo por dia. Para pagar R$ 240 a cada pessoa que viu 10 minutos, o DramaGood precisaria faturar centenas de reais de publicidade por usuário — dezenas de vezes o que o mercado de anúncios paga. É por isso que as recompensas encolhem conforme o saldo cresce: quanto mais perto dos R$ 240, menor o valor de cada crédito, e a carteira vive no 'quase lá' — o design incentiva a continuar assistindo e cumprindo mais tarefas, sem nunca liberar o valor.",
+            "Os documentos oficiais fecham a questão. A ficha da Google Play descreve o DramaGood apenas como app de dramas com itens e benefícios dentro do aplicativo, e a Política de Privacidade (drama-good.com/privacy.html) fala em streaming, coleta de identificadores e SDKs de anúncios — sem uma única linha sobre saque, transferência ou programa de recompensas em dinheiro. Um serviço que realmente pagasse R$ 240 por usuário precisaria explicar isso nas regras; o silêncio oficial é a resposta.",
+            "O quadro abaixo contrasta o que o app mostra na tela com o que o desenvolvedor declara oficialmente. Os banners de 'Parabéns!' são a única 'prova' de pagamento, sem qualquer comprovação externa, como mostramos no [comparativo de apps de novelas curtas](/pt/apps-de-novelas-curtas-que-pagam-comparativo/). Quem compara o DramaBox com apps que prometem pagar pode ver também o [DramaBox: preço das moedas e da assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
           ],
+          "image": {
+            "key": "dramagood-player",
+            "alt": "Player do DramaGood exibindo a mininovela Três Pequenos Anjinhos do Céu com cronômetro de moedas e saldo fixo no topo",
+            "caption": "Player com faixas flutuantes simulando saques de R$ 240 a R$ 1.000 sobre o vídeo, capturado em 16/11/2026.",
+            "wide": false
+          },
           "source": {
             "title": "Política de Privacidade do DramaGood (drama-good.com)",
             "url": "https://www.drama-good.com/privacy.html"
@@ -18332,13 +18360,14 @@ export const articles:Record<Locale,Article[]>={
         }
       ],
       "steps": [
-        "Compare a promessa com a ficha oficial: se a Google Play só fala em itens e benefícios de visualização, desconfie dos banners de saque.",
-        "Leia a Política de Privacidade: um app que realmente paga cita programa de recompensas e forma de pagamento; o DramaGood não cita.",
-        "Faça a conta do mínimo: R$ 240 de saque exigiria uma receita de anúncios que nenhum usuário gera assistindo a alguns minutos por dia.",
-        "Nunca pague para liberar saque nem informe dados bancários para 'confirmar' um valor.",
-        "Exija comprovante externo: extrato ou recibo da instituição financeira, não banners exibidos dentro do próprio app."
+        "Nunca pague taxa, 'desbloqueio' ou envio antecipado para liberar um saque: app legítimo não cobra para pagar.",
+        "Não informe dados bancários ou de cartão para 'confirmar' o valor — no DramaGood, os ícones de Pix e cartões aparecem sem qualquer fluxo real de pagamento.",
+        "Compare a promessa com a receita: apps de anúncios rendem centavos por minuto assistido; um saque de R$ 240 não fecha na conta.",
+        "Confira os documentos oficiais (ficha da loja e Política de Privacidade): saque verdadeiro precisa estar descrito nas regras.",
+        "Desconfie dos nomes e valores que desfilam em banners: 'Eloá Martins Carvalho sacou R$ 240' não é comprovante — extrato bancário é."
       ],
-      "stepsSectionIndex": 0,
+      "stepsSectionIndex": 1,
+      "imageSectionIndex": 1,
       "tables": [
         {
           "heading": "Promessa na tela x documento oficial",
@@ -18364,108 +18393,8 @@ export const articles:Record<Locale,Article[]>={
               "A descrição oficial cita apenas itens e benefícios dentro do app"
             ]
           ],
-          "afterSectionIndex": 1
-        }
-      ],
-      "pros": [
-        "Catálogo real de mininovelas verticais: os episódios abrem, rodam em HD e seguem o padrão dos apps de microdrama.",
-        "Está publicado na Google Play oficial, com ficha e Política de Privacidade acessíveis — sem necessidade de APK de sites terceiros."
-      ],
-      "cons": [
-        "Promete valores impossíveis: saques de R$ 240 a R$ 1.600 e prêmios de R$ 7.777 que nenhum app de anúncios sustenta.",
-        "No teste, o saldo ficou em R$ 106,60, sempre a R$ 133,40 do mínimo de R$ 240.",
-        "Banners de saques com nomes brasileiros e ícones de Pix e PicPay sem qualquer comprovação externa."
-      ],
-      "faq": [
-        {
-          "q": "O app Drama Good paga mesmo os R$ 240 via PIX ou é golpe?",
-          "a": "Não paga. No teste de 16/11/2026, o saldo do Drama Good (DramaGood) parou em R$ 106,60 diante do saque mínimo de R$ 240 via PIX, e nem a ficha oficial da Google Play nem a Política de Privacidade citam pagamento em dinheiro."
+          "afterSectionIndex": 0
         },
-        {
-          "q": "DramaGood paga mesmo?",
-          "a": "Não. No teste de 16/11/2026 o saldo ficou em R$ 106,60, o saque exige R$ 240 e nenhum documento oficial do desenvolvedor menciona pagamento em dinheiro."
-        },
-        {
-          "q": "O DramaGood é confiável?",
-          "a": "Como app de dramas, funciona; como fonte de dinheiro, não. A ficha da Google Play só menciona benefícios dentro do app, e a Política de Privacidade descreve apenas um serviço de streaming."
-        },
-        {
-          "q": "O aplicativo DramaGood funciona?",
-          "a": "Os vídeos rodam normalmente, com catálogo de mininovelas e player em HD. O que não funciona é a promessa de saque: o mínimo de R$ 240 não é alcançado."
-        }
-      ],
-      "verdict": "O DramaGood não paga. O app entrega o catálogo de mininovelas, mas a parte do dinheiro é fachada: saldo que sobe até R$ 106,60 e para, mínimo de R$ 240 que não é alcançado, banners de saques sem comprovação e nenhum programa de pagamento citado na Google Play ou na Política de Privacidade. Use o app apenas como entretenimento gratuito — nunca como fonte de renda.",
-      "imageKey": "dramagood-home",
-      "imageAlt": "Tela inicial do DramaGood com saldo de R$ 106,60, catálogo de mininovelas e aviso de saque de R$ 240,00",
-      "caption": "Tela inicial no teste de 16/11/2026: saldo de R$ 106,60 e aviso de que faltam R$ 133,40 para liberar o saque de R$ 240,00.",
-      "imageWide": false,
-      "secondImage": {
-        "key": "dramagood-player",
-        "alt": "Player do DramaGood exibindo a mininovela Três Pequenos Anjinhos do Céu com cronômetro de moedas e saldo fixo no topo",
-        "caption": "Player com faixas flutuantes simulando saques de R$ 240 a R$ 1.000 sobre o vídeo, capturado em 16/11/2026.",
-        "wide": false
-      },
-      "sources": [
-        {
-          "title": "DramaGood na Google Play (com.drama.good.shortplay.atsab)",
-          "url": "https://play.google.com/store/apps/details?id=com.drama.good.shortplay.atsab&hl=pt_BR"
-        },
-        {
-          "title": "Política de Privacidade do DramaGood (drama-good.com)",
-          "url": "https://www.drama-good.com/privacy.html"
-        }
-      ],
-      "relatedIds": ["short-drama-apps-compared", "dramagood-saque", "dramagood-tarefas", "cashdrama", "dramastack", "pinedrama", "dramabox"]
-    },
-    {
-      "id": "dramagood-saque",
-      "app": "dramagood",
-      "category": "rewards",
-      "slug": "dramagood-saque-minimo",
-      "title": "DramaGood realmente paga? Saque trava nos R$ 240 (2026)",
-      "description": "O saldo do DramaGood não para em R$ 106,60: ele sobe rápido no início e as recompensas encolhem perto dos R$ 240, o mínimo de saque. Veja por que ele nunca é alcançado.",
-      "intro": "A carteira é o coração da promessa do DramaGood: no começo, recompensas altas fazem o saldo subir rápido, mas, conforme ele se aproxima dos R$ 240 — o mínimo que o app diz que você pode sacar —, o valor de cada recompensa diminui e a meta nunca é alcançada. Testamos o app em 16/11/2026 e registramos os cinco valores de saque exibidos (de R$ 240 a R$ 1.600), os ícones de Pix e cartões, a frase sobre uma 'plataforma parceira de pagamentos' e o aviso de que faltavam R$ 133,40 com o saldo em R$ 106,60 naquele momento. Nada disso virou dinheiro. Este artigo abre a tela Minha Carteira e explica, com números, por que o saque do DramaGood não acontece.",
-      "modifiedDate": "2026-11-29",
-      "sections": [
-        {
-          "heading": "O saldo não para em R$ 106,60 — o que muda é o ritmo perto dos R$ 240",
-          "paragraphs": [
-            "O DramaGood credita 'dinheiro' por quase tudo: minutos de vídeo, episódios assistidos, tarefas concluídas e baús da aba de prêmios. No início, o ritmo é agressivo: os valores por tarefa e por vídeo são altos e a carteira dispara — na sessão de teste, ela já marcava R$ 106,60 quando o aviso ao lado dizia: 'Ganhe mais R$ 133,40, pode sacar R$ 240,00'. Esse saldo não é um teto: a carteira continua subindo. O que muda é o tamanho de cada recompensa.",
-            "As tarefas sustentam a expectativa de chegar lá: 'Tempo de assistir R$ 7777 Top Prêmio' promete bônus a cada 10 minutos, 'Assistir episódios R$ 3333 Top Prêmio' a cada 3 episódios, e a lista 'Tarefas e Dinheiro' ainda pede 'Avaliação cinco estrelas' e 'Ativar notificações'. Acontece que, à medida que o saldo se aproxima dos R$ 240, cada crédito encolhe: os centavos substituem os valores altos e a barra de progresso desacelera. O desenho é justamente esse — a recompensa diminui quando o mínimo se aproxima, para que os R$ 240 nunca sejam alcançados e o saque nunca seja liberado."
-          ],
-          "source": {
-            "title": "DramaGood na Google Play (com.drama.good.shortplay.atsab)",
-            "url": "https://play.google.com/store/apps/details?id=com.drama.good.shortplay.atsab&hl=pt_BR"
-          }
-        },
-        {
-          "heading": "Os valores de saque exibidos: de R$ 240 a R$ 1.600",
-          "paragraphs": [
-            "A tela Minha Carteira apresenta cinco opções: R$ 240,00 (marcado como 'Assistir & Sacar'), R$ 400,00, R$ 650,00, R$ 1.000,00 e R$ 1.600,00. As 'Instruções de Saque' afirmam: 'De acordo com os requisitos da plataforma parceira de pagamentos DramaGood, o valor mínimo de saque é R$ 240'. Ícones de Pix, Visa, Mastercard, Hipercard e Amex completam a cenografia de pagamento — mas a 'plataforma parceira' não aparece em nenhum documento público do desenvolvedor, nem na ficha da loja nem na Política de Privacidade.",
-            "O aviso central resume o bloqueio: 'Para sacar R$ 240,00, ainda faltam R$ 133,40', com barra de progresso e o botão 'Sacar R$ para Conta'. Em outras palavras: mesmo com tarefas concluídas e minutos assistidos, o valor liberado para saque é zero, porque o mínimo nunca é atingido. O quadro abaixo mostra cada opção exibida e o que ela significa diante do saldo observado."
-          ]
-        },
-        {
-          "heading": "Por que o mínimo de R$ 240 nunca é alcançado",
-          "paragraphs": [
-            "Faça a conta: um anúncio de recompensa rende alguns centavos por visualização, e poucos usuários assistem a horas de vídeo por dia. Para pagar R$ 240 a cada pessoa que viu 10 minutos, o DramaGood precisaria faturar centenas de reais de publicidade por usuário — dezenas de vezes o que o mercado de anúncios paga. É por isso que as recompensas encolhem conforme o saldo cresce: quanto mais perto dos R$ 240, menor o valor de cada crédito, e a carteira vive no 'quase lá' — o design incentiva a continuar assistindo e cumprindo mais tarefas, sem nunca liberar o valor.",
-            "Os documentos oficiais fecham a questão. A ficha da Google Play descreve o DramaGood apenas como app de dramas com itens e benefícios dentro do aplicativo, e a Política de Privacidade (drama-good.com/privacy.html) fala em streaming, coleta de identificadores e SDKs de anúncios — sem uma única linha sobre saque, transferência ou programa de recompensas em dinheiro. Um serviço que realmente pagasse R$ 240 por usuário precisaria explicar isso nas regras; o silêncio oficial é a resposta."
-          ],
-          "source": {
-            "title": "Política de Privacidade do DramaGood (drama-good.com)",
-            "url": "https://www.drama-good.com/privacy.html"
-          }
-        }
-      ],
-      "steps": [
-        "Nunca pague taxa, 'desbloqueio' ou envio antecipado para liberar um saque: app legítimo não cobra para pagar.",
-        "Não informe dados bancários ou de cartão para 'confirmar' o valor — no DramaGood, os ícones de Pix e cartões aparecem sem qualquer fluxo real de pagamento.",
-        "Compare a promessa com a receita: apps de anúncios rendem centavos por minuto assistido; um saque de R$ 240 não fecha na conta.",
-        "Confira os documentos oficiais (ficha da loja e Política de Privacidade): saque verdadeiro precisa estar descrito nas regras.",
-        "Desconfie dos nomes e valores que desfilam em banners: 'Eloá Martins Carvalho sacou R$ 240' não é comprovante — extrato bancário é."
-      ],
-      "stepsSectionIndex": 0,
-      "tables": [
         {
           "heading": "Opções de saque exibidas na Minha Carteira",
           "columns": [
@@ -18490,10 +18419,12 @@ export const articles:Record<Locale,Article[]>={
               "Degraus exibidos sem caminho real para alcançá-los"
             ]
           ],
-          "afterSectionIndex": 1
+          "afterSectionIndex": 2
         }
       ],
       "pros": [
+        "Catálogo real de mininovelas verticais: os episódios abrem, rodam em HD e seguem o padrão dos apps de microdrama.",
+        "Está publicado na Google Play oficial, com ficha e Política de Privacidade acessíveis — sem necessidade de APK de sites terceiros.",
         "A tela de carteira é transparente sobre o mínimo e o que falta, o que ajuda a identificar o mecanismo em minutos.",
         "O app é gratuito e o teste não exigiu depósito para começar a assistir."
       ],
@@ -18504,6 +18435,10 @@ export const articles:Record<Locale,Article[]>={
       ],
       "faq": [
         {
+          "q": "Drama Good paga mesmo?",
+          "a": "Não há pagamento comprovado. No teste de 16/11/2026 a carteira marcava R$ 106,60 diante do saque mínimo de R$ 240 via PIX. O saldo continua subindo, mas as recompensas diminuem perto do mínimo, e nem a ficha oficial da Google Play nem a Política de Privacidade citam pagamento em dinheiro."
+        },
+        {
           "q": "Como sacar no DramaGood?",
           "a": "A tela exige saldo mínimo de R$ 240. O saldo continua subindo, mas as recompensas diminuem conforme ele se aproxima do mínimo — no teste de 16/11/2026, com R$ 106,60 na carteira, faltavam R$ 133,40. Sem atingir os R$ 240, o saque não é liberado."
         },
@@ -18512,8 +18447,12 @@ export const articles:Record<Locale,Article[]>={
           "a": "R$ 240,00, segundo as 'Instruções de Saque' do próprio app, que atribuem o requisito a uma 'plataforma parceira de pagamentos' sem nome nem documento público."
         },
         {
-          "q": "DramaGood realmente paga?",
-          "a": "Não há pagamento comprovado: os documentos oficiais não citam programa de saque e o saldo observado não chega ao mínimo exigido."
+          "q": "O DramaGood é confiável?",
+          "a": "Como app de dramas, o catálogo funciona; como fonte de dinheiro, não. A ficha da Google Play só menciona benefícios dentro do app, e a Política de Privacidade descreve um serviço de streaming, com coleta de IMEI, Android ID, IP, localização e histórico de visualização."
+        },
+        {
+          "q": "O aplicativo DramaGood funciona?",
+          "a": "Os vídeos rodam normalmente, com catálogo de mininovelas e player em HD. O que não funciona é a promessa de saque: as recompensas encolhem perto dos R$ 240 e o mínimo não é alcançado."
         }
       ],
       "verdict": "O saque do DramaGood é isca: recompensas altas fazem o saldo disparar no início e, quando ele se aproxima dos R$ 240, o valor de cada crédito diminui para a meta nunca ser alcançada — no teste, o aviso ainda apontava R$ 133,40 em falta com o saldo em R$ 106,60. Os degraus de R$ 400 a R$ 1.600 existem para manter a ilusão. Ícones de Pix e cartões e uma 'plataforma parceira' sem nome não substituem regras de pagamento — que não existem nos documentos oficiais. Não invista tempo esperando um pagamento que o app não tem como fazer.",
@@ -18537,7 +18476,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": ["dramagood", "dramagood-tarefas", "cashdrama-withdraw", "cashdrama-proofs", "freecash"]
+      "relatedIds": ["dramagood-tarefas", "short-drama-apps-compared", "cashdrama-withdraw", "cashdrama-proofs", "freecash"]
     },
     {
       "id": "dramagood-tarefas",
@@ -18545,6 +18484,7 @@ export const articles:Record<Locale,Article[]>={
       "category": "rewards",
       "slug": "dramagood-tarefas-e-dinheiro",
       "title": "DramaGood tarefas e dinheiro: R$ 7.777 caem? (2026)",
+      "modifiedDate": "2026-12-30",
       "description": "O app promete R$ 7.777 por assistir e pede avaliação 5 estrelas. Veja o que as tarefas do DramaGood revelam e por que os prêmios não saem.",
       "intro": "A aba Ganhe Mais do DramaGood parece uma loja de prêmios: seis baús prometem R$ 7.777 por assistir a vídeos, tarefas de 10 minutos anunciam o mesmo valor, episódios prometem R$ 3.333 e um letreiro parabeniza 'Daniele A.' com um saque de R$ 240. No teste de 16/11/2026, nenhuma dessas recompensas virou dinheiro — e uma das tarefas entrega muito sobre o app: oferecer recompensa por avaliação de 5 estrelas na loja. Este artigo mostra o que cada tarefa pede, como funcionam os avisos de saque e o que usar no lugar.",
       "sections": [
@@ -18570,7 +18510,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "O que fazer no lugar: apps irmãos e plataformas auditáveis",
           "paragraphs": [
             "O padrão do DramaGood não é exclusivo. Apps do mesmo nicho já avaliados no site — CashDrama, DramaStack, PineDrama e o DramaBox — mostram como o ecossistema de dramas funciona: catálogos reais, regras próprias de moedas ou assinatura e, em alguns casos, promessas de recompensas que merecem a mesma desconfiança. Antes de dedicar tempo a qualquer um deles, vale ler a avaliação específica, porque o comportamento muda de app para app.",
-            "Se o objetivo é ganhar algo com o celular, plataformas auditáveis fazem mais sentido: o TikTok Lite remunera atividades dentro do app, o AttaPoll e o Prime Opinion pagam por pesquisas, o Freecash reúne tarefas de parceiros, o Pawns.app combina pesquisas com compartilhamento de internet e o Swagbucks funciona como programa de recompensas em pontos. Nenhum promete R$ 7.777 por 10 minutos — e é justamente a modéstia dos valores, com histórico externo de pagamento, que separa quem paga de quem simula."
+            "Se o objetivo é ganhar algo com o celular, plataformas auditáveis fazem mais sentido: o TikTok Lite remunera atividades dentro do app, o AttaPoll e o Prime Opinion pagam por pesquisas, o Freecash reúne tarefas de parceiros, o Pawns.app combina pesquisas com compartilhamento de internet e o Swagbucks funciona como programa de recompensas em pontos. Nenhum promete R$ 7.777 por 10 minutos — e é justamente a modéstia dos valores, com histórico externo de pagamento, que separa quem paga de quem simula. Se a dúvida for o DramaBox, veja os [preços do DramaBox e como cancelar a assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/)."
           ],
           "source": {
             "title": "Política de Privacidade do DramaGood (drama-good.com)",
@@ -18668,7 +18608,7 @@ export const articles:Record<Locale,Article[]>={
           "url": "https://www.drama-good.com/privacy.html"
         }
       ],
-      "relatedIds": ["dramagood", "dramagood-saque", "cashdrama", "pinedrama", "attapoll", "tiktoklite"]
+      "relatedIds": ["dramagood", "cashdrama", "pinedrama", "attapoll", "tiktoklite"]
     },
     {
       "id": "cashfortunedrama",
@@ -18757,7 +18697,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Alternativas verificadas que realmente pagam via PIX e PayPal",
           "paragraphs": [
-            "Enquanto apps como Cash Fortune Drama e [DramaGood](/pt/dramagood-paga-mesmo/) usam metas inatingíveis de $500 ou R$ 240, plataformas consolidadas de pesquisas e tarefas trabalham com valores realistas e saques baixos. Você pode testar o [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) para pesquisas remuneradas, o [Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) para internet compartilhada e pesquisas, ou o [Freecash](/pt/freecash-ofertas-convites/) para metas em jogos de celular.",
+            "Enquanto apps como Cash Fortune Drama e [DramaGood](/pt/dramagood-saque-minimo/) usam metas inatingíveis de $500 ou R$ 240, plataformas consolidadas de pesquisas e tarefas trabalham com valores realistas e saques baixos. Você pode testar o [Prime Opinion](/pt/prime-opinion-como-funciona-e-confiavel-paga-mesmo/) para pesquisas remuneradas, o [Pawns.app](/pt/pawns-app-como-funciona-guia-completo/) para internet compartilhada e pesquisas, ou o [Freecash](/pt/freecash-ofertas-convites/) para metas em jogos de celular.",
             "Outras opções com regras transparentes são o [AttaPoll](/pt/attapoll-como-funciona/), com pesquisas rápidas no celular e saque baixo no PayPal, e o [TikTok Lite](/pt/tiktok-lite-recompensas-saque/), quando há campanha oficial ativa no seu aparelho e região. Nenhuma delas promete $500 em um dia — e justamente por isso os pagamentos caem de verdade. Confira também os cinco apps lado a lado no nosso [comparativo de apps de novelas curtas 2026](/pt/apps-de-novelas-curtas-que-pagam-comparativo/)."
           ]
         }
@@ -18862,13 +18802,14 @@ export const articles:Record<Locale,Article[]>={
         },
         {
           "title": "apps308: Análise do DramaGood (paga mesmo ou é golpe?)",
-          "url": "https://www.apps308.com/pt/dramagood-paga-mesmo/"
+          "url": "https://www.apps308.com/pt/dramagood-saque-minimo/"
         },
         {
           "title": "CashDrama na Google Play (com.reward.drama.earn.watch.tool)",
           "url": "https://play.google.com/store/apps/details?id=com.reward.drama.earn.watch.tool&hl=pt_BR"
         }
       ],
+      "modifiedDate": "2026-12-30",
       "relatedIds": ["short-drama-apps-compared", "cashdrama", "dramastack", "dramagood", "primeopinion", "pawns", "freecash"]
     },
     {
@@ -18878,7 +18819,7 @@ export const articles:Record<Locale,Article[]>={
       "slug": "apps-de-novelas-curtas-que-pagam-comparativo",
       "title": "Apps de Novelas que Prometem Pagar (2026): DramaStack, CashDrama ou PineDrama?",
       "description": "Comparativo real dos apps de novelas curtas que dizem pagar no PIX (DramaStack, CashDrama, Cash Fortune Drama, DramaGood e PineDrama) vs. apps que realmente pagam.",
-      "modifiedDate": "2026-12-11",
+      "modifiedDate": "2026-12-30",
       "intro": "Os anúncios de aplicativos de novelas curtas verticais prometem saques fáceis de R$ 240 a $3.000 no PIX e no PayPal apenas para assistir a episódios rápidos. Depois de testar e inspecionar tela por tela DramaStack, CashDrama, Cash Fortune Drama, DramaGood, PineDrama e DramaBox em 2026, o resultado é objetivo: quatro não pagam, o DramaBox é apenas streaming freemium sem saque e só o PineDrama tem programa promocional limitado pagando centavos (30.000 pontos = R$ 1 / ~$0,18 USD).",
       "topCallout": {
         "title": "Fuja das travas de R$ 240 a $3.000: apps verificados que realmente pagam no PIX e PayPal",
@@ -18906,7 +18847,7 @@ export const articles:Record<Locale,Article[]>={
         {
           "heading": "Panorama 2026: quais apps de novelas não pagam vs. PineDrama e DramaBox",
           "paragraphs": [
-            "Nos testes publicados no apps308 em 2026, quatro apps de mininovelas seguem um roteiro de retenção por anúncios que trava o pagamento: [DramaStack](/pt/dramastack-paga-mesmo/) (exibe saque mínimo de R$ 300, mas a política de privacidade diz que moedas virtuais não se convertem em dinheiro), [CashDrama](/pt/cashdrama-e-confiavel-paga-mesmo-review/) (trava saques de $1 e $100+ atrás de 12 episódios e 'Day 2 Unlock'), [Cash Fortune Drama](/pt/cash-fortune-drama-paga-mesmo-e-confiavel/) (exige $500 a $3.000 e usa isca de iPhone) e [DramaGood](/pt/dramagood-paga-mesmo/) (trava nos R$ 106,60 diante de um mínimo de R$ 240 sem citar saque em dinheiro na Google Play nem na Privacidade).",
+            "Nos testes publicados no apps308 em 2026, quatro apps de mininovelas seguem um roteiro de retenção por anúncios que trava o pagamento: [DramaStack](/pt/dramastack-paga-mesmo/) (exibe saque mínimo de R$ 300, mas a política de privacidade diz que moedas virtuais não se convertem em dinheiro), [CashDrama](/pt/cashdrama-e-confiavel-paga-mesmo-review/) (trava saques de $1 e $100+ atrás de 12 episódios e 'Day 2 Unlock'), [Cash Fortune Drama](/pt/cash-fortune-drama-paga-mesmo-e-confiavel/) (exige $500 a $3.000 e usa isca de iPhone) e [DramaGood](/pt/dramagood-saque-minimo/) (as recompensas encolhem perto do mínimo de R$ 240 e o saque não é liberado, sem citar pagamento em dinheiro na Google Play nem na Privacidade).",
             "Na outra ponta, o [PineDrama](/pt/pinedrama-paga-mesmo-como-sacar-pix/) —app oficial do TikTok— tem aba Recompensas ativa no Brasil pagando centavos reais via PIX a 30.000 pontos = R$ 1 (~$0,18 USD), embora essa aba não exista na maioria dos países de língua espanhola ou inglesa. Já o [DramaBox](/pt/dramabox-e-pago-ou-gratuito-confiavel-review/) é exclusivamente streaming freemium (mais de 16 mil doramas), onde moedas só desbloqueiam episódios dentro do app."
           ]
         },
@@ -18953,7 +18894,7 @@ export const articles:Record<Locale,Article[]>={
           "heading": "PineDrama vs. DramaBox: centavos no PIX vs. streaming sem saque",
           "paragraphs": [
             "Ao contrário dos clones acima, o [PineDrama](/pt/pinedrama-e-confiavel-review-completo/) (com.ss.android.ttmd.video) é oficial do TikTok e mostra a matemática real na tela do Brasil: 30.000 pontos = R$ 1 (~$0,18 USD), com Central de resgate no PIX em R$ 0,10 (único), R$ 0,50, R$ 1,00 e R$ 2,00. O limite está no retorno por hora: assistir a todos os 30 anúncios diários de 30 segundos (15 minutos de propaganda) rende no máximo 12.000 pontos (~R$ 0,40), e fora de mercados promocionais a aba nem existe — veja também nosso passo a passo de [como baixar o PineDrama, fazer login e disponibilidade no PC](/pt/como-baixar-pinedrama-pc-login-novelas/).",
-            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular moedas grátis na nossa [análise do DramaBox](/pt/dramabox-e-pago-ou-gratuito-confiavel-review/) e compare os custos no guia de [preço das moedas no DramaBox vs. assinatura VIP](/pt/dramabox-quanto-custa-como-cancelar-assinatura/).",
+            "Já o DramaBox (com.storymatrix.drama) não promete dinheiro: suas Reward Coins (+10 a +30 por anúncio) servem apenas para destravar capítulos dentro de um catálogo freemium com mais de 16 mil séries, sem opção de PIX — veja como acumular moedas grátis na nossa [análise do DramaBox](/pt/dramabox-e-pago-ou-gratuito-confiavel-review/) e compare os custos no guia de [quanto custa o DramaBox e como cancelar a assinatura](/pt/dramabox-quanto-custa-como-cancelar-assinatura/).",
             "Outra opção de marca grande é o [Melolo](/pt/melolo-paga-mesmo/), app de minidramas da ByteDance. Na conta de teste, o histórico mostrou um saque de R$ 0,50 concluído, a tela de saque convertia 33.000 moedas em R$ 1 e os próximos níveis, de R$ 2,50 e R$ 25, exigiam 7 dias seguidos de login. Assim como o PineDrama, ele paga centavos."
           ],
           "image": {
